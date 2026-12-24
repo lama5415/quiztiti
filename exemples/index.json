@@ -108,6 +108,12 @@
     "badge": "4 paquets · 55 fiches"
   },
   {
+    "file": "histoire-3e.json",
+    "name": "Carnet Histoire 3e",
+    "description": "3 paquets avec quiz : Première Guerre mondiale, entre-deux-guerres, Seconde Guerre mondiale.",
+    "badge": "3 paquets · 24 fiches"
+  },
+  {
     "file": "anglais-verbes-irreguliers.json",
     "name": "Carnet Anglais — Verbes irréguliers",
     "description": "4 paquets : essentiels, courants, avancés, plus les pièges et astuces (lie/lay, familles i-a-u…).",

@@ -8,11 +8,12 @@ Une petite application web pour apprendre à partir de fiches question/réponse 
 
 - **Paquets de fiches** : créez, renommez, supprimez des paquets ; ajoutez des fiches question/réponse. Chaque paquet a un **mode de révision** au choix : *libre* ou *espacée (Leitner)*.
 - **Mode révision** : les fiches défilent dans un ordre aléatoire ; on voit la question, on révèle la réponse, on indique « je savais » ou « je ne savais pas ». En fin de session, un score et la possibilité de revoir uniquement les fiches ratées.
+- **Mode quiz (QCM)** : les fiches qui ont des mauvaises réponses sont aussi proposées en questions à choix multiples, avec indice et explication facultatifs. En fin de quiz, un score et la possibilité de refaire les questions ratées. Le quiz ne modifie pas les boîtes Leitner.
 - **Révision espacée (Leitner)** : sur un paquet en mode Leitner, chaque fiche progresse dans 5 « boîtes ». Une fiche réussie réapparaît de plus en plus tard (**1, 2, 4, 8 puis 16 jours**) ; une fiche ratée retombe en boîte 1 et revient dès le lendemain. L'accueil affiche le nombre de fiches **à réviser aujourd'hui**, et le paquet montre la répartition dans les boîtes. La progression est sauvegardée et incluse dans l'export.
 - **Rappels** : un bouton « Activer les rappels » demande l'autorisation d'envoyer des notifications ; à l'ouverture de l'application, si des fiches sont dues, une notification le signale. *(Le web statique ne permet pas de notifier application fermée : c'est un rappel « à l'ouverture », fiable partout — sur iPhone en installant la PWA sur l'écran d'accueil.)*
 - **Mode énigmes** : chaque énigme est un mot (ou une expression) à deviner. Le 1ᵉʳ indice s'affiche ; une mauvaise réponse (ou un clic sur « Indice suivant ») révèle l'indice suivant, jusqu'à épuisement des indices, puis la réponse. Plus on trouve tôt, plus on marque de points (trouvé au 1ᵉʳ indice sur 5 = 5 points, au 5ᵉ = 1 point, réponse révélée = 0).
 - **Export / import JSON** : un paquet seul ou tous les paquets d'un coup. Les réponses aux énigmes sont comparées sans tenir compte de la casse, des accents ni des tirets.
-- **Paquets d'exemple** : depuis l'accueil, ajoutez en un clic des paquets prêts à l'emploi — l'Odyssée, des énigmes en anglais (3 niveaux), la thermodynamique, une cheatsheet vi/vim complète, les commandes Linux (débutant et avancé), Git (débutant et confirmé), des carnets de révision collège (maths et français de la 6e à la 3e, découpés en paquets par thème), et des carnets de langues (verbes irréguliers anglais, verbes forts allemands). Les fichiers sont dans le dossier [`exemples/`](exemples/).
+- **Paquets d'exemple** : depuis l'accueil, ajoutez en un clic des paquets prêts à l'emploi — l'Odyssée, des énigmes en anglais (3 niveaux), la thermodynamique, une cheatsheet vi/vim complète, les commandes Linux (débutant et avancé), Git (débutant et confirmé), des carnets de révision collège (maths et français de la 6e à la 3e, histoire 3e avec quiz, découpés en paquets par thème), et des carnets de langues (verbes irréguliers anglais, verbes forts allemands). Les fichiers sont dans le dossier [`exemples/`](exemples/).
 
 ## Format d'export
 
@@ -28,6 +29,14 @@ Une petite application web pour apprendre à partir de fiches question/réponse 
       "cards": [
         { "type": "classic", "question": "Capitale de l'Australie ?", "answer": "Canberra" },
         {
+          "type": "classic",
+          "question": "En quelle année a lieu la bataille de Verdun ?",
+          "answer": "1916",
+          "wrong": ["1914", "1917", "1918"],
+          "hint": "La même année que la Somme.",
+          "explanation": "Elle dure de février à décembre 1916."
+        },
+        {
           "type": "riddle",
           "answer": "Volcan",
           "clues": ["Indice 1", "Indice 2", "Indice 3", "Indice 4", "Indice 5"]
@@ -37,6 +46,8 @@ Une petite application web pour apprendre à partir de fiches question/réponse 
   ]
 }
 ```
+
+Sur une fiche classique, `wrong` (mauvaises réponses), `hint` (indice) et `explanation` (explication) sont facultatifs. Une fiche avec au moins une mauvaise réponse apparaît dans le mode quiz ; la bonne réponse reste dans `answer`.
 
 `srsMode` vaut `"none"` (révision libre, par défaut) ou `"leitner"` (révision espacée). Pour un paquet Leitner, chaque fiche classique peut porter un objet `"srs": { "box": 1, "due": "2026-07-19" }` qui mémorise sa boîte et sa date de prochaine révision ; à l'import, une fiche sans cet objet démarre en boîte 1.
 
