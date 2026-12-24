@@ -1,4 +1,4 @@
-/* QuizTiti — fiches question/réponse et énigmes à indices progressifs.
+/* QuizTiti — fiches question/réponse, quiz (QCM) et énigmes à indices progressifs.
    Application 100 % statique : les données vivent dans le localStorage. */
 
 (function () {
@@ -350,6 +350,16 @@
     return null;
   }
 
+  // Nettoie les mauvaises réponses d'un QCM : ni vides, ni doublons, ni la bonne réponse.
+  function cleanWrong(list, answer) {
+    var out = [];
+    (Array.isArray(list) ? list : []).forEach(function (w) {
+      var t = String(w == null ? "" : w).trim();
+      if (t && t !== answer && out.indexOf(t) === -1) out.push(t);
+    });
+    return out;
+  }
+
   function sanitizeDeck(raw) {
     if (!raw || typeof raw !== "object" || typeof raw.name !== "string") return null;
     var cards = Array.isArray(raw.cards) ? raw.cards : [];
@@ -367,6 +377,11 @@
         if (typeof c.question === "string" && c.question.trim() &&
             typeof c.answer === "string" && c.answer.trim()) {
           var card = { id: uid(), type: "classic", question: c.question.trim(), answer: c.answer.trim() };
+          // Champs facultatifs du mode quiz.
+          var wrong = cleanWrong(c.wrong, card.answer);
+          if (wrong.length) card.wrong = wrong;
+          if (typeof c.hint === "string" && c.hint.trim()) card.hint = c.hint.trim();
+          if (typeof c.explanation === "string" && c.explanation.trim()) card.explanation = c.explanation.trim();
           // Conserve la progression Leitner si le fichier importé en contient.
           if (c.srs && typeof c.srs === "object" &&
               typeof c.srs.box === "number" && typeof c.srs.due === "string") {
@@ -562,7 +577,9 @@
     } else {
       html += '<button class="btn primary" onclick="App.startStudy(\'' + deck.id + '\')"' + (classics.length ? "" : " disabled") + '>🎓 Réviser (' + classics.length + ')</button>';
     }
-    html += '<button class="btn primary" onclick="App.startRiddles(\'' + deck.id + '\')"' + (riddles.length ? "" : " disabled") + '>🕵️ Énigmes (' + riddles.length + ')</button>' +
+    var nQuiz = quizCards(deck).length;
+    html += '<button class="btn primary" onclick="App.startQuiz(\'' + deck.id + '\')"' + (nQuiz ? "" : " disabled") + '>✅ Quiz (' + nQuiz + ')</button>' +
+      '<button class="btn primary" onclick="App.startRiddles(\'' + deck.id + '\')"' + (riddles.length ? "" : " disabled") + '>🕵️ Énigmes (' + riddles.length + ')</button>' +
       '<button class="btn success" onclick="App.newCard(\'' + deck.id + '\')">➕ Ajouter une fiche</button>' +
       '</div>';
 
@@ -653,7 +670,16 @@
         '<textarea id="card-question" rows="3" placeholder="Ex. : Quelle est la capitale de l\'Australie ?">' +
         esc(card ? card.question : "") + '</textarea>' +
         '<label for="card-answer">Réponse (verso)</label>' +
-        '<textarea id="card-answer" rows="3" placeholder="Ex. : Canberra">' + esc(card ? card.answer : "") + '</textarea>';
+        '<textarea id="card-answer" rows="3" placeholder="Ex. : Canberra">' + esc(card ? card.answer : "") + '</textarea>' +
+        '<label for="card-wrong">Mauvaises réponses pour le quiz (facultatif, une par ligne)</label>' +
+        '<textarea id="card-wrong" rows="3" placeholder="Sydney&#10;Melbourne&#10;Perth">' +
+        esc(card && card.wrong ? card.wrong.join("\n") : "") + '</textarea>' +
+        '<p class="hint">Avec au moins une mauvaise réponse, la fiche est aussi proposée dans le mode quiz.</p>' +
+        '<label for="card-hint">Indice du quiz (facultatif)</label>' +
+        '<input type="text" id="card-hint" value="' + esc(card ? card.hint : "") + '">' +
+        '<label for="card-explanation">Explication (facultatif)</label>' +
+        '<textarea id="card-explanation" rows="3">' + esc(card ? card.explanation : "") + '</textarea>' +
+        '<p class="hint">Affichée après la réponse, en révision comme en quiz.</p>';
     }
     var first = el.querySelector("input, textarea");
     if (first) first.focus();
@@ -680,7 +706,14 @@
       var question = document.getElementById("card-question").value.trim();
       if (!question) { toast("Écrivez la question."); return; }
       if (!answer) { toast("Écrivez la réponse."); return; }
-      data = { type: "classic", question: question, answer: answer };
+      // undefined = champ vide : il écrase l'ancienne valeur et disparaît à l'enregistrement.
+      var wrong = cleanWrong(document.getElementById("card-wrong").value.split("\n"), answer);
+      data = {
+        type: "classic", question: question, answer: answer,
+        wrong: wrong.length ? wrong : undefined,
+        hint: document.getElementById("card-hint").value.trim() || undefined,
+        explanation: document.getElementById("card-explanation").value.trim() || undefined
+      };
     }
 
     if (cardId) {
@@ -764,7 +797,8 @@
       '<div class="progress-track"><div class="progress-fill" style="width:' + pct + '%"></div></div>' +
       '<div class="study-card">' +
       '<div class="question">' + esc(card.question) + '</div>' +
-      (s.revealed ? '<div class="answer">' + esc(card.answer) + '</div>' : '') +
+      (s.revealed ? '<div class="answer">' + esc(card.answer) + '</div>' +
+        (card.explanation ? '<p class="explanation">' + esc(card.explanation) + '</p>' : '') : '') +
       '</div>' +
       '<div class="study-actions">' +
       (s.revealed
@@ -848,6 +882,151 @@
     var pool = cardsOfType(deck, "classic");
     if (!pool.length) { renderDeck(deck.id); return; }
     beginStudy(deck, shuffle(pool), false);
+  }
+
+  /* ---------------- Mode quiz (QCM) ---------------- */
+
+  // Une fiche classique sert aussi de question de QCM dès qu'elle a une mauvaise réponse.
+  function quizCards(deck) {
+    return deck.cards.filter(function (c) {
+      return c.type === "classic" && Array.isArray(c.wrong) && c.wrong.length > 0;
+    });
+  }
+
+  function startQuiz(deckId) {
+    var deck = findDeck(deckId);
+    if (!deck) return;
+    var pool = quizCards(deck);
+    if (!pool.length) return;
+    beginQuiz(deck, shuffle(pool));
+  }
+
+  // Le quiz est un pur entraînement : il ne touche pas aux boîtes Leitner.
+  function beginQuiz(deck, cards) {
+    session = {
+      mode: "quiz",
+      deckId: deck.id,
+      cards: cards,
+      index: 0,
+      choices: quizChoices(cards[0]),
+      picked: null, // indice du choix cliqué, null tant qu'on n'a pas répondu
+      hintShown: false,
+      score: 0,
+      missed: []
+    };
+    renderQuiz();
+  }
+
+  function quizChoices(card) {
+    return shuffle([card.answer].concat(card.wrong));
+  }
+
+  function renderQuiz() {
+    view = "quiz";
+    var s = session;
+    var deck = findDeck(s.deckId);
+    if (s.index >= s.cards.length) { renderQuizSummary(); return; }
+    var card = s.cards[s.index];
+    var answered = s.picked !== null;
+    var good = answered && s.choices[s.picked] === card.answer;
+    var pct = Math.round((s.index / s.cards.length) * 100);
+
+    var html =
+      '<div class="row spread">' +
+      '<button class="btn ghost small" onclick="App.openDeck(\'' + deck.id + '\')">✕ Quitter</button>' +
+      '<span class="counter">Question ' + (s.index + 1) + ' / ' + s.cards.length + '</span></div>' +
+      '<div class="progress-track"><div class="progress-fill" style="width:' + pct + '%"></div></div>' +
+      '<div class="card">' +
+      '<div class="quiz-question">' + esc(card.question) + '</div>' +
+      '<div class="quiz-choices">';
+
+    s.choices.forEach(function (choice, i) {
+      var cls = "", mark = "";
+      if (answered && choice === card.answer) { cls = " good"; mark = "✅ "; }
+      else if (answered && i === s.picked) { cls = " bad"; mark = "❌ "; }
+      html += '<button class="quiz-choice' + cls + '" onclick="App.answerQuiz(' + i + ')"' +
+        (answered ? " disabled" : "") + '>' + mark + esc(choice) + '</button>';
+    });
+    html += '</div>';
+
+    if (answered) {
+      html += '<div class="feedback ' + (good ? 'good">Bonne réponse !' : 'bad">Ce n\'est pas ça.') + '</div>' +
+        (card.explanation ? '<p class="explanation">' + esc(card.explanation) + '</p>' : '');
+    } else if (s.hintShown) {
+      html += '<p class="quiz-hint">💡 ' + esc(card.hint) + '</p>';
+    }
+    html += '</div><div class="study-actions">';
+    if (answered) {
+      html += '<button class="btn primary" id="quiz-next" onclick="App.nextQuiz()">' +
+        (s.index + 1 < s.cards.length ? "Question suivante →" : "Voir le résultat") + '</button>';
+    } else if (card.hint && !s.hintShown) {
+      html += '<button class="btn" onclick="App.showQuizHint()">💡 Indice</button>';
+    }
+    html += '</div>';
+
+    appEl.innerHTML = html;
+    var next = document.getElementById("quiz-next");
+    if (next) next.focus({ preventScroll: true });
+    else window.scrollTo(0, 0);
+  }
+
+  function answerQuiz(i) {
+    var s = session;
+    if (s.picked !== null) return;
+    var card = s.cards[s.index];
+    s.picked = i;
+    if (s.choices[i] === card.answer) s.score++;
+    else s.missed.push(card);
+    renderQuiz();
+  }
+
+  function showQuizHint() {
+    session.hintShown = true;
+    renderQuiz();
+  }
+
+  function nextQuiz() {
+    var s = session;
+    s.index++;
+    s.picked = null;
+    s.hintShown = false;
+    if (s.index < s.cards.length) s.choices = quizChoices(s.cards[s.index]);
+    renderQuiz();
+  }
+
+  function renderQuizSummary() {
+    var s = session;
+    var deck = findDeck(s.deckId);
+    var total = s.cards.length;
+    var pct = Math.round((s.score / total) * 100);
+    var emoji = pct === 100 ? "🏆" : pct >= 60 ? "👏" : "💪";
+    var n = s.missed.length;
+
+    var html =
+      '<div class="card" style="text-align:center">' +
+      '<h1>' + emoji + ' Quiz terminé !</h1>' +
+      '<div class="score-big">' + s.score + ' / ' + total + '</div>' +
+      '<p class="subtitle">' + pct + ' % de bonnes réponses</p>' +
+      '<div class="study-actions">' +
+      (n ? '<button class="btn primary" onclick="App.retryQuiz()">🔁 Refaire ' +
+        (n > 1 ? 'les ' + n + ' questions ratées' : 'la question ratée') + '</button>' : '') +
+      '<button class="btn" onclick="App.startQuiz(\'' + deck.id + '\')">🔀 Recommencer</button>' +
+      '<button class="btn ghost" onclick="App.openDeck(\'' + deck.id + '\')">Retour au paquet</button>' +
+      '</div></div>';
+
+    if (n) {
+      html += '<div class="card mt"><h2>À retravailler</h2>';
+      s.missed.forEach(function (c) {
+        html += '<div class="summary-line quiz-line"><span>' + esc(c.question) + '</span><strong>' + esc(c.answer) + '</strong></div>';
+      });
+      html += '</div>';
+    }
+    appEl.innerHTML = html;
+    window.scrollTo(0, 0);
+  }
+
+  function retryQuiz() {
+    beginQuiz(findDeck(session.deckId), shuffle(session.missed));
   }
 
   /* ---------------- Mode énigmes ---------------- */
@@ -1042,6 +1221,11 @@
     gradeCard: gradeCard,
     retryUnknown: retryUnknown,
     restartStudy: restartStudy,
+    startQuiz: startQuiz,
+    answerQuiz: answerQuiz,
+    showQuizHint: showQuizHint,
+    nextQuiz: nextQuiz,
+    retryQuiz: retryQuiz,
     startRiddles: startRiddles,
     submitGuess: submitGuess,
     nextClue: nextClue,

@@ -290,6 +290,35 @@ textarea { resize: vertical; min-height: 70px; }
 
 .counter { color: var(--muted); font-size: .85rem; }
 
+.explanation { margin: 0; line-height: 1.5; white-space: pre-wrap; }
+
+/* ---------- Quiz ---------- */
+
+.quiz-question { font-size: 1.2rem; font-weight: 600; white-space: pre-wrap; }
+.quiz-choices { display: flex; flex-direction: column; gap: 10px; margin-top: 18px; }
+
+.quiz-choice {
+  width: 100%;
+  text-align: left;
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: .98rem;
+  font-family: inherit;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+}
+.quiz-choice:hover:enabled, .quiz-choice:focus-visible { border-color: var(--accent); }
+.quiz-choice:disabled { cursor: default; }
+.quiz-choice.good { background: var(--green-soft); border-color: var(--green); font-weight: 600; }
+.quiz-choice.bad { background: var(--red-soft); border-color: var(--red); }
+
+.quiz-hint { background: var(--amber-soft); border-radius: 8px; padding: 10px 14px; margin: 16px 0 0; }
+.card .feedback + .explanation { margin-top: 6px; }
+.quiz-line { gap: 16px; }
+.quiz-line strong { text-align: right; }
+
 /* ---------- Riddle ---------- */
 
 .clue-list { list-style: none; padding: 0; margin: 0; text-align: left; display: flex; flex-direction: column; gap: 8px; }

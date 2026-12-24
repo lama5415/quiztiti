@@ -1,0 +1,309 @@
+{
+  "format": "quiztiti-deck",
+  "version": 1,
+  "decks": [
+    {
+      "name": "Histoire 3e · Première Guerre mondiale",
+      "description": "Civils et militaires dans la Grande Guerre (1914-1918).",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quel événement de l'été 1914 déclenche l'engrenage menant à la guerre ?",
+          "answer": "L'assassinat de François-Ferdinand à Sarajevo",
+          "wrong": [
+            "L'invasion de la Pologne par l'armée allemande",
+            "Le torpillage du paquebot Lusitania en Atlantique",
+            "Le renversement du tsar Nicolas II à Petrograd"
+          ],
+          "hint": "Cela se passe dans les Balkans, le 28 juin 1914.",
+          "explanation": "L'héritier d'Autriche-Hongrie est assassiné le 28 juin 1914. Par le jeu des alliances, les grandes puissances européennes entrent en guerre en quelques semaines."
+        },
+        {
+          "type": "classic",
+          "question": "Quels pays formaient la Triple-Entente en 1914 ?",
+          "answer": "France, Royaume-Uni et Russie",
+          "wrong": [
+            "Allemagne, Autriche-Hongrie et Italie",
+            "France, Royaume-Uni et États-Unis",
+            "Allemagne, Russie et Empire ottoman"
+          ],
+          "hint": "L'un de ces pays quittera la guerre après une révolution.",
+          "explanation": "La Triple-Entente réunit la France, le Royaume-Uni et la Russie. En face, la Triple-Alliance réunit l'Allemagne, l'Autriche-Hongrie et l'Italie, mais celle-ci rejoint l'Entente en 1915."
+        },
+        {
+          "type": "classic",
+          "question": "Comment appelle-t-on la phase de la guerre où les armées s'enterrent dans les tranchées ?",
+          "answer": "La guerre de position",
+          "wrong": [
+            "La guerre de mouvement",
+            "La guerre éclair",
+            "La guerre d'anéantissement"
+          ],
+          "hint": "Le front ne bouge presque plus.",
+          "explanation": "Après la guerre de mouvement de 1914, le front se stabilise : c'est la guerre de position, de la fin 1914 au début 1918. Le mouvement reprend en 1918."
+        },
+        {
+          "type": "classic",
+          "question": "En quelle année a lieu la bataille de Verdun ?",
+          "answer": "1916",
+          "wrong": [
+            "1914",
+            "1917",
+            "1918"
+          ],
+          "hint": "C'est la même année que la bataille de la Somme.",
+          "explanation": "La bataille de Verdun dure de février à décembre 1916. Avec environ 700 000 victimes (morts, blessés et disparus), elle est devenue le symbole de la violence des combats."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi parle-t-on de « guerre totale » ?",
+          "answer": "Car toute la société et toute l'économie sont mobilisées",
+          "wrong": [
+            "Car tous les pays du monde sans exception y participent",
+            "Car toutes les villes et tous les villages sont détruits",
+            "Car tous les combats se déroulent sans aucune trêve"
+          ],
+          "hint": "Pense aux usines, aux emprunts et aux affiches.",
+          "explanation": "Les États mobilisent les soldats, mais aussi les civils, les usines, l'argent (emprunts) et les esprits (propagande, censure). L'arrière participe donc à l'effort de guerre."
+        },
+        {
+          "type": "classic",
+          "question": "Que se passe-t-il pour les Arméniens de l'Empire ottoman à partir de 1915 ?",
+          "answer": "Ils sont victimes d'un génocide",
+          "wrong": [
+            "Ils obtiennent leur indépendance",
+            "Ils sont protégés par un statut neutre",
+            "Ils sont tous enrôlés par l'Allemagne"
+          ],
+          "explanation": "Le gouvernement ottoman organise l'extermination des Arméniens : plus d'un million de personnes meurent dans les massacres et les déportations. Un génocide est l'extermination programmée d'un peuple."
+        },
+        {
+          "type": "classic",
+          "question": "Quels sont les deux grands bouleversements de l'année 1917 ?",
+          "answer": "Les révolutions russes et l'entrée en guerre des États-Unis",
+          "wrong": [
+            "La bataille de la Marne et l'entrée en guerre de l'Italie",
+            "Le traité de Versailles et la création de l'Union soviétique",
+            "La bataille de Verdun et l'abdication de l'empereur allemand"
+          ],
+          "hint": "L'un se passe à l'est, l'autre de l'autre côté de l'Atlantique.",
+          "explanation": "Les États-Unis entrent en guerre en avril 1917. En Russie, le tsar est renversé en février, puis les bolcheviks de Lénine prennent le pouvoir en octobre. La Russie signe la paix en mars 1918."
+        },
+        {
+          "type": "classic",
+          "question": "Que se passe-t-il le 11 novembre 1918 ?",
+          "answer": "L'armistice est signé à Rethondes",
+          "wrong": [
+            "Le traité de paix est signé à Versailles",
+            "L'Allemagne capitule sans condition à Berlin",
+            "La Société des Nations est créée à Genève"
+          ],
+          "hint": "Ce texte arrête les combats, mais ce n'est pas encore la paix.",
+          "explanation": "L'armistice met fin aux combats. La paix avec l'Allemagne n'est signée que le 28 juin 1919, avec le traité de Versailles. Bien distinguer armistice et traité de paix !"
+        }
+      ]
+    },
+    {
+      "name": "Histoire 3e · L'entre-deux-guerres",
+      "description": "Démocraties fragilisées et expériences totalitaires en Europe.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Pourquoi beaucoup d'Allemands considèrent-ils le traité de Versailles comme un « diktat » ?",
+          "answer": "Parce qu'il leur est imposé sans vraie négociation",
+          "wrong": [
+            "Parce qu'il place un dictateur à la tête du pays",
+            "Parce qu'il est rédigé par les dirigeants de l'URSS",
+            "Parce qu'il rattache toute l'Allemagne à la France"
+          ],
+          "explanation": "L'Allemagne perd des territoires, doit réduire son armée, payer des réparations et se reconnaître responsable de la guerre. Hitler exploitera ce sentiment d'humiliation."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un régime totalitaire ?",
+          "answer": "Un régime qui veut contrôler toute la société et les esprits",
+          "wrong": [
+            "Un régime où un roi gouverne avec l'accord d'un parlement élu",
+            "Un régime où tous les partis gouvernent ensemble le pays",
+            "Un régime où l'armée assure seulement la défense du pays"
+          ],
+          "hint": "Parti unique, propagande, terreur, embrigadement…",
+          "explanation": "Un régime totalitaire repose sur un chef tout-puissant, un parti unique, une idéologie officielle, la propagande, l'embrigadement et la terreur. Exemples : l'URSS de Staline et l'Allemagne nazie."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que la collectivisation des terres menée par Staline ?",
+          "answer": "Le regroupement forcé des terres dans des fermes collectives",
+          "wrong": [
+            "Le partage égal des terres entre des paysans tous propriétaires",
+            "La vente des terres de l'État aux entreprises étrangères",
+            "Le remplacement des terres agricoles par de grandes usines"
+          ],
+          "hint": "Pense aux kolkhozes.",
+          "explanation": "À partir de 1929, les paysans doivent céder terres et bétail à des fermes collectives (kolkhozes) ou d'État (sovkhozes). Les opposants sont déportés, et de terribles famines suivent, notamment en Ukraine en 1932-1933."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle crise économique favorise la montée du nazisme en Allemagne ?",
+          "answer": "Celle née du krach de Wall Street en 1929",
+          "wrong": [
+            "Celle née du premier choc pétrolier en 1973",
+            "Celle née des révolutions russes en 1917",
+            "Celle née des grèves du Front populaire en 1936"
+          ],
+          "hint": "Tout part de la Bourse de New York.",
+          "explanation": "La crise de 1929 touche durement l'Allemagne, qui compte environ 6 millions de chômeurs en 1932. Le parti nazi attire les mécontents en promettant du travail et le retour de la puissance."
+        },
+        {
+          "type": "classic",
+          "question": "Comment Hitler arrive-t-il au pouvoir en janvier 1933 ?",
+          "answer": "Il est nommé chancelier par le président Hindenburg",
+          "wrong": [
+            "Il réussit un coup d'État militaire à Munich",
+            "Il est élu président au suffrage universel direct",
+            "Il succède à l'empereur Guillaume II après sa mort"
+          ],
+          "hint": "Il y arrive légalement, mais sans être élu à ce poste.",
+          "explanation": "Hitler devient chancelier le 30 janvier 1933, nommé légalement par Hindenburg. Il détruit ensuite la démocratie en quelques mois. Son putsch de Munich, en 1923, avait échoué."
+        },
+        {
+          "type": "classic",
+          "question": "Que font les lois de Nuremberg de 1935 ?",
+          "answer": "Elles privent les Juifs allemands de leur citoyenneté",
+          "wrong": [
+            "Elles condamnent les dirigeants nazis pour leurs crimes",
+            "Elles autorisent à nouveau les partis politiques allemands",
+            "Elles rendent à l'Allemagne la région de la Rhénanie"
+          ],
+          "hint": "Ne pas confondre avec le procès de Nuremberg, dix ans plus tard.",
+          "explanation": "Ces lois antisémites excluent les Juifs de la citoyenneté et interdisent les mariages entre Juifs et non-Juifs. Le procès de Nuremberg, qui juge les dirigeants nazis, a lieu en 1945-1946."
+        },
+        {
+          "type": "classic",
+          "question": "Qui dirige le gouvernement du Front populaire en France en 1936 ?",
+          "answer": "Léon Blum",
+          "wrong": [
+            "Philippe Pétain",
+            "Georges Clemenceau",
+            "Jean Jaurès"
+          ],
+          "hint": "C'est le chef du parti socialiste, la SFIO.",
+          "explanation": "Léon Blum dirige cette alliance des socialistes, des communistes et des radicaux, qui gagne les élections de mai 1936, notamment par crainte de l'extrême droite après le 6 février 1934."
+        },
+        {
+          "type": "classic",
+          "question": "Quelles mesures sociales sont adoptées en France en 1936 ?",
+          "answer": "Deux semaines de congés payés et la semaine de 40 heures",
+          "wrong": [
+            "La création de la Sécurité sociale et le vote des femmes",
+            "Cinq semaines de congés payés et la semaine de 35 heures",
+            "L'école gratuite et obligatoire et le repos du dimanche"
+          ],
+          "explanation": "En juin 1936, après de grandes grèves, les accords Matignon augmentent les salaires. Des lois créent ensuite deux semaines de congés payés et la semaine de 40 heures. La Sécurité sociale date de 1945."
+        }
+      ]
+    },
+    {
+      "name": "Histoire 3e · Seconde Guerre mondiale",
+      "description": "Une guerre d'anéantissement, et la France entre Vichy et Résistance.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quel événement déclenche la guerre en Europe en septembre 1939 ?",
+          "answer": "L'invasion de la Pologne par l'Allemagne",
+          "wrong": [
+            "L'attaque de Pearl Harbor par le Japon",
+            "L'annexion de l'Autriche par l'Allemagne",
+            "L'invasion de la France et de la Belgique"
+          ],
+          "explanation": "L'Allemagne envahit la Pologne le 1er septembre 1939. Le 3 septembre, la France et le Royaume-Uni lui déclarent la guerre."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle bataille marque un tournant de la guerre en Europe, avec la défaite allemande de février 1943 ?",
+          "answer": "La bataille de Stalingrad",
+          "wrong": [
+            "La bataille de Midway",
+            "La bataille d'Angleterre",
+            "La bataille des Ardennes"
+          ],
+          "hint": "Elle se déroule en URSS, au bord de la Volga.",
+          "explanation": "À Stalingrad, une armée allemande encerclée capitule face aux Soviétiques en février 1943. Dans le Pacifique, le tournant est la bataille de Midway, en juin 1942."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que le génocide des Juifs (la Shoah) ?",
+          "answer": "L'extermination organisée d'environ 6 millions de Juifs d'Europe",
+          "wrong": [
+            "Le départ forcé d'environ 6 millions de Juifs vers l'Amérique du Nord",
+            "La mort accidentelle de civils juifs dans les bombardements",
+            "L'envoi temporaire des Juifs d'Europe dans des usines allemandes"
+          ],
+          "explanation": "Les nazis assassinent près de 6 millions de Juifs : ghettos, fusillades de masse par les Einsatzgruppen à l'Est, puis centres de mise à mort comme Auschwitz-Birkenau ou Treblinka. Les Tsiganes sont aussi victimes d'un génocide."
+        },
+        {
+          "type": "classic",
+          "question": "Que fait le général de Gaulle le 18 juin 1940 ?",
+          "answer": "Il appelle depuis Londres à poursuivre le combat",
+          "wrong": [
+            "Il signe l'armistice avec l'Allemagne à Rethondes",
+            "Il fonde le Conseil national de la Résistance à Paris",
+            "Il descend les Champs-Élysées dans Paris libéré"
+          ],
+          "hint": "Il parle à la radio, sur la BBC.",
+          "explanation": "De Gaulle refuse la défaite et appelle à continuer la lutte : c'est l'acte fondateur de la France libre. L'armistice est signé le 22 juin 1940 par des représentants du gouvernement Pétain."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la devise du régime de Vichy ?",
+          "answer": "Travail, Famille, Patrie",
+          "wrong": [
+            "Liberté, Égalité, Fraternité",
+            "Ordre, Honneur, Progrès",
+            "Famille, Peuple, Religion"
+          ],
+          "explanation": "Cette devise remplace celle de la République. Elle résume la « Révolution nationale » de Pétain, régime autoritaire, antisémite et antirépublicain, en place de 1940 à 1944."
+        },
+        {
+          "type": "classic",
+          "question": "Quel exemple illustre la collaboration de Vichy avec l'Allemagne nazie ?",
+          "answer": "La rafle du Vél' d'Hiv par la police française",
+          "wrong": [
+            "Le sabotage des voies ferrées par les cheminots",
+            "Le débarquement de Provence avec l'armée d'Afrique",
+            "La diffusion de journaux clandestins par des réseaux"
+          ],
+          "hint": "Cela se passe à Paris, en juillet 1942.",
+          "explanation": "Les 16 et 17 juillet 1942, la police française arrête près de 13 000 Juifs, dont plus de 4 000 enfants, ensuite déportés. Vichy collabore aussi avec le STO et la Milice."
+        },
+        {
+          "type": "classic",
+          "question": "Quel rôle Jean Moulin joue-t-il dans la Résistance ?",
+          "answer": "Il unifie les mouvements de la Résistance intérieure",
+          "wrong": [
+            "Il commande les troupes alliées en Normandie",
+            "Il dirige la Milice chargée de traquer les résistants",
+            "Il négocie l'armistice au nom du maréchal Pétain"
+          ],
+          "hint": "C'est l'envoyé du général de Gaulle.",
+          "explanation": "Envoyé par de Gaulle, Jean Moulin crée le Conseil national de la Résistance (CNR) en mai 1943. Arrêté en juin et torturé, il meurt en juillet 1943."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi correspond la date du 8 mai 1945 ?",
+          "answer": "À la capitulation de l'Allemagne nazie",
+          "wrong": [
+            "À la capitulation du Japon impérial",
+            "Au débarquement allié en Normandie",
+            "Au bombardement atomique d'Hiroshima"
+          ],
+          "hint": "C'est un jour férié en France.",
+          "explanation": "Le 8 mai 1945 met fin à la guerre en Europe. Le Japon, frappé à Hiroshima (6 août) et Nagasaki (9 août), signe sa capitulation le 2 septembre 1945. Le débarquement de Normandie date du 6 juin 1944."
+        }
+      ]
+    }
+  ]
+}
