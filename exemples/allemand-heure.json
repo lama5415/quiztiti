@@ -1,0 +1,301 @@
+{
+  "format": "quiztiti-deck",
+  "version": 1,
+  "decks": [
+    {
+      "name": "Allemand · Dire l'heure",
+      "description": "Demander et dire l'heure : Uhr, nach/vor, Viertel, halb, heure officielle.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Comment demande-t-on « Quelle heure est-il ? » en allemand ?",
+          "answer": "Wie spät ist es?",
+          "wrong": [
+            "Was Uhr ist es?",
+            "Wie viele Stunden ist es?",
+            "Wann spät ist es?"
+          ],
+          "hint": "Mot à mot : « Combien tard est-il ? »",
+          "explanation": "On peut aussi dire « Wie viel Uhr ist es? ». « Die Stunde » désigne une durée de 60 minutes, pas l'heure qu'il est."
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « Il est 3 h » (3:00) en allemand ?",
+          "answer": "Es ist drei Uhr",
+          "wrong": [
+            "Es ist drei Stunden",
+            "Es sind drei Uhren",
+            "Er ist drei Uhr"
+          ],
+          "hint": "« Uhr » reste invariable.",
+          "explanation": "« Es ist » + nombre + « Uhr ». Dans la langue courante, on peut dire simplement « Es ist drei »."
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « Il est 1 h » (1:00) avec le mot « Uhr » ?",
+          "answer": "Es ist ein Uhr",
+          "wrong": [
+            "Es ist eins Uhr",
+            "Es ist eine Uhr",
+            "Es ist einen Uhr"
+          ],
+          "hint": "Le nombre perd une lettre devant « Uhr ».",
+          "explanation": "On dit « ein Uhr », mais « eins » sans « Uhr » : « Es ist eins ». « Eine Uhr » signifie « une montre, une horloge »."
+        },
+        {
+          "type": "classic",
+          "question": "Que signifie « nach » dans « zehn nach vier » ?",
+          "answer": "Les minutes passées après l'heure : 4 h 10",
+          "wrong": [
+            "Les minutes qui restent avant l'heure : 3 h 50",
+            "Une heure approximative : vers 4 h",
+            "Un intervalle : de 10 h à 4 h"
+          ],
+          "hint": "« Nach » veut dire « après ».",
+          "explanation": "Dans la langue courante : minutes + nach + heure."
+        },
+        {
+          "type": "classic",
+          "question": "Que signifie « vor » dans « zehn vor vier » ?",
+          "answer": "Les minutes qui restent avant l'heure : 3 h 50",
+          "wrong": [
+            "Les minutes passées après l'heure : 4 h 10",
+            "Une heure approximative : vers 4 h",
+            "Un intervalle : de 10 h à 4 h"
+          ],
+          "hint": "« Vor » veut dire « avant ».",
+          "explanation": "Minutes + vor + heure suivante : il manque 10 minutes pour arriver à 4 h."
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on 7:05 dans la langue courante ?",
+          "answer": "Es ist fünf nach sieben",
+          "wrong": [
+            "Es ist fünf vor sieben",
+            "Es ist sieben nach fünf",
+            "Es ist fünf nach acht"
+          ],
+          "hint": "Les minutes d'abord, l'heure ensuite.",
+          "explanation": "5 minutes après 7 h. En version officielle : « sieben Uhr fünf »."
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on 2:15 dans la langue courante ?",
+          "answer": "Es ist Viertel nach zwei",
+          "wrong": [
+            "Es ist Viertel vor zwei",
+            "Es ist Viertel nach drei",
+            "Es ist halb zwei"
+          ],
+          "hint": "« Viertel » = un quart.",
+          "explanation": "« Viertel nach » = et quart. En version officielle : « zwei Uhr fünfzehn »."
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on 9:20 avec « nach » ?",
+          "answer": "Es ist zwanzig nach neun",
+          "wrong": [
+            "Es ist zwanzig nach zehn",
+            "Es ist neun nach zwanzig",
+            "Es ist zehn nach halb neun"
+          ],
+          "hint": "20 minutes se sont écoulées depuis 9 h.",
+          "explanation": "On entend aussi « zehn vor halb zehn » : 10 minutes avant 9 h 30."
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on 4:30 avec « halb » ?",
+          "answer": "Es ist halb fünf",
+          "wrong": [
+            "Es ist halb vier",
+            "Es ist halb nach vier",
+            "Es ist halb sechs"
+          ],
+          "hint": "L'allemand regarde vers l'heure qui arrive.",
+          "explanation": "Le grand piège ! « Halb fünf » = la moitié du chemin vers 5 h, donc 4 h 30. On nomme toujours l'heure suivante."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle heure est-il : « Es ist halb acht » ?",
+          "answer": "7 h 30",
+          "wrong": [
+            "8 h 30",
+            "7 h 15",
+            "6 h 30"
+          ],
+          "hint": "On est à mi-chemin vers 8 h.",
+          "explanation": "« Halb » + heure = une demi-heure avant cette heure : halb acht = 7 h 30."
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on 12:30 avec « halb » ?",
+          "answer": "Es ist halb eins",
+          "wrong": [
+            "Es ist halb zwölf",
+            "Es ist halb ein",
+            "Es ist halb zwei"
+          ],
+          "hint": "Quelle heure vient après 12 h ?",
+          "explanation": "L'heure suivante est 1 h, donc « halb eins ». Sans « Uhr », on dit « eins » et non « ein »."
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on 10:25 avec « halb » ?",
+          "answer": "Es ist fünf vor halb elf",
+          "wrong": [
+            "Es ist fünf nach halb elf",
+            "Es ist fünf vor halb zehn",
+            "Es ist fünf nach halb zehn"
+          ],
+          "hint": "Il manque 5 minutes pour arriver à 10 h 30.",
+          "explanation": "10 h 30 = « halb elf » ; 5 minutes avant = « fünf vor halb elf »."
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on 10:35 avec « halb » ?",
+          "answer": "Es ist fünf nach halb elf",
+          "wrong": [
+            "Es ist fünf vor halb elf",
+            "Es ist fünf nach halb zehn",
+            "Es ist fünf vor halb zwölf"
+          ],
+          "hint": "5 minutes se sont écoulées depuis 10 h 30.",
+          "explanation": "10 h 30 = « halb elf » ; 5 minutes après = « fünf nach halb elf »."
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on 7:40 avec « vor » ?",
+          "answer": "Es ist zwanzig vor acht",
+          "wrong": [
+            "Es ist zwanzig vor sieben",
+            "Es ist zwanzig nach acht",
+            "Es ist vierzig vor acht"
+          ],
+          "hint": "Combien de minutes manque-t-il jusqu'à 8 h ?",
+          "explanation": "Il manque 20 minutes pour arriver à 8 h. On entend aussi « zehn nach halb acht »."
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on 5:45 dans la langue courante ?",
+          "answer": "Es ist Viertel vor sechs",
+          "wrong": [
+            "Es ist Viertel vor fünf",
+            "Es ist Viertel nach sechs",
+            "Es ist Viertel nach fünf"
+          ],
+          "hint": "Six heures moins le quart.",
+          "explanation": "« Viertel vor » = moins le quart, suivi de l'heure qui arrive. Dans certaines régions (Sud et Est), on dit « drei viertel sechs »."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle heure est-il : « Es ist zehn vor eins » ?",
+          "answer": "12 h 50",
+          "wrong": [
+            "1 h 10",
+            "10 h 01",
+            "1 h 50"
+          ],
+          "hint": "Il n'est pas encore une heure.",
+          "explanation": "10 minutes avant 1 h, donc 12 h 50 (ou 0 h 50 la nuit)."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle heure est-il : « Es ist fünf nach halb drei » ?",
+          "answer": "2 h 35",
+          "wrong": [
+            "3 h 35",
+            "2 h 25",
+            "3 h 05"
+          ],
+          "hint": "Trouve d'abord « halb drei », puis ajoute 5 minutes.",
+          "explanation": "« Halb drei » = 2 h 30, plus 5 minutes = 2 h 35."
+        },
+        {
+          "type": "classic",
+          "question": "Comment annonce-t-on 14:20 de façon officielle (gare, radio) ?",
+          "answer": "Vierzehn Uhr zwanzig",
+          "wrong": [
+            "Vierzehn zwanzig Uhr",
+            "Zwanzig Uhr vierzehn",
+            "Zwanzig nach vierzehn Uhr"
+          ],
+          "hint": "L'ordre est le même qu'en français.",
+          "explanation": "Heure + Uhr + minutes, sur 24 heures. « Halb », « Viertel », « vor » et « nach » appartiennent à la langue courante."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle heure est-il : « Es ist einundzwanzig Uhr fünfunddreißig » ?",
+          "answer": "21 h 35",
+          "wrong": [
+            "12 h 53",
+            "21 h 53",
+            "20 h 35"
+          ],
+          "hint": "En allemand, les unités se disent avant les dizaines.",
+          "explanation": "ein-und-zwanzig = 21 ; fünf-und-dreißig = 35."
+        },
+        {
+          "type": "classic",
+          "question": "Complète : « Der Film beginnt ___ 8 Uhr. » (à 8 h précises)",
+          "answer": "um",
+          "wrong": [
+            "am",
+            "im",
+            "an"
+          ],
+          "hint": "C'est la préposition des heures précises.",
+          "explanation": "« Um » + heure : « um 8 Uhr ». On garde « am » pour les jours (am Montag) et « im » pour les mois (im Juli)."
+        },
+        {
+          "type": "classic",
+          "question": "Comment demande-t-on « À quelle heure ? » en allemand ?",
+          "answer": "Um wie viel Uhr?",
+          "wrong": [
+            "Am wie viel Uhr?",
+            "Um was Stunde?",
+            "Zu wie spät?"
+          ],
+          "hint": "On reprend la préposition des heures précises.",
+          "explanation": "« Um wie viel Uhr beginnt der Film? » On peut aussi demander simplement « Wann? » (quand ?)."
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « midi » et « minuit » en allemand ?",
+          "answer": "Midi : Mittag ; minuit : Mitternacht",
+          "wrong": [
+            "Midi : Mitternacht ; minuit : Mittag",
+            "Midi : Nachmittag ; minuit : Nacht",
+            "Midi : Morgen ; minuit : Abend"
+          ],
+          "hint": "« Nacht » veut dire « nuit ».",
+          "explanation": "« Am Mittag » (à midi, le midi), mais « um Mitternacht » (à minuit). Pour 12 h précises : « um zwölf Uhr »."
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « à 7 h du soir » en allemand ?",
+          "answer": "Um sieben Uhr abends",
+          "wrong": [
+            "Um sieben Uhr morgens",
+            "Am sieben Uhr Abend",
+            "Um sieben Uhr mittags"
+          ],
+          "hint": "L'adverbe prend un -s et pas de majuscule.",
+          "explanation": "« Morgens » (du matin), « nachmittags » (de l'après-midi), « abends » (du soir), « nachts » (de la nuit)."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la différence entre « Uhr » et « Stunde » ?",
+          "answer": "Uhr : l'heure qu'il est ; Stunde : une durée",
+          "wrong": [
+            "Uhr : une durée ; Stunde : l'heure qu'il est",
+            "Uhr : le matin ; Stunde : l'après-midi",
+            "Uhr : une minute ; Stunde : une seconde"
+          ],
+          "hint": "« Der Film dauert zwei Stunden. »",
+          "explanation": "« Es ist zwei Uhr » = il est 2 h ; « zwei Stunden » = pendant deux heures. « Die Uhr » désigne aussi la montre ou l'horloge."
+        }
+      ]
+    }
+  ]
+}
