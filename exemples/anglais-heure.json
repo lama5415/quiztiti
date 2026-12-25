@@ -1,0 +1,301 @@
+{
+  "format": "quiztiti-deck",
+  "version": 1,
+  "decks": [
+    {
+      "name": "Anglais · Dire l'heure",
+      "description": "Demander et dire l'heure : o'clock, past/to, quarter, half, a.m./p.m.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Comment demande-t-on « Quelle heure est-il ? » en anglais ?",
+          "answer": "What time is it?",
+          "wrong": [
+            "What hour is it?",
+            "How much time is it?",
+            "Which hour do we have?"
+          ],
+          "hint": "On n'utilise pas le mot « hour ».",
+          "explanation": "On peut aussi dire « What's the time? » ou, plus poliment, « Could you tell me the time, please? ». « Hour » désigne une durée de 60 minutes, pas l'heure qu'il est."
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « Il est 3 h » (3:00) en anglais ?",
+          "answer": "It's three o'clock",
+          "wrong": [
+            "It's three hours",
+            "It's three times",
+            "They are three o'clock"
+          ],
+          "hint": "L'expression vient de « of the clock ».",
+          "explanation": "« O'clock » s'emploie uniquement pour les heures pile. On commence toujours par « It's », même au pluriel en français."
+        },
+        {
+          "type": "classic",
+          "question": "Quand peut-on utiliser « o'clock » ?",
+          "answer": "Seulement pour une heure pile",
+          "wrong": [
+            "Avec toutes les heures, minutes comprises",
+            "Seulement pour les heures de l'après-midi",
+            "Seulement pour midi et pour minuit"
+          ],
+          "hint": "« Five o'clock » est correct, « five twenty o'clock » ne l'est pas.",
+          "explanation": "On dit « five o'clock » (5:00), mais « twenty past five » ou « five twenty » (5:20), sans « o'clock »."
+        },
+        {
+          "type": "classic",
+          "question": "Que signifie « past » dans « ten past four » ?",
+          "answer": "Les minutes passées après l'heure : 4 h 10",
+          "wrong": [
+            "Les minutes qui restent avant l'heure : 3 h 50",
+            "Une heure approximative : vers 4 h",
+            "Une heure du matin : 4 h pile"
+          ],
+          "hint": "« Past » veut dire « après ».",
+          "explanation": "On dit d'abord les minutes, puis « past », puis l'heure : minutes + past + heure. On l'utilise de 1 à 30 minutes."
+        },
+        {
+          "type": "classic",
+          "question": "Que signifie « to » dans « ten to four » ?",
+          "answer": "Les minutes qui restent avant l'heure : 3 h 50",
+          "wrong": [
+            "Les minutes passées après l'heure : 4 h 10",
+            "Un intervalle : de 10 h à 4 h",
+            "Une heure approximative : vers 4 h"
+          ],
+          "hint": "On va « vers » l'heure suivante.",
+          "explanation": "De 31 à 59 minutes, on compte ce qui manque jusqu'à l'heure suivante : minutes + to + heure suivante."
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on 7:05 avec « past » ou « to » ?",
+          "answer": "It's five past seven",
+          "wrong": [
+            "It's seven past five",
+            "It's five to seven",
+            "It's past seven five"
+          ],
+          "hint": "Les minutes d'abord, l'heure ensuite.",
+          "explanation": "5 minutes après 7 h : « five past seven ». « Seven past five » serait 5:07."
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on 2:15 avec « quarter » ?",
+          "answer": "It's a quarter past two",
+          "wrong": [
+            "It's a quarter to two",
+            "It's two past a quarter",
+            "It's a quarter past three"
+          ],
+          "hint": "« Quarter » = un quart d'heure.",
+          "explanation": "« Quarter past » = et quart. On peut aussi dire « two fifteen »."
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on 9:20 avec « past » ou « to » ?",
+          "answer": "It's twenty past nine",
+          "wrong": [
+            "It's twenty to nine",
+            "It's nine past twenty",
+            "It's twenty past ten"
+          ],
+          "hint": "20 minutes se sont écoulées depuis 9 h.",
+          "explanation": "On peut aussi dire « nine twenty »."
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on 6:25 avec « past » ou « to » ?",
+          "answer": "It's twenty-five past six",
+          "wrong": [
+            "It's twenty-five to six",
+            "It's twenty-five past seven",
+            "It's six past twenty-five"
+          ],
+          "hint": "On n'a pas encore atteint la demie.",
+          "explanation": "25 minutes après 6 h. « Twenty-five » prend un trait d'union."
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on 4:30 avec « half » ?",
+          "answer": "It's half past four",
+          "wrong": [
+            "It's half past five",
+            "It's half to five",
+            "It's four past half"
+          ],
+          "hint": "On part de l'heure déjà commencée.",
+          "explanation": "« Half past four » = 4 h et demie. On peut aussi dire « four thirty »."
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on 10:35 avec « past » ou « to » ?",
+          "answer": "It's twenty-five to eleven",
+          "wrong": [
+            "It's twenty-five to ten",
+            "It's twenty-five past ten",
+            "It's thirty-five to eleven"
+          ],
+          "hint": "Combien de minutes manque-t-il jusqu'à 11 h ?",
+          "explanation": "Il manque 25 minutes pour arriver à 11 h. On peut aussi dire « ten thirty-five »."
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on 7:40 avec « past » ou « to » ?",
+          "answer": "It's twenty to eight",
+          "wrong": [
+            "It's twenty to seven",
+            "It's twenty past eight",
+            "It's forty to eight"
+          ],
+          "hint": "Après la demie, on nomme l'heure suivante.",
+          "explanation": "Il manque 20 minutes pour arriver à 8 h. On peut aussi dire « seven forty »."
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on 5:45 avec « quarter » ?",
+          "answer": "It's a quarter to six",
+          "wrong": [
+            "It's a quarter to five",
+            "It's a quarter past six",
+            "It's a quarter past five"
+          ],
+          "hint": "Six heures moins le quart.",
+          "explanation": "« Quarter to » = moins le quart, suivi de l'heure qui arrive. On peut aussi dire « five forty-five »."
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on 11:55 avec « past » ou « to » ?",
+          "answer": "It's five to twelve",
+          "wrong": [
+            "It's five to eleven",
+            "It's five past twelve",
+            "It's twelve to five"
+          ],
+          "hint": "Il est presque midi (ou minuit).",
+          "explanation": "Il manque 5 minutes pour arriver à 12 h. « Twelve to five » serait 4:48."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle heure est-il : « It's ten to one » ?",
+          "answer": "12 h 50",
+          "wrong": [
+            "1 h 10",
+            "10 h 01",
+            "1 h 50"
+          ],
+          "hint": "Il n'est pas encore une heure.",
+          "explanation": "10 minutes avant 1 h, donc 12 h 50 (ou 0 h 50 la nuit)."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle heure est-il : « It's half past eight » ?",
+          "answer": "8 h 30",
+          "wrong": [
+            "7 h 30",
+            "9 h 30",
+            "8 h 15"
+          ],
+          "hint": "« Past » : la demi-heure vient après 8 h.",
+          "explanation": "Attention, l'anglais et l'allemand diffèrent : « half past eight » = 8 h 30, mais « halb acht » = 7 h 30."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle heure est-il : « It's a quarter to twelve » ?",
+          "answer": "11 h 45",
+          "wrong": [
+            "12 h 15",
+            "12 h 45",
+            "11 h 15"
+          ],
+          "hint": "« To » : on n'est pas encore à 12 h.",
+          "explanation": "Un quart d'heure avant 12 h, donc 11 h 45."
+        },
+        {
+          "type": "classic",
+          "question": "Comment lit-on 8:05 à la manière d'une horloge numérique ?",
+          "answer": "Eight oh five",
+          "wrong": [
+            "Eight five",
+            "Eight and five",
+            "Eight zero and five"
+          ],
+          "hint": "Le zéro se prononce comme une lettre.",
+          "explanation": "De 01 à 09 minutes, on prononce le zéro « oh » : 8:05 = « eight oh five ». Pour les autres, on lit simplement les deux nombres : 8:25 = « eight twenty-five »."
+        },
+        {
+          "type": "classic",
+          "question": "Que signifie « a.m. » ?",
+          "answer": "Le matin, de minuit à midi",
+          "wrong": [
+            "L'après-midi et le soir, de midi à minuit",
+            "Seulement la nuit, de minuit à 6 h",
+            "Seulement l'heure du midi"
+          ],
+          "hint": "Du latin « ante meridiem ».",
+          "explanation": "« Ante meridiem » = avant midi. 7 a.m. = 7 h du matin."
+        },
+        {
+          "type": "classic",
+          "question": "Comment écrit-on 19 h avec « a.m. » ou « p.m. » ?",
+          "answer": "7 p.m.",
+          "wrong": [
+            "7 a.m.",
+            "9 p.m.",
+            "19 a.m."
+          ],
+          "hint": "Il faut enlever 12, puis choisir la bonne moitié de la journée.",
+          "explanation": "19 − 12 = 7, et on est après midi : « 7 p.m. » (« post meridiem »). On ne combine pas « o'clock » et « p.m. » : « 7 p.m. » ou « seven o'clock in the evening »."
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « midi » et « minuit » en anglais ?",
+          "answer": "Midi : noon ; minuit : midnight",
+          "wrong": [
+            "Midi : midnight ; minuit : noon",
+            "Midi : afternoon ; minuit : night",
+            "Midi : morning ; minuit : evening"
+          ],
+          "hint": "« Night » veut dire « nuit ».",
+          "explanation": "On dit « at noon » (ou « at midday ») et « at midnight »."
+        },
+        {
+          "type": "classic",
+          "question": "Complète : « The film starts ___ 8 o'clock. »",
+          "answer": "at",
+          "wrong": [
+            "in",
+            "on",
+            "to"
+          ],
+          "hint": "C'est la préposition des heures précises.",
+          "explanation": "« At » + heure : « at 8 o'clock ». On garde « on » pour les jours (on Monday) et « in » pour les mois et les années (in July)."
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « à 6 h du matin » en anglais ?",
+          "answer": "At six in the morning",
+          "wrong": [
+            "At six in the evening",
+            "On six at the morning",
+            "At six of the morning"
+          ],
+          "hint": "« At » pour l'heure, puis « in the… ».",
+          "explanation": "« In the morning », « in the afternoon », « in the evening », mais « at night »."
+        },
+        {
+          "type": "classic",
+          "question": "En anglais britannique familier, quelle heure est « half three » ?",
+          "answer": "3 h 30",
+          "wrong": [
+            "2 h 30",
+            "3 h 15",
+            "4 h 30"
+          ],
+          "hint": "Il manque un petit mot : « half (…) three ».",
+          "explanation": "C'est l'abréviation de « half past three ». Piège : en allemand, « halb drei » signifie 2 h 30 !"
+        }
+      ]
+    }
+  ]
+}

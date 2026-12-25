@@ -120,9 +120,21 @@
     "badge": "4 paquets · 72 fiches"
   },
   {
+    "file": "anglais-heure.json",
+    "name": "Carnet Anglais — Dire l'heure",
+    "description": "Avec quiz : o'clock, past/to, quarter, half, a.m./p.m. et prépositions.",
+    "badge": "24 fiches"
+  },
+  {
     "file": "allemand-verbes-forts.json",
     "name": "Carnet Allemand — Verbes forts",
     "description": "4 paquets : essentiels, courants, avancés, plus les pièges (haben/sein, familles d'ablaut, verbes mixtes).",
     "badge": "4 paquets · 68 fiches"
+  },
+  {
+    "file": "allemand-heure.json",
+    "name": "Carnet Allemand — Dire l'heure",
+    "description": "Avec quiz : Uhr, nach/vor, Viertel, le piège de halb et l'heure officielle.",
+    "badge": "24 fiches"
   }
 ]
