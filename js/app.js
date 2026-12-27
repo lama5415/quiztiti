@@ -409,6 +409,7 @@
       '<div><h1>Mes paquets</h1><p class="subtitle">Créez des fiches, révisez-les, résolvez des énigmes.</p></div>' +
       '<div class="row">' +
       '<button class="btn primary" onclick="App.newDeck()">➕ Nouveau paquet</button>' +
+      '<button class="btn kahoot-btn" onclick="App.showJoin()">🎮 Rejoindre un Kahoot</button>' +
       '<button class="btn" onclick="App.askImport()">📥 Importer</button>' +
       '<button class="btn" onclick="App.exportAll()">📤 Tout exporter</button>' +
       '</div></div>';
@@ -582,6 +583,7 @@
     html += '<button class="btn primary" onclick="App.startQuiz(\'' + deck.id + '\')"' + (nQuiz ? "" : " disabled") + '>✅ Quiz (' + nQuiz + ')</button>' +
       '<button class="btn primary" onclick="App.startRiddles(\'' + deck.id + '\')"' + (riddles.length ? "" : " disabled") + '>🕵️ Énigmes (' + riddles.length + ')</button>' +
       '<button class="btn kahoot-btn" onclick="App.startKahoot(\'' + deck.id + '\')"' + (nKahoot ? "" : ' disabled title="Il faut au moins deux fiches"') + '>🎮 Kahoot (' + nKahoot + ')</button>' +
+      '<button class="btn kahoot-btn" onclick="App.hostKahoot(\'' + deck.id + '\')"' + (nKahoot ? "" : " disabled") + '>👥 Kahoot à plusieurs</button>' +
       '<button class="btn success" onclick="App.newCard(\'' + deck.id + '\')">➕ Ajouter une fiche</button>' +
       '</div>';
 
@@ -1067,6 +1069,20 @@
       : card.question;
   }
 
+  // Choix mélangés et temps accordé pour une question.
+  function kahootRound(deck, card) {
+    var choices = shuffle([card.answer].concat(kahootWrong(deck, card)));
+    // 20 s, davantage s'il y a beaucoup à lire (60 s au plus).
+    var chars = kahootQuestion(card).length + choices.join("").length;
+    return { choices: choices, limit: Math.min(20 + Math.round(Math.max(chars - 160, 0) / 20), 60) * 1000 };
+  }
+
+  // 1000 points pour une réponse immédiate, 500 à la dernière seconde,
+  // plus 100 par bonne réponse d'affilée (500 au plus).
+  function kahootGain(left, limit, streak) {
+    return Math.round(500 + 500 * left / limit) + Math.min(streak - 1, 5) * 100;
+  }
+
   function startKahoot(deckId) {
     var deck = findDeck(deckId);
     if (!deck) return;
@@ -1084,14 +1100,14 @@
     var s = session;
     if (s.index >= s.cards.length) { renderKahootSummary(); return; }
     var card = s.cards[s.index];
-    s.choices = shuffle([card.answer].concat(kahootWrong(findDeck(s.deckId), card)));
+    var round = kahootRound(findDeck(s.deckId), card);
+    s.choices = round.choices;
+    s.limit = round.limit;
     s.answered = false;
     s.picked = null;
-    // 20 s, davantage s'il y a beaucoup à lire (60 s au plus).
-    var chars = kahootQuestion(card).length + s.choices.join("").length;
-    s.limit = Math.min(20 + Math.round(Math.max(chars - 160, 0) / 20), 60) * 1000;
     s.deadline = Date.now() + s.limit;
     renderKahoot();
+    updateKahootTimer(s.limit, s.limit);
 
     clearInterval(s.timer);
     s.timer = setInterval(function () {
@@ -1099,13 +1115,13 @@
       if (session !== s || view !== "kahoot" || s.answered) { clearInterval(s.timer); return; }
       var left = s.deadline - Date.now();
       if (left <= 0) { answerKahoot(null); return; }
-      updateKahootTimer(left);
+      updateKahootTimer(left, s.limit);
     }, 100);
   }
 
-  function updateKahootTimer(left) {
+  function updateKahootTimer(left, limit) {
     document.getElementById("kahoot-time").textContent = Math.ceil(left / 1000);
-    document.getElementById("kahoot-bar").style.width = (left / session.limit * 100) + "%";
+    document.getElementById("kahoot-bar").style.width = (left / limit * 100) + "%";
   }
 
   // i = indice du choix cliqué, ou null si le temps est écoulé.
@@ -1123,9 +1139,7 @@
       s.score++;
       s.streak++;
       s.bestStreak = Math.max(s.bestStreak, s.streak);
-      // 1000 points pour une réponse immédiate, 500 à la dernière seconde,
-      // plus 100 par bonne réponse d'affilée (500 au plus).
-      s.gain = Math.round(500 + 500 * left / s.limit) + Math.min(s.streak - 1, 5) * 100;
+      s.gain = kahootGain(left, s.limit, s.streak);
       s.points += s.gain;
     } else {
       s.streak = 0;
@@ -1140,6 +1154,36 @@
     openKahootQuestion();
   }
 
+  function kahootClockHtml() {
+    return '<div class="kahoot-clock"><span id="kahoot-time"></span>' +
+      '<div class="progress-track"><div class="kahoot-bar" id="kahoot-bar"></div></div></div>';
+  }
+
+  function kahootFeedbackHtml(gain, streak, picked) {
+    return '<div class="feedback ' + (gain > 0 ? "good" : "bad") + '">' +
+      (gain > 0
+        ? "🎉 +" + gain + " points" + (streak > 1 ? " — 🔥 série de " + streak : "")
+        : picked === null ? "⏰ Temps écoulé !" : "Ce n'est pas ça.") + '</div>';
+  }
+
+  // o.correct : indice de la bonne réponse, une fois révélée.
+  // o.waiting : réponse donnée, résultat pas encore connu.
+  function kahootGridHtml(choices, o) {
+    var html = '<div class="kahoot-grid">';
+    choices.slice(0, 4).forEach(function (choice, i) {
+      var cls = "", mark = '<span aria-hidden="true">' + KAHOOT_SHAPES[i] + '</span>';
+      if (o.correct !== undefined) {
+        if (i === o.correct) mark = "✅";
+        else { cls = " dim"; if (i === o.picked) mark = "❌"; }
+      } else if (o.waiting && i !== o.picked) {
+        cls = " dim";
+      }
+      html += '<button class="kahoot-choice k' + i + cls + '" onclick="App.' + o.handler + '(' + i + ')"' +
+        (o.disabled ? " disabled" : "") + '>' + mark + '<span>' + esc(choice) + '</span></button>';
+    });
+    return html + '</div>';
+  }
+
   function renderKahoot() {
     view = "kahoot";
     var s = session;
@@ -1149,31 +1193,14 @@
       '<div class="row spread">' +
       '<button class="btn ghost small" onclick="App.openDeck(\'' + s.deckId + '\')">✕ Quitter</button>' +
       '<span class="counter">Question ' + (s.index + 1) + ' / ' + s.cards.length + ' — ' + plural(s.points, "point") + '</span></div>';
-    if (!s.answered) {
-      html += '<div class="kahoot-clock"><span id="kahoot-time">' + s.limit / 1000 + '</span>' +
-        '<div class="progress-track"><div class="kahoot-bar" id="kahoot-bar"></div></div></div>';
-    }
+    if (!s.answered) html += kahootClockHtml();
     html += '<div class="card mt"><div class="quiz-question">' + esc(kahootQuestion(card)) + '</div></div>';
 
-    if (s.answered) {
-      var good = s.gain > 0;
-      html += '<div class="feedback ' + (good ? "good" : "bad") + '">' +
-        (good
-          ? "🎉 +" + s.gain + " points" + (s.streak > 1 ? " — 🔥 série de " + s.streak : "")
-          : s.picked === null ? "⏰ Temps écoulé !" : "Ce n'est pas ça.") + '</div>';
-    }
-
-    html += '<div class="kahoot-grid">';
-    s.choices.forEach(function (choice, i) {
-      var cls = "", mark = '<span aria-hidden="true">' + KAHOOT_SHAPES[i] + '</span>';
-      if (s.answered) {
-        if (choice === card.answer) mark = "✅";
-        else { cls = " dim"; if (i === s.picked) mark = "❌"; }
-      }
-      html += '<button class="kahoot-choice k' + i + cls + '" onclick="App.answerKahoot(' + i + ')"' +
-        (s.answered ? " disabled" : "") + '>' + mark + '<span>' + esc(choice) + '</span></button>';
+    if (s.answered) html += kahootFeedbackHtml(s.gain, s.streak, s.picked);
+    html += kahootGridHtml(s.choices, {
+      handler: "answerKahoot", disabled: s.answered, picked: s.picked,
+      correct: s.answered ? s.choices.indexOf(card.answer) : undefined
     });
-    html += '</div>';
 
     if (s.answered) {
       if (card.explanation) html += '<div class="card mt"><p class="explanation">' + esc(card.explanation) + '</p></div>';
@@ -1207,6 +1234,592 @@
       });
       html += '</div>';
     }
+    appEl.innerHTML = html;
+    window.scrollTo(0, 0);
+  }
+
+  /* ---------------- Kahoot à plusieurs (WebRTC via PeerJS) ----------------
+     L'appareil de l'hôte fait autorité : il tire les questions, mesure le temps
+     et compte les points. Le serveur public PeerJS ne sert qu'à mettre les
+     appareils en relation. L'écran de l'hôte et ceux des joueurs affichent les
+     mêmes messages, reçus par multiReceive(). */
+
+  var MULTI_PREFIX = "quiztiti-kahoot-";
+  var MULTI_ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"; // sans I, O, 0 ni 1
+  var MULTI_MAX_PLAYERS = 30;
+  var multi = null; // partie à plusieurs en cours (hôte ou joueur)
+
+  function loadPeerJs(done) {
+    if (window.Peer) { done(true); return; }
+    var el = document.createElement("script");
+    el.src = "js/vendor/peerjs.min.js";
+    el.onload = function () { done(!!window.Peer); };
+    el.onerror = function () { el.remove(); done(false); };
+    document.head.appendChild(el);
+  }
+
+  function multiCode() {
+    var code = "";
+    for (var i = 0; i < 5; i++) code += MULTI_ALPHABET[Math.floor(Math.random() * MULTI_ALPHABET.length)];
+    return code;
+  }
+
+  function hashCode() {
+    var m = /^#kahoot=([A-Za-z0-9]{5})$/.exec(location.hash);
+    return m ? m[1].toUpperCase() : "";
+  }
+
+  function multiLink() {
+    return location.href.split("#")[0] + "#kahoot=" + multi.code;
+  }
+
+  // Identifie ce joueur pour lui rendre son score s'il se reconnecte.
+  function multiKey() {
+    var k = null;
+    try {
+      k = sessionStorage.getItem("quiztiti.kahoot-key");
+      if (!k) { k = uid() + uid(); sessionStorage.setItem("quiztiti.kahoot-key", k); }
+    } catch (e) { /* stockage indisponible */ }
+    return k || uid() + uid();
+  }
+
+  function savedPseudo() {
+    try { return localStorage.getItem("quiztiti.pseudo") || ""; } catch (e) { return ""; }
+  }
+
+  function savePseudo(name) {
+    try { localStorage.setItem("quiztiti.pseudo", name); } catch (e) { /* tant pis */ }
+  }
+
+  // Évite que l'écran s'éteigne : un téléphone verrouillé perd la connexion.
+  function multiKeepAwake() {
+    var m = multi;
+    if (!m || !navigator.wakeLock || m.wake || document.hidden) return;
+    m.wake = true;
+    navigator.wakeLock.request("screen").then(function (lock) {
+      if (multi !== m) { lock.release(); return; }
+      m.wake = lock;
+      lock.addEventListener("release", function () { m.wake = null; });
+    }).catch(function () { m.wake = null; });
+  }
+
+  function closeMulti() {
+    var m = multi;
+    if (!m) return;
+    multi = null;
+    clearInterval(m.timer);
+    clearTimeout(m.timeout);
+    if (m.wake && m.wake.release) m.wake.release();
+    if (m.role === "host") {
+      m.players.forEach(function (p) { if (p.conn && p.conn.open) p.conn.send({ t: "bye" }); });
+    }
+    // Petit délai pour laisser partir le dernier message.
+    if (m.peer) setTimeout(function () { m.peer.destroy(); }, 300);
+  }
+
+  function clearKahootHash() {
+    if (/^#kahoot/.test(location.hash)) history.replaceState(null, "", location.href.split("#")[0]);
+  }
+
+  function multiMessage(title, text, buttons) {
+    view = "multi";
+    appEl.innerHTML = '<div class="card" style="text-align:center"><h1>' + title + '</h1>' +
+      '<p class="subtitle">' + esc(text) + '</p><div class="study-actions">' + (buttons || "") +
+      '<button class="btn ghost" onclick="App.leaveMulti()">Quitter</button></div></div>';
+  }
+
+  // Quitter volontairement : on demande confirmation si une partie est en cours.
+  function leaveMulti() {
+    var m = multi;
+    if (m && m.live) {
+      var msg = m.role === "host" ? "Quitter arrête la partie pour tout le monde. Continuer ?" : "Quitter la partie ?";
+      if (!confirm(msg)) return;
+    }
+    var deckId = m && m.deckId;
+    closeMulti();
+    clearKahootHash();
+    if (deckId) renderDeck(deckId); else renderHome();
+  }
+
+  /* ----- Côté hôte ----- */
+
+  function hostKahoot(deckId) {
+    var deck = findDeck(deckId);
+    if (!deck || !kahootCards(deck).length) return;
+    closeMulti();
+    session = null;
+    var m = multi = { role: "host", deckId: deckId, players: [], phase: "lobby", live: false };
+    multiMessage("🎮 Kahoot à plusieurs", "Ouverture de la partie…");
+    loadPeerJs(function (ok) {
+      if (multi !== m) return;
+      if (!ok) { hostFailed("Impossible de charger le module multijoueur. Vérifiez votre connexion."); return; }
+      openHostPeer(m, 3);
+    });
+  }
+
+  function hostFailed(text) {
+    var deckId = multi.deckId;
+    multiMessage("😕 Partie impossible", text,
+      '<button class="btn primary" onclick="App.hostKahoot(\'' + deckId + '\')">🔁 Réessayer</button>');
+  }
+
+  function openHostPeer(m, tries) {
+    m.code = multiCode();
+    var peer = m.peer = new window.Peer(MULTI_PREFIX + m.code);
+    var opened = false;
+    m.timeout = setTimeout(function () {
+      if (multi === m && !opened) hostFailed("Le service de mise en relation ne répond pas.");
+    }, 15000);
+    peer.on("open", function () {
+      if (multi !== m || opened) return;
+      opened = true;
+      clearTimeout(m.timeout);
+      hostBroadcast();
+    });
+    peer.on("connection", function (conn) {
+      if (multi !== m) { conn.close(); return; }
+      conn.on("data", function (msg) { if (multi === m) hostReceive(conn, msg); });
+      conn.on("close", function () { if (multi === m) hostLost(conn); });
+      conn.on("error", function () { if (multi === m) hostLost(conn); });
+    });
+    // Les joueurs déjà connectés ne dépendent plus du service ; on s'y rattache
+    // pour que d'autres puissent encore arriver.
+    peer.on("disconnected", function () {
+      if (multi !== m || !opened) return;
+      setTimeout(function () {
+        if (multi === m && peer.disconnected && !peer.destroyed) peer.reconnect();
+      }, 3000);
+    });
+    peer.on("error", function (err) {
+      if (multi !== m || opened) return;
+      clearTimeout(m.timeout);
+      peer.destroy();
+      if (err.type === "unavailable-id" && tries > 1) { openHostPeer(m, tries - 1); return; }
+      hostFailed(err.type === "browser-incompatible"
+        ? "Ce navigateur ne permet pas de jouer à plusieurs."
+        : "Le service de mise en relation est injoignable. Vérifiez votre connexion.");
+    });
+  }
+
+  function uniqueName(name) {
+    var base = String(name == null ? "" : name).replace(/\s+/g, " ").trim().slice(0, 20) || "Joueur";
+    var out = base, n = 2;
+    while (multi.players.some(function (p) { return p.name.toLowerCase() === out.toLowerCase(); })) out = base + " " + n++;
+    return out;
+  }
+
+  function newPlayer(key, name, conn) {
+    return { key: key, name: uniqueName(name), conn: conn, online: true, points: 0, streak: 0, score: 0, picked: null, gain: 0 };
+  }
+
+  function hostReceive(conn, msg) {
+    var m = multi;
+    if (!msg || typeof msg !== "object") return;
+    if (msg.t === "join") {
+      if (typeof msg.key !== "string" || !msg.key) return;
+      var p = m.players.filter(function (x) { return x.conn && x.key === msg.key; })[0];
+      if (p) { // retour d'un joueur déconnecté : il retrouve son score
+        var old = p.conn;
+        p.conn = conn;
+        p.online = true;
+        if (old !== conn) old.close();
+      } else {
+        if (m.players.length >= MULTI_MAX_PLAYERS) { conn.send({ t: "refused" }); return; }
+        m.players.push(newPlayer(msg.key, msg.name, conn));
+      }
+      // En pleine question, seuls le nouveau venu et l'hôte ont besoin d'être à jour.
+      if (m.phase === "question") { conn.send(hostState(playerOf(conn))); hostCount(); }
+      else hostBroadcast();
+    } else if (msg.t === "answer") {
+      var who = playerOf(conn);
+      if (who && msg.q === m.index) hostAnswer(who, msg.i);
+    }
+  }
+
+  function playerOf(conn) {
+    return multi.players.filter(function (p) { return p.conn === conn; })[0];
+  }
+
+  function hostLost(conn) {
+    var m = multi, p = playerOf(conn);
+    if (!p || !p.online) return;
+    p.online = false;
+    if (m.phase === "lobby") {
+      m.players.splice(m.players.indexOf(p), 1);
+      hostBroadcast();
+    } else if (m.phase === "question") {
+      hostCount();
+    }
+  }
+
+  // L'hôte peut jouer aussi, ou seulement animer (écran partagé).
+  function hostPlays(on) {
+    var m = multi;
+    var name = document.getElementById("host-name").value;
+    m.players = m.players.filter(function (p) { return p.conn; });
+    if (on) {
+      m.players.unshift(newPlayer("", name || "Hôte", null));
+      if (name.trim()) savePseudo(name.trim());
+    }
+    hostBroadcast();
+  }
+
+  function hostStart() {
+    var m = multi;
+    var deck = findDeck(m.deckId);
+    if (!m.players.length) return;
+    m.cards = shuffle(kahootCards(deck)).slice(0, KAHOOT_MAX);
+    m.players = m.players.filter(function (p) { return p.online; });
+    m.players.forEach(function (p) { p.points = 0; p.streak = 0; p.score = 0; });
+    m.index = -1;
+    m.live = true;
+    hostNext();
+  }
+
+  function hostNext() {
+    var m = multi;
+    m.index++;
+    if (m.index >= m.cards.length) { hostEnd(); return; }
+    var round = kahootRound(findDeck(m.deckId), m.cards[m.index]);
+    m.choices = round.choices;
+    m.limit = round.limit;
+    m.deadline = Date.now() + round.limit;
+    m.phase = "question";
+    m.players.forEach(function (p) { p.picked = null; p.gain = 0; });
+    clearTimeout(m.timeout);
+    // Une demi-seconde de grâce pour les réponses encore en route.
+    m.timeout = setTimeout(function () { if (multi === m) hostReveal(); }, round.limit + 500);
+    hostBroadcast();
+  }
+
+  function hostAnswer(p, i) {
+    var m = multi;
+    if (m.phase !== "question" || p.picked !== null) return;
+    if (typeof i !== "number" || !(i in m.choices)) return;
+    p.picked = i;
+    p.left = Math.max(m.deadline - Date.now(), 0);
+    hostCount();
+  }
+
+  // Annonce combien de joueurs ont répondu ; tout le monde a répondu → résultat.
+  function hostCount() {
+    var m = multi;
+    var online = m.players.filter(function (p) { return p.online; });
+    var n = online.filter(function (p) { return p.picked !== null; }).length;
+    if (online.length && n === online.length) { hostReveal(); return; }
+    hostSend(function () { return { t: "count", n: n, of: online.length }; });
+  }
+
+  function hostReveal() {
+    var m = multi;
+    if (m.phase !== "question") return;
+    clearTimeout(m.timeout);
+    m.phase = "result";
+    var answer = m.cards[m.index].answer;
+    m.players.forEach(function (p) {
+      if (p.picked !== null && m.choices[p.picked] === answer) {
+        p.streak++;
+        p.score++;
+        p.gain = kahootGain(p.left, m.limit, p.streak);
+        p.points += p.gain;
+      } else {
+        p.streak = 0;
+      }
+    });
+    hostBroadcast();
+  }
+
+  function hostEnd() {
+    multi.phase = "end";
+    multi.live = false;
+    hostBroadcast();
+  }
+
+  // Ce que voit un joueur (ou l'hôte simple animateur, p absent) à cet instant.
+  function hostState(p) {
+    var m = multi;
+    if (m.phase === "lobby") {
+      return { t: "lobby", deck: findDeck(m.deckId).name, me: p ? p.name : null, players: m.players.map(function (x) { return x.name; }) };
+    }
+    var ranked = m.players.slice().sort(function (a, b) { return b.points - a.points; });
+    var board = ranked.map(function (x) { return { name: x.name, points: x.points, score: x.score }; });
+    if (m.phase === "end") return { t: "end", board: board, me: p ? p.name : null, total: m.index };
+    var card = m.cards[m.index];
+    var msg = {
+      t: m.phase, q: m.index, total: m.cards.length, text: kahootQuestion(card), choices: m.choices,
+      picked: p ? p.picked : null, playing: !!p, points: p ? p.points : 0, me: p ? p.name : null
+    };
+    if (m.phase === "question") {
+      // La bonne réponse n'est jamais envoyée avant la fin de la question.
+      msg.limit = m.limit;
+      msg.left = Math.max(m.deadline - Date.now(), 0);
+    } else {
+      msg.correct = m.choices.indexOf(card.answer);
+      msg.explanation = card.explanation || "";
+      msg.gain = p ? p.gain : 0;
+      msg.streak = p ? p.streak : 0;
+      msg.board = board;
+    }
+    return msg;
+  }
+
+  function hostSend(make) {
+    var m = multi;
+    m.players.forEach(function (p) { if (p.conn && p.online && p.conn.open) p.conn.send(make(p)); });
+    multiReceive(make(m.players.filter(function (p) { return !p.conn; })[0]));
+  }
+
+  function hostBroadcast() { hostSend(hostState); }
+
+  /* ----- Côté joueur ----- */
+
+  function renderJoin(code, error) {
+    closeMulti();
+    session = null;
+    view = "join";
+    appEl.innerHTML =
+      '<h1>🎮 Rejoindre un Kahoot</h1><div class="card mt">' +
+      (error ? '<div class="feedback bad">' + esc(error) + '</div>' : '') +
+      '<label for="join-code">Code de la partie</label>' +
+      '<input type="text" id="join-code" maxlength="5" autocomplete="off" autocapitalize="characters" value="' + esc(code || "") + '" placeholder="Ex. : K7RMX">' +
+      '<label for="join-name">Votre pseudo</label>' +
+      '<input type="text" id="join-name" maxlength="20" autocomplete="off" value="' + esc(savedPseudo()) + '" onkeydown="if(event.key===\'Enter\')App.joinKahoot()">' +
+      '<p class="hint">Les autres joueurs voient ce pseudo : un surnom suffit. La mise en relation passe par le service public PeerJS, puis les appareils communiquent entre eux.</p>' +
+      '<div class="row mt"><button class="btn primary" onclick="App.joinKahoot()">🚀 Rejoindre</button>' +
+      '<button class="btn ghost" onclick="App.leaveMulti()">Annuler</button></div></div>';
+    document.getElementById(code ? "join-name" : "join-code").focus();
+  }
+
+  function joinKahoot() {
+    var code = document.getElementById("join-code").value.trim().toUpperCase();
+    var name = document.getElementById("join-name").value.trim();
+    if (!/^[A-Z0-9]{5}$/.test(code)) { toast("Le code compte 5 caractères."); return; }
+    if (!name) { toast("Choisissez un pseudo."); return; }
+    savePseudo(name);
+    connectGuest(code, name);
+  }
+
+  function rejoinKahoot() { connectGuest(multi.code, multi.name); }
+
+  function connectGuest(code, name) {
+    closeMulti();
+    var m = multi = { role: "guest", code: code, name: name, live: false };
+    // Garde le code dans l'adresse : recharger la page permet de revenir.
+    history.replaceState(null, "", location.href.split("#")[0] + "#kahoot=" + code);
+    multiMessage("🎮 Kahoot à plusieurs", "Connexion à la partie " + code + "…");
+    var fail = function (text) { if (multi === m) renderJoin(code, text); };
+    loadPeerJs(function (ok) {
+      if (multi !== m) return;
+      if (!ok) { fail("Impossible de charger le module multijoueur. Vérifiez votre connexion."); return; }
+      var joined = false;
+      var peer = m.peer = new window.Peer();
+      m.timeout = setTimeout(function () {
+        if (!joined) fail("Connexion impossible. Ce réseau bloque peut-être les parties à plusieurs : essayez un autre Wi-Fi ou la 4G.");
+      }, 20000);
+      peer.on("open", function () {
+        if (multi !== m || m.conn) return;
+        var conn = m.conn = peer.connect(MULTI_PREFIX + code, { reliable: true, serialization: "json" });
+        conn.on("open", function () { conn.send({ t: "join", name: name, key: multiKey() }); });
+        conn.on("data", function (msg) {
+          if (multi !== m || !msg || typeof msg !== "object") return;
+          joined = true;
+          clearTimeout(m.timeout);
+          if (msg.t === "refused") { fail("La partie est complète."); return; }
+          if (msg.t === "bye") {
+            m.live = false;
+            if (!m.last || m.last.t !== "end") guestLost("L'hôte a quitté la partie.", false);
+            return;
+          }
+          multiReceive(msg);
+        });
+        conn.on("close", function () {
+          if (multi !== m || (m.last && m.last.t === "end") || m.gone) return;
+          if (joined) guestLost("La connexion avec l'hôte est coupée.", true);
+          else fail("L'hôte a refusé la connexion.");
+        });
+      });
+      peer.on("error", function (err) {
+        if (joined) return; // une partie en cours ne dépend plus du service
+        fail(err.type === "peer-unavailable" ? "Aucune partie ouverte avec ce code."
+          : err.type === "browser-incompatible" ? "Ce navigateur ne permet pas de jouer à plusieurs."
+          : "Le service de mise en relation est injoignable. Vérifiez votre connexion.");
+      });
+    });
+  }
+
+  function guestLost(text, canRetry) {
+    clearInterval(multi.timer);
+    multi.gone = true;
+    multi.live = false;
+    multiMessage("📡 Partie interrompue", text, canRetry
+      ? '<button class="btn primary" onclick="App.rejoinKahoot()">🔁 Se reconnecter</button>' : "");
+  }
+
+  /* ----- Affichage commun ----- */
+
+  function answerMulti(i) {
+    var m = multi, v = m.last;
+    if (!v || v.t !== "question" || !v.playing || v.picked !== null || m.timeUp) return;
+    v.picked = i;
+    renderMultiQuestion();
+    if (m.role === "guest") { if (m.conn.open) m.conn.send({ t: "answer", q: v.q, i: i }); }
+    else hostAnswer(m.players.filter(function (p) { return !p.conn; })[0], i);
+  }
+
+  function multiReceive(msg) {
+    var m = multi;
+    if (msg.t === "count") {
+      m.count = msg;
+      var el = document.getElementById("multi-count");
+      if (el) el.textContent = multiCountText();
+      return;
+    }
+    if (["lobby", "question", "result", "end"].indexOf(msg.t) === -1) return;
+    clearInterval(m.timer);
+    m.last = msg;
+    if (m.role === "guest") m.live = msg.t !== "end";
+    multiKeepAwake();
+    if (msg.t === "lobby") { renderLobby(); return; }
+    if (msg.t === "end") { renderMultiEnd(); return; }
+    if (msg.t === "result") { renderMultiResult(); return; }
+
+    m.count = null;
+    m.timeUp = false;
+    m.localDeadline = Date.now() + Number(msg.left);
+    renderMultiQuestion();
+    window.scrollTo(0, 0);
+    m.timer = setInterval(function () {
+      if (multi !== m) { clearInterval(m.timer); return; }
+      if (!multiTick()) {
+        clearInterval(m.timer);
+        m.timeUp = true;
+        appEl.querySelectorAll(".kahoot-choice").forEach(function (b) { b.disabled = true; });
+      }
+    }, 100);
+  }
+
+  function multiTick() {
+    var left = Math.max(multi.localDeadline - Date.now(), 0);
+    updateKahootTimer(left, Number(multi.last.limit));
+    return left > 0;
+  }
+
+  function multiCountText() {
+    var c = multi.count;
+    return c ? Number(c.n) + " / " + Number(c.of) + " ont répondu" : "";
+  }
+
+  function multiHeader(v) {
+    return '<div class="row spread">' +
+      '<button class="btn ghost small" onclick="App.leaveMulti()">✕ Quitter</button>' +
+      '<span class="counter">Question ' + (Number(v.q) + 1) + ' / ' + Number(v.total) +
+      (v.playing ? ' — ' + esc(v.me) + ' : ' + plural(Number(v.points), "point") : '') + '</span></div>';
+  }
+
+  function multiBoard(board, me, max) {
+    var html = "";
+    board.slice(0, max).forEach(function (r, i) {
+      html += '<div class="summary-line' + (r.name === me ? ' board-me' : '') + '"><span>' +
+        (["🥇", "🥈", "🥉"][i] || (i + 1) + ".") + ' ' + esc(r.name) + '</span><strong>' + plural(Number(r.points), "point") + '</strong></div>';
+    });
+    var mine = board.map(function (r) { return r.name; }).indexOf(me);
+    if (mine >= max) {
+      html += '<div class="summary-line board-me"><span>' + (mine + 1) + '. ' + esc(me) + '</span><strong>' + plural(Number(board[mine].points), "point") + '</strong></div>';
+    }
+    return html;
+  }
+
+  function renderLobby() {
+    view = "multi";
+    var m = multi, v = m.last, host = m.role === "host";
+    var typed = document.getElementById("host-name"); // garde la saisie en cours
+    var plays = host && v.me !== null;
+    var html = '<div class="row spread"><h1>🎮 Kahoot à plusieurs</h1>' +
+      '<button class="btn ghost small" onclick="App.leaveMulti()">✕ Quitter</button></div>' +
+      '<p class="subtitle">' + esc(v.deck) + '</p>';
+    if (host) {
+      html += '<div class="card mt" style="text-align:center"><p class="counter">Code de la partie</p>' +
+        '<div class="multi-code">' + m.code + '</div>' +
+        '<p class="hint">Sur les autres appareils : ouvrez QuizTiti, « Rejoindre un Kahoot », puis tapez ce code. Ou envoyez le lien.</p>' +
+        '<div class="study-actions"><button class="btn" onclick="App.shareKahoot()">🔗 Partager le lien</button></div></div>' +
+        '<div class="card mt"><label for="host-name">Votre pseudo</label>' +
+        '<div class="guess-row"><input type="text" id="host-name" maxlength="20" autocomplete="off" value="' + esc(plays ? v.me : typed ? typed.value : savedPseudo()) + '"' + (plays ? " disabled" : "") + '>' +
+        '<button class="btn" onclick="App.hostPlays(' + !plays + ')">' + (plays ? "Ne pas jouer" : "🙋 Je joue aussi") + '</button></div>' +
+        '<p class="hint">Sans jouer, cet écran affiche les questions pour tout le monde. Gardez cette page ouverte : la partie s\'arrête si elle se ferme.</p></div>';
+    }
+    html += '<div class="card mt"><h2>Joueurs (' + v.players.length + ')</h2>' +
+      (v.players.length
+        ? '<div class="row">' + v.players.map(function (n) { return '<span class="badge classic player">' + esc(n) + (n === v.me ? " (vous)" : "") + '</span>'; }).join("") + '</div>'
+        : '<p class="counter">En attente des joueurs…</p>') + '</div>' +
+      '<div class="study-actions">' + (host
+        ? '<button class="btn primary" onclick="App.hostStart()"' + (v.players.length ? "" : " disabled") + '>🚀 Lancer la partie</button>'
+        : '<p class="counter">L\'hôte va bientôt lancer la partie…</p>') + '</div>';
+    var typing = typed && document.activeElement === typed;
+    appEl.innerHTML = html;
+    if (typing) document.getElementById("host-name").focus();
+  }
+
+  function shareKahoot() {
+    var link = multiLink();
+    if (navigator.share) {
+      navigator.share({ title: "Kahoot QuizTiti", text: "Rejoins ma partie avec le code " + multi.code, url: link }).catch(function () {});
+    } else if (navigator.clipboard) {
+      navigator.clipboard.writeText(link).then(function () { toast("Lien copié."); }, function () { prompt("Lien de la partie :", link); });
+    } else {
+      prompt("Lien de la partie :", link);
+    }
+  }
+
+  function renderMultiQuestion() {
+    view = "multi";
+    var v = multi.last;
+    var locked = !v.playing || v.picked !== null;
+    appEl.innerHTML = multiHeader(v) + kahootClockHtml() +
+      '<div class="card mt"><div class="quiz-question">' + esc(v.text) + '</div></div>' +
+      kahootGridHtml(v.choices, { handler: "answerMulti", disabled: locked, picked: v.picked, waiting: v.playing && locked }) +
+      '<p class="counter multi-status">' + (v.playing && locked ? "Réponse envoyée — " : "") + '<span id="multi-count">' + multiCountText() + '</span></p>';
+    multiTick();
+  }
+
+  function renderMultiResult() {
+    view = "multi";
+    var m = multi, v = m.last;
+    var html = multiHeader(v) + '<div class="card mt"><div class="quiz-question">' + esc(v.text) + '</div></div>';
+    if (v.playing) html += kahootFeedbackHtml(Number(v.gain), Number(v.streak), v.picked);
+    html += kahootGridHtml(v.choices, { handler: "answerMulti", disabled: true, picked: v.picked, correct: v.correct });
+    if (v.explanation) html += '<div class="card mt"><p class="explanation">' + esc(v.explanation) + '</p></div>';
+    html += '<div class="card mt"><h2>Classement</h2>' + multiBoard(v.board, v.me, 5) + '</div><div class="study-actions">';
+    if (m.role === "host") {
+      var last = v.q + 1 >= v.total;
+      html += '<button class="btn primary" id="kahoot-next" onclick="App.hostNext()">' + (last ? "🏁 Voir le podium" : "Question suivante →") + '</button>' +
+        (last ? '' : '<button class="btn ghost" onclick="App.hostFinish()">🏁 Terminer ici</button>');
+    } else {
+      html += '<p class="counter">L\'hôte passe à la suite…</p>';
+    }
+    appEl.innerHTML = html + '</div>';
+    var next = document.getElementById("kahoot-next");
+    if (next) next.focus({ preventScroll: true });
+  }
+
+  // Arrêt anticipé : la question affichée compte comme la dernière.
+  function hostFinish() {
+    multi.index++;
+    hostEnd();
+  }
+
+  function renderMultiEnd() {
+    view = "multi";
+    var m = multi, v = m.last;
+    var html = '<div class="card" style="text-align:center"><h1>🏆 Podium</h1>' +
+      (v.board[0] ? '<div class="score-big">' + esc(v.board[0].name) + '</div><p class="subtitle">' + plural(Number(v.board[0].points), "point") + '</p>' : '') +
+      '</div><div class="card mt"><h2>Classement final</h2>' + multiBoard(v.board, v.me, MULTI_MAX_PLAYERS);
+    var mine = v.board.filter(function (r) { return r.name === v.me; })[0];
+    if (mine) html += '<p class="counter">Vos bonnes réponses : ' + Number(mine.score) + ' / ' + Number(v.total) + '</p>';
+    html += '</div><div class="study-actions">' +
+      (m.role === "host"
+        ? '<button class="btn primary" onclick="App.hostStart()">🔁 Rejouer avec les mêmes joueurs</button>'
+        : '<p class="counter">Restez ici si l\'hôte relance une partie.</p>') +
+      '<button class="btn ghost" onclick="App.leaveMulti()">Quitter</button></div>';
     appEl.innerHTML = html;
     window.scrollTo(0, 0);
   }
@@ -1382,7 +1995,7 @@
   /* ---------------- API publique (handlers des boutons) ---------------- */
 
   window.App = {
-    goHome: renderHome,
+    goHome: function () { if (multi || view === "join") leaveMulti(); if (!multi) renderHome(); },
     newDeck: function () { renderDeckForm(null); },
     editDeck: renderDeckForm,
     saveDeck: saveDeck,
@@ -1411,6 +2024,17 @@
     startKahoot: startKahoot,
     answerKahoot: answerKahoot,
     nextKahoot: nextKahoot,
+    hostKahoot: hostKahoot,
+    hostPlays: hostPlays,
+    hostStart: hostStart,
+    hostNext: hostNext,
+    hostFinish: hostFinish,
+    joinKahoot: joinKahoot,
+    rejoinKahoot: rejoinKahoot,
+    answerMulti: answerMulti,
+    shareKahoot: shareKahoot,
+    leaveMulti: leaveMulti,
+    showJoin: function () { renderJoin(""); },
     startRiddles: startRiddles,
     submitGuess: submitGuess,
     nextClue: nextClue,
@@ -1420,7 +2044,17 @@
     disableReminders: disableReminders
   };
 
-  renderHome();
+  // Un lien d'invitation (#kahoot=CODE) ouvre directement l'écran « Rejoindre ».
+  if (hashCode()) renderJoin(hashCode()); else renderHome();
+  window.addEventListener("hashchange", function () {
+    if (hashCode() && !multi) renderJoin(hashCode());
+  });
+  document.addEventListener("visibilitychange", multiKeepAwake);
+  // Prévient les autres appareils quand la page se ferme ou se recharge.
+  window.addEventListener("pagehide", function () { if (multi && multi.peer) multi.peer.destroy(); });
+  window.addEventListener("beforeunload", function (e) {
+    if (multi && multi.role === "host" && multi.live) e.preventDefault();
+  });
 
   // Rappel « à l'ouverture » : notifie les fiches dues si les rappels sont activés.
   maybeNotifyDue();
