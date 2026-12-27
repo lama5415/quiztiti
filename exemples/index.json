@@ -38,13 +38,13 @@
   {
     "file": "linux-debutant.json",
     "name": "Linux — Débutant",
-    "description": "Les premières commandes du terminal, pour bien démarrer.",
+    "description": "Avec quiz : les premières commandes du terminal, pour bien démarrer.",
     "badge": "18 fiches"
   },
   {
     "file": "linux-avance.json",
     "name": "Linux — Avancé",
-    "description": "Processus, permissions, réseau, redirections.",
+    "description": "Avec quiz : processus, permissions, réseau, redirections.",
     "badge": "24 fiches"
   },
   {
@@ -62,49 +62,49 @@
   {
     "file": "maths-6e.json",
     "name": "Carnet Maths 6e",
-    "description": "4 paquets par thème : nombres, fractions et proportionnalité, géométrie, grandeurs et mesures.",
+    "description": "4 paquets avec quiz : nombres, fractions et proportionnalité, géométrie, grandeurs et mesures.",
     "badge": "4 paquets · 55 fiches"
   },
   {
     "file": "maths-5e.json",
     "name": "Carnet Maths 5e",
-    "description": "4 paquets par thème : nombres relatifs, proportionnalité, géométrie, aires/volumes et probas.",
+    "description": "4 paquets avec quiz : nombres relatifs, proportionnalité, géométrie, aires/volumes et probas.",
     "badge": "4 paquets · 55 fiches"
   },
   {
     "file": "maths-4e.json",
     "name": "Carnet Maths 4e",
-    "description": "4 paquets par thème : relatifs et puissances, calcul littéral, Pythagore, proportionnalité et probas.",
+    "description": "4 paquets avec quiz : relatifs et puissances, calcul littéral, Pythagore, proportionnalité et probas.",
     "badge": "4 paquets · 56 fiches"
   },
   {
     "file": "maths-3e.json",
     "name": "Carnet Maths 3e",
-    "description": "4 paquets par thème : arithmétique et racines, fonctions, Thalès et trigo, stats et évolutions.",
+    "description": "4 paquets avec quiz : arithmétique et racines, fonctions, Thalès et trigo, stats et évolutions.",
     "badge": "4 paquets · 54 fiches"
   },
   {
     "file": "francais-6e.json",
     "name": "Carnet Français 6e",
-    "description": "4 paquets par thème : grammaire, conjugaison, orthographe, vocabulaire.",
+    "description": "4 paquets avec quiz : grammaire, conjugaison, orthographe, vocabulaire.",
     "badge": "4 paquets · 54 fiches"
   },
   {
     "file": "francais-5e.json",
     "name": "Carnet Français 5e",
-    "description": "4 paquets par thème : grammaire, conjugaison, orthographe, vocabulaire et étymologie.",
+    "description": "4 paquets avec quiz : grammaire, conjugaison, orthographe, vocabulaire et étymologie.",
     "badge": "4 paquets · 53 fiches"
   },
   {
     "file": "francais-4e.json",
     "name": "Carnet Français 4e",
-    "description": "4 paquets par thème : grammaire, conjugaison, orthographe et accords, figures de style.",
+    "description": "4 paquets avec quiz : grammaire, conjugaison, orthographe et accords, figures de style.",
     "badge": "4 paquets · 54 fiches"
   },
   {
     "file": "francais-3e.json",
     "name": "Carnet Français 3e",
-    "description": "4 paquets par thème : analyse, conjugaison, accords difficiles, figures et argumentation.",
+    "description": "4 paquets avec quiz : analyse, conjugaison, accords difficiles, figures et argumentation.",
     "badge": "4 paquets · 55 fiches"
   },
   {
