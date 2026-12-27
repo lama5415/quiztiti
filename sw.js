@@ -2,7 +2,7 @@
    hors-ligne. Les chemins sont relatifs pour fonctionner aussi bien à la
    racine qu'en sous-dossier (ex. : https://user.github.io/quiztiti/). */
 
-var CACHE = "quiztiti-v3";
+var CACHE = "quiztiti-v4";
 
 // Coquille de l'application, mise en cache dès l'installation.
 var SHELL = [
@@ -10,6 +10,7 @@ var SHELL = [
   "./index.html",
   "./css/style.css",
   "./js/app.js",
+  "./js/vendor/peerjs.min.js",
   "./manifest.webmanifest",
   "./img/icon-192.png",
   "./img/icon-512.png"

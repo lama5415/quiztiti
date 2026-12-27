@@ -356,6 +356,11 @@ textarea { resize: vertical; min-height: 70px; }
 .k2 { background: #9a6700; }
 .k3 { background: #237a0b; }
 
+.multi-code { font-size: 3rem; font-weight: 800; letter-spacing: .15em; margin-right: -.15em; color: #46178f; }
+.multi-status { text-align: center; min-height: 1.4em; }
+.badge.player { font-size: .95rem; padding: 6px 12px; }
+.board-me { font-weight: 700; color: var(--accent); }
+
 @media (max-width: 560px) {
   .kahoot-grid { grid-template-columns: 1fr; }
   .kahoot-choice { min-height: 60px; }
