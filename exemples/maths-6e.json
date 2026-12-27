@@ -6,79 +6,628 @@
       "name": "Maths 6e · Nombres et calculs",
       "description": "Numération, opérations, division euclidienne, divisibilité.",
       "cards": [
-        { "type": "classic", "question": "Dans le nombre 3 456,78 — quel est le chiffre des dixièmes ? Et celui des centaines ?", "answer": "Dixièmes : 7 (juste après la virgule). Centaines : 4." },
-        { "type": "classic", "question": "Écris en chiffres : « trois mille quarante-deux »", "answer": "3 042" },
-        { "type": "classic", "question": "Comment s'appellent les résultats d'une addition, d'une soustraction, d'une multiplication et d'une division ?", "answer": "La somme, la différence, le produit et le quotient." },
-        { "type": "classic", "question": "Que calcule-t-on en premier dans : 5 + 3 × 2 ? Quel est le résultat ?", "answer": "La multiplication d'abord : 5 + 6 = 11. (Priorité aux × et ÷ sur les + et −, sauf parenthèses.)" },
-        { "type": "classic", "question": "Dans la division euclidienne de 47 par 5, quels sont le quotient et le reste ?", "answer": "47 = 5 × 9 + 2 : quotient 9, reste 2. (Le reste est toujours plus petit que le diviseur.)" },
-        { "type": "classic", "question": "Comment reconnaître qu'un nombre est divisible par 2 ? par 5 ? par 10 ?", "answer": "Par 2 : il finit par 0, 2, 4, 6 ou 8. Par 5 : il finit par 0 ou 5. Par 10 : il finit par 0." },
-        { "type": "classic", "question": "Comment reconnaître qu'un nombre est divisible par 3 ? par 9 ?", "answer": "On additionne ses chiffres : si la somme est divisible par 3 (ou par 9), le nombre l'est aussi. Ex. : 741 → 7+4+1 = 12, divisible par 3." },
-        { "type": "classic", "question": "12 est-il un multiple de 4 ? 4 est-il un diviseur de 12 ?", "answer": "Oui aux deux : 12 = 4 × 3. « Multiple » et « diviseur » décrivent la même relation dans les deux sens." },
-        { "type": "classic", "question": "Compare 3,15 et 3,7. Laquelle est la plus grande ?", "answer": "3,7 (= 3,70) est plus grand que 3,15. On compare chiffre par chiffre après la virgule : 7 dixièmes > 1 dixième." },
-        { "type": "classic", "question": "Arrondis 3,678 au dixième près.", "answer": "3,7 (le chiffre suivant est 7, donc ≥ 5 : on arrondit au-dessus)." },
-        { "type": "classic", "question": "Calcule de tête : 4,5 × 10 ; 3,2 × 100 ; 45 ÷ 10", "answer": "45 ; 320 ; 4,5. Multiplier par 10, 100… décale la virgule vers la droite ; diviser, vers la gauche." },
-        { "type": "classic", "question": "Comment s'appellent le nombre du haut et le nombre du bas d'une fraction ?", "answer": "En haut : le numérateur. En bas : le dénominateur." },
-        { "type": "classic", "question": "Écris 0,35 sous forme de fraction décimale.", "answer": "35/100 (ou 7/20 en simplifiant)." },
-        { "type": "classic", "question": "Combien vaut la moitié de 30 ? le tiers de 30 ? le quart de 30 ?", "answer": "15 ; 10 ; 7,5." },
-        { "type": "classic", "question": "Pose l'ordre de grandeur : 42 × 98, c'est environ… ?", "answer": "Environ 4 000 (42 × 98 ≈ 40 × 100). Utile pour vérifier un calcul !" }
+        {
+          "type": "classic",
+          "question": "Dans le nombre 3 456,78 — quel est le chiffre des dixièmes ? Et celui des centaines ?",
+          "answer": "7 aux dixièmes, 4 aux centaines",
+          "wrong": [
+            "8 aux dixièmes, 4 aux centaines",
+            "5 aux dixièmes, 8 aux centaines",
+            "7 aux dixièmes, 5 aux centaines"
+          ],
+          "explanation": "Les dixièmes sont juste après la virgule : 7. Les centaines sont le troisième chiffre avant la virgule : 4."
+        },
+        {
+          "type": "classic",
+          "question": "Écris en chiffres : « trois mille quarante-deux »",
+          "answer": "3 042",
+          "wrong": [
+            "342",
+            "3 402",
+            "30 042"
+          ],
+          "explanation": "Il n'y a pas de centaines : on écrit un 0 à leur place, 3 042."
+        },
+        {
+          "type": "classic",
+          "question": "Comment s'appellent les résultats d'une addition, d'une soustraction, d'une multiplication et d'une division ?",
+          "answer": "Somme, différence, produit, quotient",
+          "wrong": [
+            "Somme, quotient, produit, différence",
+            "Produit, différence, somme, quotient",
+            "Différence, somme, quotient, produit"
+          ],
+          "explanation": "Addition : la somme. Soustraction : la différence. Multiplication : le produit. Division : le quotient."
+        },
+        {
+          "type": "classic",
+          "question": "Que calcule-t-on en premier dans : 5 + 3 × 2 ? Quel est le résultat ?",
+          "answer": "La multiplication, résultat 11",
+          "wrong": [
+            "L'addition, résultat 16",
+            "La multiplication, résultat 16",
+            "L'addition, résultat 11"
+          ],
+          "explanation": "5 + 3 × 2 = 5 + 6 = 11. Les × et ÷ sont prioritaires sur les + et −, sauf parenthèses."
+        },
+        {
+          "type": "classic",
+          "question": "Dans la division euclidienne de 47 par 5, quels sont le quotient et le reste ?",
+          "answer": "Quotient 9, reste 2",
+          "wrong": [
+            "Quotient 8, reste 7",
+            "Quotient 2, reste 9",
+            "Quotient 9, reste 3"
+          ],
+          "explanation": "47 = 5 × 9 + 2. Le reste est toujours plus petit que le diviseur : un reste de 7 est donc impossible ici."
+        },
+        {
+          "type": "classic",
+          "question": "Comment reconnaître qu'un nombre est divisible par 2 ? par 5 ? par 10 ?",
+          "answer": "On regarde son dernier chiffre",
+          "wrong": [
+            "On additionne ses chiffres",
+            "On regarde son premier chiffre",
+            "On compte ses chiffres"
+          ],
+          "explanation": "Par 2 : il finit par 0, 2, 4, 6 ou 8. Par 5 : il finit par 0 ou 5. Par 10 : il finit par 0."
+        },
+        {
+          "type": "classic",
+          "question": "Comment reconnaître qu'un nombre est divisible par 3 ? par 9 ?",
+          "answer": "On additionne ses chiffres",
+          "wrong": [
+            "On regarde son dernier chiffre",
+            "On multiplie ses chiffres",
+            "On regarde s'il est impair"
+          ],
+          "explanation": "Si la somme des chiffres est divisible par 3 (ou par 9), le nombre l'est aussi. Ex. : 741 → 7 + 4 + 1 = 12, divisible par 3."
+        },
+        {
+          "type": "classic",
+          "question": "12 est-il un multiple de 4 ? 4 est-il un diviseur de 12 ?",
+          "answer": "Oui aux deux questions",
+          "wrong": [
+            "Non aux deux questions",
+            "Oui à la première, non à la seconde",
+            "Non à la première, oui à la seconde"
+          ],
+          "explanation": "12 = 4 × 3. « Multiple » et « diviseur » décrivent la même relation dans les deux sens."
+        },
+        {
+          "type": "classic",
+          "question": "Compare 3,15 et 3,7. Quel nombre est le plus grand ?",
+          "answer": "3,7",
+          "wrong": [
+            "3,15",
+            "Aucun, ils sont égaux"
+          ],
+          "explanation": "3,7 = 3,70. On compare chiffre par chiffre après la virgule : 7 dixièmes > 1 dixième. Le piège : 15 est plus grand que 7, mais 3,15 n'a qu'un dixième."
+        },
+        {
+          "type": "classic",
+          "question": "Arrondis 3,678 au dixième près.",
+          "answer": "3,7",
+          "wrong": [
+            "3,6",
+            "3,68",
+            "4"
+          ],
+          "explanation": "Le chiffre qui suit les dixièmes est 7, donc ≥ 5 : on arrondit au-dessus."
+        },
+        {
+          "type": "classic",
+          "question": "Calcule de tête : 4,5 × 10 ; 3,2 × 100 ; 45 ÷ 10",
+          "answer": "45 ; 320 ; 4,5",
+          "wrong": [
+            "4,50 ; 3,200 ; 4,5",
+            "45 ; 32 ; 4,5",
+            "45 ; 320 ; 450"
+          ],
+          "explanation": "Multiplier par 10, 100… donne à chaque chiffre une valeur 10, 100 fois plus grande : la virgule semble se décaler vers la droite. Pour une division, c'est vers la gauche."
+        },
+        {
+          "type": "classic",
+          "question": "Comment s'appellent le nombre du haut et le nombre du bas d'une fraction ?",
+          "answer": "Numérateur en haut, dénominateur en bas",
+          "wrong": [
+            "Dénominateur en haut, numérateur en bas",
+            "Diviseur en haut, quotient en bas",
+            "Quotient en haut, reste en bas"
+          ],
+          "explanation": "Astuce : Dénominateur comme « Dessous »."
+        },
+        {
+          "type": "classic",
+          "question": "Écris 0,35 sous forme de fraction décimale.",
+          "answer": "35/100",
+          "wrong": [
+            "35/10",
+            "3/5",
+            "100/35"
+          ],
+          "explanation": "0,35, c'est 35 centièmes. On peut simplifier en 7/20, mais ce n'est plus une fraction décimale."
+        },
+        {
+          "type": "classic",
+          "question": "Combien vaut la moitié de 30 ? le tiers de 30 ? le quart de 30 ?",
+          "answer": "15 ; 10 ; 7,5",
+          "wrong": [
+            "15 ; 10 ; 5",
+            "10 ; 15 ; 7,5",
+            "15 ; 7,5 ; 10"
+          ],
+          "explanation": "On divise par 2, par 3, puis par 4 : 30 ÷ 2 = 15 ; 30 ÷ 3 = 10 ; 30 ÷ 4 = 7,5."
+        },
+        {
+          "type": "classic",
+          "question": "Pose l'ordre de grandeur : 42 × 98, c'est environ… ?",
+          "answer": "4 000",
+          "wrong": [
+            "400",
+            "40 000",
+            "1 400"
+          ],
+          "explanation": "42 × 98 ≈ 40 × 100 = 4 000. Utile pour vérifier un calcul !"
+        }
       ]
     },
     {
       "name": "Maths 6e · Fractions et proportionnalité",
       "description": "Fractions égales, fraction d'une quantité, situations de proportionnalité, pourcentages simples.",
       "cards": [
-        { "type": "classic", "question": "Pourquoi 2/3 et 4/6 sont-elles égales ?", "answer": "On obtient 4/6 en multipliant le numérateur ET le dénominateur de 2/3 par 2. Multiplier (ou diviser) les deux par un même nombre ne change pas la fraction." },
-        { "type": "classic", "question": "Comment comparer 3/7 et 5/7 ?", "answer": "Même dénominateur : la plus grande est celle qui a le plus grand numérateur, donc 5/7." },
-        { "type": "classic", "question": "Calcule les 3/4 de 20.", "answer": "20 ÷ 4 = 5, puis 5 × 3 = 15. (On divise par le dénominateur, on multiplie par le numérateur.)" },
-        { "type": "classic", "question": "Donne l'écriture décimale de 1/2, 1/4, 3/4 et 1/10.", "answer": "0,5 ; 0,25 ; 0,75 ; 0,1." },
-        { "type": "classic", "question": "1/3 a-t-elle une écriture décimale exacte ?", "answer": "Non : 1/3 = 0,333… avec des 3 à l'infini. On garde la fraction, c'est plus précis !" },
-        { "type": "classic", "question": "Comment reconnaître un tableau de proportionnalité ?", "answer": "On passe d'une ligne à l'autre en multipliant toujours par le même nombre (le coefficient de proportionnalité)." },
-        { "type": "classic", "question": "3 croissants coûtent 3,60 €. Combien coûtent 5 croissants ?", "answer": "1 croissant : 3,60 ÷ 3 = 1,20 €. Donc 5 × 1,20 = 6 €. (Méthode du retour à l'unité.)" },
-        { "type": "classic", "question": "Que signifient 50 %, 25 % et 100 % d'une quantité ?", "answer": "50 % = la moitié ; 25 % = le quart ; 100 % = la totalité." },
-        { "type": "classic", "question": "Calcule 10 % de 250.", "answer": "25 (10 % = un dixième, on divise par 10)." },
-        { "type": "classic", "question": "Sur un plan à l'échelle 1/100, que représente 1 cm ?", "answer": "1 cm sur le plan = 100 cm en vrai, soit 1 m." },
-        { "type": "classic", "question": "Une recette pour 4 personnes demande 200 g de farine. Pour 6 personnes ?", "answer": "300 g. (Pour 2 personnes : 100 g ; 6 = 4 + 2 → 200 + 100.)" },
-        { "type": "classic", "question": "Range de la plus petite à la plus grande : 1/2 ; 1/3 ; 1/4", "answer": "1/4 < 1/3 < 1/2. Plus on partage en parts nombreuses, plus chaque part est petite !" },
-        { "type": "classic", "question": "Simplifie la fraction 15/20.", "answer": "3/4 (on divise le haut et le bas par 5)." }
+        {
+          "type": "classic",
+          "question": "Pourquoi 2/3 et 4/6 sont-elles égales ?",
+          "answer": "On a multiplié le haut et le bas par 2",
+          "wrong": [
+            "On a ajouté 2 en haut et en bas",
+            "On a multiplié seulement le haut par 2",
+            "On a échangé le haut et le bas"
+          ],
+          "explanation": "Multiplier (ou diviser) le numérateur ET le dénominateur par un même nombre ne change pas la fraction. Ajouter un même nombre, si !"
+        },
+        {
+          "type": "classic",
+          "question": "Comment comparer 3/7 et 5/7 ?",
+          "answer": "5/7 est la plus grande",
+          "wrong": [
+            "3/7 est la plus grande",
+            "Elles sont égales",
+            "On ne peut pas les comparer"
+          ],
+          "explanation": "Même dénominateur : la plus grande est celle qui a le plus grand numérateur."
+        },
+        {
+          "type": "classic",
+          "question": "Calcule les 3/4 de 20.",
+          "answer": "15",
+          "wrong": [
+            "5",
+            "12",
+            "60"
+          ],
+          "explanation": "20 ÷ 4 = 5, puis 5 × 3 = 15. On divise par le dénominateur, on multiplie par le numérateur."
+        },
+        {
+          "type": "classic",
+          "question": "Donne l'écriture décimale de 1/2, 1/4, 3/4 et 1/10.",
+          "answer": "0,5 ; 0,25 ; 0,75 ; 0,1",
+          "wrong": [
+            "1,2 ; 1,4 ; 3,4 ; 1,10",
+            "0,5 ; 0,4 ; 0,75 ; 0,1",
+            "0,5 ; 0,25 ; 0,34 ; 0,01"
+          ],
+          "explanation": "Une fraction est une division : 1 ÷ 2 = 0,5 ; 1 ÷ 4 = 0,25 ; 3 ÷ 4 = 0,75 ; 1 ÷ 10 = 0,1."
+        },
+        {
+          "type": "classic",
+          "question": "1/3 a-t-elle une écriture décimale exacte ?",
+          "answer": "Non, les 3 ne s'arrêtent jamais",
+          "wrong": [
+            "Oui, c'est exactement 0,3",
+            "Oui, c'est exactement 0,33",
+            "Oui, c'est exactement 1,3"
+          ],
+          "explanation": "1/3 = 0,333… avec des 3 à l'infini. On garde la fraction, c'est plus précis !"
+        },
+        {
+          "type": "classic",
+          "question": "Comment reconnaître un tableau de proportionnalité ?",
+          "answer": "On multiplie toujours par le même nombre",
+          "wrong": [
+            "On ajoute toujours le même nombre",
+            "Les nombres sont rangés dans l'ordre",
+            "Tous les nombres du tableau sont pairs"
+          ],
+          "explanation": "On passe d'une ligne à l'autre en multipliant par le coefficient de proportionnalité."
+        },
+        {
+          "type": "classic",
+          "question": "3 croissants coûtent 3,60 €. Combien coûtent 5 croissants ?",
+          "answer": "6 €",
+          "wrong": [
+            "5,60 €",
+            "18 €",
+            "7,20 €"
+          ],
+          "explanation": "1 croissant : 3,60 ÷ 3 = 1,20 €. Donc 5 × 1,20 = 6 €. C'est la méthode du retour à l'unité."
+        },
+        {
+          "type": "classic",
+          "question": "Que signifient 50 %, 25 % et 100 % d'une quantité ?",
+          "answer": "La moitié, le quart, la totalité",
+          "wrong": [
+            "Le quart, la moitié, la totalité",
+            "La moitié, le tiers, la totalité",
+            "La moitié, le quart, le double"
+          ],
+          "explanation": "50 % = la moitié ; 25 % = le quart ; 100 % = la totalité."
+        },
+        {
+          "type": "classic",
+          "question": "Calcule 10 % de 250.",
+          "answer": "25",
+          "wrong": [
+            "2,5",
+            "240",
+            "2 500"
+          ],
+          "explanation": "10 % = un dixième : on divise par 10."
+        },
+        {
+          "type": "classic",
+          "question": "Sur un plan à l'échelle 1/100, que représente 1 cm ?",
+          "answer": "1 m en vrai",
+          "wrong": [
+            "10 cm en vrai",
+            "10 m en vrai",
+            "100 m en vrai"
+          ],
+          "explanation": "1 cm sur le plan = 100 cm en vrai, soit 1 m."
+        },
+        {
+          "type": "classic",
+          "question": "Une recette pour 4 personnes demande 200 g de farine. Combien en faut-il pour 6 personnes ?",
+          "answer": "300 g",
+          "wrong": [
+            "202 g",
+            "250 g",
+            "400 g"
+          ],
+          "explanation": "Pour 2 personnes : 100 g. Comme 6 = 4 + 2, il faut 200 + 100 = 300 g."
+        },
+        {
+          "type": "classic",
+          "question": "Range de la plus petite à la plus grande : 1/2 ; 1/3 ; 1/4",
+          "answer": "1/4 < 1/3 < 1/2",
+          "wrong": [
+            "1/2 < 1/3 < 1/4",
+            "1/3 < 1/4 < 1/2",
+            "1/4 < 1/2 < 1/3"
+          ],
+          "explanation": "Plus on partage en parts nombreuses, plus chaque part est petite !"
+        },
+        {
+          "type": "classic",
+          "question": "Simplifie la fraction 15/20.",
+          "answer": "3/4",
+          "wrong": [
+            "5/10",
+            "3/5",
+            "4/3"
+          ],
+          "explanation": "On divise le haut et le bas par 5."
+        }
       ]
     },
     {
       "name": "Maths 6e · Géométrie",
       "description": "Droites, cercles, triangles, quadrilatères, angles et symétrie axiale.",
       "cards": [
-        { "type": "classic", "question": "Quelle différence entre la droite (AB), le segment [AB] et la demi-droite [AB) ?", "answer": "(AB) : illimitée des deux côtés. [AB] : limitée par A et B. [AB) : part de A, passe par B et continue à l'infini." },
-        { "type": "classic", "question": "Quand dit-on que deux droites sont perpendiculaires ? parallèles ?", "answer": "Perpendiculaires : elles se coupent en formant un angle droit. Parallèles : elles ne se coupent jamais." },
-        { "type": "classic", "question": "Qu'est-ce que la médiatrice d'un segment ?", "answer": "La droite perpendiculaire au segment qui passe par son milieu. Tous ses points sont à égale distance des deux extrémités." },
-        { "type": "classic", "question": "Dans un cercle, quelle différence entre rayon, diamètre et corde ?", "answer": "Rayon : du centre à un point du cercle. Diamètre : corde qui passe par le centre (d = 2 × r). Corde : segment entre deux points du cercle." },
-        { "type": "classic", "question": "Qu'est-ce qu'un triangle isocèle ? équilatéral ? rectangle ?", "answer": "Isocèle : deux côtés égaux. Équilatéral : trois côtés égaux. Rectangle : un angle droit." },
-        { "type": "classic", "question": "Quelles sont les propriétés des côtés et des angles d'un rectangle ?", "answer": "Côtés opposés égaux et parallèles, quatre angles droits, diagonales de même longueur." },
-        { "type": "classic", "question": "Qu'est-ce qu'un losange ?", "answer": "Un quadrilatère dont les quatre côtés ont la même longueur. Ses diagonales se coupent en leur milieu et sont perpendiculaires." },
-        { "type": "classic", "question": "Un angle aigu, droit, obtus, plat : quelles mesures ?", "answer": "Aigu : entre 0° et 90°. Droit : exactement 90°. Obtus : entre 90° et 180°. Plat : 180°." },
-        { "type": "classic", "question": "Avec quel instrument mesure-t-on un angle, et en quelle unité ?", "answer": "Avec un rapporteur, en degrés (°)." },
-        { "type": "classic", "question": "Que conserve une symétrie axiale ?", "answer": "Les longueurs, les angles, les aires et les alignements : la figure symétrique est identique, juste « retournée » comme dans un miroir." },
-        { "type": "classic", "question": "Combien d'axes de symétrie possèdent un carré, un rectangle et un cercle ?", "answer": "Carré : 4. Rectangle : 2 (les médiatrices des côtés, pas les diagonales !). Cercle : une infinité." },
-        { "type": "classic", "question": "Comment calcule-t-on la longueur d'un cercle (son périmètre) ?", "answer": "P = 2 × π × r (ou π × d), avec π ≈ 3,14." },
-        { "type": "classic", "question": "Que peut-on dire des points d'un cercle de centre O et de rayon 3 cm ?", "answer": "Ils sont tous exactement à 3 cm du point O — c'est la définition du cercle." },
-        { "type": "classic", "question": "Comment nomme-t-on un angle avec trois lettres, par exemple le sommet en B ?", "answer": "L'angle ABC (chapeau sur les trois lettres) : la lettre du sommet se place toujours au milieu." }
+        {
+          "type": "classic",
+          "question": "Quelle différence entre la droite (AB), le segment [AB] et la demi-droite [AB) ?",
+          "answer": "(AB) illimitée, [AB] limité, [AB) limitée d'un seul côté",
+          "wrong": [
+            "(AB) limitée, [AB] illimité, [AB) limitée d'un seul côté",
+            "(AB) limitée d'un seul côté, [AB] limité, [AB) illimitée",
+            "Aucune, ce sont trois façons de noter le même trait"
+          ],
+          "explanation": "(AB) : illimitée des deux côtés. [AB] : limité par A et B. [AB) : part de A, passe par B et continue à l'infini. Le crochet marque l'endroit où ça s'arrête."
+        },
+        {
+          "type": "classic",
+          "question": "Quand dit-on que deux droites sont perpendiculaires ? parallèles ?",
+          "answer": "Perpendiculaires : angle droit ; parallèles : jamais sécantes",
+          "wrong": [
+            "Perpendiculaires : jamais sécantes ; parallèles : angle droit",
+            "Perpendiculaires : même longueur ; parallèles : angle droit",
+            "Perpendiculaires : angle aigu ; parallèles : jamais sécantes"
+          ],
+          "explanation": "Les perpendiculaires se coupent en formant un angle droit. Les parallèles ne se coupent jamais."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que la médiatrice d'un segment ?",
+          "answer": "La perpendiculaire au segment passant par son milieu",
+          "wrong": [
+            "La parallèle au segment passant par son milieu",
+            "La perpendiculaire au segment passant par une extrémité",
+            "La droite qui coupe un angle en deux parties égales"
+          ],
+          "explanation": "Tous ses points sont à égale distance des deux extrémités du segment."
+        },
+        {
+          "type": "classic",
+          "question": "Dans un cercle, quelle différence entre rayon, diamètre et corde ?",
+          "answer": "Le rayon part du centre, le diamètre est une corde passant par le centre",
+          "wrong": [
+            "Le diamètre part du centre, le rayon est une corde passant par le centre",
+            "Le rayon part du centre, la corde est une droite qui ne touche pas le cercle",
+            "La corde part du centre, le diamètre relie deux points voisins du cercle"
+          ],
+          "explanation": "Rayon : du centre à un point du cercle. Corde : segment entre deux points du cercle. Diamètre : corde qui passe par le centre (d = 2 × r)."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un triangle isocèle ? équilatéral ? rectangle ?",
+          "answer": "Isocèle : 2 côtés égaux ; équilatéral : 3 côtés égaux ; rectangle : 1 angle droit",
+          "wrong": [
+            "Isocèle : 3 côtés égaux ; équilatéral : 2 côtés égaux ; rectangle : 1 angle droit",
+            "Isocèle : 1 angle droit ; équilatéral : 3 côtés égaux ; rectangle : 2 côtés égaux",
+            "Isocèle : 2 côtés égaux ; équilatéral : 1 angle droit ; rectangle : 3 angles droits"
+          ],
+          "explanation": "Un triangle peut être isocèle et rectangle à la fois : c'est la moitié d'un carré coupé selon sa diagonale."
+        },
+        {
+          "type": "classic",
+          "question": "Quelles sont les propriétés des côtés et des angles d'un rectangle ?",
+          "answer": "Côtés opposés égaux et quatre angles droits",
+          "wrong": [
+            "Quatre côtés égaux et aucun angle droit",
+            "Deux côtés parallèles et deux angles droits",
+            "Côtés tous différents et quatre angles droits"
+          ],
+          "explanation": "Ses côtés opposés sont aussi parallèles, et ses diagonales ont la même longueur."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un losange ?",
+          "answer": "Un quadrilatère à quatre côtés de même longueur",
+          "wrong": [
+            "Un quadrilatère à quatre angles droits",
+            "Un quadrilatère à deux côtés parallèles seulement",
+            "Un triangle à trois côtés de même longueur"
+          ],
+          "explanation": "Ses diagonales se coupent en leur milieu et sont perpendiculaires."
+        },
+        {
+          "type": "classic",
+          "question": "Un angle aigu, droit, obtus, plat : quelles mesures ?",
+          "answer": "Aigu < 90° ; droit = 90° ; obtus > 90° ; plat = 180°",
+          "wrong": [
+            "Aigu > 90° ; droit = 90° ; obtus < 90° ; plat = 180°",
+            "Aigu < 90° ; droit = 180° ; obtus > 90° ; plat = 90°",
+            "Aigu < 45° ; droit = 45° ; obtus > 45° ; plat = 90°"
+          ],
+          "explanation": "Aigu : entre 0° et 90°. Droit : exactement 90°. Obtus : entre 90° et 180°. Plat : 180°."
+        },
+        {
+          "type": "classic",
+          "question": "Avec quel instrument mesure-t-on un angle, et en quelle unité ?",
+          "answer": "Avec un rapporteur, en degrés",
+          "wrong": [
+            "Avec une équerre, en degrés",
+            "Avec un compas, en centimètres",
+            "Avec un rapporteur, en centimètres"
+          ],
+          "explanation": "Le degré se note °. L'équerre permet seulement de vérifier un angle droit."
+        },
+        {
+          "type": "classic",
+          "question": "Que conserve une symétrie axiale ?",
+          "answer": "Longueurs, angles, aires et alignements",
+          "wrong": [
+            "Longueurs seulement, pas les angles",
+            "Angles seulement, pas les longueurs",
+            "Rien : la figure est agrandie"
+          ],
+          "explanation": "La figure symétrique est identique, juste « retournée » comme dans un miroir."
+        },
+        {
+          "type": "classic",
+          "question": "Combien d'axes de symétrie possèdent un carré, un rectangle et un cercle ?",
+          "answer": "Carré : 4 ; rectangle : 2 ; cercle : une infinité",
+          "wrong": [
+            "Carré : 4 ; rectangle : 4 ; cercle : une infinité",
+            "Carré : 2 ; rectangle : 2 ; cercle : 1",
+            "Carré : 4 ; rectangle : 2 ; cercle : 4"
+          ],
+          "explanation": "Le piège : les diagonales d'un rectangle ne sont pas des axes de symétrie. Ses 2 axes sont les médiatrices des côtés."
+        },
+        {
+          "type": "classic",
+          "question": "Comment calcule-t-on la longueur d'un cercle (son périmètre) ?",
+          "answer": "2 × π × rayon",
+          "wrong": [
+            "π × rayon",
+            "π × rayon × rayon",
+            "2 × π × diamètre"
+          ],
+          "explanation": "P = 2 × π × r, ou π × d, avec π ≈ 3,14."
+        },
+        {
+          "type": "classic",
+          "question": "Que peut-on dire des points d'un cercle de centre O et de rayon 3 cm ?",
+          "answer": "Ils sont tous à 3 cm de O",
+          "wrong": [
+            "Ils sont tous à 6 cm de O",
+            "Ils sont tous à moins de 3 cm de O",
+            "Ils sont tous à 3 cm les uns des autres"
+          ],
+          "explanation": "C'est la définition du cercle : tous les points situés à la même distance du centre."
+        },
+        {
+          "type": "classic",
+          "question": "Comment nomme-t-on un angle avec trois lettres, par exemple le sommet en B ?",
+          "answer": "La lettre du sommet au milieu : ABC",
+          "wrong": [
+            "La lettre du sommet au début : BAC",
+            "La lettre du sommet à la fin : ACB",
+            "Les lettres dans n'importe quel ordre"
+          ],
+          "explanation": "On met un chapeau sur les trois lettres. On peut aussi écrire CBA : B reste au milieu."
+        }
       ]
     },
     {
       "name": "Maths 6e · Grandeurs et mesures",
       "description": "Conversions, durées, périmètres, aires et volumes.",
       "cards": [
-        { "type": "classic", "question": "Convertis : 2,5 km en mètres, et 34 mm en centimètres.", "answer": "2,5 km = 2 500 m ; 34 mm = 3,4 cm." },
-        { "type": "classic", "question": "Convertis : 3 500 g en kilogrammes, et 0,75 kg en grammes.", "answer": "3 500 g = 3,5 kg ; 0,75 kg = 750 g." },
-        { "type": "classic", "question": "Combien de minutes dans 1 h 45 min ? Et 130 min en heures et minutes ?", "answer": "1 h 45 = 105 min. 130 min = 2 h 10 min. (Attention : une heure = 60 min, pas 100 !)" },
-        { "type": "classic", "question": "Un film commence à 20 h 35 et dure 1 h 50. À quelle heure finit-il ?", "answer": "22 h 25. (20 h 35 + 1 h = 21 h 35 ; + 25 min = 22 h ; + 25 min restantes = 22 h 25.)" },
-        { "type": "classic", "question": "Formules du périmètre d'un rectangle et d'un carré ?", "answer": "Rectangle : P = 2 × (L + l). Carré : P = 4 × c." },
-        { "type": "classic", "question": "Formules de l'aire d'un rectangle et d'un carré ?", "answer": "Rectangle : A = L × l. Carré : A = c × c." },
-        { "type": "classic", "question": "Comment calcule-t-on l'aire d'un triangle rectangle ?", "answer": "C'est la moitié d'un rectangle : A = (côté × côté de l'angle droit) ÷ 2." },
-        { "type": "classic", "question": "Quelle est la différence entre le périmètre et l'aire d'une figure ?", "answer": "Le périmètre est la longueur du tour (en cm, m…). L'aire est la mesure de la surface (en cm², m²…)." },
-        { "type": "classic", "question": "1 m² = combien de dm² ? (Attention au piège !)", "answer": "100 dm² : pour les aires, chaque unité vaut 100 fois la suivante (pas 10 !)." },
-        { "type": "classic", "question": "Comment calcule-t-on le volume d'un pavé droit ?", "answer": "V = Longueur × largeur × hauteur (en cm³, m³…)." },
-        { "type": "classic", "question": "1 litre correspond à quel volume ?", "answer": "1 L = 1 dm³ (un cube de 10 cm de côté). Et 1 000 L = 1 m³." },
-        { "type": "classic", "question": "Convertis 2,5 L en centilitres.", "answer": "250 cL (1 L = 100 cL)." },
-        { "type": "classic", "question": "Un rectangle a un périmètre de 20 cm et une largeur de 4 cm. Quelle est sa longueur ?", "answer": "L + l = 10, donc L = 10 − 4 = 6 cm." }
+        {
+          "type": "classic",
+          "question": "Convertis : 2,5 km en mètres, et 34 mm en centimètres.",
+          "answer": "2 500 m et 3,4 cm",
+          "wrong": [
+            "250 m et 3,4 cm",
+            "2 500 m et 340 cm",
+            "25 000 m et 0,34 cm"
+          ],
+          "explanation": "1 km = 1 000 m, donc 2,5 km = 2 500 m. 1 cm = 10 mm, donc 34 mm = 3,4 cm."
+        },
+        {
+          "type": "classic",
+          "question": "Convertis : 3 500 g en kilogrammes, et 0,75 kg en grammes.",
+          "answer": "3,5 kg et 750 g",
+          "wrong": [
+            "35 kg et 75 g",
+            "0,35 kg et 750 g",
+            "3,5 kg et 7 500 g"
+          ],
+          "explanation": "1 kg = 1 000 g : on divise par 1 000 pour passer en kilogrammes, on multiplie par 1 000 pour passer en grammes."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de minutes dans 1 h 45 min ? Et 130 min en heures et minutes ?",
+          "answer": "105 min et 2 h 10 min",
+          "wrong": [
+            "145 min et 1 h 30 min",
+            "105 min et 1 h 30 min",
+            "145 min et 2 h 10 min"
+          ],
+          "explanation": "60 + 45 = 105, et 130 = 60 + 60 + 10. Attention : une heure = 60 min, pas 100 !"
+        },
+        {
+          "type": "classic",
+          "question": "Un film commence à 20 h 35 et dure 1 h 50. À quelle heure finit-il ?",
+          "answer": "22 h 25",
+          "wrong": [
+            "21 h 85",
+            "22 h 15",
+            "21 h 25"
+          ],
+          "explanation": "20 h 35 + 1 h = 21 h 35 ; + 25 min = 22 h ; + 25 min restantes = 22 h 25."
+        },
+        {
+          "type": "classic",
+          "question": "Formules du périmètre d'un rectangle et d'un carré ?",
+          "answer": "Rectangle : 2 × (L + l) ; carré : 4 × c",
+          "wrong": [
+            "Rectangle : L × l ; carré : c × c",
+            "Rectangle : L + l ; carré : 2 × c",
+            "Rectangle : 2 × L × l ; carré : 4 × c"
+          ],
+          "explanation": "Le périmètre est la longueur du tour : on additionne les quatre côtés. L × l et c × c donnent l'aire."
+        },
+        {
+          "type": "classic",
+          "question": "Formules de l'aire d'un rectangle et d'un carré ?",
+          "answer": "Rectangle : L × l ; carré : c × c",
+          "wrong": [
+            "Rectangle : 2 × (L + l) ; carré : 4 × c",
+            "Rectangle : L + l ; carré : 2 × c",
+            "Rectangle : (L × l) ÷ 2 ; carré : c × c"
+          ],
+          "explanation": "L'aire mesure la surface. 2 × (L + l) et 4 × c donnent le périmètre."
+        },
+        {
+          "type": "classic",
+          "question": "Comment calcule-t-on l'aire d'un triangle rectangle ?",
+          "answer": "On multiplie les côtés de l'angle droit, puis on divise par 2",
+          "wrong": [
+            "On multiplie les côtés de l'angle droit, sans rien diviser",
+            "On additionne les trois côtés du triangle",
+            "On additionne les côtés de l'angle droit, puis on divise par 2"
+          ],
+          "explanation": "Un triangle rectangle est la moitié d'un rectangle."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la différence entre le périmètre et l'aire d'une figure ?",
+          "answer": "Le périmètre mesure le tour, l'aire mesure la surface",
+          "wrong": [
+            "Le périmètre mesure la surface, l'aire mesure le tour",
+            "Le périmètre est en cm², l'aire est en cm",
+            "Aucune, ce sont deux mots pour la même mesure"
+          ],
+          "explanation": "Le périmètre est une longueur (en cm, m…). L'aire se mesure en cm², m²…"
+        },
+        {
+          "type": "classic",
+          "question": "1 m² = combien de dm² ? (Attention au piège !)",
+          "answer": "100 dm²",
+          "wrong": [
+            "10 dm²",
+            "1 000 dm²",
+            "0,01 dm²"
+          ],
+          "explanation": "Un carré de 1 m de côté contient 10 × 10 carrés de 1 dm de côté. Pour les aires, chaque unité vaut 100 fois la suivante."
+        },
+        {
+          "type": "classic",
+          "question": "Comment calcule-t-on le volume d'un pavé droit ?",
+          "answer": "Longueur × largeur × hauteur",
+          "wrong": [
+            "Longueur + largeur + hauteur",
+            "2 × (longueur + largeur) × hauteur",
+            "(Longueur × largeur) ÷ hauteur"
+          ],
+          "explanation": "Le volume s'exprime en cm³, m³… : trois dimensions, donc trois longueurs multipliées."
+        },
+        {
+          "type": "classic",
+          "question": "1 litre correspond à quel volume ?",
+          "answer": "1 dm³",
+          "wrong": [
+            "1 cm³",
+            "1 m³",
+            "100 cm³"
+          ],
+          "explanation": "C'est un cube de 10 cm de côté. Et 1 000 L = 1 m³."
+        },
+        {
+          "type": "classic",
+          "question": "Convertis 2,5 L en centilitres.",
+          "answer": "250 cL",
+          "wrong": [
+            "25 cL",
+            "2 500 cL",
+            "0,025 cL"
+          ],
+          "explanation": "1 L = 100 cL, donc 2,5 × 100 = 250 cL."
+        },
+        {
+          "type": "classic",
+          "question": "Un rectangle a un périmètre de 20 cm et une largeur de 4 cm. Quelle est sa longueur ?",
+          "answer": "6 cm",
+          "wrong": [
+            "16 cm",
+            "12 cm",
+            "5 cm"
+          ],
+          "explanation": "Le demi-périmètre vaut L + l = 10 cm, donc L = 10 − 4 = 6 cm."
+        }
       ]
     }
   ]

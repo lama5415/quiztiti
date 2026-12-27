@@ -6,80 +6,634 @@
       "name": "Maths 4e · Relatifs et puissances",
       "description": "Opérations sur les nombres relatifs, règle des signes, puissances et écriture scientifique.",
       "cards": [
-        { "type": "classic", "question": "Calcule : (−5) + (−3), puis (−5) + 3.", "answer": "(−5) + (−3) = −8 (mêmes signes : on additionne). (−5) + 3 = −2 (signes différents : on soustrait, signe du « plus fort »)." },
-        { "type": "classic", "question": "Comment transforme-t-on une soustraction de relatifs ?", "answer": "Soustraire un nombre, c'est ajouter son opposé : 4 − (−6) = 4 + 6 = 10." },
-        { "type": "classic", "question": "Quelle est la règle des signes pour la multiplication et la division ?", "answer": "Deux signes identiques → résultat positif. Deux signes différents → résultat négatif. Ex. : (−4) × (−5) = 20 ; (−12) ÷ 3 = −4." },
-        { "type": "classic", "question": "Quel est le signe d'un produit de plusieurs relatifs ? Calcule (−2) × (−3) × (−1).", "answer": "Nombre pair de facteurs négatifs → positif ; impair → négatif. Ici 3 facteurs négatifs : (−2)(−3)(−1) = −6." },
-        { "type": "classic", "question": "Que signifie aⁿ (a exposant n) ?", "answer": "a multiplié par lui-même n fois : 2⁴ = 2 × 2 × 2 × 2 = 16." },
-        { "type": "classic", "question": "Quelle différence entre (−3)² et −3² ?", "answer": "(−3)² = 9 (le carré porte sur −3). −3² = −9 (le carré ne porte que sur 3, le signe reste devant)." },
-        { "type": "classic", "question": "Que valent 10⁵ et 10⁻³ ?", "answer": "10⁵ = 100 000 (1 suivi de 5 zéros). 10⁻³ = 0,001 = 1/1000." },
-        { "type": "classic", "question": "Écris 4 500 000 en écriture scientifique.", "answer": "4,5 × 10⁶ (un nombre entre 1 et 10, multiplié par une puissance de 10)." },
-        { "type": "classic", "question": "Écris 0,000 72 en écriture scientifique.", "answer": "7,2 × 10⁻⁴." },
-        { "type": "classic", "question": "Simplifie 10⁴ × 10³, puis 10⁷ ÷ 10².", "answer": "10⁴ × 10³ = 10⁷ (on additionne les exposants). 10⁷ ÷ 10² = 10⁵ (on les soustrait)." },
-        { "type": "classic", "question": "Range dans l'ordre croissant : −3 ; 2 ; −7 ; 0 ; −0,5", "answer": "−7 < −3 < −0,5 < 0 < 2. (Plus un négatif est « loin » de zéro, plus il est petit.)" },
-        { "type": "classic", "question": "Calcule : 3 − 7 + 2 − (−4)", "answer": "3 − 7 + 2 + 4 = 2." },
-        { "type": "classic", "question": "Quel est l'opposé de −8 ? Et l'inverse de 4 ?", "answer": "L'opposé de −8 est 8 (somme nulle). L'inverse de 4 est 1/4 = 0,25 (produit égal à 1)." },
-        { "type": "classic", "question": "Calcule 2/3 + 1/6.", "answer": "2/3 = 4/6, donc 4/6 + 1/6 = 5/6. (On met au même dénominateur avant d'additionner.)" },
-        { "type": "classic", "question": "Calcule 2/5 × 3/4.", "answer": "6/20 = 3/10. (On multiplie les numérateurs entre eux et les dénominateurs entre eux, en simplifiant si possible.)" }
+        {
+          "type": "classic",
+          "question": "Calcule : (−5) + (−3), puis (−5) + 3.",
+          "answer": "−8 et −2",
+          "wrong": [
+            "−8 et 2",
+            "8 et −2",
+            "−2 et −8"
+          ],
+          "explanation": "(−5) + (−3) : mêmes signes, on additionne, −8. (−5) + 3 : signes différents, on soustrait et on garde le signe du nombre le plus éloigné de zéro, −2."
+        },
+        {
+          "type": "classic",
+          "question": "Comment transforme-t-on une soustraction de relatifs ?",
+          "answer": "En ajoutant l'opposé",
+          "wrong": [
+            "En ajoutant l'inverse",
+            "En changeant le signe du premier nombre",
+            "En changeant le signe du résultat"
+          ],
+          "explanation": "Ex. : 4 − (−6) = 4 + 6 = 10."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la règle des signes pour la multiplication et la division ?",
+          "answer": "Signes identiques : positif ; signes différents : négatif",
+          "wrong": [
+            "Signes identiques : négatif ; signes différents : positif",
+            "On garde toujours le signe du premier nombre",
+            "On garde le signe du nombre le plus éloigné de zéro"
+          ],
+          "explanation": "Ex. : (−4) × (−5) = 20 ; (−12) ÷ 3 = −4. Ne confonds pas avec la règle de l'addition."
+        },
+        {
+          "type": "classic",
+          "question": "Calcule (−2) × (−3) × (−1) en trouvant d'abord le signe du produit.",
+          "answer": "−6",
+          "wrong": [
+            "6",
+            "−5",
+            "5"
+          ],
+          "explanation": "Nombre pair de facteurs négatifs → positif ; impair → négatif. Ici, 3 facteurs négatifs : le produit est négatif."
+        },
+        {
+          "type": "classic",
+          "question": "Que signifie aⁿ (a exposant n) ?",
+          "answer": "Le produit de n facteurs égaux à a",
+          "wrong": [
+            "Le produit de a par n",
+            "La somme de n termes égaux à a",
+            "Le produit de a facteurs égaux à n"
+          ],
+          "explanation": "Ex. : 2⁴ = 2 × 2 × 2 × 2 = 16, et non 2 × 4 = 8."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle différence entre (−3)² et −3² ?",
+          "answer": "(−3)² = 9 et −3² = −9",
+          "wrong": [
+            "(−3)² = −9 et −3² = 9",
+            "Aucune, les deux valent 9",
+            "Aucune, les deux valent −9"
+          ],
+          "explanation": "Dans (−3)², le carré porte sur −3. Dans −3², il ne porte que sur 3 et le signe reste devant."
+        },
+        {
+          "type": "classic",
+          "question": "Que valent 10⁵ et 10⁻³ ?",
+          "answer": "100 000 et 0,001",
+          "wrong": [
+            "100 000 et −1 000",
+            "50 et −30",
+            "10 000 et 0,000 1"
+          ],
+          "explanation": "10⁵ : 1 suivi de 5 zéros. 10⁻³ = 1/1 000 = 0,001. Un exposant négatif ne rend pas le nombre négatif !"
+        },
+        {
+          "type": "classic",
+          "question": "Écris 4 500 000 en écriture scientifique.",
+          "answer": "4,5 × 10⁶",
+          "wrong": [
+            "45 × 10⁵",
+            "4,5 × 10⁵",
+            "0,45 × 10⁷"
+          ],
+          "explanation": "On veut un nombre entre 1 et 10 (10 exclu), multiplié par une puissance de 10. 45 × 10⁵ et 0,45 × 10⁷ sont égaux au nombre, mais ce ne sont pas des écritures scientifiques."
+        },
+        {
+          "type": "classic",
+          "question": "Écris 0,000 72 en écriture scientifique.",
+          "answer": "7,2 × 10⁻⁴",
+          "wrong": [
+            "7,2 × 10⁴",
+            "7,2 × 10⁻³",
+            "72 × 10⁻⁵"
+          ],
+          "explanation": "On décale la virgule de 4 rangs pour obtenir 7,2 : l'exposant est −4, car le nombre est plus petit que 1."
+        },
+        {
+          "type": "classic",
+          "question": "Simplifie 10⁴ × 10³, puis 10⁷ ÷ 10².",
+          "answer": "10⁷ et 10⁵",
+          "wrong": [
+            "10¹² et 10⁵",
+            "10⁷ et 10⁹",
+            "100⁷ et 1⁵"
+          ],
+          "explanation": "Produit : on additionne les exposants (4 + 3). Quotient : on les soustrait (7 − 2)."
+        },
+        {
+          "type": "classic",
+          "question": "Range dans l'ordre croissant : −3 ; 2 ; −7 ; 0 ; −0,5",
+          "answer": "−7 < −3 < −0,5 < 0 < 2",
+          "wrong": [
+            "−0,5 < −3 < −7 < 0 < 2",
+            "0 < −0,5 < 2 < −3 < −7",
+            "2 < 0 < −0,5 < −3 < −7"
+          ],
+          "explanation": "Plus un nombre négatif est « loin » de zéro, plus il est petit."
+        },
+        {
+          "type": "classic",
+          "question": "Calcule : 3 − 7 + 2 − (−4)",
+          "answer": "2",
+          "wrong": [
+            "−6",
+            "−10",
+            "16"
+          ],
+          "explanation": "3 − 7 + 2 + 4 = 2, car − (−4) = + 4."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est l'opposé de −8 ? Et l'inverse de 4 ?",
+          "answer": "8 et 1/4",
+          "wrong": [
+            "8 et −4",
+            "−1/8 et 1/4",
+            "−1/8 et −4"
+          ],
+          "explanation": "Un nombre et son opposé ont une somme nulle ; un nombre et son inverse ont un produit égal à 1 (4 × 0,25 = 1)."
+        },
+        {
+          "type": "classic",
+          "question": "Calcule 2/3 + 1/6.",
+          "answer": "5/6",
+          "wrong": [
+            "3/9",
+            "3/6",
+            "2/18"
+          ],
+          "explanation": "2/3 = 4/6, donc 4/6 + 1/6 = 5/6. On met au même dénominateur avant d'additionner."
+        },
+        {
+          "type": "classic",
+          "question": "Calcule 2/5 × 3/4.",
+          "answer": "3/10",
+          "wrong": [
+            "5/9",
+            "8/15",
+            "23/20"
+          ],
+          "explanation": "6/20 = 3/10. On multiplie les numérateurs entre eux et les dénominateurs entre eux, sans mettre au même dénominateur."
+        }
       ]
     },
     {
       "name": "Maths 4e · Calcul littéral et équations",
       "description": "Réduire, développer, tester une égalité et résoudre des équations du premier degré.",
       "cards": [
-        { "type": "classic", "question": "Réduis l'expression : 3x + 5x − 2x", "answer": "6x. (On additionne les coefficients des termes « en x ».)" },
-        { "type": "classic", "question": "Réduis : 4x + 3 + 2x − 7", "answer": "6x − 4. (On regroupe les x ensemble, les nombres ensemble.)" },
-        { "type": "classic", "question": "Développe : 3(x + 2)", "answer": "3x + 6. (Distributivité : k(a + b) = ka + kb.)" },
-        { "type": "classic", "question": "Développe : −2(3x − 5)", "answer": "−6x + 10. (Attention aux signes : −2 × (−5) = +10.)" },
-        { "type": "classic", "question": "Supprime les parenthèses : x − (2x − 3)", "answer": "x − 2x + 3 = −x + 3. (Un « moins » devant une parenthèse change tous les signes à l'intérieur.)" },
-        { "type": "classic", "question": "Factorise : 6x + 9", "answer": "3(2x + 3). (On repère le facteur commun 3.)" },
-        { "type": "classic", "question": "L'égalité 2x + 1 = 7 est-elle vraie pour x = 3 ?", "answer": "Oui : 2 × 3 + 1 = 7. On dit que 3 est solution de l'équation." },
-        { "type": "classic", "question": "Résous : x + 5 = 12", "answer": "x = 12 − 5 = 7. (On enlève 5 des deux côtés.)" },
-        { "type": "classic", "question": "Résous : 3x = 21", "answer": "x = 21 ÷ 3 = 7. (On divise les deux côtés par 3.)" },
-        { "type": "classic", "question": "Résous : 2x + 3 = 11", "answer": "2x = 8 puis x = 4. (D'abord enlever 3, ensuite diviser par 2.)" },
-        { "type": "classic", "question": "Résous : 5x − 2 = 3x + 8", "answer": "5x − 3x = 8 + 2 → 2x = 10 → x = 5. (On regroupe les x d'un côté, les nombres de l'autre.)" },
-        { "type": "classic", "question": "Que signifient les mots « équation », « inconnue » et « solution » ?", "answer": "Équation : égalité contenant un nombre inconnu. Inconnue : le nombre cherché (souvent x). Solution : valeur de x qui rend l'égalité vraie." },
-        { "type": "classic", "question": "Traduis en équation : « Je pense à un nombre, je le double, j'ajoute 7 et je trouve 19. »", "answer": "2x + 7 = 19 (et x = 6)." },
-        { "type": "classic", "question": "Calcule l'expression 3a² pour a = 2.", "answer": "3 × 2² = 3 × 4 = 12. (On calcule le carré avant de multiplier.)" }
+        {
+          "type": "classic",
+          "question": "Réduis l'expression : 3x + 5x − 2x",
+          "answer": "6x",
+          "wrong": [
+            "6x³",
+            "10x",
+            "6"
+          ],
+          "explanation": "On additionne les coefficients des termes « en x » : 3 + 5 − 2 = 6."
+        },
+        {
+          "type": "classic",
+          "question": "Réduis : 4x + 3 + 2x − 7",
+          "answer": "6x − 4",
+          "wrong": [
+            "2x",
+            "6x + 10",
+            "6x + 4"
+          ],
+          "explanation": "On regroupe les x ensemble (4x + 2x) et les nombres ensemble (3 − 7). On ne peut pas réduire davantage."
+        },
+        {
+          "type": "classic",
+          "question": "Développe : 3(x + 2)",
+          "answer": "3x + 6",
+          "wrong": [
+            "3x + 2",
+            "x + 6",
+            "9x"
+          ],
+          "explanation": "Distributivité : k(a + b) = ka + kb. Le 3 multiplie les deux termes."
+        },
+        {
+          "type": "classic",
+          "question": "Développe : −2(3x − 5)",
+          "answer": "−6x + 10",
+          "wrong": [
+            "−6x − 10",
+            "−6x − 5",
+            "6x + 10"
+          ],
+          "explanation": "Attention aux signes : −2 × (−5) = +10."
+        },
+        {
+          "type": "classic",
+          "question": "Supprime les parenthèses : x − (2x − 3)",
+          "answer": "−x + 3",
+          "wrong": [
+            "−x − 3",
+            "3x − 3",
+            "x + 3"
+          ],
+          "explanation": "x − 2x + 3 = −x + 3. Un « moins » devant une parenthèse change tous les signes à l'intérieur."
+        },
+        {
+          "type": "classic",
+          "question": "Factorise : 6x + 9",
+          "answer": "3(2x + 3)",
+          "wrong": [
+            "3(2x + 9)",
+            "6(x + 9)",
+            "15x"
+          ],
+          "explanation": "On repère le facteur commun 3 : 6x = 3 × 2x et 9 = 3 × 3."
+        },
+        {
+          "type": "classic",
+          "question": "L'égalité 2x + 1 = 7 est-elle vraie pour x = 3 ?",
+          "answer": "Oui, car 2 × 3 + 1 = 7",
+          "wrong": [
+            "Non, car 23 + 1 = 24",
+            "Non, car 2 + 3 + 1 = 6",
+            "Non, car 2 × (3 + 1) = 8"
+          ],
+          "explanation": "On dit que 3 est solution de l'équation."
+        },
+        {
+          "type": "classic",
+          "question": "Résous : x + 5 = 12",
+          "answer": "x = 7",
+          "wrong": [
+            "x = 17",
+            "x = −7",
+            "x = 2,4"
+          ],
+          "explanation": "On enlève 5 des deux côtés : x = 12 − 5 = 7."
+        },
+        {
+          "type": "classic",
+          "question": "Résous : 3x = 21",
+          "answer": "x = 7",
+          "wrong": [
+            "x = 18",
+            "x = 63",
+            "x = 24"
+          ],
+          "explanation": "On divise les deux côtés par 3 : x = 21 ÷ 3 = 7."
+        },
+        {
+          "type": "classic",
+          "question": "Résous : 2x + 3 = 11",
+          "answer": "x = 4",
+          "wrong": [
+            "x = 7",
+            "x = 6",
+            "x = 8"
+          ],
+          "explanation": "2x = 8, puis x = 4. On enlève d'abord 3, ensuite on divise par 2."
+        },
+        {
+          "type": "classic",
+          "question": "Résous : 5x − 2 = 3x + 8",
+          "answer": "x = 5",
+          "wrong": [
+            "x = 3",
+            "x = 1,25",
+            "x = 10"
+          ],
+          "explanation": "5x − 3x = 8 + 2 → 2x = 10 → x = 5. On regroupe les x d'un côté, les nombres de l'autre."
+        },
+        {
+          "type": "classic",
+          "question": "Que signifient les mots « équation », « inconnue » et « solution » ?",
+          "answer": "Équation : égalité à résoudre ; inconnue : nombre cherché ; solution : valeur qui convient",
+          "wrong": [
+            "Équation : nombre cherché ; inconnue : valeur qui convient ; solution : égalité à résoudre",
+            "Équation : égalité à résoudre ; inconnue : valeur qui convient ; solution : nombre cherché",
+            "Équation : calcul sans lettre ; inconnue : signe égal ; solution : dernière ligne du calcul"
+          ],
+          "explanation": "Une équation est une égalité contenant un nombre inconnu, souvent noté x. Une solution est une valeur de x qui rend l'égalité vraie."
+        },
+        {
+          "type": "classic",
+          "question": "Traduis en équation : « Je pense à un nombre, je le double, j'ajoute 7 et je trouve 19. »",
+          "answer": "2x + 7 = 19",
+          "wrong": [
+            "2(x + 7) = 19",
+            "x + 2 + 7 = 19",
+            "7x + 2 = 19"
+          ],
+          "explanation": "On double d'abord (2x), puis on ajoute 7. On trouve x = 6."
+        },
+        {
+          "type": "classic",
+          "question": "Calcule l'expression 3a² pour a = 2.",
+          "answer": "12",
+          "wrong": [
+            "36",
+            "18",
+            "10"
+          ],
+          "explanation": "3 × 2² = 3 × 4 = 12. On calcule le carré avant de multiplier : (3 × 2)² = 36 est le piège."
+        }
       ]
     },
     {
       "name": "Maths 4e · Géométrie : Pythagore et transformations",
       "description": "Théorème de Pythagore (direct et réciproque), cosinus, translations, rotations et volumes.",
       "cards": [
-        { "type": "classic", "question": "Énonce le théorème de Pythagore.", "answer": "Dans un triangle rectangle, le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés : BC² = AB² + AC² (angle droit en A)." },
-        { "type": "classic", "question": "Qu'est-ce que l'hypoténuse ?", "answer": "Le côté opposé à l'angle droit — c'est le plus long côté du triangle rectangle." },
-        { "type": "classic", "question": "Un triangle rectangle a des côtés de 3 cm et 4 cm autour de l'angle droit. Que vaut l'hypoténuse ?", "answer": "√(3² + 4²) = √25 = 5 cm." },
-        { "type": "classic", "question": "À quoi sert la réciproque du théorème de Pythagore ?", "answer": "À prouver qu'un triangle est rectangle : si BC² = AB² + AC², alors le triangle est rectangle en A." },
-        { "type": "classic", "question": "Un triangle a des côtés de 6, 8 et 10. Est-il rectangle ?", "answer": "10² = 100 et 6² + 8² = 36 + 64 = 100. Oui, rectangle (l'angle droit est opposé au côté de 10)." },
-        { "type": "classic", "question": "Un triangle a des côtés de 4, 5 et 7. Est-il rectangle ?", "answer": "7² = 49 mais 4² + 5² = 41 ≠ 49 : non, il n'est pas rectangle." },
-        { "type": "classic", "question": "Dans un triangle rectangle, comment définit-on le cosinus d'un angle aigu ?", "answer": "cos(angle) = côté adjacent ÷ hypoténuse. (Il est toujours compris entre 0 et 1.)" },
-        { "type": "classic", "question": "Qu'est-ce qu'une translation ?", "answer": "Un glissement : tous les points se déplacent de la même distance, dans la même direction et le même sens (sans tourner)." },
-        { "type": "classic", "question": "Qu'est-ce qu'une rotation ?", "answer": "Un pivotement autour d'un point (le centre), d'un certain angle, dans un sens donné." },
-        { "type": "classic", "question": "Que conservent les translations et les rotations ?", "answer": "Tout : longueurs, angles, aires, alignements. Les figures restent superposables." },
-        { "type": "classic", "question": "Comment mesure-t-on la distance d'un point à une droite ?", "answer": "C'est la longueur du segment perpendiculaire mené du point à la droite — le plus court chemin." },
-        { "type": "classic", "question": "Formule du volume d'une pyramide ou d'un cône ?", "answer": "V = (aire de la base × hauteur) ÷ 3." },
-        { "type": "classic", "question": "Formule du volume d'un cylindre ?", "answer": "V = π × r² × h (aire du disque de base × hauteur)." },
-        { "type": "classic", "question": "Qu'est-ce que la hauteur d'un triangle ?", "answer": "La droite qui passe par un sommet et qui est perpendiculaire au côté opposé." }
+        {
+          "type": "classic",
+          "question": "Énonce le théorème de Pythagore.",
+          "answer": "Dans un triangle rectangle, le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés : BC² = AB² + AC² (angle droit en A)."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que l'hypoténuse ?",
+          "answer": "Le côté opposé à l'angle droit",
+          "wrong": [
+            "Le plus petit côté du triangle rectangle",
+            "Un côté de l'angle droit",
+            "La hauteur issue de l'angle droit"
+          ],
+          "explanation": "C'est le plus long côté du triangle rectangle."
+        },
+        {
+          "type": "classic",
+          "question": "Un triangle rectangle a des côtés de 3 cm et 4 cm autour de l'angle droit. Que vaut l'hypoténuse ?",
+          "answer": "5 cm",
+          "wrong": [
+            "7 cm",
+            "25 cm",
+            "12 cm"
+          ],
+          "explanation": "√(3² + 4²) = √(9 + 16) = √25 = 5. N'oublie pas la racine carrée !"
+        },
+        {
+          "type": "classic",
+          "question": "À quoi sert la réciproque du théorème de Pythagore ?",
+          "answer": "À prouver qu'un triangle est rectangle",
+          "wrong": [
+            "À calculer l'hypoténuse d'un triangle rectangle",
+            "À prouver que deux droites sont parallèles",
+            "À calculer l'aire d'un triangle rectangle"
+          ],
+          "explanation": "Si BC² = AB² + AC², alors le triangle est rectangle en A."
+        },
+        {
+          "type": "classic",
+          "question": "Un triangle a des côtés de 6, 8 et 10. Est-il rectangle ?",
+          "answer": "Oui, car 10² = 6² + 8²",
+          "wrong": [
+            "Non, car 10 n'est pas égal à 6 + 8",
+            "Non, car ses trois côtés sont différents",
+            "Oui, car 6, 8 et 10 sont des nombres pairs"
+          ],
+          "explanation": "10² = 100 et 6² + 8² = 36 + 64 = 100. L'angle droit est opposé au côté de 10."
+        },
+        {
+          "type": "classic",
+          "question": "Un triangle a des côtés de 4, 5 et 7. Est-il rectangle ?",
+          "answer": "Non, car 7² est différent de 4² + 5²",
+          "wrong": [
+            "Oui, car 7 est plus petit que 4 + 5",
+            "Oui, car 7² est égal à 4² + 5²",
+            "Non, car aucun côté ne mesure 5"
+          ],
+          "explanation": "7² = 49 mais 4² + 5² = 16 + 25 = 41."
+        },
+        {
+          "type": "classic",
+          "question": "Dans un triangle rectangle, comment définit-on le cosinus d'un angle aigu ?",
+          "answer": "côté adjacent ÷ hypoténuse",
+          "wrong": [
+            "côté opposé ÷ hypoténuse",
+            "hypoténuse ÷ côté adjacent",
+            "côté opposé ÷ côté adjacent"
+          ],
+          "explanation": "Le cosinus d'un angle aigu est toujours compris entre 0 et 1, car l'hypoténuse est le plus long côté."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une translation ?",
+          "answer": "Un glissement sans tourner",
+          "wrong": [
+            "Un pivotement autour d'un point",
+            "Un pliage le long d'une droite",
+            "Un agrandissement de la figure"
+          ],
+          "explanation": "Tous les points se déplacent de la même distance, dans la même direction et le même sens."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une rotation ?",
+          "answer": "Un pivotement autour d'un point",
+          "wrong": [
+            "Un glissement le long d'une droite",
+            "Un pliage le long d'une droite",
+            "Une réduction de la figure"
+          ],
+          "explanation": "On la définit par son centre, son angle et son sens."
+        },
+        {
+          "type": "classic",
+          "question": "Que conservent les translations et les rotations ?",
+          "answer": "Longueurs, angles, aires et alignements",
+          "wrong": [
+            "Angles seulement, pas les longueurs",
+            "Aires seulement, pas les angles",
+            "Longueurs seulement, pas les aires"
+          ],
+          "explanation": "Tout est conservé : les figures restent superposables."
+        },
+        {
+          "type": "classic",
+          "question": "Comment mesure-t-on la distance d'un point à une droite ?",
+          "answer": "Le long de la perpendiculaire à la droite passant par ce point",
+          "wrong": [
+            "Le long de la parallèle à la droite passant par ce point",
+            "En rejoignant le milieu du dessin de la droite",
+            "En rejoignant n'importe quel point de la droite"
+          ],
+          "explanation": "Le segment perpendiculaire mené du point à la droite est le plus court chemin."
+        },
+        {
+          "type": "classic",
+          "question": "Formule du volume d'une pyramide ou d'un cône ?",
+          "answer": "(aire de la base × hauteur) ÷ 3",
+          "wrong": [
+            "aire de la base × hauteur",
+            "(aire de la base × hauteur) ÷ 2",
+            "(périmètre de la base × hauteur) ÷ 3"
+          ],
+          "explanation": "Il faut trois pyramides pour remplir un prisme de même base et de même hauteur."
+        },
+        {
+          "type": "classic",
+          "question": "Formule du volume d'un cylindre ?",
+          "answer": "π × r² × h",
+          "wrong": [
+            "2 × π × r × h",
+            "(π × r² × h) ÷ 3",
+            "π × r × h²"
+          ],
+          "explanation": "C'est l'aire du disque de base × la hauteur. Divisé par 3, ce serait le volume d'un cône."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que la hauteur d'un triangle ?",
+          "answer": "La perpendiculaire à un côté passant par le sommet opposé",
+          "wrong": [
+            "La perpendiculaire à un côté passant par son milieu",
+            "La droite reliant un sommet au milieu du côté opposé",
+            "La droite partageant un angle en deux angles égaux"
+          ],
+          "explanation": "À ne pas confondre avec la médiatrice (qui passe par le milieu d'un côté), la médiane (d'un sommet au milieu du côté opposé) et la bissectrice (qui partage un angle en deux)."
+        }
       ]
     },
     {
       "name": "Maths 4e · Proportionnalité, stats et probabilités",
       "description": "Vitesse, pourcentages, produit en croix, moyenne, médiane et premières probabilités.",
       "cards": [
-        { "type": "classic", "question": "Formule de la vitesse moyenne ? Une voiture parcourt 150 km en 2 h : quelle vitesse ?", "answer": "v = d ÷ t. Ici 150 ÷ 2 = 75 km/h." },
-        { "type": "classic", "question": "À 90 km/h, quelle distance parcourt-on en 20 minutes ?", "answer": "20 min = 1/3 d'heure, donc 90 ÷ 3 = 30 km." },
-        { "type": "classic", "question": "Dans un tableau de proportionnalité, comment retrouver une quatrième valeur ?", "answer": "Avec le produit en croix : si a/b = c/x, alors x = (b × c) ÷ a." },
-        { "type": "classic", "question": "Calcule 30 % de 150.", "answer": "45. (30 % = 30/100 ; 150 × 0,3 = 45.)" },
-        { "type": "classic", "question": "Augmenter un prix de 20 %, c'est le multiplier par combien ?", "answer": "Par 1,20. (Et diminuer de 20 % : multiplier par 0,80.)" },
-        { "type": "classic", "question": "Sur une carte à l'échelle 1/25 000, que représentent 4 cm ?", "answer": "4 × 25 000 = 100 000 cm = 1 km." },
-        { "type": "classic", "question": "Comment calcule-t-on la moyenne d'une série de valeurs ?", "answer": "On additionne toutes les valeurs et on divise par leur nombre. Ex. : (8 + 12 + 16) ÷ 3 = 12." },
-        { "type": "classic", "question": "Notes : 10 (coefficient 1) et 16 (coefficient 2). Quelle moyenne pondérée ?", "answer": "(10 × 1 + 16 × 2) ÷ 3 = 42 ÷ 3 = 14." },
-        { "type": "classic", "question": "Qu'est-ce que la médiane d'une série ordonnée ?", "answer": "La valeur qui partage la série en deux moitiés : autant de valeurs en dessous qu'au-dessus." },
-        { "type": "classic", "question": "Entre quelles valeurs est comprise une probabilité ? Que signifient 0 et 1 ?", "answer": "Entre 0 et 1. 0 : événement impossible ; 1 : événement certain." },
-        { "type": "classic", "question": "On lance un dé équilibré. Quelle est la probabilité d'obtenir 6 ? Un nombre pair ?", "answer": "P(6) = 1/6. P(pair) = 3/6 = 1/2 (les issues 2, 4, 6)." },
-        { "type": "classic", "question": "La probabilité qu'il pleuve est 0,3. Quelle est la probabilité qu'il ne pleuve pas ?", "answer": "1 − 0,3 = 0,7 (probabilité de l'événement contraire)." },
-        { "type": "classic", "question": "Convertir 90 km/h en m/s ?", "answer": "90 000 m en 3 600 s → 25 m/s. (Astuce : on divise les km/h par 3,6.)" }
+        {
+          "type": "classic",
+          "question": "Une voiture parcourt 150 km en 2 h : quelle est sa vitesse moyenne, et avec quelle formule ?",
+          "answer": "75 km/h, car v = d ÷ t",
+          "wrong": [
+            "300 km/h, car v = d × t",
+            "75 km/h, car v = t ÷ d",
+            "152 km/h, car v = d + t"
+          ],
+          "explanation": "150 ÷ 2 = 75. L'unité aide à retenir : des km divisés par des h."
+        },
+        {
+          "type": "classic",
+          "question": "À 90 km/h, quelle distance parcourt-on en 20 minutes ?",
+          "answer": "30 km",
+          "wrong": [
+            "45 km",
+            "18 km",
+            "1 800 km"
+          ],
+          "explanation": "20 min = 1/3 d'heure, donc 90 ÷ 3 = 30 km."
+        },
+        {
+          "type": "classic",
+          "question": "Dans un tableau de proportionnalité, comment retrouver une quatrième valeur ?",
+          "answer": "Avec le produit en croix",
+          "wrong": [
+            "Avec le théorème de Pythagore",
+            "En ajoutant la même différence",
+            "En calculant la moyenne des trois autres"
+          ],
+          "explanation": "Si a/b = c/x, alors x = (b × c) ÷ a."
+        },
+        {
+          "type": "classic",
+          "question": "Calcule 30 % de 150.",
+          "answer": "45",
+          "wrong": [
+            "5",
+            "30",
+            "120"
+          ],
+          "explanation": "30 % = 30/100, et 150 × 0,3 = 45."
+        },
+        {
+          "type": "classic",
+          "question": "Augmenter un prix de 20 %, c'est le multiplier par combien ?",
+          "answer": "1,20",
+          "wrong": [
+            "0,20",
+            "20",
+            "0,80"
+          ],
+          "explanation": "100 % + 20 % = 120 % = 1,20. Pour diminuer de 20 %, on multiplie par 0,80."
+        },
+        {
+          "type": "classic",
+          "question": "Sur une carte à l'échelle 1/25 000, que représentent 4 cm ?",
+          "answer": "1 km",
+          "wrong": [
+            "100 m",
+            "10 km",
+            "4 km"
+          ],
+          "explanation": "4 × 25 000 = 100 000 cm = 1 km."
+        },
+        {
+          "type": "classic",
+          "question": "Comment calcule-t-on la moyenne d'une série de valeurs ?",
+          "answer": "On additionne les valeurs et on divise par leur nombre",
+          "wrong": [
+            "On prend la valeur du milieu après les avoir rangées",
+            "On soustrait la plus petite valeur de la plus grande",
+            "On additionne les valeurs et on divise par 2"
+          ],
+          "explanation": "Ex. : (8 + 12 + 16) ÷ 3 = 12."
+        },
+        {
+          "type": "classic",
+          "question": "Notes : 10 (coefficient 1) et 16 (coefficient 2). Quelle moyenne pondérée ?",
+          "answer": "14",
+          "wrong": [
+            "13",
+            "21",
+            "12"
+          ],
+          "explanation": "(10 × 1 + 16 × 2) ÷ 3 = 42 ÷ 3 = 14. On divise par la somme des coefficients, pas par le nombre de notes."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que la médiane d'une série ordonnée ?",
+          "answer": "La valeur qui partage la série en deux moitiés",
+          "wrong": [
+            "La somme des valeurs divisée par leur nombre",
+            "La valeur qui apparaît le plus souvent",
+            "L'écart entre la plus grande et la plus petite valeur"
+          ],
+          "explanation": "Il y a autant de valeurs en dessous qu'au-dessus."
+        },
+        {
+          "type": "classic",
+          "question": "Entre quelles valeurs est comprise une probabilité ? Que signifient 0 et 1 ?",
+          "answer": "Entre 0 (impossible) et 1 (certain)",
+          "wrong": [
+            "Entre 0 (certain) et 1 (impossible)",
+            "Entre −1 (impossible) et 1 (certain)",
+            "Entre 1 (impossible) et 100 (certain)"
+          ],
+          "explanation": "On peut aussi l'écrire en pourcentage : de 0 % à 100 %."
+        },
+        {
+          "type": "classic",
+          "question": "On lance un dé équilibré. Quelle est la probabilité d'obtenir 6 ? Un nombre pair ?",
+          "answer": "1/6 pour le 6, 1/2 pour un nombre pair",
+          "wrong": [
+            "1/6 pour le 6, 1/3 pour un nombre pair",
+            "6/6 pour le 6, 1/2 pour un nombre pair",
+            "1/2 pour le 6, 1/6 pour un nombre pair"
+          ],
+          "explanation": "Il y a 3 nombres pairs (2, 4 et 6) sur 6 issues : 3/6 = 1/2."
+        },
+        {
+          "type": "classic",
+          "question": "La probabilité qu'il pleuve est 0,3. Quelle est la probabilité qu'il ne pleuve pas ?",
+          "answer": "0,7",
+          "wrong": [
+            "−0,3",
+            "0,3",
+            "1,3"
+          ],
+          "explanation": "C'est l'événement contraire : 1 − 0,3 = 0,7."
+        },
+        {
+          "type": "classic",
+          "question": "Convertir 90 km/h en m/s ?",
+          "answer": "25 m/s",
+          "wrong": [
+            "324 m/s",
+            "1,5 m/s",
+            "90 000 m/s"
+          ],
+          "explanation": "90 000 m en 3 600 s → 25 m/s. Astuce : on divise les km/h par 3,6."
+        }
       ]
     }
   ]

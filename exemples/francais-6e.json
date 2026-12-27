@@ -6,78 +6,576 @@
       "name": "Français 6e · Grammaire",
       "description": "Classes de mots, fonctions dans la phrase, types de phrases.",
       "cards": [
-        { "type": "classic", "question": "Quelles sont les principales classes de mots variables ?", "answer": "Le nom, le déterminant, l'adjectif, le pronom et le verbe (ils changent selon le genre, le nombre ou la personne)." },
-        { "type": "classic", "question": "Quelles sont les principales classes de mots invariables ?", "answer": "L'adverbe, la préposition, la conjonction et l'interjection (ils s'écrivent toujours pareil)." },
-        { "type": "classic", "question": "Quelle question pose-t-on pour trouver le sujet d'un verbe ?", "answer": "« Qui est-ce qui… ? » (ou « Qu'est-ce qui… ? »). Ex. : « Le chat dort. » Qui est-ce qui dort ? → le chat." },
-        { "type": "classic", "question": "Qu'est-ce qu'un COD ? Donne un exemple.", "answer": "Le complément d'objet direct complète le verbe sans préposition : « Je mange une pomme. » (je mange quoi ? → une pomme)." },
-        { "type": "classic", "question": "Qu'est-ce qu'un COI ? Donne un exemple.", "answer": "Le complément d'objet indirect est relié au verbe par une préposition (à, de…) : « Je parle à mon frère. » (je parle à qui ?)." },
-        { "type": "classic", "question": "Que précisent les compléments circonstanciels ? Donne trois sortes.", "answer": "Les circonstances de l'action : le temps (quand ?), le lieu (où ?), la manière (comment ?). On peut souvent les déplacer ou les supprimer." },
-        { "type": "classic", "question": "Qu'est-ce qu'un attribut du sujet ?", "answer": "Un mot qui donne une qualité au sujet par l'intermédiaire d'un verbe d'état : « Ce gâteau semble délicieux. »" },
-        { "type": "classic", "question": "Cite les principaux verbes d'état.", "answer": "Être, paraître, sembler, devenir, demeurer, rester, avoir l'air." },
-        { "type": "classic", "question": "Quelle est la différence entre un article défini et un article indéfini ?", "answer": "Défini (le, la, les, l') : chose connue ou précise. Indéfini (un, une, des) : chose non précisée." },
-        { "type": "classic", "question": "L'adjectif peut être épithète ou attribut : quelle différence ?", "answer": "Épithète : collé au nom (« un chat noir »). Attribut : relié au sujet par un verbe d'état (« le chat est noir »)." },
-        { "type": "classic", "question": "Quels sont les quatre types de phrases ?", "answer": "Déclarative (.), interrogative (?), exclamative (!) et injonctive (ordre ou conseil : « Range ta chambre ! »)." },
-        { "type": "classic", "question": "Qu'est-ce qu'une phrase simple ?", "answer": "Une phrase qui contient un seul verbe conjugué : « Le soleil brille. »" },
-        { "type": "classic", "question": "Dans « Marie lui offre des fleurs », que remplace le pronom « lui » et quelle est sa fonction ?", "answer": "Il remplace une personne (à Marie, à son ami…) : c'est un pronom personnel, COI du verbe offrir." },
-        { "type": "classic", "question": "Comment met-on une phrase à la forme négative ?", "answer": "Avec deux mots qui encadrent le verbe : ne… pas, ne… plus, ne… jamais, ne… rien. « Il ne dort pas. »" }
+        {
+          "type": "classic",
+          "question": "Quelles sont les principales classes de mots variables ?",
+          "answer": "Nom, déterminant, adjectif, pronom, verbe",
+          "wrong": [
+            "Nom, adverbe, adjectif, préposition, verbe",
+            "Adverbe, préposition, conjonction, interjection",
+            "Nom, déterminant, conjonction, pronom, adverbe"
+          ],
+          "explanation": "Ces mots changent selon le genre, le nombre ou la personne."
+        },
+        {
+          "type": "classic",
+          "question": "Quelles sont les principales classes de mots invariables ?",
+          "answer": "Adverbe, préposition, conjonction, interjection",
+          "wrong": [
+            "Nom, déterminant, adjectif, pronom",
+            "Adverbe, pronom, conjonction, verbe",
+            "Déterminant, préposition, adjectif, interjection"
+          ],
+          "explanation": "Ces mots s'écrivent toujours pareil : « souvent », « avec », « mais », « hélas »…"
+        },
+        {
+          "type": "classic",
+          "question": "Quelle question pose-t-on pour trouver le sujet d'un verbe ?",
+          "answer": "« Qui est-ce qui… ? »",
+          "wrong": [
+            "« Qui est-ce que… ? »",
+            "« À qui est-ce que… ? »",
+            "« Quand est-ce que… ? »"
+          ],
+          "explanation": "Pour une chose : « Qu'est-ce qui… ? ». Ex. : « Le chat dort. » Qui est-ce qui dort ? → le chat."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un COD ? Donne un exemple.",
+          "answer": "Un complément du verbe, sans préposition",
+          "wrong": [
+            "Un complément du verbe, avec une préposition",
+            "Un complément qui indique le lieu ou le temps",
+            "Un mot qui donne une qualité au sujet"
+          ],
+          "explanation": "COD = complément d'objet direct. Ex. : « Je mange une pomme. » (je mange quoi ? → une pomme)."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un COI ? Donne un exemple.",
+          "answer": "Un complément du verbe, avec une préposition",
+          "wrong": [
+            "Un complément du verbe, sans préposition",
+            "Un complément qui indique la manière",
+            "Un complément relié à un nom"
+          ],
+          "explanation": "COI = complément d'objet indirect. Il est relié au verbe par à, de… : « Je parle à mon frère. » (je parle à qui ?)."
+        },
+        {
+          "type": "classic",
+          "question": "Que précisent les compléments circonstanciels ? Donne trois sortes.",
+          "answer": "Les circonstances : temps, lieu, manière…",
+          "wrong": [
+            "L'objet de l'action : quoi, à quoi, à qui…",
+            "Les qualités du sujet : taille, couleur, âge…",
+            "La classe des mots : nom, verbe, adverbe…"
+          ],
+          "explanation": "Temps : quand ? Lieu : où ? Manière : comment ? On peut souvent les déplacer ou les supprimer."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un attribut du sujet ?",
+          "answer": "Un mot qui qualifie le sujet grâce à un verbe d'état",
+          "wrong": [
+            "Un mot qui qualifie le nom juste à côté de lui",
+            "Un mot qui subit l'action exprimée par le verbe",
+            "Un mot qui remplace le sujet pour éviter de le répéter"
+          ],
+          "explanation": "Ex. : « Ce gâteau semble délicieux. » → « délicieux » est attribut du sujet « Ce gâteau »."
+        },
+        {
+          "type": "classic",
+          "question": "Cite les principaux verbes d'état.",
+          "answer": "Être, paraître, sembler, devenir, demeurer, rester, avoir l'air."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la différence entre un article défini et un article indéfini ?",
+          "answer": "Le défini désigne une chose précise, l'indéfini non",
+          "wrong": [
+            "L'indéfini désigne une chose précise, le défini non",
+            "Le défini est toujours singulier, l'indéfini toujours pluriel",
+            "Le défini va avec un nom, l'indéfini avec un verbe"
+          ],
+          "explanation": "Défini (le, la, les, l') : chose connue ou précise. Indéfini (un, une, des) : chose non précisée."
+        },
+        {
+          "type": "classic",
+          "question": "L'adjectif peut être épithète ou attribut : quelle différence ?",
+          "answer": "L'épithète est collée au nom, l'attribut passe par un verbe d'état",
+          "wrong": [
+            "L'attribut est collé au nom, l'épithète passe par un verbe d'état",
+            "L'épithète s'accorde avec le nom, l'attribut ne s'accorde jamais",
+            "L'épithète est toujours avant le nom, l'attribut toujours après"
+          ],
+          "explanation": "Épithète : « un chat noir ». Attribut : « le chat est noir ». Les deux s'accordent."
+        },
+        {
+          "type": "classic",
+          "question": "Quels sont les quatre types de phrases ?",
+          "answer": "Déclarative, interrogative, exclamative, injonctive",
+          "wrong": [
+            "Déclarative, interrogative, négative, injonctive",
+            "Affirmative, négative, simple, complexe",
+            "Déclarative, passive, exclamative, négative"
+          ],
+          "explanation": "Déclarative (.), interrogative (?), exclamative (!) et injonctive (ordre ou conseil : « Range ta chambre ! »). Affirmative et négative sont des formes, pas des types."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une phrase simple ?",
+          "answer": "Une phrase avec un seul verbe conjugué",
+          "wrong": [
+            "Une phrase avec un seul nom",
+            "Une phrase de moins de cinq mots",
+            "Une phrase sans aucun complément"
+          ],
+          "explanation": "Ex. : « Le soleil brille. » Une phrase simple peut être longue : c'est le nombre de verbes conjugués qui compte."
+        },
+        {
+          "type": "classic",
+          "question": "Dans « Marie lui offre des fleurs », que remplace le pronom « lui » et quelle est sa fonction ?",
+          "answer": "Il remplace une personne ; il est COI",
+          "wrong": [
+            "Il remplace une personne ; il est COD",
+            "Il remplace les fleurs ; il est COD",
+            "Il remplace Marie ; il est sujet"
+          ],
+          "explanation": "Marie offre des fleurs à qui ? À lui, à elle (à son amie, à son frère…). « Lui » est un pronom personnel, COI du verbe offrir."
+        },
+        {
+          "type": "classic",
+          "question": "Comment met-on une phrase à la forme négative ?",
+          "answer": "Avec deux mots qui encadrent le verbe",
+          "wrong": [
+            "Avec un seul mot placé avant le verbe",
+            "En inversant le sujet et le verbe",
+            "En ajoutant un point d'exclamation"
+          ],
+          "explanation": "Ne… pas, ne… plus, ne… jamais, ne… rien : « Il ne dort pas. » À l'oral, on oublie souvent le « ne » ; à l'écrit, il est obligatoire."
+        }
       ]
     },
     {
       "name": "Français 6e · Conjugaison",
       "description": "Présent, imparfait, futur, passé composé et impératif des verbes courants.",
       "cards": [
-        { "type": "classic", "question": "Quels sont les trois groupes de verbes ?", "answer": "1er groupe : infinitif en -er (chanter). 2e groupe : -ir avec « -issons » (finir → nous finissons). 3e groupe : tous les autres (prendre, venir, aller…)." },
-        { "type": "classic", "question": "Conjugue « chanter » au présent (je, tu, il, nous, vous, ils).", "answer": "Je chante, tu chantes, il chante, nous chantons, vous chantez, ils chantent." },
-        { "type": "classic", "question": "Conjugue « finir » au présent aux personnes du pluriel.", "answer": "Nous finissons, vous finissez, ils finissent (le fameux -iss- du 2e groupe)." },
-        { "type": "classic", "question": "Pourquoi écrit-on « nous lançons » et « nous mangeons » ?", "answer": "Pour garder le son doux : ç devant o (lançons), et un e après le g (mangeons)." },
-        { "type": "classic", "question": "Quelles sont les terminaisons de l'imparfait ?", "answer": "-ais, -ais, -ait, -ions, -iez, -aient. Ex. : je chantais, nous chantions." },
-        { "type": "classic", "question": "Quelles sont les terminaisons du futur simple ?", "answer": "-rai, -ras, -ra, -rons, -rez, -ront. Ex. : je chanterai, ils finiront." },
-        { "type": "classic", "question": "Comment forme-t-on le passé composé ?", "answer": "Auxiliaire être ou avoir au présent + participe passé : « j'ai mangé », « elle est partie »." },
-        { "type": "classic", "question": "Quels verbes se conjuguent avec l'auxiliaire être au passé composé ?", "answer": "Les verbes de mouvement ou de changement d'état (aller, venir, partir, arriver, naître, devenir…) et les verbes pronominaux (se laver)." },
-        { "type": "classic", "question": "Conjugue « être » et « avoir » au présent.", "answer": "Être : je suis, tu es, il est, nous sommes, vous êtes, ils sont. Avoir : j'ai, tu as, il a, nous avons, vous avez, ils ont." },
-        { "type": "classic", "question": "À quelles personnes conjugue-t-on l'impératif présent ?", "answer": "Trois seulement : tu, nous, vous — sans sujet exprimé. « Mange ! Mangeons ! Mangez ! »" },
-        { "type": "classic", "question": "« Mange » ou « manges » à l'impératif ?", "answer": "« Mange ! » : à l'impératif, les verbes en -er ne prennent pas de s à la 2e personne (sauf devant en/y : « manges-en »)." },
-        { "type": "classic", "question": "Donne la 3e personne du singulier du passé simple de : chanter, finir, venir.", "answer": "Il chanta, il finit, il vint." },
-        { "type": "classic", "question": "« J'ai mangé » ou « j'ai manger » ? Quelle astuce pour choisir ?", "answer": "« J'ai mangé » (participe passé). Astuce : remplacer par un verbe du 3e groupe — on dit « j'ai pris », pas « j'ai prendre »." },
-        { "type": "classic", "question": "Quel est le participe passé de : prendre, faire, dire, mettre ?", "answer": "Pris, fait, dit, mis." }
+        {
+          "type": "classic",
+          "question": "Quels sont les trois groupes de verbes ?",
+          "answer": "1er : -er ; 2e : -ir (nous -issons) ; 3e : les autres",
+          "wrong": [
+            "1er : -er ; 2e : tous les -ir ; 3e : les -re seulement",
+            "1er : -ir ; 2e : -er ; 3e : les autres",
+            "1er : être et avoir ; 2e : -er ; 3e : -ir"
+          ],
+          "explanation": "1er groupe : chanter. 2e : finir → nous finissons. 3e : prendre, venir, et aussi « aller », malgré son -er !"
+        },
+        {
+          "type": "classic",
+          "question": "Conjugue « chanter » au présent (je, tu, il, nous, vous, ils).",
+          "answer": "Je chante, tu chantes, il chante, nous chantons, vous chantez, ils chantent."
+        },
+        {
+          "type": "classic",
+          "question": "Conjugue « finir » au présent aux personnes du pluriel.",
+          "answer": "Nous finissons, vous finissez, ils finissent (le fameux -iss- du 2e groupe)."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi écrit-on « nous lançons » et « nous mangeons » ?",
+          "answer": "Pour garder le même son devant le o",
+          "wrong": [
+            "Pour marquer le pluriel du verbe",
+            "Parce que ce sont des verbes du 3e groupe",
+            "Pour les distinguer de l'imparfait"
+          ],
+          "explanation": "On met ç devant o (lançons) et un e après le g (mangeons), sinon on lirait « lankons » et « mangons » avec un g dur."
+        },
+        {
+          "type": "classic",
+          "question": "Quelles sont les terminaisons de l'imparfait ?",
+          "answer": "-ais, -ais, -ait, -ions, -iez, -aient. Ex. : je chantais, nous chantions."
+        },
+        {
+          "type": "classic",
+          "question": "Quelles sont les terminaisons du futur simple ?",
+          "answer": "-rai, -ras, -ra, -rons, -rez, -ront. Ex. : je chanterai, ils finiront."
+        },
+        {
+          "type": "classic",
+          "question": "Comment forme-t-on le passé composé ?",
+          "answer": "Être ou avoir au présent + participe passé",
+          "wrong": [
+            "Être ou avoir à l'imparfait + participe passé",
+            "Être ou avoir au présent + infinitif",
+            "Radical du verbe + -ais, -ais, -ait…"
+          ],
+          "explanation": "Ex. : « j'ai mangé », « elle est partie ». Avec l'auxiliaire à l'imparfait, on obtient le plus-que-parfait."
+        },
+        {
+          "type": "classic",
+          "question": "Quels verbes se conjuguent avec l'auxiliaire être au passé composé ?",
+          "answer": "Aller, venir, partir, naître, se laver…",
+          "wrong": [
+            "Manger, boire, prendre, finir, chanter…",
+            "Courir, marcher, sauter, nager, danser…",
+            "Avoir, faire, dire, voir, pouvoir…"
+          ],
+          "explanation": "Ce sont des verbes de mouvement ou de changement d'état (aller, arriver, devenir…) et tous les verbes pronominaux (se laver). Attention : « courir » et « marcher » prennent avoir."
+        },
+        {
+          "type": "classic",
+          "question": "Conjugue « être » et « avoir » au présent.",
+          "answer": "Être : je suis, tu es, il est, nous sommes, vous êtes, ils sont. Avoir : j'ai, tu as, il a, nous avons, vous avez, ils ont."
+        },
+        {
+          "type": "classic",
+          "question": "À quelles personnes conjugue-t-on l'impératif présent ?",
+          "answer": "Tu, nous, vous",
+          "wrong": [
+            "Je, tu, il",
+            "Tu, vous, ils",
+            "À toutes les personnes"
+          ],
+          "explanation": "On n'écrit pas le sujet : « Mange ! Mangeons ! Mangez ! »"
+        },
+        {
+          "type": "classic",
+          "question": "« Mange » ou « manges » à l'impératif ?",
+          "answer": "« Mange », sans s",
+          "wrong": [
+            "« Manges », avec un s",
+            "Les deux sont corrects",
+            "« Manger », à l'infinitif"
+          ],
+          "explanation": "À l'impératif, les verbes en -er ne prennent pas de s à la 2e personne du singulier, sauf devant « en » et « y » : « manges-en »."
+        },
+        {
+          "type": "classic",
+          "question": "Donne la 3e personne du singulier du passé simple de : chanter, finir, venir.",
+          "answer": "Il chanta, il finit, il vint",
+          "wrong": [
+            "Il chantit, il finit, il venit",
+            "Il chanta, il finissa, il vena",
+            "Il chantait, il finissait, il venait"
+          ],
+          "explanation": "Trois familles de terminaisons : -a pour le 1er groupe, -it pour le 2e, -int pour venir et tenir. À ne pas confondre avec l'imparfait : il chantait, il finissait, il venait."
+        },
+        {
+          "type": "classic",
+          "question": "« J'ai mangé » ou « j'ai manger » ? Quelle astuce pour choisir ?",
+          "answer": "« J'ai mangé », car on dit « j'ai pris »",
+          "wrong": [
+            "« J'ai manger », car on dit « j'ai prendre »",
+            "« J'ai manger », car il y a deux verbes",
+            "Les deux, selon le sens de la phrase"
+          ],
+          "explanation": "Astuce : on remplace par un verbe du 3e groupe. « Pris » → participe passé en -é ; « prendre » → infinitif en -er."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le participe passé de : prendre, faire, dire, mettre ?",
+          "answer": "Pris, fait, dit, mis",
+          "wrong": [
+            "Prit, fait, dit, mit",
+            "Pris, fais, dis, mis",
+            "Prendu, faisé, dit, metté"
+          ],
+          "explanation": "Pour trouver la lettre finale muette, on met au féminin : prise → pris, faite → fait, dite → dit, mise → mis."
+        }
       ]
     },
     {
       "name": "Français 6e · Orthographe",
       "description": "Homophones, accords, pluriels particuliers : les pièges classiques.",
       "cards": [
-        { "type": "classic", "question": "« a » ou « à » : quelle astuce ?", "answer": "Si on peut remplacer par « avait », c'est « a » (verbe avoir). Sinon « à ». « Il a mangé à midi. »" },
-        { "type": "classic", "question": "« et » ou « est » : quelle astuce ?", "answer": "Si on peut remplacer par « était », c'est « est » (verbe être). Sinon « et » (= et puis). « Il est grand et fort. »" },
-        { "type": "classic", "question": "« son » ou « sont » : quelle astuce ?", "answer": "Si on peut remplacer par « étaient », c'est « sont ». Sinon « son » (= le sien). « Ses amis sont venus avec son frère. »" },
-        { "type": "classic", "question": "« on » ou « ont » : quelle astuce ?", "answer": "Si on peut remplacer par « avaient », c'est « ont ». Sinon « on » (= quelqu'un). « On dit qu'ils ont gagné. »" },
-        { "type": "classic", "question": "« ou » ou « où » : quelle astuce ?", "answer": "Si on peut remplacer par « ou bien », c'est « ou ». « Où » avec accent indique le lieu. « Où vas-tu : à la mer ou à la montagne ? »" },
-        { "type": "classic", "question": "« ce » ou « se » : quelle astuce ?", "answer": "« Se » accompagne un verbe pronominal (il se lave). « Ce » désigne quelque chose (ce chien) ou = cela (ce que je veux)." },
-        { "type": "classic", "question": "« ces » ou « ses » : quelle astuce ?", "answer": "« Ses » = les siens (on peut dire « ses affaires à lui »). « Ces » = ceux qu'on montre (« ces montagnes, là-bas »)." },
-        { "type": "classic", "question": "Comment accorde-t-on le verbe quand il y a plusieurs sujets ?", "answer": "Au pluriel : « Paul et Léa jouent. » (Attention aussi au sujet inversé : « Où vont les enfants ? »)" },
-        { "type": "classic", "question": "Comment se fait l'accord dans le groupe nominal ?", "answer": "Le déterminant et l'adjectif s'accordent en genre et en nombre avec le nom : « les grandes maisons blanches »." },
-        { "type": "classic", "question": "Quel est le pluriel des noms en -al ? Cite deux exceptions.", "answer": "-aux : un cheval, des chevaux. Exceptions : des bals, des carnavals, des festivals, des régals…" },
-        { "type": "classic", "question": "Quels noms en -ou prennent un x au pluriel ?", "answer": "Les sept fameux : bijoux, cailloux, choux, genoux, hiboux, joujoux, poux. (Les autres prennent un s : des trous, des clous.)" },
-        { "type": "classic", "question": "Quelle est la règle du « m devant m, b, p » ?", "answer": "Devant m, b et p, le n devient m : emmener, tomber, camper. Exceptions célèbres : bonbon, néanmoins, embonpoint." },
-        { "type": "classic", "question": "Comment deviner la lettre muette à la fin d'un mot comme « grand » ou « chat » ?", "answer": "En cherchant un mot de la même famille ou le féminin : grande → d ; chatte → t." },
-        { "type": "classic", "question": "« Leur » devant un verbe prend-il un s ?", "answer": "Jamais : « je leur parle » (pronom invariable). Devant un nom, il s'accorde : « leurs cahiers »." }
+        {
+          "type": "classic",
+          "question": "« a » ou « à » : quelle astuce ?",
+          "answer": "« a » peut se remplacer par « avait »",
+          "wrong": [
+            "« à » peut se remplacer par « avait »",
+            "« a » peut se remplacer par « était »",
+            "« à » peut se remplacer par « et puis »"
+          ],
+          "explanation": "« a » est le verbe avoir, « à » est une préposition. « Il a mangé à midi. »"
+        },
+        {
+          "type": "classic",
+          "question": "« et » ou « est » : quelle astuce ?",
+          "answer": "« est » peut se remplacer par « était »",
+          "wrong": [
+            "« et » peut se remplacer par « était »",
+            "« est » peut se remplacer par « et puis »",
+            "« et » peut se remplacer par « avait »"
+          ],
+          "explanation": "« est » est le verbe être, « et » veut dire « et puis ». « Il est grand et fort. »"
+        },
+        {
+          "type": "classic",
+          "question": "« son » ou « sont » : quelle astuce ?",
+          "answer": "« sont » peut se remplacer par « étaient »",
+          "wrong": [
+            "« son » peut se remplacer par « étaient »",
+            "« sont » peut se remplacer par « avaient »",
+            "« sont » peut se remplacer par « le sien »"
+          ],
+          "explanation": "« sont » est le verbe être, « son » veut dire « le sien ». « Ses amis sont venus avec son frère. »"
+        },
+        {
+          "type": "classic",
+          "question": "« on » ou « ont » : quelle astuce ?",
+          "answer": "« ont » peut se remplacer par « avaient »",
+          "wrong": [
+            "« on » peut se remplacer par « avaient »",
+            "« ont » peut se remplacer par « étaient »",
+            "« ont » peut se remplacer par « il »"
+          ],
+          "explanation": "« ont » est le verbe avoir, « on » peut se remplacer par « il » ou « quelqu'un ». « On dit qu'ils ont gagné. »"
+        },
+        {
+          "type": "classic",
+          "question": "« ou » ou « où » : quelle astuce ?",
+          "answer": "« ou » peut se remplacer par « ou bien »",
+          "wrong": [
+            "« où » peut se remplacer par « ou bien »",
+            "« ou » indique toujours un lieu",
+            "« où » s'emploie seulement dans les questions"
+          ],
+          "explanation": "« Où », avec accent, indique le lieu (parfois le temps). « Où vas-tu : à la mer ou à la montagne ? »"
+        },
+        {
+          "type": "classic",
+          "question": "« ce » ou « se » : quelle astuce ?",
+          "answer": "« se » accompagne un verbe pronominal",
+          "wrong": [
+            "« ce » accompagne un verbe pronominal",
+            "« se » se place toujours devant un nom",
+            "« ce » s'emploie seulement au pluriel"
+          ],
+          "explanation": "« Se » : il se lave (je me lave, tu te laves). « Ce » désigne quelque chose (ce chien) ou veut dire « cela » (ce que je veux)."
+        },
+        {
+          "type": "classic",
+          "question": "« ces » ou « ses » : quelle astuce ?",
+          "answer": "« ses » veut dire « les siens »",
+          "wrong": [
+            "« ces » veut dire « les siens »",
+            "« ses » sert à montrer quelque chose",
+            "« ces » s'emploie devant un verbe"
+          ],
+          "explanation": "« Ses affaires » = les siennes, à lui ou à elle. « Ces » = ceux qu'on montre (« ces montagnes, là-bas »). Au singulier : son/sa → ses ; ce/cette → ces."
+        },
+        {
+          "type": "classic",
+          "question": "Comment accorde-t-on le verbe quand il y a plusieurs sujets ?",
+          "answer": "Au pluriel",
+          "wrong": [
+            "Avec le premier sujet seulement",
+            "Avec le sujet le plus proche seulement",
+            "Au singulier"
+          ],
+          "explanation": "« Paul et Léa jouent. » Attention aussi au sujet inversé : « Où vont les enfants ? »"
+        },
+        {
+          "type": "classic",
+          "question": "Comment se fait l'accord dans le groupe nominal ?",
+          "answer": "Déterminant et adjectif s'accordent avec le nom",
+          "wrong": [
+            "Nom et déterminant s'accordent avec l'adjectif",
+            "Déterminant et adjectif s'accordent avec le verbe",
+            "Seul le déterminant s'accorde avec le nom"
+          ],
+          "explanation": "L'accord se fait en genre et en nombre : « les grandes maisons blanches »."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le pluriel des noms en -al ? Cite deux exceptions.",
+          "answer": "-aux, sauf par exemple « bals » et « festivals »",
+          "wrong": [
+            "-als, sauf par exemple « chevaux » et « journaux »",
+            "-aux, sauf par exemple « chevals » et « journals »",
+            "-eaux, sauf par exemple « bals » et « festivals »"
+          ],
+          "explanation": "Un cheval, des chevaux. Exceptions : des bals, des carnavals, des festivals, des régals…"
+        },
+        {
+          "type": "classic",
+          "question": "Quels noms en -ou prennent un x au pluriel ?",
+          "answer": "Les sept fameux : bijoux, cailloux, choux, genoux, hiboux, joujoux, poux. (Les autres prennent un s : des trous, des clous.)"
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la règle du « m devant m, b, p » ?",
+          "answer": "Le n devient m : « emmener », « tomber », « camper »",
+          "wrong": [
+            "Le m devient n : « tonber », « canper »",
+            "Le m est toujours doublé : « tommber », « cammper »",
+            "Le n est toujours doublé : « ennmener », « connpter »"
+          ],
+          "explanation": "Exceptions célèbres : bonbon, néanmoins, embonpoint."
+        },
+        {
+          "type": "classic",
+          "question": "Comment deviner la lettre muette à la fin d'un mot comme « grand » ou « chat » ?",
+          "answer": "On cherche le féminin ou un mot de la famille",
+          "wrong": [
+            "On met le mot au pluriel",
+            "On cherche un mot qui rime avec lui",
+            "On ajoute toujours un t à la fin"
+          ],
+          "explanation": "Grande → grand ; chatte ou chaton → chat."
+        },
+        {
+          "type": "classic",
+          "question": "« Leur » devant un verbe prend-il un s ?",
+          "answer": "Non, jamais",
+          "wrong": [
+            "Oui, toujours",
+            "Oui, s'il désigne plusieurs personnes",
+            "Oui, si le verbe est au pluriel"
+          ],
+          "explanation": "« Je leur parle » : c'est un pronom invariable. Devant un nom, il s'accorde : « leurs cahiers »."
+        }
       ]
     },
     {
       "name": "Français 6e · Vocabulaire",
       "description": "Synonymes, familles de mots, préfixes, sens propre et figuré, niveaux de langue.",
       "cards": [
-        { "type": "classic", "question": "Qu'est-ce qu'un synonyme ? un antonyme ?", "answer": "Synonyme : mot de sens proche (content/heureux). Antonyme : mot de sens contraire (grand/petit)." },
-        { "type": "classic", "question": "Qu'est-ce qu'une famille de mots ?", "answer": "Des mots formés sur le même radical : terre, terrain, terrestre, atterrir, enterrer…" },
-        { "type": "classic", "question": "Qu'est-ce qu'un préfixe ? Donne des exemples avec leur sens.", "answer": "Un élément placé avant le radical : re- (répétition : refaire), dé- (contraire : défaire), in-/im- (contraire : impossible), para- (protection : parapluie)." },
-        { "type": "classic", "question": "Qu'est-ce qu'un suffixe ?", "answer": "Un élément placé après le radical, qui change souvent la classe du mot : chant → chanteur, chanson ; lent → lentement." },
-        { "type": "classic", "question": "Quelle est la différence entre le sens propre et le sens figuré ?", "answer": "Sens propre : sens premier, concret (« un loup dévore un mouton »). Sens figuré : sens imagé (« il a dévoré son livre »)." },
-        { "type": "classic", "question": "Quels sont les trois niveaux (registres) de langue ?", "answer": "Familier (« bouquin »), courant (« livre »), soutenu (« ouvrage »). On choisit selon la personne à qui l'on parle et la situation." },
-        { "type": "classic", "question": "Qu'est-ce qu'un champ lexical ?", "answer": "L'ensemble des mots qui se rapportent à un même thème. Champ lexical de la mer : vague, sel, marin, plage, navire…" },
-        { "type": "classic", "question": "Qu'est-ce qu'une comparaison ? Donne un exemple.", "answer": "Une image qui rapproche deux éléments avec un mot outil (comme, tel, pareil à) : « Il est rusé comme un renard. »" },
-        { "type": "classic", "question": "Quelle différence entre un mot générique et un mot spécifique ?", "answer": "Le mot générique englobe (fleur) ; les mots spécifiques précisent (rose, tulipe, iris)." },
-        { "type": "classic", "question": "Dans le dictionnaire, que signifient les abréviations n.f., n.m., adj. et v. ?", "answer": "Nom féminin, nom masculin, adjectif, verbe." },
-        { "type": "classic", "question": "Que signifie l'expression « donner sa langue au chat » ?", "answer": "Renoncer à deviner, demander la réponse. (Une expression imagée ne se comprend pas mot à mot !)" },
-        { "type": "classic", "question": "Trouve un synonyme soutenu du verbe « voir ».", "answer": "Apercevoir, contempler, observer, distinguer… selon la nuance voulue." }
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un synonyme ? un antonyme ?",
+          "answer": "Synonyme : sens proche ; antonyme : sens contraire",
+          "wrong": [
+            "Synonyme : sens contraire ; antonyme : sens proche",
+            "Synonyme : même son ; antonyme : même famille",
+            "Synonyme : même famille ; antonyme : même son"
+          ],
+          "explanation": "Synonymes : content/heureux. Antonymes : grand/petit."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une famille de mots ?",
+          "answer": "Des mots formés sur le même radical",
+          "wrong": [
+            "Des mots qui ont le même sens",
+            "Des mots qui se prononcent pareil",
+            "Des mots qui parlent du même thème"
+          ],
+          "explanation": "Ex. : terre, terrain, terrestre, atterrir, enterrer… Des mots sur un même thème forment un champ lexical."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un préfixe ? Donne des exemples avec leur sens.",
+          "answer": "Un élément placé avant le radical",
+          "wrong": [
+            "Un élément placé après le radical",
+            "La partie principale du mot",
+            "Un petit mot placé avant le nom"
+          ],
+          "explanation": "re- (répétition : refaire), dé- (contraire : défaire), in-/im- (contraire : impossible), para- (protection : parapluie)."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un suffixe ?",
+          "answer": "Un élément placé après le radical",
+          "wrong": [
+            "Un élément placé avant le radical",
+            "La partie principale du mot",
+            "La marque du pluriel d'un nom"
+          ],
+          "explanation": "Il change souvent la classe du mot : chant → chanteur, chanson ; lent → lentement."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la différence entre le sens propre et le sens figuré ?",
+          "answer": "Propre : sens concret ; figuré : sens imagé",
+          "wrong": [
+            "Propre : sens imagé ; figuré : sens concret",
+            "Propre : sens poli ; figuré : sens familier",
+            "Propre : sens actuel ; figuré : sens ancien"
+          ],
+          "explanation": "Sens propre : « un loup dévore un mouton ». Sens figuré : « il a dévoré son livre »."
+        },
+        {
+          "type": "classic",
+          "question": "Quels sont les trois niveaux (registres) de langue ?",
+          "answer": "Familier, courant, soutenu",
+          "wrong": [
+            "Oral, écrit, imprimé",
+            "Passé, présent, futur",
+            "Propre, figuré, imagé"
+          ],
+          "explanation": "« Bouquin » est familier, « livre » courant, « ouvrage » soutenu. On choisit selon la personne à qui l'on parle et la situation."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un champ lexical ?",
+          "answer": "Les mots qui se rapportent à un même thème",
+          "wrong": [
+            "Les mots formés sur le même radical",
+            "Tous les sens d'un même mot",
+            "Les mots qui se prononcent pareil"
+          ],
+          "explanation": "Champ lexical de la mer : vague, sel, marin, plage, navire…"
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une comparaison ? Donne un exemple.",
+          "answer": "Une image avec un mot outil, comme « comme »",
+          "wrong": [
+            "Une image sans aucun mot outil",
+            "Une exagération pour frapper le lecteur",
+            "Une répétition du même mot"
+          ],
+          "explanation": "Ex. : « Il est rusé comme un renard. » Autres outils : tel, pareil à, ressembler à… Sans mot outil, c'est une métaphore."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle différence entre un mot générique et un mot spécifique ?",
+          "answer": "Le générique englobe, le spécifique précise",
+          "wrong": [
+            "Le spécifique englobe, le générique précise",
+            "Le générique est soutenu, le spécifique familier",
+            "Le générique est un verbe, le spécifique un nom"
+          ],
+          "explanation": "Générique : fleur. Spécifiques : rose, tulipe, iris."
+        },
+        {
+          "type": "classic",
+          "question": "Dans le dictionnaire, que signifient les abréviations n.f., n.m., adj. et v. ?",
+          "answer": "Nom féminin, nom masculin, adjectif, verbe",
+          "wrong": [
+            "Nom familier, nom moderne, adjectif, verbe",
+            "Nom féminin, nom masculin, adverbe, voyelle",
+            "Nom figuré, nom multiple, adjectif, vocabulaire"
+          ],
+          "explanation": "L'adverbe s'abrège « adv. ». Ces abréviations donnent la classe du mot."
+        },
+        {
+          "type": "classic",
+          "question": "Que signifie l'expression « donner sa langue au chat » ?",
+          "answer": "Renoncer à deviner",
+          "wrong": [
+            "Garder un secret",
+            "Parler trop vite",
+            "Dire un mensonge"
+          ],
+          "explanation": "On demande alors la réponse. Une expression imagée ne se comprend pas mot à mot !"
+        },
+        {
+          "type": "classic",
+          "question": "Quel verbe est un synonyme soutenu de « voir » ?",
+          "answer": "Contempler",
+          "wrong": [
+            "Zieuter",
+            "Mater",
+            "Entendre"
+          ],
+          "explanation": "On peut aussi dire apercevoir, observer, distinguer… selon la nuance voulue. « Zieuter » et « mater » sont familiers."
+        }
       ]
     }
   ]

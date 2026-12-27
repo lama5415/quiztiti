@@ -6,30 +6,270 @@
       "name": "Linux — Avancé",
       "description": "Processus, permissions, réseau, redirections : l'artillerie du quotidien en ligne de commande.",
       "cards": [
-        { "type": "classic", "question": "Chercher « erreur » dans tous les fichiers d'un dossier, récursivement", "answer": "grep -r \"erreur\" dossier/ (ajouter -n pour les numéros de ligne, -i pour ignorer la casse)" },
-        { "type": "classic", "question": "Trouver tous les .log modifiés dans les dernières 24 heures", "answer": "find . -name \"*.log\" -mtime -1" },
-        { "type": "classic", "question": "Rendre un script exécutable", "answer": "chmod +x script.sh" },
-        { "type": "classic", "question": "Que signifie chmod 754 ?", "answer": "Propriétaire : rwx (7), groupe : r-x (5), autres : r-- (4). Chaque chiffre = r(4) + w(2) + x(1)." },
-        { "type": "classic", "question": "Changer le propriétaire et le groupe d'un fichier", "answer": "chown utilisateur:groupe fichier" },
-        { "type": "classic", "question": "Lister tous les processus en cours", "answer": "ps aux (ou top / htop pour une vue dynamique)" },
-        { "type": "classic", "question": "Arrêter le processus 1234, d'abord proprement, puis de force", "answer": "kill 1234 (SIGTERM), puis kill -9 1234 (SIGKILL) en dernier recours" },
-        { "type": "classic", "question": "Voir l'espace disque restant sur les partitions", "answer": "df -h" },
-        { "type": "classic", "question": "Connaître la taille totale d'un dossier", "answer": "du -sh dossier/" },
-        { "type": "classic", "question": "Créer une archive compressée d'un dossier, puis l'extraire", "answer": "tar czf archive.tar.gz dossier/ — extraction : tar xzf archive.tar.gz" },
-        { "type": "classic", "question": "Se connecter en ligne de commande à une machine distante", "answer": "ssh utilisateur@machine" },
-        { "type": "classic", "question": "Copier un fichier vers une machine distante (2 outils)", "answer": "scp fichier user@machine:/chemin/ — ou rsync -av fichier user@machine:/chemin/ (reprise et synchronisation)" },
-        { "type": "classic", "question": "Créer un lien symbolique", "answer": "ln -s cible nom_du_lien" },
-        { "type": "classic", "question": "Rediriger la sortie standard ET les erreurs d'une commande vers un fichier", "answer": "commande > fichier 2>&1 (ou commande &> fichier en bash)" },
-        { "type": "classic", "question": "N'exécuter la deuxième commande que si la première a réussi", "answer": "commande1 && commande2 (|| pour « en cas d'échec »)" },
-        { "type": "classic", "question": "Retrouver et relancer une commande déjà tapée", "answer": "Ctrl+R puis taper un morceau de la commande (ou history, puis !numéro)" },
-        { "type": "classic", "question": "Lancer une commande qui continue après la fermeture du terminal", "answer": "nohup commande & — ou mieux : la lancer dans tmux ou screen" },
-        { "type": "classic", "question": "Lister les processus qui écoutent sur des ports réseau", "answer": "ss -tlnp (ou l'ancêtre netstat -tlnp)" },
-        { "type": "classic", "question": "Voir quels fichiers un processus a ouverts", "answer": "lsof -p PID (lsof -i :80 pour savoir qui occupe le port 80)" },
-        { "type": "classic", "question": "Programmer une commande tous les jours à 6 h 30", "answer": "crontab -e puis la ligne : 30 6 * * * commande" },
-        { "type": "classic", "question": "Suivre un fichier de log en temps réel", "answer": "tail -f fichier.log (tail -n 100 pour les 100 dernières lignes)" },
-        { "type": "classic", "question": "Remplacer du texte directement dans un fichier", "answer": "sed -i 's/ancien/nouveau/g' fichier" },
-        { "type": "classic", "question": "Compter les lignes d'un fichier (ou d'un résultat de commande)", "answer": "wc -l fichier — ou commande | wc -l" },
-        { "type": "classic", "question": "Appliquer une commande à chaque résultat d'une autre commande", "answer": "commande1 | xargs commande2 (ex. : find . -name \"*.tmp\" | xargs rm)" }
+        {
+          "type": "classic",
+          "question": "Chercher « erreur » dans tous les fichiers d'un dossier, récursivement",
+          "answer": "grep -r \"erreur\" dossier/",
+          "wrong": [
+            "find dossier/ -name \"erreur\"",
+            "grep \"erreur\" dossier/",
+            "ls -R \"erreur\" dossier/"
+          ],
+          "explanation": "Ajouter -n pour les numéros de ligne, -i pour ignorer la casse. find -name cherche dans les noms de fichiers, pas dans leur contenu."
+        },
+        {
+          "type": "classic",
+          "question": "Trouver tous les .log modifiés dans les dernières 24 heures",
+          "answer": "find . -name \"*.log\" -mtime -1",
+          "wrong": [
+            "find . -name \"*.log\" -mtime +1",
+            "find . -name \"*.log\" -size -1",
+            "grep -r \"*.log\" . -mtime -1"
+          ],
+          "explanation": "-mtime -1 : modifié il y a moins d'un jour. -mtime +1 cherche au contraire les fichiers plus anciens."
+        },
+        {
+          "type": "classic",
+          "question": "Rendre un script exécutable",
+          "answer": "chmod +x script.sh",
+          "wrong": [
+            "chmod +r script.sh",
+            "chown +x script.sh",
+            "chmod 644 script.sh"
+          ],
+          "explanation": "x = droit d'exécution. On lance ensuite le script avec ./script.sh."
+        },
+        {
+          "type": "classic",
+          "question": "Que signifie chmod 754 ?",
+          "answer": "Propriétaire rwx, groupe r-x, autres r--",
+          "wrong": [
+            "Propriétaire rwx, groupe rw-, autres r--",
+            "Propriétaire r--, groupe r-x, autres rwx",
+            "Propriétaire rwx, groupe r-x, autres -w-"
+          ],
+          "explanation": "Chaque chiffre = r(4) + w(2) + x(1). Donc 7 = rwx, 5 = r-x et 4 = r--, dans l'ordre propriétaire, groupe, autres."
+        },
+        {
+          "type": "classic",
+          "question": "Changer le propriétaire et le groupe d'un fichier",
+          "answer": "chown utilisateur:groupe fichier",
+          "wrong": [
+            "chown groupe:utilisateur fichier",
+            "chmod utilisateur:groupe fichier",
+            "chgrp utilisateur:groupe fichier"
+          ],
+          "explanation": "chown = « change owner ». chmod modifie les droits, et chgrp le groupe seulement."
+        },
+        {
+          "type": "classic",
+          "question": "Lister tous les processus en cours",
+          "answer": "ps aux",
+          "wrong": [
+            "jobs -l",
+            "df -h",
+            "ls -la"
+          ],
+          "explanation": "top ou htop donnent une vue dynamique. jobs ne montre que les tâches du shell courant."
+        },
+        {
+          "type": "classic",
+          "question": "Arrêter le processus 1234, d'abord proprement, puis de force",
+          "answer": "kill 1234, puis kill -9 1234",
+          "wrong": [
+            "kill -9 1234, puis kill 1234",
+            "kill 1234, puis kill -1 1234",
+            "stop 1234, puis stop -9 1234"
+          ],
+          "explanation": "kill envoie SIGTERM : le processus peut se terminer proprement. kill -9 envoie SIGKILL, impossible à intercepter : à garder en dernier recours."
+        },
+        {
+          "type": "classic",
+          "question": "Voir l'espace disque restant sur les partitions",
+          "answer": "df -h",
+          "wrong": [
+            "du -sh",
+            "free -h",
+            "ls -lh /"
+          ],
+          "explanation": "df = « disk free ». du mesure la taille d'un dossier, et free affiche la mémoire vive."
+        },
+        {
+          "type": "classic",
+          "question": "Connaître la taille totale d'un dossier",
+          "answer": "du -sh dossier/",
+          "wrong": [
+            "df -h dossier/",
+            "ls -lh dossier/",
+            "wc -c dossier/"
+          ],
+          "explanation": "du = « disk usage » ; -s donne le total et -h une taille lisible. df afficherait la partition entière."
+        },
+        {
+          "type": "classic",
+          "question": "Créer une archive compressée d'un dossier, puis l'extraire",
+          "answer": "tar czf archive.tar.gz dossier/, puis tar xzf archive.tar.gz",
+          "wrong": [
+            "tar xzf archive.tar.gz dossier/, puis tar czf archive.tar.gz",
+            "tar czf dossier/ archive.tar.gz, puis tar xzf dossier/",
+            "tar czf archive.tar.gz dossier/, puis tar tzf archive.tar.gz"
+          ],
+          "explanation": "c = créer, x = extraire, z = compression gzip, f = nom de l'archive. Avec t, on liste seulement le contenu."
+        },
+        {
+          "type": "classic",
+          "question": "Se connecter en ligne de commande à une machine distante",
+          "answer": "ssh utilisateur@machine",
+          "wrong": [
+            "scp utilisateur@machine",
+            "ping utilisateur@machine",
+            "sudo utilisateur@machine"
+          ],
+          "explanation": "ssh ouvre un terminal chiffré à distance. scp sert à copier des fichiers par le même canal."
+        },
+        {
+          "type": "classic",
+          "question": "Copier un fichier vers une machine distante (2 outils)",
+          "answer": "scp ou rsync",
+          "wrong": [
+            "cp ou mv",
+            "ssh ou ping",
+            "tar ou gzip"
+          ],
+          "explanation": "scp fichier user@machine:/chemin/ — ou rsync -av fichier user@machine:/chemin/, qui permet la reprise et la synchronisation."
+        },
+        {
+          "type": "classic",
+          "question": "Créer un lien symbolique",
+          "answer": "ln -s cible nom_du_lien",
+          "wrong": [
+            "ln -s nom_du_lien cible",
+            "ln cible nom_du_lien",
+            "chmod -s cible nom_du_lien"
+          ],
+          "explanation": "La cible vient d'abord, comme la source avec cp. Sans -s, ln crée un lien physique."
+        },
+        {
+          "type": "classic",
+          "question": "Rediriger la sortie standard ET les erreurs d'une commande vers un fichier",
+          "answer": "commande > fichier 2>&1",
+          "wrong": [
+            "commande 2>&1 > fichier",
+            "commande 2> fichier",
+            "commande | fichier 2>&1"
+          ],
+          "explanation": "L'ordre compte : on redirige d'abord la sortie vers le fichier, puis les erreurs (2) vers la sortie (1). En bash : commande &> fichier."
+        },
+        {
+          "type": "classic",
+          "question": "N'exécuter la deuxième commande que si la première a réussi",
+          "answer": "commande1 && commande2",
+          "wrong": [
+            "commande1 || commande2",
+            "commande1 ; commande2",
+            "commande1 & commande2"
+          ],
+          "explanation": "|| lance la deuxième en cas d'échec, ; la lance dans tous les cas, et & lance la première en arrière-plan."
+        },
+        {
+          "type": "classic",
+          "question": "Retrouver et relancer une commande déjà tapée",
+          "answer": "Ctrl+R, puis un morceau de la commande",
+          "wrong": [
+            "Ctrl+F, puis un morceau de la commande",
+            "Ctrl+Z, puis un morceau de la commande",
+            "Ctrl+D, puis un morceau de la commande"
+          ],
+          "explanation": "Autre solution : history, puis !numéro. Attention, Ctrl+D ferme le shell si la ligne est vide."
+        },
+        {
+          "type": "classic",
+          "question": "Lancer une commande qui continue après la fermeture du terminal",
+          "answer": "nohup commande &",
+          "wrong": [
+            "sudo commande &",
+            "time commande &",
+            "commande && exit"
+          ],
+          "explanation": "nohup ignore le signal envoyé à la fermeture du terminal. Encore mieux : lancer la commande dans tmux ou screen."
+        },
+        {
+          "type": "classic",
+          "question": "Lister les processus qui écoutent sur des ports réseau",
+          "answer": "ss -tlnp",
+          "wrong": [
+            "ps aux",
+            "ip addr",
+            "df -h"
+          ],
+          "explanation": "t = TCP, l = en écoute, n = numérique, p = processus. L'ancêtre : netstat -tlnp."
+        },
+        {
+          "type": "classic",
+          "question": "Voir quels fichiers un processus a ouverts",
+          "answer": "lsof -p PID",
+          "wrong": [
+            "ps -p PID",
+            "ls -p PID",
+            "kill -0 PID"
+          ],
+          "explanation": "lsof = « list open files ». lsof -i :80 permet de savoir qui occupe le port 80."
+        },
+        {
+          "type": "classic",
+          "question": "Programmer une commande tous les jours à 6 h 30",
+          "answer": "crontab -e, puis 30 6 * * * commande",
+          "wrong": [
+            "crontab -e, puis 6 30 * * * commande",
+            "crontab -e, puis * * * 6 30 commande",
+            "crontab -l, puis 30 6 * * * commande"
+          ],
+          "explanation": "Ordre des champs : minute, heure, jour du mois, mois, jour de la semaine. crontab -l affiche seulement les tâches prévues."
+        },
+        {
+          "type": "classic",
+          "question": "Suivre un fichier de log en temps réel",
+          "answer": "tail -f fichier.log",
+          "wrong": [
+            "head -f fichier.log",
+            "cat -f fichier.log",
+            "tail -n 100 fichier.log"
+          ],
+          "explanation": "-f = « follow » (suivre). tail -n 100 affiche les 100 dernières lignes, puis s'arrête."
+        },
+        {
+          "type": "classic",
+          "question": "Remplacer du texte directement dans un fichier",
+          "answer": "sed -i 's/ancien/nouveau/g' fichier",
+          "wrong": [
+            "sed 's/ancien/nouveau/g' fichier",
+            "sed -i 's/nouveau/ancien/g' fichier",
+            "grep -i 's/ancien/nouveau/g' fichier"
+          ],
+          "explanation": "-i modifie le fichier sur place ; sans lui, sed affiche seulement le résultat. Le g final remplace toutes les occurrences de chaque ligne."
+        },
+        {
+          "type": "classic",
+          "question": "Compter les lignes d'un fichier (ou d'un résultat de commande)",
+          "answer": "wc -l fichier",
+          "wrong": [
+            "wc -w fichier",
+            "wc -c fichier",
+            "ls -l fichier"
+          ],
+          "explanation": "-l = lignes, -w = mots, -c = octets. Pour un résultat de commande : commande | wc -l."
+        },
+        {
+          "type": "classic",
+          "question": "Appliquer une commande à chaque résultat d'une autre commande",
+          "answer": "commande1 | xargs commande2",
+          "wrong": [
+            "commande1 && commande2",
+            "commande1 > commande2",
+            "commande1 || commande2"
+          ],
+          "explanation": "Ex. : find . -name \"*.tmp\" | xargs rm. xargs transforme les lignes reçues en arguments de la commande."
+        }
       ]
     }
   ]

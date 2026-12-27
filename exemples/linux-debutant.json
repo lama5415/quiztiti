@@ -6,24 +6,204 @@
       "name": "Linux — Débutant",
       "description": "Les premières commandes du terminal, expliquées simplement. Parfait pour débuter !",
       "cards": [
-        { "type": "classic", "question": "Quelle commande affiche dans quel dossier tu te trouves ?", "answer": "pwd (print working directory : « affiche le dossier de travail »)" },
-        { "type": "classic", "question": "Quelle commande liste les fichiers et dossiers autour de toi ?", "answer": "ls (et ls -l pour avoir plus de détails)" },
-        { "type": "classic", "question": "Comment entrer dans le dossier « photos » ?", "answer": "cd photos" },
-        { "type": "classic", "question": "Comment remonter d'un dossier (revenir au dossier parent) ?", "answer": "cd .." },
-        { "type": "classic", "question": "Comment revenir directement dans ta « maison » (ton répertoire personnel) ?", "answer": "cd tout court (ou cd ~)" },
-        { "type": "classic", "question": "Comment créer un dossier « jeux » ?", "answer": "mkdir jeux" },
-        { "type": "classic", "question": "Comment créer un fichier vide « note.txt » ?", "answer": "touch note.txt" },
-        { "type": "classic", "question": "Comment afficher le contenu d'un fichier texte ?", "answer": "cat note.txt" },
-        { "type": "classic", "question": "Comment copier un fichier ?", "answer": "cp original.txt copie.txt" },
-        { "type": "classic", "question": "Comment déplacer ou renommer un fichier ?", "answer": "mv (mv note.txt dossier/ pour déplacer, mv ancien.txt nouveau.txt pour renommer)" },
-        { "type": "classic", "question": "Comment supprimer un fichier ? (attention, il n'y a pas de corbeille !)", "answer": "rm fichier.txt — c'est définitif, réfléchis avant d'appuyer sur Entrée !" },
-        { "type": "classic", "question": "Comment nettoyer l'écran du terminal quand il est plein ?", "answer": "clear (ou le raccourci Ctrl+L)" },
-        { "type": "classic", "question": "Comment faire afficher un message au terminal, par exemple « coucou » ?", "answer": "echo coucou" },
-        { "type": "classic", "question": "Quelle commande te dit avec quel nom d'utilisateur tu es connecté ?", "answer": "whoami (« qui suis-je ? »)" },
-        { "type": "classic", "question": "Quelle commande affiche la date et l'heure ?", "answer": "date" },
-        { "type": "classic", "question": "Comment lire le mode d'emploi d'une commande, par exemple de ls ?", "answer": "man ls (et on quitte avec la touche q)" },
-        { "type": "classic", "question": "Quelle touche magique complète toute seule les noms de fichiers et de commandes ?", "answer": "Tab (la touche tabulation, à gauche du A)" },
-        { "type": "classic", "question": "Comment arrêter un programme qui tourne dans le terminal et ne veut plus s'arrêter ?", "answer": "Ctrl+C" }
+        {
+          "type": "classic",
+          "question": "Quelle commande affiche dans quel dossier tu te trouves ?",
+          "answer": "pwd",
+          "wrong": [
+            "ls",
+            "cd",
+            "whoami"
+          ],
+          "explanation": "C'est l'abréviation de « print working directory » : « affiche le dossier de travail »."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle commande liste les fichiers et dossiers autour de toi ?",
+          "answer": "ls",
+          "wrong": [
+            "pwd",
+            "cat",
+            "mkdir"
+          ],
+          "explanation": "ls -l donne plus de détails : taille, date, droits…"
+        },
+        {
+          "type": "classic",
+          "question": "Comment entrer dans le dossier « photos » ?",
+          "answer": "cd photos",
+          "wrong": [
+            "ls photos",
+            "mkdir photos",
+            "open photos"
+          ],
+          "explanation": "cd veut dire « change directory » : changer de dossier."
+        },
+        {
+          "type": "classic",
+          "question": "Comment remonter d'un dossier (revenir au dossier parent) ?",
+          "answer": "cd ..",
+          "wrong": [
+            "cd .",
+            "cd /",
+            "cd ~"
+          ],
+          "explanation": "Deux points désignent le dossier parent. Un seul point désigne le dossier où tu es déjà, et / la racine du disque."
+        },
+        {
+          "type": "classic",
+          "question": "Comment revenir directement dans ta « maison » (ton répertoire personnel) ?",
+          "answer": "cd",
+          "wrong": [
+            "cd ..",
+            "cd /",
+            "pwd"
+          ],
+          "explanation": "cd tout court suffit ; cd ~ fait la même chose, car ~ désigne ton répertoire personnel."
+        },
+        {
+          "type": "classic",
+          "question": "Comment créer un dossier « jeux » ?",
+          "answer": "mkdir jeux",
+          "wrong": [
+            "touch jeux",
+            "cd jeux",
+            "newdir jeux"
+          ],
+          "explanation": "mkdir veut dire « make directory » : créer un dossier. touch, lui, crée un fichier."
+        },
+        {
+          "type": "classic",
+          "question": "Comment créer un fichier vide « note.txt » ?",
+          "answer": "touch note.txt",
+          "wrong": [
+            "mkdir note.txt",
+            "cat note.txt",
+            "new note.txt"
+          ],
+          "explanation": "Si le fichier existe déjà, touch ne l'efface pas : il change seulement sa date de modification."
+        },
+        {
+          "type": "classic",
+          "question": "Comment afficher le contenu d'un fichier texte ?",
+          "answer": "cat note.txt",
+          "wrong": [
+            "ls note.txt",
+            "cd note.txt",
+            "touch note.txt"
+          ],
+          "explanation": "cat affiche tout le contenu d'un coup. ls n'affiche que le nom du fichier."
+        },
+        {
+          "type": "classic",
+          "question": "Comment copier un fichier ?",
+          "answer": "cp original.txt copie.txt",
+          "wrong": [
+            "mv original.txt copie.txt",
+            "cp copie.txt original.txt",
+            "cat original.txt copie.txt"
+          ],
+          "explanation": "On écrit d'abord le fichier de départ, puis la copie. Avec mv, l'original disparaîtrait."
+        },
+        {
+          "type": "classic",
+          "question": "Comment déplacer ou renommer un fichier ?",
+          "answer": "mv",
+          "wrong": [
+            "cp",
+            "rm",
+            "touch"
+          ],
+          "explanation": "mv note.txt dossier/ pour déplacer, mv ancien.txt nouveau.txt pour renommer."
+        },
+        {
+          "type": "classic",
+          "question": "Comment supprimer un fichier ? (attention, il n'y a pas de corbeille !)",
+          "answer": "rm fichier.txt",
+          "wrong": [
+            "mv fichier.txt",
+            "rmdir fichier.txt",
+            "clear fichier.txt"
+          ],
+          "explanation": "C'est définitif, réfléchis avant d'appuyer sur Entrée ! rmdir ne supprime que des dossiers vides."
+        },
+        {
+          "type": "classic",
+          "question": "Comment nettoyer l'écran du terminal quand il est plein ?",
+          "answer": "clear",
+          "wrong": [
+            "rm",
+            "exit",
+            "echo"
+          ],
+          "explanation": "Le raccourci Ctrl+L fait la même chose. Aucun fichier n'est supprimé : seul l'affichage est nettoyé."
+        },
+        {
+          "type": "classic",
+          "question": "Comment faire afficher un message au terminal, par exemple « coucou » ?",
+          "answer": "echo coucou",
+          "wrong": [
+            "cat coucou",
+            "man coucou",
+            "touch coucou"
+          ],
+          "explanation": "echo répète ce qu'on lui donne. cat chercherait un fichier nommé « coucou »."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle commande te dit avec quel nom d'utilisateur tu es connecté ?",
+          "answer": "whoami",
+          "wrong": [
+            "pwd",
+            "man",
+            "uname"
+          ],
+          "explanation": "« Who am I? » veut dire « Qui suis-je ? » en anglais. uname donne le nom du système, pas le tien."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle commande affiche la date et l'heure ?",
+          "answer": "date",
+          "wrong": [
+            "time",
+            "cal",
+            "whoami"
+          ],
+          "explanation": "Attention au piège : time mesure la durée d'une commande, et cal affiche un calendrier."
+        },
+        {
+          "type": "classic",
+          "question": "Comment lire le mode d'emploi d'une commande, par exemple de ls ?",
+          "answer": "man ls",
+          "wrong": [
+            "ls man",
+            "cat ls",
+            "echo ls"
+          ],
+          "explanation": "man est l'abréviation de « manuel ». On quitte avec la touche q."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle touche magique complète toute seule les noms de fichiers et de commandes ?",
+          "answer": "Tab",
+          "wrong": [
+            "Échap",
+            "Maj",
+            "Ctrl"
+          ],
+          "explanation": "C'est la touche tabulation, à gauche du A. S'il y a plusieurs possibilités, appuie deux fois pour les voir."
+        },
+        {
+          "type": "classic",
+          "question": "Comment arrêter un programme qui tourne dans le terminal et ne veut plus s'arrêter ?",
+          "answer": "Ctrl+C",
+          "wrong": [
+            "Ctrl+L",
+            "Ctrl+S",
+            "Ctrl+Z"
+          ],
+          "explanation": "Ctrl+Z met seulement le programme en pause, et Ctrl+L nettoie l'écran."
+        }
       ]
     }
   ]

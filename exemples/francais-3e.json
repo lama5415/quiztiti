@@ -6,79 +6,616 @@
       "name": "Français 3e · Grammaire et analyse",
       "description": "Subordonnées circonstancielles, discours rapporté, modalisation : l'analyse niveau brevet.",
       "cards": [
-        { "type": "classic", "question": "Quelle subordonnée exprime la cause ? la conséquence ? Donne les conjonctions.", "answer": "Cause : parce que, puisque, comme. Conséquence : si bien que, de sorte que, au point que." },
-        { "type": "classic", "question": "Comment exprime-t-on le but ? Quel mode impose-t-il ?", "answer": "Pour que, afin que, de peur que… + subjonctif : « Je répète pour que tu comprennes. »" },
-        { "type": "classic", "question": "Comment exprime-t-on la concession (l'opposition) ?", "answer": "Bien que, quoique + subjonctif ; alors que, tandis que + indicatif : « Bien qu'il pleuve, il sort. »" },
-        { "type": "classic", "question": "Quelles subordonnées expriment la condition ?", "answer": "Si, à condition que, pourvu que, à moins que : « Si tu viens, nous irons au cinéma. »" },
-        { "type": "classic", "question": "Quels sont les trois types de discours rapporté ?", "answer": "Direct (paroles entre guillemets), indirect (subordonnée : il dit qu'il part), indirect libre (sans guillemets ni « que », mêlé au récit — fréquent chez Flaubert ou Zola)." },
-        { "type": "classic", "question": "Comment reconnaît-on le discours indirect libre ?", "answer": "Les paroles ou pensées sont rapportées sans verbe introducteur ni guillemets, mais avec les temps et pronoms du récit : « Elle hésitait. Que dirait sa mère ? »" },
-        { "type": "classic", "question": "Qu'est-ce que la modalisation ?", "answer": "Les marques du jugement de celui qui parle : adverbes (peut-être, certainement), verbes (sembler, prétendre), conditionnel, vocabulaire mélioratif ou péjoratif." },
-        { "type": "classic", "question": "Comment met-on un élément en relief (emphase) ?", "answer": "Avec un présentatif « c'est… qui/que » (« C'est lui qui a gagné ») ou un détachement repris par un pronom (« Ce livre, je l'adore »)." },
-        { "type": "classic", "question": "Quelle différence entre la nature et la fonction d'un mot ?", "answer": "La nature (classe grammaticale) est sa carte d'identité, fixe (nom, verbe, adjectif…). La fonction est son rôle dans la phrase, variable (sujet, COD, épithète…)." },
-        { "type": "classic", "question": "Qu'est-ce qu'une interrogative indirecte ?", "answer": "Une question intégrée dans une phrase, sans point d'interrogation : « Je me demande s'il viendra. »" },
-        { "type": "classic", "question": "Qu'est-ce qu'une reprise anaphorique ?", "answer": "La reprise d'un élément déjà cité pour éviter la répétition : pronom (« il »), GN (« le jeune homme », « ce dernier »)." },
-        { "type": "classic", "question": "Classe ces connecteurs : d'abord, en effet, néanmoins, par conséquent.", "answer": "D'abord : organisation. En effet : cause/justification. Néanmoins : opposition. Par conséquent : conséquence." },
-        { "type": "classic", "question": "À la voix passive, qui fait l'action ?", "answer": "Le complément d'agent (introduit par « par ») ; le sujet la subit. S'il est absent, l'auteur de l'action reste inconnu — effet souvent recherché." },
-        { "type": "classic", "question": "Analyse : « Puisque tu insistes, je resterai, mais je partirai tôt. »", "answer": "Subordonnée de cause (« puisque tu insistes »), principale (« je resterai »), coordonnée par « mais » (« je partirai tôt »)." }
+        {
+          "type": "classic",
+          "question": "Quelle subordonnée exprime la cause ? la conséquence ? Donne les conjonctions.",
+          "answer": "Cause : parce que, puisque ; conséquence : si bien que",
+          "wrong": [
+            "Cause : si bien que ; conséquence : parce que, puisque",
+            "Cause : pour que, afin que ; conséquence : bien que",
+            "Cause : quand, lorsque ; conséquence : à condition que"
+          ],
+          "explanation": "Cause : aussi « comme ». Conséquence : aussi « de sorte que », « au point que »."
+        },
+        {
+          "type": "classic",
+          "question": "Comment exprime-t-on le but ? Quel mode impose-t-il ?",
+          "answer": "« Pour que », « afin que » + subjonctif",
+          "wrong": [
+            "« Pour que », « afin que » + indicatif",
+            "« Parce que », « puisque » + indicatif",
+            "« Bien que », « quoique » + subjonctif"
+          ],
+          "explanation": "« Je répète pour que tu comprennes. » Aussi « de peur que », pour un but qu'on veut éviter."
+        },
+        {
+          "type": "classic",
+          "question": "Comment exprime-t-on la concession (l'opposition) ?",
+          "answer": "« Bien que », « quoique » + subjonctif",
+          "wrong": [
+            "« Bien que », « quoique » + indicatif",
+            "« Parce que », « comme » + indicatif",
+            "« Afin que », « pour que » + subjonctif"
+          ],
+          "explanation": "« Bien qu'il pleuve, il sort. » L'opposition s'exprime aussi avec « alors que », « tandis que » + indicatif."
+        },
+        {
+          "type": "classic",
+          "question": "Quelles subordonnées expriment la condition ?",
+          "answer": "Celles en « si », « à condition que », « pourvu que »",
+          "wrong": [
+            "Celles en « parce que », « puisque », « comme »",
+            "Celles en « si bien que », « de sorte que »",
+            "Celles en « pendant que », « dès que », « quand »"
+          ],
+          "explanation": "Aussi « à moins que ». « Si tu viens, nous irons au cinéma. » Le piège : « si bien que » exprime la conséquence."
+        },
+        {
+          "type": "classic",
+          "question": "Quels sont les trois types de discours rapporté ?",
+          "answer": "Direct, indirect, indirect libre",
+          "wrong": [
+            "Direct, inversé, narratif",
+            "Actif, passif, pronominal",
+            "Oral, écrit, indirect"
+          ],
+          "explanation": "Direct : paroles entre guillemets. Indirect : subordonnée (il dit qu'il part). Indirect libre : sans guillemets ni « que », mêlé au récit, fréquent chez Flaubert ou Zola."
+        },
+        {
+          "type": "classic",
+          "question": "Comment reconnaît-on le discours indirect libre ?",
+          "answer": "Ni guillemets ni verbe introducteur, mais les temps du récit",
+          "wrong": [
+            "Des guillemets et un verbe introducteur, au présent",
+            "Un verbe introducteur suivi de « que », sans guillemets",
+            "Des tirets de dialogue et les pronoms « je » et « tu »"
+          ],
+          "explanation": "« Elle hésitait. Que dirait sa mère ? » Les pronoms sont aussi ceux du récit : « sa mère », et non « ma mère »."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que la modalisation ?",
+          "answer": "Les marques du jugement de celui qui parle",
+          "wrong": [
+            "Les marques du pluriel dans une phrase",
+            "Les changements de mode d'un verbe",
+            "Les mots qui organisent un texte"
+          ],
+          "explanation": "Adverbes (peut-être, certainement), verbes (sembler, prétendre), conditionnel, vocabulaire mélioratif ou péjoratif."
+        },
+        {
+          "type": "classic",
+          "question": "Comment met-on un élément en relief (emphase) ?",
+          "answer": "Avec « c'est… qui » ou un détachement",
+          "wrong": [
+            "Avec la voix passive ou un infinitif",
+            "Avec « parce que » ou « puisque »",
+            "Avec des guillemets ou des parenthèses"
+          ],
+          "explanation": "« C'est lui qui a gagné » (présentatif). « Ce livre, je l'adore » (détachement repris par un pronom)."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle différence entre la nature et la fonction d'un mot ?",
+          "answer": "La nature est la classe du mot, la fonction son rôle",
+          "wrong": [
+            "La fonction est la classe du mot, la nature son rôle",
+            "La nature change selon la phrase, la fonction est fixe",
+            "La nature concerne les noms, la fonction les verbes"
+          ],
+          "explanation": "La nature est fixe, comme une carte d'identité (nom, verbe, adjectif…). La fonction varie selon la phrase (sujet, COD, épithète…)."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle phrase contient une interrogative indirecte ?",
+          "answer": "« Je me demande s'il viendra. »",
+          "wrong": [
+            "« Viendra-t-il ? »",
+            "« Il demande : “Viendra-t-il ?” »",
+            "« S'il vient, je partirai. »"
+          ],
+          "explanation": "C'est une question intégrée dans une phrase, sans point d'interrogation ni inversion du sujet. Dans « S'il vient, je partirai », le « si » exprime une condition."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une reprise anaphorique ?",
+          "answer": "Un mot qui reprend un élément déjà cité",
+          "wrong": [
+            "Un mot répété en début de phrase",
+            "Un mot qui annonce ce qui va suivre",
+            "Un mot qui s'oppose au précédent"
+          ],
+          "explanation": "Elle évite la répétition, par un pronom (« il ») ou un groupe nominal (« le jeune homme », « ce dernier »). À ne pas confondre avec l'anaphore, figure de style."
+        },
+        {
+          "type": "classic",
+          "question": "Quel lien logique exprime chacun de ces connecteurs : d'abord, en effet, néanmoins, par conséquent ?",
+          "answer": "Organisation, cause, opposition, conséquence",
+          "wrong": [
+            "Organisation, opposition, cause, conséquence",
+            "Cause, organisation, conséquence, opposition",
+            "Opposition, conséquence, cause, organisation"
+          ],
+          "explanation": "D'abord : organisation. En effet : cause ou justification. Néanmoins : opposition. Par conséquent : conséquence."
+        },
+        {
+          "type": "classic",
+          "question": "À la voix passive, qui fait l'action ?",
+          "answer": "Le complément d'agent",
+          "wrong": [
+            "Le sujet",
+            "Le COD",
+            "L'attribut du sujet"
+          ],
+          "explanation": "Il est introduit par « par » (parfois « de ») ; le sujet, lui, subit l'action. S'il est absent, l'auteur de l'action reste inconnu, un effet souvent recherché."
+        },
+        {
+          "type": "classic",
+          "question": "Quelles sont, dans l'ordre, les propositions de : « Puisque tu insistes, je resterai, mais je partirai tôt. » ?",
+          "answer": "Subordonnée de cause, principale, coordonnée",
+          "wrong": [
+            "Subordonnée de condition, principale, coordonnée",
+            "Principale, subordonnée de but, juxtaposée",
+            "Subordonnée relative, principale, juxtaposée"
+          ],
+          "explanation": "« Puisque tu insistes » (cause), « je resterai » (principale), « mais je partirai tôt » (coordonnée par « mais »)."
+        }
       ]
     },
     {
       "name": "Français 3e · Conjugaison",
       "description": "Subjonctif, conditionnel, concordance des temps et formes en -ant.",
       "cards": [
-        { "type": "classic", "question": "Comment forme-t-on le subjonctif passé ?", "answer": "Subjonctif présent de l'auxiliaire + participe passé : « bien qu'il ait fini », « avant qu'elle soit partie »." },
-        { "type": "classic", "question": "« J'espère qu'il … (venir) » et « Je veux qu'il … (venir) » : quels modes ?", "answer": "« J'espère qu'il viendra » (indicatif !) mais « je veux qu'il vienne » (subjonctif). Espérer se construit avec l'indicatif." },
-        { "type": "classic", "question": "Cite quatre valeurs du conditionnel.", "answer": "Hypothèse (« je viendrais si… »), politesse (« je voudrais »), information non confirmée (« il y aurait trois blessés »), futur dans le passé (« il a dit qu'il viendrait »)." },
-        { "type": "classic", "question": "Concordance : complète « Si tu viens… », « Si tu venais… », « Si tu étais venu… »", "answer": "Si + présent → futur (tu verras) ; si + imparfait → conditionnel présent (tu verrais) ; si + plus-que-parfait → conditionnel passé (tu aurais vu)." },
-        { "type": "classic", "question": "Comment forme-t-on le conditionnel passé ?", "answer": "Conditionnel présent de l'auxiliaire + participe passé : « j'aurais aimé », « elle serait venue »." },
-        { "type": "classic", "question": "Qu'est-ce que le gérondif et qu'exprime-t-il ?", "answer": "« En » + participe présent : « il siffle en travaillant » (simultanéité, manière, moyen). Son sujet est celui du verbe principal." },
-        { "type": "classic", "question": "« Un discours provocant » ou « provoquant » ?", "answer": "Provocant : adjectif verbal (s'accorde). Provoquant : participe présent (invariable, souvent suivi d'un complément : « provoquant la foule, il sortit »). Même piège : fatigant/fatiguant." },
-        { "type": "classic", "question": "Passé simple des verbes forts : naître, vivre, tenir (3e pers. sing. et plur.) ?", "answer": "Il naquit / ils naquirent ; il vécut / ils vécurent ; il tint / ils tinrent." },
-        { "type": "classic", "question": "Mets à la voix passive en gardant le temps : « Le jury remettra les prix. »", "answer": "« Les prix seront remis par le jury. » (L'auxiliaire être prend le temps du verbe actif.)" },
-        { "type": "classic", "question": "Ordre des pronoms à l'impératif : dis-le à moi → ? Ne dis pas cela à moi → ?", "answer": "« Dis-le-moi » (pronoms après, traits d'union) ; « Ne me le dis pas » (pronoms avant à la forme négative)." },
-        { "type": "classic", "question": "Quel est l'intérêt du présent de narration dans un récit au passé ?", "answer": "Rendre la scène plus vivante, comme si elle se déroulait sous nos yeux : « Soudain, il ouvre la porte… »" },
-        { "type": "classic", "question": "Qu'exprime le futur antérieur ?", "answer": "Une action future antérieure à une autre action future : « Quand tu auras terminé, tu me rendras ta copie. »" },
-        { "type": "classic", "question": "Subjonctif présent de « faire », « pouvoir » et « savoir » (qu'il…) ?", "answer": "Qu'il fasse, qu'il puisse, qu'il sache." }
+        {
+          "type": "classic",
+          "question": "Comment forme-t-on le subjonctif passé ?",
+          "answer": "Auxiliaire au subjonctif présent + participe passé",
+          "wrong": [
+            "Auxiliaire à l'imparfait + participe passé",
+            "Auxiliaire au conditionnel présent + participe passé",
+            "Auxiliaire au passé simple + participe passé"
+          ],
+          "explanation": "« Bien qu'il ait fini », « avant qu'elle soit partie »."
+        },
+        {
+          "type": "classic",
+          "question": "« J'espère qu'il … (venir) » et « Je veux qu'il … (venir) » : quels modes ?",
+          "answer": "Indicatif (viendra), puis subjonctif (vienne)",
+          "wrong": [
+            "Subjonctif (vienne), puis indicatif (viendra)",
+            "Subjonctif (vienne) dans les deux cas",
+            "Indicatif (viendra) dans les deux cas"
+          ],
+          "explanation": "« J'espère qu'il viendra », mais « je veux qu'il vienne ». Espérer se construit avec l'indicatif : c'est le piège !"
+        },
+        {
+          "type": "classic",
+          "question": "Cite quatre valeurs du conditionnel.",
+          "answer": "Hypothèse (« je viendrais si… »), politesse (« je voudrais »), information non confirmée (« il y aurait trois blessés »), futur dans le passé (« il a dit qu'il viendrait »)."
+        },
+        {
+          "type": "classic",
+          "question": "Concordance : complète avec le verbe voir « Si tu viens, … », « Si tu venais, … », « Si tu étais venu, … »",
+          "answer": "Tu verras ; tu verrais ; tu aurais vu",
+          "wrong": [
+            "Tu verrais ; tu verras ; tu aurais vu",
+            "Tu verras ; tu aurais vu ; tu verrais",
+            "Tu vois ; tu voyais ; tu avais vu"
+          ],
+          "explanation": "Si + présent → futur ; si + imparfait → conditionnel présent ; si + plus-que-parfait → conditionnel passé."
+        },
+        {
+          "type": "classic",
+          "question": "Comment forme-t-on le conditionnel passé ?",
+          "answer": "Auxiliaire au conditionnel présent + participe passé",
+          "wrong": [
+            "Auxiliaire au futur + participe passé",
+            "Auxiliaire au subjonctif présent + participe passé",
+            "Auxiliaire à l'imparfait + participe passé"
+          ],
+          "explanation": "« J'aurais aimé », « elle serait venue »."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que le gérondif et qu'exprime-t-il ?",
+          "answer": "« En » + participe présent : simultanéité, manière, moyen",
+          "wrong": [
+            "« En » + participe passé : antériorité, cause",
+            "« Pour » + infinitif : but, intention",
+            "Participe présent seul : ordre, conseil"
+          ],
+          "explanation": "« Il siffle en travaillant. » Son sujet est celui du verbe principal."
+        },
+        {
+          "type": "classic",
+          "question": "« Un discours provocant » ou « provoquant » ?",
+          "answer": "« Un discours provocant »",
+          "wrong": [
+            "« Un discours provoquant »",
+            "Les deux sont corrects"
+          ],
+          "explanation": "Provocant : adjectif verbal (s'accorde). Provoquant : participe présent, invariable, souvent suivi d'un complément : « provoquant la foule, il sortit ». Même piège : fatigant/fatiguant."
+        },
+        {
+          "type": "classic",
+          "question": "Passé simple des verbes forts : naître, vivre, tenir (3e pers. sing. et plur.) ?",
+          "answer": "Naquit, naquirent ; vécut, vécurent ; tint, tinrent",
+          "wrong": [
+            "Naissa, naissèrent ; viva, vivèrent ; tena, tenèrent",
+            "Naquit, naquirent ; vivit, vivirent ; tenit, tenirent",
+            "Naquut, naquurent ; vécut, vécurent ; tint, tindrent"
+          ],
+          "explanation": "Il naquit, ils naquirent ; il vécut, ils vécurent ; il tint, ils tinrent."
+        },
+        {
+          "type": "classic",
+          "question": "Mets à la voix passive en gardant le temps : « Le jury remettra les prix. »",
+          "answer": "Les prix seront remis par le jury",
+          "wrong": [
+            "Les prix sont remis par le jury",
+            "Les prix seraient remis par le jury",
+            "Les prix auront été remis par le jury"
+          ],
+          "explanation": "L'auxiliaire être prend le temps du verbe actif : « remettra » est au futur, donc « seront »."
+        },
+        {
+          "type": "classic",
+          "question": "Ordre des pronoms à l'impératif : dis-le à moi → ? Ne dis pas cela à moi → ?",
+          "answer": "« Dis-le-moi » ; « Ne me le dis pas »",
+          "wrong": [
+            "« Dis-moi-le » ; « Ne dis-le-moi pas »",
+            "« Dis-le-moi » ; « Ne le me dis pas »",
+            "« Me le dis » ; « Ne me le dis pas »"
+          ],
+          "explanation": "À l'affirmatif, les pronoms suivent le verbe avec des traits d'union. À la forme négative, ils passent avant."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est l'intérêt du présent de narration dans un récit au passé ?",
+          "answer": "Rendre la scène plus vivante",
+          "wrong": [
+            "Montrer que l'action se répète",
+            "Exprimer une vérité générale",
+            "Situer l'action après le récit"
+          ],
+          "explanation": "L'action semble se dérouler sous nos yeux : « Soudain, il ouvre la porte… »"
+        },
+        {
+          "type": "classic",
+          "question": "Qu'exprime le futur antérieur ?",
+          "answer": "Une action future achevée avant une autre action future",
+          "wrong": [
+            "Une action future qui suit une autre action future",
+            "Une action passée achevée avant une autre action passée",
+            "Une action future soumise à une condition"
+          ],
+          "explanation": "« Quand tu auras terminé, tu me rendras ta copie. »"
+        },
+        {
+          "type": "classic",
+          "question": "Subjonctif présent de « faire », « pouvoir » et « savoir » (qu'il…) ?",
+          "answer": "Qu'il fasse, qu'il puisse, qu'il sache",
+          "wrong": [
+            "Qu'il faise, qu'il peuve, qu'il save",
+            "Qu'il fait, qu'il peut, qu'il sait",
+            "Qu'il fasse, qu'il peuve, qu'il sache"
+          ],
+          "explanation": "Ce sont trois radicaux irréguliers : fass-, puiss-, sach-."
+        }
       ]
     },
     {
       "name": "Français 3e · Orthographe et accords",
       "description": "Participes passés difficiles, quoique/quoi que, accords des nombres : les pièges du brevet.",
       "cards": [
-        { "type": "classic", "question": "« Des efforts, il en a fait » : pourquoi pas d'accord ?", "answer": "Le COD repris par « en » ne commande jamais l'accord : « il en a fait » (invariable)." },
-        { "type": "classic", "question": "« Les chaleurs qu'il a fait » : pourquoi « fait » est-il invariable ?", "answer": "Avec un verbe impersonnel (il a fait chaud, il a fallu), le participe reste invariable." },
-        { "type": "classic", "question": "« Elles se sont succédé » ou « succédées » ?", "answer": "« Succédé » invariable : se = COI (succéder À quelqu'un), et le participe des pronominaux ne s'accorde qu'avec un COD placé avant." },
-        { "type": "classic", "question": "« Elles se sont lavées » vs « elles se sont lavé les mains » : explique.", "answer": "1er cas : se = COD avant → accord. 2e cas : le COD « les mains » est après → pas d'accord." },
-        { "type": "classic", "question": "« quoique » ou « quoi que » ?", "answer": "Quoique = bien que (« quoiqu'il soit tard »). Quoi que = quelle que soit la chose que (« quoi que tu fasses »)." },
-        { "type": "classic", "question": "« quelques » ou « quels que » dans : « … soient tes doutes » ?", "answer": "« Quels que soient tes doutes » : devant le verbe être au subjonctif, on écrit quel(s)/quelle(s) que, accordé avec le sujet." },
-        { "type": "classic", "question": "« davantage » ou « d'avantages » ?", "answer": "Davantage = plus (« travaille davantage »). D'avantages = des bénéfices (« ce poste offre beaucoup d'avantages »)." },
-        { "type": "classic", "question": "Écris en lettres : 80, puis 83. Et 200, puis 203 ?", "answer": "Quatre-vingts (avec s) mais quatre-vingt-trois (sans s) ; deux cents mais deux cent trois. Vingt et cent prennent un s seulement s'ils terminent le nombre." },
-        { "type": "classic", "question": "« Une heure et demie » ou « et demi » ? « La mi-temps » ?", "answer": "Une heure et demie (demi s'accorde en genre après le nom) ; mais midi et demi. Mi- est toujours invariable (la mi-temps)." },
-        { "type": "classic", "question": "« malgré » prend-il un s ? Et « parmi » ?", "answer": "Jamais : malgré et parmi sont invariables et sans s final. (De même : toujours, cependant, néanmoins… s'écrivent d'un bloc.)" },
-        { "type": "classic", "question": "« c'en », « s'en » ou « sans » dans : « … est trop ! » ?", "answer": "« C'en est trop » (= cela en est trop). S'en : il s'en souvient. Sans : sans effort." },
-        { "type": "classic", "question": "Le participe présent s'accorde-t-il ?", "answer": "Jamais : « les élèves travaillant sérieusement réussiront ». Seul l'adjectif verbal s'accorde : « des élèves travailleurs »… enfin, « travaillants » n'existe pas — d'où l'importance de distinguer !" },
-        { "type": "classic", "question": "« -é », « -er » ou « -ez » : quelle méthode infaillible ?", "answer": "Remplacer par « prendre/pris » : infinitif → -er ; participe → -é. Et -ez = terminaison de « vous » (vous chantez)." },
-        { "type": "classic", "question": "« près de » ou « prêt à » ?", "answer": "Près de = sur le point de / proche (invariable) : « elle est près de réussir ». Prêt à = préparé à (s'accorde) : « elle est prête à partir »." }
+        {
+          "type": "classic",
+          "question": "« Des efforts, il en a fait » : pourquoi pas d'accord ?",
+          "answer": "Le COD est « en », qui ne commande pas l'accord",
+          "wrong": [
+            "Le sujet « il » est au masculin singulier",
+            "Le COD « efforts » est placé après le verbe",
+            "Le verbe « faire » n'a pas de participe passé"
+          ],
+          "explanation": "Le COD repris par « en » laisse le participe invariable : « il en a fait »."
+        },
+        {
+          "type": "classic",
+          "question": "« Les chaleurs qu'il a fait » : pourquoi « fait » est-il invariable ?",
+          "answer": "Le verbe est impersonnel",
+          "wrong": [
+            "Le COD est placé après le verbe",
+            "Le sujet « il » désigne une personne",
+            "« Chaleurs » est un nom masculin"
+          ],
+          "explanation": "Avec un verbe impersonnel (il a fait chaud, il a fallu), le participe reste invariable."
+        },
+        {
+          "type": "classic",
+          "question": "« Elles se sont succédé » ou « succédées » ?",
+          "answer": "« Succédé », car « se » est COI",
+          "wrong": [
+            "« Succédées », car « se » est COD",
+            "« Succédées », car le sujet est féminin pluriel",
+            "« Succédé », car le verbe est impersonnel"
+          ],
+          "explanation": "On succède À quelqu'un : « se » est COI. Le participe de ces pronominaux ne s'accorde qu'avec un COD placé avant."
+        },
+        {
+          "type": "classic",
+          "question": "« Elles se sont lavées », mais « elles se sont lavé les mains » : pourquoi ?",
+          "answer": "« Se » est COD avant le verbe ; « les mains » est COD après",
+          "wrong": [
+            "« Se » est COI avant le verbe ; « les mains » est COD avant",
+            "« Se » est sujet du verbe ; « les mains » est attribut",
+            "« Lavées » est un adjectif ; « lavé » est un infinitif"
+          ],
+          "explanation": "Avec « se » COD placé avant : accord. Avec le COD « les mains » placé après : pas d'accord."
+        },
+        {
+          "type": "classic",
+          "question": "« quoique » ou « quoi que » : quelle phrase est bien écrite ?",
+          "answer": "Quoiqu'il soit tard, reste, quoi que tu fasses",
+          "wrong": [
+            "Quoi qu'il soit tard, reste, quoique tu fasses",
+            "Quoiqu'il soit tard, reste, quoique tu fasses",
+            "Quoi qu'il soit tard, reste, quoi que tu fasses"
+          ],
+          "explanation": "Quoique = bien que. Quoi que = quelle que soit la chose que."
+        },
+        {
+          "type": "classic",
+          "question": "Complète : « … soient tes doutes, continue. »",
+          "answer": "Quels que",
+          "wrong": [
+            "Quelques",
+            "Quelque",
+            "Quelles que"
+          ],
+          "explanation": "« Quels que soient tes doutes » : devant le verbe être au subjonctif, on écrit quel(s)/quelle(s) que, accordé avec le sujet, ici « doutes », masculin pluriel."
+        },
+        {
+          "type": "classic",
+          "question": "« davantage » ou « d'avantages » : quelle est la différence ?",
+          "answer": "Davantage = plus ; d'avantages = des bénéfices",
+          "wrong": [
+            "Davantage = des bénéfices ; d'avantages = plus",
+            "Davantage = avant ; d'avantages = après",
+            "Aucune différence, ce sont deux orthographes"
+          ],
+          "explanation": "« Travaille davantage. » « Ce poste offre beaucoup d'avantages. »"
+        },
+        {
+          "type": "classic",
+          "question": "Écris en lettres : 80, puis 83. Et 200, puis 203 ?",
+          "answer": "Quatre-vingts, quatre-vingt-trois ; deux cents, deux cent trois",
+          "wrong": [
+            "Quatre-vingt, quatre-vingts-trois ; deux cent, deux cents trois",
+            "Quatre-vingts, quatre-vingts-trois ; deux cents, deux cents trois",
+            "Quatre-vingt, quatre-vingt-trois ; deux cent, deux cent trois"
+          ],
+          "explanation": "Vingt et cent prennent un s quand ils sont multipliés et terminent le nombre. L'orthographe rectifiée de 1990 accepte aussi « deux-cent-trois »."
+        },
+        {
+          "type": "classic",
+          "question": "« Une heure et demie » ou « et demi » ? « La mi-temps » ou « la mie-temps » ?",
+          "answer": "Une heure et demie ; la mi-temps",
+          "wrong": [
+            "Une heure et demi ; la mi-temps",
+            "Une heure et demie ; la mie-temps",
+            "Une heure et demies ; la mi-temps"
+          ],
+          "explanation": "Après le nom, « demi » s'accorde en genre ; mais on écrit « midi et demi » et « une demi-heure ». « Mi- » est toujours invariable."
+        },
+        {
+          "type": "classic",
+          "question": "« malgré » prend-il un s ? Et « parmi » ?",
+          "answer": "Non, ni l'un ni l'autre",
+          "wrong": [
+            "Oui, tous les deux",
+            "« Malgré » non, « parmi » oui",
+            "« Malgré » oui, « parmi » non"
+          ],
+          "explanation": "Malgré et parmi sont invariables, sans s final. À l'inverse, « toujours », « néanmoins » et « hormis » se terminent par un s."
+        },
+        {
+          "type": "classic",
+          "question": "« c'en », « s'en » ou « sans » dans : « … est trop ! » ?",
+          "answer": "C'en",
+          "wrong": [
+            "S'en",
+            "Sans",
+            "Sent"
+          ],
+          "explanation": "« C'en est trop » = cela en est trop. S'en : il s'en souvient. Sans : sans effort."
+        },
+        {
+          "type": "classic",
+          "question": "Le participe présent s'accorde-t-il ?",
+          "answer": "Non, jamais",
+          "wrong": [
+            "Oui, avec le sujet",
+            "Oui, avec le COD placé avant",
+            "Oui, mais seulement au pluriel"
+          ],
+          "explanation": "« Les élèves travaillant sérieusement réussiront. » Seul l'adjectif verbal s'accorde : « des histoires amusantes », mais « des histoires amusant les enfants »."
+        },
+        {
+          "type": "classic",
+          "question": "« -é », « -er » ou « -ez » : quelle méthode infaillible ?",
+          "answer": "Remplacer par « prendre », « pris » ou « prenez »",
+          "wrong": [
+            "Remplacer par « chanter », « chanté » ou « chantez »",
+            "Regarder si le sujet est au pluriel",
+            "Chercher le féminin du mot"
+          ],
+          "explanation": "« Prendre » → -er (infinitif) ; « pris » → -é (participe) ; « prenez » → -ez, la terminaison de « vous » (vous chantez)."
+        },
+        {
+          "type": "classic",
+          "question": "« près de » ou « prêt à » : quelle phrase est bien écrite ?",
+          "answer": "Elle est près de réussir et prête à partir",
+          "wrong": [
+            "Elle est prête de réussir et près à partir",
+            "Elle est prêt de réussir et prête à partir",
+            "Elle est près de réussir et près à partir"
+          ],
+          "explanation": "Près de = sur le point de, proche de (invariable). Prêt à = préparé à (s'accorde)."
+        }
       ]
     },
     {
       "name": "Français 3e · Vocabulaire, figures et argumentation",
       "description": "Figures de style avancées, ironie, implicite et vocabulaire de l'argumentation — l'attirail du brevet.",
       "cards": [
-        { "type": "classic", "question": "Qu'est-ce qu'une métonymie ? Donne deux exemples.", "answer": "Désigner une chose par une autre qui lui est liée : « boire un verre » (le contenant), « lire un Zola » (l'auteur pour l'œuvre), « les voiles s'éloignent » (la partie pour le tout)." },
-        { "type": "classic", "question": "Qu'est-ce que l'ironie et l'antiphrase ?", "answer": "Dire le contraire de ce qu'on pense pour se moquer : « Quel temps magnifique ! » sous une pluie battante. L'antiphrase est l'arme principale de l'ironie." },
-        { "type": "classic", "question": "Qu'est-ce qu'une allégorie ?", "answer": "La représentation concrète d'une idée abstraite, souvent personnifiée : la Mort et sa faux, la Justice et sa balance, Marianne pour la République." },
-        { "type": "classic", "question": "Qu'est-ce qu'un chiasme ?", "answer": "Une construction en miroir (AB/BA) : « Il faut manger pour vivre et non vivre pour manger. »" },
-        { "type": "classic", "question": "Quelle différence entre allitération et assonance ?", "answer": "Allitération : répétition de consonnes (« Pour qui sont ces serpents qui sifflent sur vos têtes ? »). Assonance : répétition de voyelles." },
-        { "type": "classic", "question": "Litote ou euphémisme : « Il n'est pas très malin » et « il nous a quittés » ?", "answer": "« Pas très malin » : litote (dire moins pour faire entendre plus). « Il nous a quittés » : euphémisme (adoucir une réalité pénible)." },
-        { "type": "classic", "question": "Définis : thèse, argument, exemple.", "answer": "Thèse : l'opinion défendue. Argument : la raison qui la soutient. Exemple : le fait concret qui illustre l'argument." },
-        { "type": "classic", "question": "Quelle différence entre convaincre et persuader ?", "answer": "Convaincre s'adresse à la raison (arguments logiques) ; persuader joue sur les sentiments (émotion, peur, pitié)." },
-        { "type": "classic", "question": "Donne des connecteurs pour : ajouter une idée, opposer, conclure.", "answer": "Ajouter : de plus, en outre. Opposer : cependant, néanmoins, en revanche. Conclure : ainsi, en définitive, par conséquent." },
-        { "type": "classic", "question": "Qu'est-ce qu'un terme mélioratif ? péjoratif ?", "answer": "Mélioratif : valorisant (une demeure, un parfum délicat). Péjoratif : dévalorisant (une bicoque, une odeur). Ils révèlent le jugement de l'auteur." },
-        { "type": "classic", "question": "Quelle différence entre l'explicite et l'implicite ?", "answer": "Explicite : dit clairement. Implicite : suggéré, à déduire (sous-entendu, présupposé). « Tu as encore oublié » présuppose que ce n'est pas la première fois." },
-        { "type": "classic", "question": "Caractérise les registres satirique, polémique et didactique.", "answer": "Satirique : se moquer pour critiquer. Polémique : attaquer violemment une opinion. Didactique : instruire, expliquer." },
-        { "type": "classic", "question": "« La Ville lumière », « le billet vert » : quelle figure ?", "answer": "Des périphrases (Paris, le dollar) : on remplace le mot par une expression descriptive." },
-        { "type": "classic", "question": "À quoi sert de repérer les champs lexicaux dans une analyse de texte ?", "answer": "Ils révèlent les thèmes et la tonalité : un champ lexical de l'ombre et du froid installe une atmosphère inquiétante — un bon réflexe pour le brevet." }
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une métonymie ? Donne deux exemples.",
+          "answer": "Désigner une chose par une autre qui lui est liée",
+          "wrong": [
+            "Désigner une chose par son contraire",
+            "Comparer deux choses à l'aide de « comme »",
+            "Attribuer des traits humains à une chose"
+          ],
+          "explanation": "« Boire un verre » (le contenant), « lire un Zola » (l'auteur pour l'œuvre). « Les voiles s'éloignent » (la partie pour le tout) est un cas particulier : la synecdoque."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que l'ironie et l'antiphrase ?",
+          "answer": "Dire le contraire de ce qu'on pense, pour se moquer",
+          "wrong": [
+            "Dire moins que ce qu'on pense, pour suggérer plus",
+            "Dire plus que ce qu'on pense, pour impressionner",
+            "Dire ce qu'on pense avec douceur, pour ne pas blesser"
+          ],
+          "explanation": "« Quel temps magnifique ! » sous une pluie battante. L'antiphrase est l'arme principale de l'ironie."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une allégorie ?",
+          "answer": "La représentation concrète d'une idée abstraite",
+          "wrong": [
+            "La description abstraite d'un objet concret",
+            "Une histoire courte avec une morale",
+            "Une exagération qui fait sourire"
+          ],
+          "explanation": "Elle est souvent personnifiée : la Mort et sa faux, la Justice et sa balance, Marianne pour la République."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un chiasme ?",
+          "answer": "Une construction en miroir (AB/BA)",
+          "wrong": [
+            "Une construction parallèle (AB/AB)",
+            "Une répétition en début de phrase (A…/A…)",
+            "Une suite de mots de plus en plus forts"
+          ],
+          "explanation": "« Il faut manger pour vivre et non vivre pour manger. »"
+        },
+        {
+          "type": "classic",
+          "question": "Quelle différence entre allitération et assonance ?",
+          "answer": "Allitération : consonnes ; assonance : voyelles",
+          "wrong": [
+            "Allitération : voyelles ; assonance : consonnes",
+            "Allitération : mots ; assonance : phrases",
+            "Allitération : début du vers ; assonance : fin du vers"
+          ],
+          "explanation": "Ce sont des répétitions de sons. Allitération en s : « Pour qui sont ces serpents qui sifflent sur vos têtes ? » (Racine)."
+        },
+        {
+          "type": "classic",
+          "question": "Litote ou euphémisme : « Il n'est pas très malin » et « il nous a quittés » ?",
+          "answer": "Litote, puis euphémisme",
+          "wrong": [
+            "Euphémisme, puis litote",
+            "Hyperbole, puis euphémisme",
+            "Litote, puis antiphrase"
+          ],
+          "explanation": "« Pas très malin » : dire moins pour faire entendre plus. « Il nous a quittés » : adoucir une réalité pénible."
+        },
+        {
+          "type": "classic",
+          "question": "Définis : thèse, argument, exemple.",
+          "answer": "Thèse : opinion ; argument : raison ; exemple : fait concret",
+          "wrong": [
+            "Thèse : raison ; argument : opinion ; exemple : fait concret",
+            "Thèse : fait concret ; argument : opinion ; exemple : raison",
+            "Thèse : opinion ; argument : fait concret ; exemple : raison"
+          ],
+          "explanation": "L'argument soutient la thèse, et l'exemple illustre l'argument."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle différence entre convaincre et persuader ?",
+          "answer": "Convaincre vise la raison, persuader les sentiments",
+          "wrong": [
+            "Persuader vise la raison, convaincre les sentiments",
+            "Convaincre se fait à l'écrit, persuader à l'oral",
+            "Convaincre utilise des exemples, persuader des arguments"
+          ],
+          "explanation": "Convaincre : arguments logiques. Persuader : émotion, peur, pitié."
+        },
+        {
+          "type": "classic",
+          "question": "Donne des connecteurs pour : ajouter une idée, opposer, conclure.",
+          "answer": "Ajouter : de plus, en outre. Opposer : cependant, néanmoins, en revanche. Conclure : ainsi, en définitive, par conséquent."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un terme mélioratif ? péjoratif ?",
+          "answer": "Mélioratif : valorisant ; péjoratif : dévalorisant",
+          "wrong": [
+            "Mélioratif : dévalorisant ; péjoratif : valorisant",
+            "Mélioratif : soutenu ; péjoratif : familier",
+            "Mélioratif : exagéré ; péjoratif : atténué"
+          ],
+          "explanation": "Mélioratif : une demeure, un parfum délicat. Péjoratif : une bicoque, une puanteur. Ils révèlent le jugement de l'auteur."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle différence entre l'explicite et l'implicite ?",
+          "answer": "Explicite : dit clairement ; implicite : à déduire",
+          "wrong": [
+            "Explicite : à déduire ; implicite : dit clairement",
+            "Explicite : écrit ; implicite : dit à l'oral",
+            "Explicite : vrai ; implicite : faux"
+          ],
+          "explanation": "L'implicite est suggéré (sous-entendu, présupposé). « Tu as encore oublié » présuppose que ce n'est pas la première fois."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le but, dans l'ordre, des registres satirique, polémique et didactique ?",
+          "answer": "Se moquer, attaquer, instruire",
+          "wrong": [
+            "Attaquer, instruire, se moquer",
+            "Émouvoir, faire peur, instruire",
+            "Se moquer, instruire, émouvoir"
+          ],
+          "explanation": "Satirique : se moquer pour critiquer. Polémique : attaquer violemment une opinion. Didactique : instruire, expliquer."
+        },
+        {
+          "type": "classic",
+          "question": "« La Ville lumière », « le billet vert » : quelle figure ?",
+          "answer": "Une périphrase",
+          "wrong": [
+            "Une litote",
+            "Une hyperbole",
+            "Un oxymore"
+          ],
+          "explanation": "Paris et le dollar : on remplace le mot par une expression descriptive."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi sert de repérer les champs lexicaux dans une analyse de texte ?",
+          "answer": "À dégager les thèmes et la tonalité du texte",
+          "wrong": [
+            "À trouver la date d'écriture du texte",
+            "À compter les propositions du texte",
+            "À repérer les temps verbaux du texte"
+          ],
+          "explanation": "Un champ lexical de l'ombre et du froid installe une atmosphère inquiétante. Un bon réflexe pour le brevet !"
+        }
       ]
     }
   ]

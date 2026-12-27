@@ -6,78 +6,606 @@
       "name": "Maths 3e · Arithmétique et racines",
       "description": "Nombres premiers, décomposition, fractions irréductibles, racines carrées et puissances.",
       "cards": [
-        { "type": "classic", "question": "Qu'est-ce qu'un nombre premier ? Cite tous ceux inférieurs à 20.", "answer": "Un entier qui a exactement deux diviseurs : 1 et lui-même. Liste : 2, 3, 5, 7, 11, 13, 17, 19." },
-        { "type": "classic", "question": "1 est-il un nombre premier ? Et 2 ?", "answer": "1 non (un seul diviseur). 2 oui — c'est le seul nombre premier pair." },
-        { "type": "classic", "question": "Décompose 60 en produit de facteurs premiers.", "answer": "60 = 2 × 2 × 3 × 5 = 2² × 3 × 5." },
-        { "type": "classic", "question": "Qu'est-ce qu'une fraction irréductible ?", "answer": "Une fraction qu'on ne peut plus simplifier : numérateur et dénominateur n'ont aucun diviseur commun autre que 1." },
-        { "type": "classic", "question": "Rends 84/126 irréductible.", "answer": "84 = 2²×3×7 et 126 = 2×3²×7 → on simplifie par 2×3×7 = 42 : 84/126 = 2/3." },
-        { "type": "classic", "question": "On veut partager exactement 24 croissants et 36 pains au chocolat en paniers identiques. Combien de paniers au maximum ?", "answer": "12 paniers (le plus grand diviseur commun de 24 et 36), avec 2 croissants et 3 pains au chocolat chacun." },
-        { "type": "classic", "question": "Qu'est-ce que la racine carrée d'un nombre positif a ?", "answer": "Le nombre positif dont le carré vaut a : √a × √a = a." },
-        { "type": "classic", "question": "Que valent √49, √100 et √1 ?", "answer": "7, 10 et 1." },
-        { "type": "classic", "question": "√2 est-il un nombre décimal ?", "answer": "Non : √2 ≈ 1,414… avec une infinité de décimales sans période. C'est un nombre irrationnel." },
-        { "type": "classic", "question": "Cite les carrés parfaits jusqu'à 144.", "answer": "1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144. (Les connaître accélère Pythagore !)" },
-        { "type": "classic", "question": "Simplifie 2³ × 2⁴.", "answer": "2⁷ = 128 (même base : on additionne les exposants)." },
-        { "type": "classic", "question": "Écris 0,000 052 en notation scientifique.", "answer": "5,2 × 10⁻⁵." },
-        { "type": "classic", "question": "Combien y a-t-il de nanosecondes (10⁻⁹ s) dans une milliseconde (10⁻³ s) ?", "answer": "10⁻³ ÷ 10⁻⁹ = 10⁶ : un million." }
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un nombre premier ?",
+          "answer": "Un entier qui a exactement deux diviseurs",
+          "wrong": [
+            "Un entier impair",
+            "Un entier qui n'a aucun diviseur",
+            "Un entier divisible seulement par 2"
+          ],
+          "explanation": "Ses deux diviseurs sont 1 et lui-même. Ceux inférieurs à 20 : 2, 3, 5, 7, 11, 13, 17, 19. Le piège : 9 et 15 sont impairs mais pas premiers."
+        },
+        {
+          "type": "classic",
+          "question": "1 est-il un nombre premier ? Et 2 ?",
+          "answer": "1 non, 2 oui",
+          "wrong": [
+            "1 oui, 2 non",
+            "Oui pour les deux",
+            "Non pour les deux"
+          ],
+          "explanation": "1 n'a qu'un seul diviseur. 2 en a deux : c'est le seul nombre premier pair."
+        },
+        {
+          "type": "classic",
+          "question": "Décompose 60 en produit de facteurs premiers.",
+          "answer": "2² × 3 × 5",
+          "wrong": [
+            "4 × 15",
+            "2 × 3 × 5",
+            "2² × 15"
+          ],
+          "explanation": "60 = 2 × 2 × 3 × 5. Il faut que tous les facteurs soient premiers : ni 4 ni 15 ne le sont."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une fraction irréductible ?",
+          "answer": "Une fraction qu'on ne peut plus simplifier",
+          "wrong": [
+            "Une fraction plus petite que 1",
+            "Une fraction dont le numérateur vaut 1",
+            "Une fraction sans écriture décimale exacte"
+          ],
+          "explanation": "Son numérateur et son dénominateur n'ont aucun diviseur commun autre que 1."
+        },
+        {
+          "type": "classic",
+          "question": "Rends 84/126 irréductible.",
+          "answer": "2/3",
+          "wrong": [
+            "42/63",
+            "3/2",
+            "4/6"
+          ],
+          "explanation": "84 = 2² × 3 × 7 et 126 = 2 × 3² × 7. On simplifie par 2 × 3 × 7 = 42. 42/63 et 4/6 sont égales à 84/126, mais pas irréductibles."
+        },
+        {
+          "type": "classic",
+          "question": "On veut partager exactement 24 croissants et 36 pains au chocolat en paniers identiques. Combien de paniers au maximum ?",
+          "answer": "12 paniers",
+          "wrong": [
+            "6 paniers",
+            "24 paniers",
+            "72 paniers"
+          ],
+          "explanation": "12 est le plus grand diviseur commun de 24 et 36. Chaque panier contient 2 croissants et 3 pains au chocolat."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que la racine carrée d'un nombre positif a ?",
+          "answer": "Le nombre positif dont le carré vaut a",
+          "wrong": [
+            "Le nombre positif égal à la moitié de a",
+            "Le nombre positif égal au carré de a",
+            "Le nombre positif dont le double vaut a"
+          ],
+          "explanation": "Autrement dit : √a × √a = a."
+        },
+        {
+          "type": "classic",
+          "question": "Que valent √49, √100 et √1 ?",
+          "answer": "7 ; 10 ; 1",
+          "wrong": [
+            "24,5 ; 50 ; 0,5",
+            "7 ; 50 ; 1",
+            "9 ; 10 ; 0"
+          ],
+          "explanation": "Car 7² = 49, 10² = 100 et 1² = 1."
+        },
+        {
+          "type": "classic",
+          "question": "√2 est-il un nombre décimal ?",
+          "answer": "Non, ses décimales ne s'arrêtent jamais",
+          "wrong": [
+            "Oui, il vaut exactement 1,414",
+            "Oui, il vaut exactement 1",
+            "Oui, il vaut exactement 1,5"
+          ],
+          "explanation": "√2 ≈ 1,414… avec une infinité de décimales sans période. C'est un nombre irrationnel."
+        },
+        {
+          "type": "classic",
+          "question": "Cite les carrés parfaits jusqu'à 144.",
+          "answer": "1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144. (Les connaître accélère Pythagore !)"
+        },
+        {
+          "type": "classic",
+          "question": "Simplifie 2³ × 2⁴.",
+          "answer": "2⁷",
+          "wrong": [
+            "2¹²",
+            "4⁷",
+            "4¹²"
+          ],
+          "explanation": "Même base : on additionne les exposants. 2⁷ = 128."
+        },
+        {
+          "type": "classic",
+          "question": "Écris 0,000 052 en notation scientifique.",
+          "answer": "5,2 × 10⁻⁵",
+          "wrong": [
+            "5,2 × 10⁵",
+            "5,2 × 10⁻⁴",
+            "52 × 10⁻⁶"
+          ],
+          "explanation": "On décale la virgule de 5 rangs. 52 × 10⁻⁶ est égal au nombre, mais 52 n'est pas compris entre 1 et 10."
+        },
+        {
+          "type": "classic",
+          "question": "Combien y a-t-il de nanosecondes (10⁻⁹ s) dans une milliseconde (10⁻³ s) ?",
+          "answer": "Un million (10⁶)",
+          "wrong": [
+            "Un millier (10³)",
+            "Un milliard (10⁹)",
+            "Mille milliards (10¹²)"
+          ],
+          "explanation": "10⁻³ ÷ 10⁻⁹ = 10⁻³⁺⁹ = 10⁶."
+        }
       ]
     },
     {
       "name": "Maths 3e · Calcul littéral, équations et fonctions",
       "description": "Double distributivité, factorisation, équations produit, fonctions linéaires et affines.",
       "cards": [
-        { "type": "classic", "question": "Développe : (x + 2)(x + 3)", "answer": "x² + 3x + 2x + 6 = x² + 5x + 6. (Chaque terme de la 1re parenthèse multiplie chaque terme de la 2e.)" },
-        { "type": "classic", "question": "Développe : (2x + 1)(x − 4)", "answer": "2x² − 8x + x − 4 = 2x² − 7x − 4." },
-        { "type": "classic", "question": "Factorise : 5x² + 10x", "answer": "5x(x + 2) — on repère le facteur commun 5x." },
-        { "type": "classic", "question": "Développe (a + b)² avec l'identité remarquable.", "answer": "a² + 2ab + b². (Et (a − b)² = a² − 2ab + b² ; (a+b)(a−b) = a² − b².)" },
-        { "type": "classic", "question": "Résous l'équation produit : (x − 2)(x + 5) = 0", "answer": "Un produit est nul si l'un des facteurs est nul : x = 2 ou x = −5." },
-        { "type": "classic", "question": "Résous : 4x − 7 = 2x + 9", "answer": "4x − 2x = 9 + 7 → 2x = 16 → x = 8." },
-        { "type": "classic", "question": "Qu'est-ce que l'image et l'antécédent pour une fonction ?", "answer": "Si f(2) = 7 : 7 est l'image de 2, et 2 est un antécédent de 7. (Une image unique, mais parfois plusieurs antécédents.)" },
-        { "type": "classic", "question": "Soit f(x) = 2x + 3. Calcule f(5).", "answer": "f(5) = 2 × 5 + 3 = 13." },
-        { "type": "classic", "question": "Soit f(x) = 2x + 3. Quel est l'antécédent de 11 ?", "answer": "On résout 2x + 3 = 11 → x = 4." },
-        { "type": "classic", "question": "Qu'est-ce qu'une fonction linéaire, et que représente-t-elle graphiquement ?", "answer": "f(x) = ax : elle traduit une proportionnalité et sa représentation est une droite passant par l'origine." },
-        { "type": "classic", "question": "Qu'est-ce qu'une fonction affine ? Rôles de a et b dans f(x) = ax + b ?", "answer": "Une droite quelconque : a est le coefficient directeur (la pente), b l'ordonnée à l'origine (là où la droite coupe l'axe vertical)." },
-        { "type": "classic", "question": "La droite de f monte de gauche à droite : que dire du coefficient directeur ?", "answer": "Il est positif (a > 0). Elle descend si a < 0, horizontale si a = 0." },
-        { "type": "classic", "question": "Comment lit-on f(2) sur un graphique ?", "answer": "On part de 2 sur l'axe des abscisses, on monte jusqu'à la courbe, on lit la valeur sur l'axe des ordonnées." },
-        { "type": "classic", "question": "Traduis « augmenter de 5 % » et « diminuer de 12 % » en multiplications.", "answer": "× 1,05 et × 0,88." }
+        {
+          "type": "classic",
+          "question": "Développe : (x + 2)(x + 3)",
+          "answer": "x² + 5x + 6",
+          "wrong": [
+            "x² + 6",
+            "x² + 6x + 5",
+            "2x + 5"
+          ],
+          "explanation": "x² + 3x + 2x + 6. Chaque terme de la 1re parenthèse multiplie chaque terme de la 2e."
+        },
+        {
+          "type": "classic",
+          "question": "Développe : (2x + 1)(x − 4)",
+          "answer": "2x² − 7x − 4",
+          "wrong": [
+            "2x² − 4",
+            "2x² + 9x − 4",
+            "2x² − 7x + 4"
+          ],
+          "explanation": "2x² − 8x + x − 4 = 2x² − 7x − 4."
+        },
+        {
+          "type": "classic",
+          "question": "Factorise : 5x² + 10x",
+          "answer": "5x(x + 2)",
+          "wrong": [
+            "5x(x + 10)",
+            "5(x + 2)",
+            "15x³"
+          ],
+          "explanation": "Le facteur commun est 5x : 5x² = 5x × x et 10x = 5x × 2."
+        },
+        {
+          "type": "classic",
+          "question": "Développe (a + b)² avec l'identité remarquable.",
+          "answer": "a² + 2ab + b²",
+          "wrong": [
+            "a² + b²",
+            "a² + ab + b²",
+            "a² − 2ab + b²"
+          ],
+          "explanation": "Le piège : oublier le double produit 2ab. Et aussi : (a − b)² = a² − 2ab + b² ; (a + b)(a − b) = a² − b²."
+        },
+        {
+          "type": "classic",
+          "question": "Résous l'équation produit : (x − 2)(x + 5) = 0",
+          "answer": "x = 2 ou x = −5",
+          "wrong": [
+            "x = −2 ou x = 5",
+            "x = 2 seulement",
+            "x = 0"
+          ],
+          "explanation": "Un produit est nul si l'un des facteurs est nul : x − 2 = 0 ou x + 5 = 0."
+        },
+        {
+          "type": "classic",
+          "question": "Résous : 4x − 7 = 2x + 9",
+          "answer": "x = 8",
+          "wrong": [
+            "x = 1",
+            "x = 16",
+            "x = 3"
+          ],
+          "explanation": "4x − 2x = 9 + 7 → 2x = 16 → x = 8."
+        },
+        {
+          "type": "classic",
+          "question": "Si f(2) = 7, que peut-on dire de 2 et de 7 ?",
+          "answer": "7 est l'image de 2, et 2 un antécédent de 7",
+          "wrong": [
+            "2 est l'image de 7, et 7 un antécédent de 2",
+            "7 est l'image de 2, et 2 l'inverse de 7",
+            "7 et 2 sont deux images de f"
+          ],
+          "explanation": "Un nombre a une seule image, mais une image peut avoir plusieurs antécédents."
+        },
+        {
+          "type": "classic",
+          "question": "Soit f(x) = 2x + 3. Calcule f(5).",
+          "answer": "13",
+          "wrong": [
+            "10",
+            "28",
+            "16"
+          ],
+          "explanation": "f(5) = 2 × 5 + 3 = 13. On remplace x par 5 ; 2x veut dire 2 × 5, pas 25."
+        },
+        {
+          "type": "classic",
+          "question": "Soit f(x) = 2x + 3. Quel est l'antécédent de 11 ?",
+          "answer": "4",
+          "wrong": [
+            "25",
+            "7",
+            "8"
+          ],
+          "explanation": "On résout 2x + 3 = 11, d'où 2x = 8 et x = 4. Le piège : 25 est l'image de 11, pas son antécédent."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une fonction linéaire, et que représente-t-elle graphiquement ?",
+          "answer": "f(x) = ax, une droite passant par l'origine",
+          "wrong": [
+            "f(x) = ax + b, une droite quelconque",
+            "f(x) = b, une droite horizontale",
+            "f(x) = x², une courbe passant par l'origine"
+          ],
+          "explanation": "Une fonction linéaire traduit une situation de proportionnalité de coefficient a."
+        },
+        {
+          "type": "classic",
+          "question": "Dans une fonction affine f(x) = ax + b, quels sont les rôles de a et de b ?",
+          "answer": "a est la pente, b l'ordonnée à l'origine",
+          "wrong": [
+            "a est l'ordonnée à l'origine, b la pente",
+            "a est la pente, b l'abscisse à l'origine",
+            "a est une image, b un antécédent"
+          ],
+          "explanation": "Sa représentation est une droite. a est le coefficient directeur ; b indique où la droite coupe l'axe vertical."
+        },
+        {
+          "type": "classic",
+          "question": "La droite de f monte de gauche à droite : que dire du coefficient directeur ?",
+          "answer": "Il est positif",
+          "wrong": [
+            "Il est négatif",
+            "Il est nul",
+            "On ne peut rien en dire"
+          ],
+          "explanation": "La droite monte si a > 0, descend si a < 0, et est horizontale si a = 0."
+        },
+        {
+          "type": "classic",
+          "question": "Comment lit-on f(2) sur un graphique ?",
+          "answer": "On part de 2 en abscisse et on lit l'ordonnée du point de la courbe",
+          "wrong": [
+            "On part de 2 en ordonnée et on lit l'abscisse du point de la courbe",
+            "On cherche où la courbe coupe l'axe des ordonnées",
+            "On compte les points de la courbe situés avant 2"
+          ],
+          "explanation": "On rejoint la courbe à la verticale de 2, puis on lit la valeur sur l'axe des ordonnées. Partir de l'ordonnée 2 donnerait les antécédents de 2."
+        },
+        {
+          "type": "classic",
+          "question": "Traduis « augmenter de 5 % » et « diminuer de 12 % » en multiplications.",
+          "answer": "× 1,05 et × 0,88",
+          "wrong": [
+            "× 1,5 et × 0,88",
+            "× 0,05 et × 0,12",
+            "× 1,05 et × 1,12"
+          ],
+          "explanation": "1 + 5/100 = 1,05 et 1 − 12/100 = 0,88. × 1,5 correspondrait à une hausse de 50 %."
+        }
       ]
     },
     {
       "name": "Maths 3e · Géométrie : Thalès et trigonométrie",
       "description": "Thalès et sa réciproque, sinus/cosinus/tangente, homothéties, agrandissements et boule.",
       "cards": [
-        { "type": "classic", "question": "Énonce le théorème de Thalès (configuration classique).", "answer": "Si (MN) // (BC) avec M sur [AB] et N sur [AC], alors AM/AB = AN/AC = MN/BC : les longueurs sont proportionnelles." },
-        { "type": "classic", "question": "AM = 3, AB = 5, BC = 10 et (MN) // (BC). Que vaut MN ?", "answer": "MN/BC = AM/AB → MN = 10 × 3/5 = 6." },
-        { "type": "classic", "question": "À quoi sert la réciproque du théorème de Thalès ?", "answer": "À prouver que deux droites sont parallèles : si AM/AB = AN/AC (points alignés dans le même ordre), alors (MN) // (BC)." },
-        { "type": "classic", "question": "Dans un triangle rectangle, définis sinus, cosinus et tangente d'un angle aigu.", "answer": "sin = opposé/hypoténuse ; cos = adjacent/hypoténuse ; tan = opposé/adjacent. Moyen mnémotechnique : SOH-CAH-TOA." },
-        { "type": "classic", "question": "tan(α) = 3/4. Comment trouver la mesure de l'angle α ?", "answer": "Avec la fonction inverse de la calculatrice : α = tan⁻¹(0,75) ≈ 36,9°." },
-        { "type": "classic", "question": "Hypoténuse de 10 cm, angle de 60°. Que vaut le côté adjacent à cet angle ?", "answer": "adjacent = 10 × cos(60°) = 10 × 0,5 = 5 cm." },
-        { "type": "classic", "question": "Qu'est-ce qu'une homothétie ?", "answer": "Une transformation de centre O et de rapport k qui agrandit (|k| > 1) ou réduit (|k| < 1) les figures ; si k est négatif, l'image est de l'autre côté du centre." },
-        { "type": "classic", "question": "Dans un agrandissement de rapport k, comment évoluent les longueurs, les aires et les volumes ?", "answer": "Longueurs × k, aires × k², volumes × k³. (Rapport 2 : aires × 4, volumes × 8 !)" },
-        { "type": "classic", "question": "Qu'est-ce que deux triangles semblables ?", "answer": "Des triangles qui ont les mêmes angles ; leurs côtés sont alors proportionnels." },
-        { "type": "classic", "question": "Formule du volume d'une boule ?", "answer": "V = (4/3) × π × r³." },
-        { "type": "classic", "question": "Rappel Pythagore : côtés 5 et 12 autour de l'angle droit, hypoténuse ?", "answer": "√(25 + 144) = √169 = 13." },
-        { "type": "classic", "question": "Quelle est la section d'une boule par un plan ? d'un cylindre par un plan parallèle à son axe ?", "answer": "Boule : un disque. Cylindre coupé parallèlement à l'axe : un rectangle." },
-        { "type": "classic", "question": "Peut-on utiliser le cosinus dans un triangle qui n'est pas rectangle ?", "answer": "Pas au collège : sin, cos et tan ne s'utilisent QUE dans un triangle rectangle (repérer d'abord l'angle droit !)." },
-        { "type": "classic", "question": "Une tour projette une ombre de 12 m quand un bâton de 1 m projette une ombre de 40 cm. Hauteur de la tour ?", "answer": "Proportionnalité (Thalès avec les rayons du soleil) : 12 ÷ 0,4 = 30 m." }
+        {
+          "type": "classic",
+          "question": "Énonce le théorème de Thalès (configuration classique).",
+          "answer": "Si (MN) // (BC) avec M sur [AB] et N sur [AC], alors AM/AB = AN/AC = MN/BC : les longueurs sont proportionnelles."
+        },
+        {
+          "type": "classic",
+          "question": "M est sur [AB] et N sur [AC], avec AM = 3, AB = 5, BC = 10 et (MN) // (BC). Que vaut MN ?",
+          "answer": "6",
+          "wrong": [
+            "8",
+            "15",
+            "16,7"
+          ],
+          "explanation": "MN/BC = AM/AB, donc MN = 10 × 3/5 = 6."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi sert la réciproque du théorème de Thalès ?",
+          "answer": "À prouver que deux droites sont parallèles",
+          "wrong": [
+            "À prouver qu'un triangle est rectangle",
+            "À prouver que deux droites sont perpendiculaires",
+            "À calculer la mesure d'un angle"
+          ],
+          "explanation": "Si AM/AB = AN/AC, avec les points alignés dans le même ordre, alors (MN) // (BC)."
+        },
+        {
+          "type": "classic",
+          "question": "Dans un triangle rectangle, définis sinus, cosinus et tangente d'un angle aigu.",
+          "answer": "sin = opp/hyp ; cos = adj/hyp ; tan = opp/adj",
+          "wrong": [
+            "sin = adj/hyp ; cos = opp/hyp ; tan = opp/adj",
+            "sin = opp/hyp ; cos = adj/hyp ; tan = adj/opp",
+            "sin = hyp/opp ; cos = hyp/adj ; tan = adj/opp"
+          ],
+          "explanation": "opp = côté opposé, adj = côté adjacent, hyp = hypoténuse. Moyen mnémotechnique : SOH-CAH-TOA."
+        },
+        {
+          "type": "classic",
+          "question": "tan(α) = 3/4. Comment trouver la mesure de l'angle α ?",
+          "answer": "Avec la touche tan⁻¹ (ou arctan)",
+          "wrong": [
+            "Avec la touche tan",
+            "En calculant 1 ÷ 0,75",
+            "En multipliant 0,75 par 90"
+          ],
+          "explanation": "α = tan⁻¹(0,75) ≈ 36,9°. Pense à régler la calculatrice en degrés."
+        },
+        {
+          "type": "classic",
+          "question": "Hypoténuse de 10 cm, angle de 60°. Que vaut le côté adjacent à cet angle ?",
+          "answer": "5 cm",
+          "wrong": [
+            "8,7 cm",
+            "20 cm",
+            "6 cm"
+          ],
+          "explanation": "adjacent = 10 × cos(60°) = 10 × 0,5 = 5 cm. Avec le sinus, on obtiendrait le côté opposé (environ 8,7 cm)."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une homothétie ?",
+          "answer": "Un agrandissement ou une réduction depuis un centre",
+          "wrong": [
+            "Un glissement de la figure sans changement de taille",
+            "Un pivotement autour d'un centre",
+            "Un pliage le long d'une droite"
+          ],
+          "explanation": "De centre O et de rapport k, elle agrandit (|k| > 1) ou réduit (|k| < 1) les figures. Si k est négatif, l'image est de l'autre côté du centre."
+        },
+        {
+          "type": "classic",
+          "question": "Dans un agrandissement de rapport k, comment évoluent les longueurs, les aires et les volumes ?",
+          "answer": "Longueurs × k, aires × k², volumes × k³",
+          "wrong": [
+            "Longueurs, aires et volumes × k",
+            "Longueurs × k, aires × 2k, volumes × 3k",
+            "Longueurs × k, aires × k³, volumes × k²"
+          ],
+          "explanation": "Pour un rapport 2, les aires sont multipliées par 4 et les volumes par 8 !"
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que deux triangles semblables ?",
+          "answer": "Des triangles qui ont les mêmes angles",
+          "wrong": [
+            "Des triangles qui ont la même aire",
+            "Des triangles qui ont le même périmètre",
+            "Des triangles qui ont un côté commun"
+          ],
+          "explanation": "Leurs côtés sont alors proportionnels : l'un est un agrandissement ou une réduction de l'autre."
+        },
+        {
+          "type": "classic",
+          "question": "Formule du volume d'une boule ?",
+          "answer": "(4/3) × π × r³",
+          "wrong": [
+            "4 × π × r²",
+            "(4/3) × π × r²",
+            "(1/3) × π × r³"
+          ],
+          "explanation": "r est au cube, comme pour toute formule de volume. 4 × π × r² est l'aire de la sphère."
+        },
+        {
+          "type": "classic",
+          "question": "Rappel Pythagore : côtés 5 et 12 autour de l'angle droit, hypoténuse ?",
+          "answer": "13",
+          "wrong": [
+            "17",
+            "169",
+            "60"
+          ],
+          "explanation": "√(5² + 12²) = √(25 + 144) = √169 = 13."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la section d'une boule par un plan ? d'un cylindre par un plan parallèle à son axe ?",
+          "answer": "Un disque ; un rectangle",
+          "wrong": [
+            "Un disque ; un disque",
+            "Un cercle vide ; un triangle",
+            "Un rectangle ; un disque"
+          ],
+          "explanation": "Le cylindre coupé parallèlement à son axe donne un rectangle. Coupé perpendiculairement à son axe, il donnerait un disque."
+        },
+        {
+          "type": "classic",
+          "question": "Peut-on utiliser le cosinus dans un triangle qui n'est pas rectangle ?",
+          "answer": "Non, seulement dans un triangle rectangle",
+          "wrong": [
+            "Oui, dans n'importe quel triangle",
+            "Oui, si le triangle est isocèle",
+            "Oui, si l'on connaît ses trois côtés"
+          ],
+          "explanation": "Au collège, sin, cos et tan ne s'utilisent QUE dans un triangle rectangle : repère d'abord l'angle droit !"
+        },
+        {
+          "type": "classic",
+          "question": "Une tour projette une ombre de 12 m quand un bâton de 1 m projette une ombre de 40 cm. Hauteur de la tour ?",
+          "answer": "30 m",
+          "wrong": [
+            "4,8 m",
+            "48 m",
+            "12,6 m"
+          ],
+          "explanation": "Proportionnalité (Thalès avec les rayons du soleil) : 40 cm = 0,4 m, et 12 ÷ 0,4 = 30 m."
+        }
       ]
     },
     {
       "name": "Maths 3e · Stats, probabilités et évolutions",
       "description": "Médiane et étendue, arbres de probabilité, pourcentages d'évolution — l'essentiel du brevet.",
       "cards": [
-        { "type": "classic", "question": "Qu'est-ce que l'étendue d'une série statistique ?", "answer": "La différence entre la plus grande et la plus petite valeur. Elle mesure la dispersion." },
-        { "type": "classic", "question": "Comment trouver la médiane d'une série ?", "answer": "On ordonne les valeurs ; la médiane partage la série en deux moitiés d'effectifs égaux. (Effectif pair : moyenne des deux valeurs centrales.)" },
-        { "type": "classic", "question": "Trouve la médiane de : 5 ; 8 ; 9 ; 12 ; 20.", "answer": "9 (deux valeurs avant, deux après)." },
-        { "type": "classic", "question": "Notes : 8 (coef 2), 14 (coef 3). Moyenne pondérée ?", "answer": "(8×2 + 14×3) ÷ 5 = 58 ÷ 5 = 11,6." },
-        { "type": "classic", "question": "Pourquoi le salaire médian est-il souvent plus parlant que le salaire moyen ?", "answer": "La moyenne est tirée vers le haut par quelques très hauts salaires ; la médiane indique ce que gagne la « personne du milieu »." },
-        { "type": "classic", "question": "On lance deux fois une pièce. Comment calculer la probabilité de deux « face » avec un arbre ?", "answer": "On multiplie le long des branches : 1/2 × 1/2 = 1/4." },
-        { "type": "classic", "question": "Un sac : 3 rouges, 2 vertes. On tire SANS remise deux boules. P(rouge) au 2e tirage si la 1re était rouge ?", "answer": "2/4 = 1/2 : il reste 2 rouges sur 4 boules. Sans remise, les probabilités changent à chaque tirage." },
-        { "type": "classic", "question": "P(A) = 0,35. Que vaut la probabilité de l'événement contraire ?", "answer": "1 − 0,35 = 0,65." },
-        { "type": "classic", "question": "Un prix passe de 50 € à 58 €. Quel est le pourcentage d'augmentation ?", "answer": "(58 − 50)/50 = 8/50 = 16 %." },
-        { "type": "classic", "question": "Un prix augmente de 10 % puis baisse de 10 %. Revient-on au prix de départ ?", "answer": "Non ! ×1,1 puis ×0,9 = ×0,99 : on perd 1 %. Les pourcentages successifs ne s'additionnent pas." },
-        { "type": "classic", "question": "À quel coefficient multiplicateur correspond une baisse de 30 % ?", "answer": "× 0,70." },
-        { "type": "classic", "question": "Pourquoi deux sondages sur le même sujet donnent-ils des résultats un peu différents ?", "answer": "C'est la fluctuation d'échantillonnage : d'un échantillon à l'autre, les fréquences varient ; elles se stabilisent quand l'échantillon grandit." },
-        { "type": "classic", "question": "Une voiture parcourt 45 km en 36 minutes. Vitesse moyenne en km/h ?", "answer": "36 min = 0,6 h ; v = 45 ÷ 0,6 = 75 km/h." }
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que l'étendue d'une série statistique ?",
+          "answer": "La plus grande valeur moins la plus petite",
+          "wrong": [
+            "La valeur qui partage la série en deux",
+            "La somme des valeurs divisée par leur nombre",
+            "Le nombre de valeurs de la série"
+          ],
+          "explanation": "L'étendue mesure la dispersion de la série."
+        },
+        {
+          "type": "classic",
+          "question": "Comment trouver la médiane d'une série ?",
+          "answer": "On range les valeurs et on prend celle du milieu",
+          "wrong": [
+            "On prend celle du milieu sans changer l'ordre",
+            "On additionne les valeurs et on divise par leur nombre",
+            "On prend la valeur qui revient le plus souvent"
+          ],
+          "explanation": "Elle partage la série en deux moitiés d'effectifs égaux. Si l'effectif est pair, on prend souvent la moyenne des deux valeurs centrales."
+        },
+        {
+          "type": "classic",
+          "question": "Trouve la médiane de : 5 ; 8 ; 9 ; 12 ; 20.",
+          "answer": "9",
+          "wrong": [
+            "10,8",
+            "15",
+            "12"
+          ],
+          "explanation": "Il y a deux valeurs avant et deux après. 10,8 est la moyenne et 15 l'étendue."
+        },
+        {
+          "type": "classic",
+          "question": "Notes : 8 (coef 2), 14 (coef 3). Moyenne pondérée ?",
+          "answer": "11,6",
+          "wrong": [
+            "11",
+            "29",
+            "10,4"
+          ],
+          "explanation": "(8 × 2 + 14 × 3) ÷ 5 = 58 ÷ 5 = 11,6."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi le salaire médian est-il souvent plus parlant que le salaire moyen ?",
+          "answer": "Quelques très hauts salaires tirent la moyenne vers le haut",
+          "wrong": [
+            "La moyenne ne tient pas compte des hauts salaires",
+            "La médiane est toujours plus élevée que la moyenne",
+            "La moyenne est impossible à calculer sur un grand nombre de salaires"
+          ],
+          "explanation": "La médiane indique ce que gagne la « personne du milieu » : la moitié des gens gagne moins, l'autre moitié plus."
+        },
+        {
+          "type": "classic",
+          "question": "On lance deux fois une pièce. Comment calculer la probabilité de deux « face » avec un arbre ?",
+          "answer": "On multiplie : 1/2 × 1/2 = 1/4",
+          "wrong": [
+            "On additionne : 1/2 + 1/2 = 1",
+            "On garde une seule branche : 1/2",
+            "On compte les résultats 0, 1 ou 2 « face » : 1/3"
+          ],
+          "explanation": "On multiplie les probabilités le long des branches. Il y a 4 issues équiprobables : FF, FP, PF, PP."
+        },
+        {
+          "type": "classic",
+          "question": "Un sac : 3 rouges, 2 vertes. On tire SANS remise deux boules. P(rouge) au 2e tirage si la 1re était rouge ?",
+          "answer": "1/2",
+          "wrong": [
+            "3/5",
+            "2/5",
+            "3/4"
+          ],
+          "explanation": "Il reste 2 rouges sur 4 boules : 2/4 = 1/2. Sans remise, les probabilités changent à chaque tirage."
+        },
+        {
+          "type": "classic",
+          "question": "P(A) = 0,35. Que vaut la probabilité de l'événement contraire ?",
+          "answer": "0,65",
+          "wrong": [
+            "−0,35",
+            "0,35",
+            "1,35"
+          ],
+          "explanation": "1 − 0,35 = 0,65."
+        },
+        {
+          "type": "classic",
+          "question": "Un prix passe de 50 € à 58 €. Quel est le pourcentage d'augmentation ?",
+          "answer": "16 %",
+          "wrong": [
+            "8 %",
+            "13,8 %",
+            "58 %"
+          ],
+          "explanation": "(58 − 50)/50 = 8/50 = 16 %. On divise par le prix de départ, pas par le prix d'arrivée."
+        },
+        {
+          "type": "classic",
+          "question": "Un prix augmente de 10 % puis baisse de 10 %. Revient-on au prix de départ ?",
+          "answer": "Non, il a baissé de 1 %",
+          "wrong": [
+            "Oui, les deux variations s'annulent",
+            "Non, il a augmenté de 1 %",
+            "Non, il a baissé de 10 %"
+          ],
+          "explanation": "× 1,1 puis × 0,9 = × 0,99. Les pourcentages successifs ne s'additionnent pas."
+        },
+        {
+          "type": "classic",
+          "question": "À quel coefficient multiplicateur correspond une baisse de 30 % ?",
+          "answer": "0,70",
+          "wrong": [
+            "0,30",
+            "1,30",
+            "−0,30"
+          ],
+          "explanation": "1 − 30/100 = 0,70 : il reste 70 % du prix."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi deux sondages sur le même sujet donnent-ils des résultats un peu différents ?",
+          "answer": "Les échantillons interrogés sont différents",
+          "wrong": [
+            "L'un des deux sondages est forcément truqué",
+            "Les calculs de pourcentage sont toujours faux",
+            "Toute la population a changé d'avis"
+          ],
+          "explanation": "C'est la fluctuation d'échantillonnage : les fréquences varient d'un échantillon à l'autre, et se stabilisent quand l'échantillon grandit."
+        },
+        {
+          "type": "classic",
+          "question": "Une voiture parcourt 45 km en 36 minutes. Vitesse moyenne en km/h ?",
+          "answer": "75 km/h",
+          "wrong": [
+            "125 km/h",
+            "27 km/h",
+            "81 km/h"
+          ],
+          "explanation": "36 min = 0,6 h, et 45 ÷ 0,6 = 75. Le piège : 36 min ne font pas 0,36 h."
+        }
       ]
     }
   ]
