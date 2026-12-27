@@ -578,8 +578,10 @@
       html += '<button class="btn primary" onclick="App.startStudy(\'' + deck.id + '\')"' + (classics.length ? "" : " disabled") + '>🎓 Réviser (' + classics.length + ')</button>';
     }
     var nQuiz = quizCards(deck).length;
+    var nKahoot = Math.min(kahootCards(deck).length, KAHOOT_MAX);
     html += '<button class="btn primary" onclick="App.startQuiz(\'' + deck.id + '\')"' + (nQuiz ? "" : " disabled") + '>✅ Quiz (' + nQuiz + ')</button>' +
       '<button class="btn primary" onclick="App.startRiddles(\'' + deck.id + '\')"' + (riddles.length ? "" : " disabled") + '>🕵️ Énigmes (' + riddles.length + ')</button>' +
+      '<button class="btn kahoot-btn" onclick="App.startKahoot(\'' + deck.id + '\')"' + (nKahoot ? "" : ' disabled title="Il faut au moins deux fiches"') + '>🎮 Kahoot (' + nKahoot + ')</button>' +
       '<button class="btn success" onclick="App.newCard(\'' + deck.id + '\')">➕ Ajouter une fiche</button>' +
       '</div>';
 
@@ -1029,6 +1031,186 @@
     beginQuiz(findDeck(session.deckId), shuffle(session.missed));
   }
 
+  /* ---------------- Mode Kahoot (quiz chronométré) ---------------- */
+
+  var KAHOOT_MAX = 20; // questions par partie, tirées au hasard
+  var KAHOOT_SHAPES = ["▲", "◆", "●", "■"];
+
+  // Mauvaises réponses d'une fiche : les siennes si elle en a, sinon les réponses
+  // d'autres fiches du même type, en privilégiant celles de longueur proche.
+  function kahootWrong(deck, card) {
+    if (card.type === "classic" && Array.isArray(card.wrong) && card.wrong.length) {
+      return shuffle(card.wrong).slice(0, 3);
+    }
+    var seen = [card.answer.trim().toLowerCase()];
+    var others = [];
+    shuffle(cardsOfType(deck, card.type)).forEach(function (c) {
+      var key = c.answer.trim().toLowerCase();
+      if (seen.indexOf(key) !== -1) return;
+      seen.push(key);
+      others.push(c.answer);
+    });
+    others.sort(function (a, b) {
+      return Math.abs(a.length - card.answer.length) - Math.abs(b.length - card.answer.length);
+    });
+    return shuffle(others.slice(0, 6)).slice(0, 3);
+  }
+
+  // Toutes les fiches (énigmes comprises) pour lesquelles on peut proposer un choix.
+  function kahootCards(deck) {
+    return deck.cards.filter(function (c) { return kahootWrong(deck, c).length > 0; });
+  }
+
+  function kahootQuestion(card) {
+    return card.type === "riddle"
+      ? "Qui suis-je ?\n" + card.clues.slice(0, 3).map(function (c) { return "• " + c; }).join("\n")
+      : card.question;
+  }
+
+  function startKahoot(deckId) {
+    var deck = findDeck(deckId);
+    if (!deck) return;
+    var pool = shuffle(kahootCards(deck)).slice(0, KAHOOT_MAX);
+    if (!pool.length) return;
+    // Pur entraînement, comme le quiz : les boîtes Leitner ne bougent pas.
+    session = {
+      mode: "kahoot", deckId: deckId, cards: pool, index: 0,
+      points: 0, streak: 0, bestStreak: 0, score: 0, missed: []
+    };
+    openKahootQuestion();
+  }
+
+  function openKahootQuestion() {
+    var s = session;
+    if (s.index >= s.cards.length) { renderKahootSummary(); return; }
+    var card = s.cards[s.index];
+    s.choices = shuffle([card.answer].concat(kahootWrong(findDeck(s.deckId), card)));
+    s.answered = false;
+    s.picked = null;
+    // 20 s, davantage s'il y a beaucoup à lire (60 s au plus).
+    var chars = kahootQuestion(card).length + s.choices.join("").length;
+    s.limit = Math.min(20 + Math.round(Math.max(chars - 160, 0) / 20), 60) * 1000;
+    s.deadline = Date.now() + s.limit;
+    renderKahoot();
+
+    clearInterval(s.timer);
+    s.timer = setInterval(function () {
+      // Partie quittée ou question déjà répondue : le chrono s'arrête.
+      if (session !== s || view !== "kahoot" || s.answered) { clearInterval(s.timer); return; }
+      var left = s.deadline - Date.now();
+      if (left <= 0) { answerKahoot(null); return; }
+      updateKahootTimer(left);
+    }, 100);
+  }
+
+  function updateKahootTimer(left) {
+    document.getElementById("kahoot-time").textContent = Math.ceil(left / 1000);
+    document.getElementById("kahoot-bar").style.width = (left / session.limit * 100) + "%";
+  }
+
+  // i = indice du choix cliqué, ou null si le temps est écoulé.
+  function answerKahoot(i) {
+    var s = session;
+    if (s.answered) return;
+    var card = s.cards[s.index];
+    var left = Math.max(s.deadline - Date.now(), 0);
+    if (left === 0) i = null;
+    clearInterval(s.timer);
+    s.answered = true;
+    s.picked = i;
+    s.gain = 0;
+    if (i !== null && s.choices[i] === card.answer) {
+      s.score++;
+      s.streak++;
+      s.bestStreak = Math.max(s.bestStreak, s.streak);
+      // 1000 points pour une réponse immédiate, 500 à la dernière seconde,
+      // plus 100 par bonne réponse d'affilée (500 au plus).
+      s.gain = Math.round(500 + 500 * left / s.limit) + Math.min(s.streak - 1, 5) * 100;
+      s.points += s.gain;
+    } else {
+      s.streak = 0;
+      s.missed.push(card);
+    }
+    renderKahoot();
+  }
+
+  function nextKahoot() {
+    if (!session.answered) return;
+    session.index++;
+    openKahootQuestion();
+  }
+
+  function renderKahoot() {
+    view = "kahoot";
+    var s = session;
+    var card = s.cards[s.index];
+
+    var html =
+      '<div class="row spread">' +
+      '<button class="btn ghost small" onclick="App.openDeck(\'' + s.deckId + '\')">✕ Quitter</button>' +
+      '<span class="counter">Question ' + (s.index + 1) + ' / ' + s.cards.length + ' — ' + plural(s.points, "point") + '</span></div>';
+    if (!s.answered) {
+      html += '<div class="kahoot-clock"><span id="kahoot-time">' + s.limit / 1000 + '</span>' +
+        '<div class="progress-track"><div class="kahoot-bar" id="kahoot-bar"></div></div></div>';
+    }
+    html += '<div class="card mt"><div class="quiz-question">' + esc(kahootQuestion(card)) + '</div></div>';
+
+    if (s.answered) {
+      var good = s.gain > 0;
+      html += '<div class="feedback ' + (good ? "good" : "bad") + '">' +
+        (good
+          ? "🎉 +" + s.gain + " points" + (s.streak > 1 ? " — 🔥 série de " + s.streak : "")
+          : s.picked === null ? "⏰ Temps écoulé !" : "Ce n'est pas ça.") + '</div>';
+    }
+
+    html += '<div class="kahoot-grid">';
+    s.choices.forEach(function (choice, i) {
+      var cls = "", mark = '<span aria-hidden="true">' + KAHOOT_SHAPES[i] + '</span>';
+      if (s.answered) {
+        if (choice === card.answer) mark = "✅";
+        else { cls = " dim"; if (i === s.picked) mark = "❌"; }
+      }
+      html += '<button class="kahoot-choice k' + i + cls + '" onclick="App.answerKahoot(' + i + ')"' +
+        (s.answered ? " disabled" : "") + '>' + mark + '<span>' + esc(choice) + '</span></button>';
+    });
+    html += '</div>';
+
+    if (s.answered) {
+      if (card.explanation) html += '<div class="card mt"><p class="explanation">' + esc(card.explanation) + '</p></div>';
+      html += '<div class="study-actions"><button class="btn primary" id="kahoot-next" onclick="App.nextKahoot()">' +
+        (s.index + 1 < s.cards.length ? "Question suivante →" : "Voir le résultat") + '</button></div>';
+    }
+    appEl.innerHTML = html;
+    var next = document.getElementById("kahoot-next");
+    if (next) next.focus({ preventScroll: true });
+    else window.scrollTo(0, 0);
+  }
+
+  function renderKahootSummary() {
+    view = "kahoot-summary";
+    var s = session;
+    var total = s.cards.length;
+    var pct = Math.round((s.score / total) * 100);
+    var html =
+      '<div class="card" style="text-align:center">' +
+      '<h1>' + (pct === 100 ? "🏆" : pct >= 60 ? "👏" : "💪") + ' Partie terminée !</h1>' +
+      '<div class="score-big">' + plural(s.points, "point") + '</div>' +
+      '<p class="subtitle">' + s.score + ' / ' + total + ' bonnes réponses — 🔥 meilleure série : ' + s.bestStreak + '</p>' +
+      '<div class="study-actions">' +
+      '<button class="btn primary" onclick="App.startKahoot(\'' + s.deckId + '\')">🔁 Rejouer</button>' +
+      '<button class="btn ghost" onclick="App.openDeck(\'' + s.deckId + '\')">Retour au paquet</button>' +
+      '</div></div>';
+    if (s.missed.length) {
+      html += '<div class="card mt"><h2>À retravailler</h2>';
+      s.missed.forEach(function (c) {
+        html += '<div class="summary-line quiz-line"><span>' + esc(c.type === "riddle" ? c.clues[0] : c.question) + '</span><strong>' + esc(c.answer) + '</strong></div>';
+      });
+      html += '</div>';
+    }
+    appEl.innerHTML = html;
+    window.scrollTo(0, 0);
+  }
+
   /* ---------------- Mode énigmes ---------------- */
 
   function startRiddles(deckId) {
@@ -1226,6 +1408,9 @@
     showQuizHint: showQuizHint,
     nextQuiz: nextQuiz,
     retryQuiz: retryQuiz,
+    startKahoot: startKahoot,
+    answerKahoot: answerKahoot,
+    nextKahoot: nextKahoot,
     startRiddles: startRiddles,
     submitGuess: submitGuess,
     nextClue: nextClue,

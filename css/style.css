@@ -319,6 +319,48 @@ textarea { resize: vertical; min-height: 70px; }
 .quiz-line { gap: 16px; }
 .quiz-line strong { text-align: right; }
 
+/* ---------- Kahoot ---------- */
+
+.kahoot-btn { background: #46178f; border-color: #46178f; color: #fff; }
+.kahoot-btn:hover:enabled { background: #381272; }
+
+.kahoot-clock { display: flex; align-items: center; gap: 14px; margin-top: 12px; }
+.kahoot-clock .progress-track { flex: 1; margin: 0; }
+#kahoot-time { font-size: 1.5rem; font-weight: 700; min-width: 2ch; text-align: right; font-variant-numeric: tabular-nums; }
+.kahoot-bar { height: 100%; width: 100%; background: #46178f; }
+
+.kahoot-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
+.kahoot-choice {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 84px;
+  padding: 14px 16px;
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.35;
+  text-align: left;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+.kahoot-choice:hover:enabled { filter: brightness(.9); }
+.kahoot-choice:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }
+.kahoot-choice:disabled { cursor: default; }
+.kahoot-choice.dim { opacity: .4; }
+.k0 { background: #d01937; }
+.k1 { background: #1368ce; }
+.k2 { background: #9a6700; }
+.k3 { background: #237a0b; }
+
+@media (max-width: 560px) {
+  .kahoot-grid { grid-template-columns: 1fr; }
+  .kahoot-choice { min-height: 60px; }
+}
+
 /* ---------- Riddle ---------- */
 
 .clue-list { list-style: none; padding: 0; margin: 0; text-align: left; display: flex; flex-direction: column; gap: 8px; }
