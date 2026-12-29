@@ -2,7 +2,7 @@
 
 Une petite application web pour apprendre à partir de fiches question/réponse (dans l'esprit d'Anki, avec **révision espacée** optionnelle) et de **jeux d'énigmes à indices progressifs**. Titi le ouistiti et Chouquette la chouette y tiennent compagnie aux collégiens : une **séance du jour** de dix questions, une **série** à ne pas casser, et des **parcours** pour le brevet et la 5e.
 
-100 % statique : pas de compte, et pas de serveur (sauf un service public de mise en relation pour le Kahoot à plusieurs). Vos paquets sont enregistrés dans le navigateur (localStorage) et peuvent être **exportés/importés en JSON** pour être partagés ou sauvegardés. L'application est aussi une **PWA installable** (« Ajouter à l'écran d'accueil »), qui fonctionne hors-ligne.
+100 % statique : pas de compte, et pas de serveur (sauf un service public de mise en relation pour le Kahoot à plusieurs, et un petit service facultatif pour les rappels). Vos paquets sont enregistrés dans le navigateur (localStorage) et peuvent être **exportés/importés en JSON** pour être partagés ou sauvegardés. L'application est aussi une **PWA installable** (« Ajouter à l'écran d'accueil »), qui fonctionne hors-ligne.
 
 ## Fonctionnalités
 
@@ -17,7 +17,7 @@ Une petite application web pour apprendre à partir de fiches question/réponse 
 - **Mode Kahoot** : disponible sur tous les paquets d'au moins deux fiches, énigmes comprises. Jusqu'à 20 questions chronométrées, quatre tuiles colorées, plus de points quand on répond vite et un bonus de série. Les mauvaises réponses sont celles de la fiche ou, à défaut, des réponses d'autres fiches du paquet. Ne modifie pas les boîtes Leitner.
 - **Kahoot à plusieurs** : l'hôte ouvre une partie et partage un code ou un lien ; jusqu'à 30 joueurs répondent en même temps, chacun sur son appareil, sans avoir besoin du paquet. L'hôte peut jouer ou seulement animer. Un joueur déconnecté peut revenir et retrouve son score. Les appareils communiquent en direct (WebRTC) ; le serveur public gratuit de [PeerJS](https://peerjs.com) sert à les mettre en relation, et relaie les échanges chiffrés si la connexion directe échoue. Certains réseaux filtrés (école, entreprise) peuvent bloquer ce mode.
 - **Révision espacée (Leitner)** : sur un paquet en mode Leitner, chaque fiche progresse dans 5 « boîtes ». Une fiche réussie réapparaît de plus en plus tard (**1, 2, 4, 8 puis 16 jours**) ; une fiche ratée retombe en boîte 1 et revient dès le lendemain. L'onglet « Paquets » affiche le nombre de fiches **à réviser aujourd'hui**, et le paquet montre la répartition dans les boîtes. La progression est sauvegardée et incluse dans l'export.
-- **Rappels** : un bouton « Activer les rappels » demande l'autorisation d'envoyer des notifications ; à l'ouverture de l'application, si la séance du jour n'est pas faite, une notification le signale. *(Le web statique ne permet pas de notifier application fermée : c'est un rappel « à l'ouverture », fiable partout — sur iPhone en installant la PWA sur l'écran d'accueil.)*
+- **Rappels, même appli fermée** : dans l'onglet « Moi » ou en fin de séance, l'enfant choisit une heure (17, 18 ou 19 h). Si la séance n'est pas faite, Titi le prévient à cette heure, puis Chouquette une dernière fois à 20 h. Sur iPhone, l'appli doit être installée sur l'écran d'accueil. Voir [Le service de rappels](#le-service-de-rappels).
 - **Mode énigmes** : chaque énigme est un mot (ou une expression) à deviner. Le 1ᵉʳ indice s'affiche ; une mauvaise réponse (ou un clic sur « Indice suivant ») révèle l'indice suivant, jusqu'à épuisement des indices, puis la réponse. Plus on trouve tôt, plus on marque de points (trouvé au 1ᵉʳ indice sur 5 = 5 points, au 5ᵉ = 1 point, réponse révélée = 0).
 - **Export / import JSON** : un paquet seul ou tous les paquets d'un coup. Les réponses aux énigmes sont comparées sans tenir compte de la casse, des accents ni des tirets.
 - **Paquets d'exemple** : depuis l'onglet « Paquets », ajoutez en un clic des paquets prêts à l'emploi — l'Odyssée, des énigmes en anglais (3 niveaux), la thermodynamique, une cheatsheet vi/vim complète, les commandes Linux (débutant et avancé, avec quiz), Git (débutant et confirmé), des carnets de révision collège (maths et français de la 6e à la 3e, histoire-géo-EMC et sciences en 5e et en 3e, avec quiz et découpés en paquets par thème), et des carnets de langues (verbes irréguliers anglais, verbes forts allemands, dire l'heure en anglais et en allemand avec quiz). Les fichiers sont dans le dossier [`exemples/`](exemples/).
@@ -65,6 +65,12 @@ Vous pouvez donc aussi préparer des paquets « à la main » (ou avec un script
 Les fichiers de l'application sont mis en cache pour marcher hors-ligne. Après une modification, augmentez le numéro de version à deux endroits : `CACHE` et les `?v=` dans [`sw.js`](sw.js), et les `?v=` dans [`index.html`](index.html).
 
 La police [Bricolage Grotesque](https://github.com/ateliertriay/bricolage) (licence OFL) est servie avec le site, dans `css/fonts/`.
+
+## Le service de rappels
+
+Un site statique ne peut pas envoyer de notification quand il est fermé. Un petit service, [`rappels/worker.js`](rappels/worker.js), tourne donc sur Cloudflare Workers (offre gratuite) et réveille les appareils à l'heure choisie. La notification part vide : c'est l'appli, sur l'appareil, qui choisit le message ([`js/rappels.js`](js/rappels.js)). Le service ne garde que l'adresse de notification de l'appareil, l'heure, le fuseau horaire et le dernier jour fait ; ni prénom, ni résultats.
+
+Pour l'installer ailleurs : créer un espace KV, reporter son identifiant dans [`rappels/wrangler.toml`](rappels/wrangler.toml), adapter `SITE` dans `worker.js`, lancer `npx wrangler deploy` dans `rappels/`, puis reporter l'adresse obtenue dans `REMINDER_URL` ([`js/app.js`](js/app.js)). Les clés de signature se créent toutes seules à la première demande et restent dans l'espace KV. Tant que `REMINDER_URL` est vide, l'appli ne propose pas les rappels.
 
 ## Lancer en local
 

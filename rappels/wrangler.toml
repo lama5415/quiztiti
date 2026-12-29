@@ -1,0 +1,10 @@
+name = "quiztiti-rappels"
+main = "worker.js"
+compatibility_date = "2026-08-01"
+
+[triggers]
+crons = ["0 * * * *"]
+
+[[kv_namespaces]]
+binding = "STORE"
+id = "A_REMPLACER"

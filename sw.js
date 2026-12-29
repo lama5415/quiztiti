@@ -1,8 +1,12 @@
 /* QuizTiti — service worker : rend l'application installable et utilisable
    hors-ligne. Les chemins sont relatifs pour fonctionner aussi bien à la
-   racine qu'en sous-dossier (ex. : https://user.github.io/quiztiti/). */
+   racine qu'en sous-dossier (ex. : https://user.github.io/quiztiti/).
+   C'est aussi lui qui affiche les rappels de Titi quand l'appli est fermée. */
 
-var CACHE = "quiztiti-v5";
+importScripts("js/rappels.js?v=6");
+
+var CACHE = "quiztiti-v6";
+var STATE_CACHE = "quiztiti-etat"; // état des joueurs, déposé par l'appli (voir saveReminderState)
 
 // Coquille de l'application, mise en cache dès l'installation. À chaque version, changer
 // CACHE et les « ?v= » ici et dans index.html : sans ça, la première ouverture après une
@@ -10,15 +14,17 @@ var CACHE = "quiztiti-v5";
 var SHELL = [
   "./",
   "./index.html",
-  "./css/style.css?v=5",
+  "./css/style.css?v=6",
   "./css/fonts/bricolage-grotesque.woff2",
-  "./js/mascottes.js?v=5",
-  "./js/parcours.js?v=5",
-  "./js/app.js?v=5",
+  "./js/mascottes.js?v=6",
+  "./js/parcours.js?v=6",
+  "./js/app.js?v=6",
   "./js/vendor/peerjs.min.js",
   "./manifest.webmanifest",
   "./img/icon.svg",
   "./img/icon-192.png",
+  "./img/chouquette-192.png",
+  "./img/badge-96.png",
   "./img/icon-512.png"
 ];
 
@@ -35,7 +41,7 @@ self.addEventListener("activate", function (e) {
   e.waitUntil(
     caches.keys().then(function (keys) {
       return Promise.all(keys.map(function (k) {
-        if (k !== CACHE) return caches.delete(k);
+        if (k !== CACHE && k !== STATE_CACHE) return caches.delete(k);
       }));
     }).then(function () { return self.clients.claim(); })
   );
@@ -70,5 +76,38 @@ self.addEventListener("fetch", function (e) {
   // Reste (coquille, icônes) : cache d'abord, réseau en secours.
   e.respondWith(
     caches.match(req).then(function (r) { return r || fetch(req); })
+  );
+});
+
+/* ---------------- Rappels ---------------- */
+
+// Un réveil arrive du service de rappels, sans contenu. Il faut toujours afficher
+// quelque chose : sinon, l'iPhone finit par retirer l'autorisation.
+self.addEventListener("push", function (e) {
+  e.waitUntil(
+    caches.open(STATE_CACHE)
+      .then(function (c) { return c.match("./etat.json"); })
+      .then(function (r) { return r ? r.json() : []; })
+      .catch(function () { return []; })
+      .then(function (players) {
+        var m = self.reminderMessage(players, new Date());
+        return self.registration.showNotification(m.title, {
+          body: m.body,
+          icon: m.who === "titi" ? "img/icon-192.png" : "img/chouquette-192.png",
+          badge: "img/badge-96.png",
+          tag: "titi",
+          renotify: true,
+          lang: "fr"
+        });
+      })
+  );
+});
+
+self.addEventListener("notificationclick", function (e) {
+  e.notification.close();
+  e.waitUntil(
+    self.clients.matchAll({ type: "window" }).then(function (list) {
+      return list.length ? list[0].focus() : self.clients.openWindow("./");
+    })
   );
 });

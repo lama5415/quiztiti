@@ -234,48 +234,162 @@
     return "dans " + n + " jours";
   }
 
-  /* ---------------- Rappels (notifications locales) ---------------- */
+  /* ---------------- Rappels ---------------- */
 
-  var REMINDER_KEY = "quiztiti.reminders";
+  // Un petit service (rappels/worker.js) réveille l'appareil à l'heure choisie ; le
+  // service worker affiche alors un message de Titi (js/rappels.js), appli fermée.
+  var REMINDER_URL = "";
+  var REMINDER_KEY = "quiztiti.rappels"; // { hour, synced, done } ; absent = pas de rappel
+  var REMINDER_HOURS = [17, 18, 19];
 
-  function remindersOn() {
-    return localStorage.getItem(REMINDER_KEY) === "1" &&
-      ("Notification" in window) && Notification.permission === "granted";
+  function reminderSettings() {
+    return readJson(REMINDER_KEY);
   }
 
-  function enableReminders() {
-    if (!("Notification" in window)) { toast("Ce navigateur ne gère pas les notifications."); return; }
-    Notification.requestPermission().then(function (p) {
-      if (p === "granted") {
-        localStorage.setItem(REMINDER_KEY, "1");
-        toast("Rappels activés 🔔");
-        maybeNotifyDue();
-      } else {
-        toast("Les rappels ont été refusés.");
-      }
-      if (view === "home") renderHome();
+  function saveReminderSettings(set) {
+    if (set) localStorage.setItem(REMINDER_KEY, JSON.stringify(set)); else localStorage.removeItem(REMINDER_KEY);
+  }
+
+  // Sur iPhone, seulement dans l'appli installée sur l'écran d'accueil.
+  function remindersSupported() {
+    return !!REMINDER_URL && "serviceWorker" in navigator && "PushManager" in window && "Notification" in window;
+  }
+
+  function remindersOn() {
+    return remindersSupported() && Notification.permission === "granted" && !!reminderSettings();
+  }
+
+  function pushSubscription() {
+    return navigator.serviceWorker.ready.then(function (reg) { return reg.pushManager.getSubscription(); });
+  }
+
+  function callReminders(action, data) {
+    return pushSubscription().then(function (sub) {
+      if (!sub) throw new Error("appareil non inscrit");
+      data.endpoint = sub.endpoint;
+      // Texte simple : évite une demande préalable du navigateur (CORS).
+      return fetch(REMINDER_URL + "/" + action, { method: "POST", body: JSON.stringify(data), keepalive: true });
+    }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); });
+  }
+
+  // Inscrit l'appareil auprès du service, avec l'heure choisie.
+  function registerReminders(hour) {
+    return callReminders("subscribe", { hour: hour, tz: Intl.DateTimeFormat().resolvedOptions().timeZone }).then(function () {
+      var set = reminderSettings() || {};
+      set.hour = hour;
+      set.synced = todayStr();
+      saveReminderSettings(set);
     });
   }
 
-  function disableReminders() {
-    localStorage.removeItem(REMINDER_KEY);
-    toast("Rappels désactivés.");
-    if (view === "home") renderHome();
+  function subscribePush() {
+    return Promise.all([
+      navigator.serviceWorker.ready,
+      fetch(REMINDER_URL + "/key").then(function (r) { return r.json(); })
+    ]).then(function (got) {
+      var push = got[0].pushManager, options = { userVisibleOnly: true, applicationServerKey: got[1].key };
+      return push.subscribe(options).catch(function () {
+        // Ancienne inscription faite avec une autre clé : on repart de zéro.
+        return push.getSubscription().then(function (old) {
+          if (!old) throw new Error("inscription refusée");
+          return old.unsubscribe().then(function () { return push.subscribe(options); });
+        });
+      });
+    });
   }
 
-  // Rappelle la séance du jour si elle n'est pas faite — au lancement de l'app si des rappels
-  // sont activés. (Le web statique ne permet pas de notifier appli fermée ;
-  // c'est un rappel « à l'ouverture », fiable partout, iPhone compris en mode PWA.)
-  function maybeNotifyDue() {
-    if (!remindersOn()) return;
-    if (progress.days[todayStr()] || !(currentPath() || totalDue())) return;
-    var n = streak();
-    try {
-      new Notification("Titi t'attend", {
-        body: n ? "Dix questions, et ta série de " + plural(n, "jour") + " est sauvée." : "Dix questions, et la rue s'éclaire.",
-        icon: "img/icon-192.png"
+  function refreshReminderView() {
+    if (view === "me") renderMe(); else if (view === "daily-end") renderToday();
+  }
+
+  // La demande d'autorisation doit partir directement du geste de l'utilisateur.
+  function enableReminders(hour) {
+    var ask = Notification.permission === "granted" ? Promise.resolve("granted") : Notification.requestPermission();
+    ask.then(function (answer) {
+      if (answer !== "granted") { toast("Pas de souci, Titi se tait."); refreshReminderView(); return; }
+      return (remindersOn() ? Promise.resolve() : subscribePush()).then(function () { return registerReminders(hour); }).then(function () {
+        saveReminderState();
+        toast("C'est noté : Titi te prévient à " + hour + " h.");
+        refreshReminderView();
       });
-    } catch (e) { /* ignore */ }
+    }).catch(function () { toast("Impossible d'activer les rappels. Vérifie ta connexion."); });
+  }
+
+  function disableReminders() {
+    // Même hors-ligne : sans inscription, plus rien n'arrive et le service l'oubliera.
+    callReminders("unsubscribe", {}).catch(function () {}).then(pushSubscription).then(function (sub) {
+      if (sub) return sub.unsubscribe();
+    }).catch(function () {}).then(function () {
+      saveReminderSettings(null);
+      toast("Rappels coupés.");
+      refreshReminderView();
+    });
+  }
+
+  function testReminder() {
+    callReminders("test", {}).then(function () { toast("Envoyé ! Il arrive dans quelques secondes."); })
+      .catch(function () { toast("L'essai n'est pas parti. Réessaie dans un instant."); });
+  }
+
+  // Dépose l'état de chaque joueur pour le service worker, et prévient le service
+  // quand tout le monde a fini : il n'enverra pas de rappel ce jour-là.
+  var savedState = "";
+  function saveReminderState() {
+    if (!remindersOn() || !window.caches) return;
+    var players = profiles.map(function (p) {
+      var prog = p.id === activeProfile ? progress
+        : sanitizeProgress(readJson("quiztiti.progress.v1" + (p.id ? "." + p.id : "")));
+      var path = window.PATHS[prog.path];
+      return {
+        name: p.name, path: prog.path || "", streak: streak(prog), last: lastActiveDay(prog), freezes: prog.freezes,
+        goals: path ? [path.exam, path.goal].filter(function (g) { return g && g.start; }).map(function (g) { return { name: g.name, start: g.start }; }) : []
+      };
+    }).filter(function (p) { return p.path || p.last; });
+    var today = todayStr(), json = JSON.stringify(players), set = reminderSettings();
+    if (json !== savedState) {
+      savedState = json;
+      caches.open("quiztiti-etat").then(function (c) {
+        return c.put("./etat.json", new Response(json, { headers: { "Content-Type": "application/json" } }));
+      }).catch(function () { savedState = ""; });
+    }
+    if (set.done !== today && players.length && players.every(function (p) { return p.last === today; })) {
+      callReminders("done", { date: today }).then(function () {
+        var now = reminderSettings();
+        if (now) { now.done = today; saveReminderSettings(now); }
+      }).catch(function () { /* hors-ligne : au pire, un rappel de trop */ });
+    }
+  }
+
+  // Une fois par jour, à l'ouverture : l'adresse de l'appareil peut changer.
+  function syncReminders() {
+    if (!remindersOn()) return;
+    saveReminderState();
+    var set = reminderSettings();
+    if (set.synced === todayStr()) return;
+    pushSubscription().then(function (sub) { return sub || subscribePush(); })
+      .then(function () { return registerReminders(set.hour); }).catch(function () { /* on réessaiera */ });
+  }
+
+  function remindersHtml() {
+    if (!REMINDER_URL || (!remindersSupported() && !isIos())) return "";
+    var html = '<section class="card"><h2>Les rappels de Titi</h2>', set = remindersOn() ? reminderSettings() : null;
+    if (!remindersSupported()) {
+      return html + '<p>Sur iPhone, les rappels marchent seulement dans l\'appli installée sur l\'écran d\'accueil.</p></section>';
+    }
+    if (Notification.permission === "denied") {
+      return html + '<p>Les notifications de QuizTiti sont bloquées. Autorise-les dans les réglages de l\'appareil, puis reviens ici.</p></section>';
+    }
+    html += '<p>' + (set ? "Titi te prévient à " + set.hour + " h si la séance du jour n'est pas faite, et une dernière fois à 20 h."
+      : "À quelle heure Titi te prévient ? Si la séance est déjà faite, il se tait.") + '</p><div class="row mt">';
+    REMINDER_HOURS.forEach(function (h) {
+      html += '<button class="btn' + (set && set.hour === h ? " primary" : "") + '" onclick="App.enableReminders(' + h + ')">' + h + ' h</button>';
+    });
+    html += '</div>';
+    if (set) {
+      html += '<div class="row mt"><button class="btn" onclick="App.testReminder()">Envoyer un essai</button>' +
+        '<button class="btn" onclick="App.disableReminders()">Couper les rappels</button></div>';
+    }
+    return html + '<p class="hint">Le service de rappels garde l\'adresse de notification de l\'appareil, l\'heure choisie, le fuseau horaire et le dernier jour fait. Ni prénom, ni résultats.</p></section>';
   }
 
   /* ---------------- Export / Import ---------------- */
@@ -434,7 +548,7 @@
       '<button class="btn" onclick="App.exportAll()">📤 Tout exporter</button>' +
       '</div></div>';
 
-    // Bannière de révision : nombre total de fiches dues + gestion des rappels.
+    // Bannière de révision : nombre total de fiches dues.
     var total = totalDue();
     var hasLeitner = decks.some(isLeitner);
     if (hasLeitner || total > 0) {
@@ -443,10 +557,6 @@
         (total > 0
           ? '📌 <strong>' + plural(total, "fiche") + '</strong> à réviser aujourd\'hui.'
           : '✅ Tout est à jour : rien à réviser aujourd\'hui, bravo !') +
-        '</div><div class="row">' +
-        (remindersOn()
-          ? '<button class="btn small ghost" onclick="App.disableReminders()">🔕 Rappels activés</button>'
-          : '<button class="btn small" onclick="App.enableReminders()">🔔 Activer les rappels</button>') +
         '</div></div>';
     }
 
@@ -2059,19 +2169,20 @@
 
   function saveProgress() {
     localStorage.setItem(PROGRESS_KEY, JSON.stringify(progress));
+    saveReminderState();
   }
 
-  function lastActiveDay() {
-    return Object.keys(progress.days).sort().pop() || null;
+  function lastActiveDay(p) {
+    return Object.keys((p || progress).days).sort().pop() || null;
   }
 
   // Jours réussis d'affilée. Un jour sauvé par un joker garde la série sans l'allonger ;
   // aujourd'hui ne casse rien tant que la journée n'est pas finie.
-  function streak() {
-    var d = todayStr(), n = 0;
-    if (!progress.days[d]) d = addDays(d, -1);
-    while (progress.days[d]) {
-      if (progress.days[d] === "done") n++;
+  function streak(p) {
+    var d = todayStr(), n = 0, days = (p || progress).days;
+    if (!days[d]) d = addDays(d, -1);
+    while (days[d]) {
+      if (days[d] === "done") n++;
       d = addDays(d, -1);
     }
     return n;
@@ -2567,6 +2678,11 @@
       '<h1>' + (won ? n > 1 ? n + " jours d'affilée" : "Premier réverbère allumé" : "Encore une de faite") + '</h1><p>' + esc(say) + '</p>' +
       (won && won.freeze ? '<p>Sept jours de suite : tu gagnes un joker.</p>' : '') +
       '<div class="hats-panel"><strong>' + esc(hatLine) + '</strong>' + hatsHtml(3) + '</div>' +
+      (remindersSupported() && !remindersOn() && Notification.permission !== "denied"
+        ? '<div class="hats-panel"><strong>Je te préviens demain ?</strong><div class="row">' + REMINDER_HOURS.map(function (h) {
+          return '<button class="btn" onclick="App.enableReminders(' + h + ')">À ' + h + ' h</button>';
+        }).join("") + '</div></div>'
+        : '') +
       '<button class="big-btn" onclick="App.goHome()">File, à demain</button>' +
       '<button class="link-btn" onclick="App.startDaily(5)">Encore cinq, pour la route</button></div></section>';
     window.scrollTo(0, 0);
@@ -2834,7 +2950,7 @@
     html += '</div><label for="my-name">Mon prénom ou mon surnom</label><div class="guess-row"><input type="text" id="my-name" maxlength="20" autocomplete="off" value="' + esc(me.name) + '"><button class="btn" onclick="App.renameProfile()">Enregistrer</button></div>' +
       '<label for="new-name">Ajouter quelqu\'un</label><div class="guess-row"><input type="text" id="new-name" maxlength="20" autocomplete="off" placeholder="Son prénom"><button class="btn" onclick="App.addProfile()">Ajouter</button></div>' +
       '<p class="hint">Chacun a ses paquets, sa série et son parcours.' + (me.id ? ' <button class="text-btn" onclick="App.removeProfile()">Supprimer le profil ' + esc(profileName(me)) + '</button>' : '') + '</p></section>' +
-      installHtml() +
+      remindersHtml() + installHtml() +
       '<section class="card"><h2>Changer d\'appareil</h2><p>La progression reste sur cet appareil. Pour la retrouver ailleurs, enregistre une sauvegarde ici, puis ouvre-la sur l\'autre.</p>' +
       '<div class="row mt"><button class="btn" onclick="App.exportBackup()">Enregistrer une sauvegarde</button><button class="btn" onclick="App.askImport()">Ouvrir une sauvegarde</button></div></section>';
     appEl.innerHTML = html;
@@ -3056,6 +3172,7 @@
     giveUp: giveUp,
     nextRiddle: nextRiddle,
     enableReminders: enableReminders,
+    testReminder: testReminder,
     disableReminders: disableReminders
   };
 
@@ -3072,8 +3189,8 @@
     if (multi && multi.role === "host" && multi.live) e.preventDefault();
   });
 
-  // Rappel « à l'ouverture » : notifie les fiches dues si les rappels sont activés.
-  maybeNotifyDue();
+  localStorage.removeItem("quiztiti.reminders"); // anciens rappels « à l'ouverture »
+  syncReminders();
 
   // Enregistre le service worker (PWA : installable + fonctionne hors-ligne).
   if ("serviceWorker" in navigator && location.protocol !== "file:") {
