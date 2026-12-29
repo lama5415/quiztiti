@@ -8,3 +8,10 @@ crons = ["0 * * * *"]
 [[kv_namespaces]]
 binding = "STORE"
 id = "A_REMPLACER"
+
+# Journal des erreurs du service seulement : pas de trace des visites (adresses IP…).
+[observability]
+enabled = true
+
+[observability.logs]
+invocation_logs = false

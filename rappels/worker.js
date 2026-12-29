@@ -97,7 +97,7 @@ async function remindAll(env, now) {
     if (!local || device.done === local.date) return;
     if (local.hour !== device.hour && local.hour !== LAST_CALL) return;
     const status = await wake(env, keys, entry.name, device).catch(function (e) { return e.message; });
-    if (status !== 201 && status !== 200) console.log("Rappel non parti :", status);
+    if (status !== 201 && status !== 200) console.error(JSON.stringify({ message: "rappel non parti", status: status }));
   }));
 }
 
@@ -149,8 +149,9 @@ export default {
     }
     if (request.method !== "POST" || !Object.hasOwn(ACTIONS, action)) return reply(404);
     if (request.headers.get("Origin") !== SITE) return reply(403);
+    if (!(Number(request.headers.get("Content-Length")) <= 4000)) return reply(413);
     let body;
-    try { body = JSON.parse((await request.text()).slice(0, 4000)); } catch (e) { return reply(400); }
+    try { body = JSON.parse(await request.text()); } catch (e) { return reply(400); }
     if (!body || !validEndpoint(body.endpoint)) return reply(400);
     const id = await deviceId(body.endpoint);
     return reply(await ACTIONS[action](env, id, await env.STORE.get(id, "json"), body));
