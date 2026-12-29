@@ -1,0 +1,679 @@
+{
+  "format": "quiztiti-deck",
+  "version": 1,
+  "decks": [
+    {
+      "name": "Physique-chimie 3e · Matière et transformations",
+      "description": "Atomes, ions, pH, réactions et masse volumique.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "De quoi est constitué un atome ?",
+          "answer": "D'un noyau entouré d'électrons",
+          "wrong": [
+            "D'électrons entourés d'un noyau",
+            "De molécules collées entre elles",
+            "D'ions positifs uniquement"
+          ],
+          "explanation": "Le noyau contient les protons (positifs) et les neutrons (neutres). Entre lui et les électrons : du vide."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi un atome est-il électriquement neutre ?",
+          "answer": "Il a autant de protons que d'électrons",
+          "wrong": [
+            "Il a autant de protons que de neutrons",
+            "Il ne contient aucune charge",
+            "Ses neutrons annulent ses électrons"
+          ],
+          "explanation": "Les charges positives des protons compensent exactement les charges négatives des électrons."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un ion ?",
+          "answer": "Un atome qui a gagné ou perdu des électrons",
+          "wrong": [
+            "Un atome qui a gagné ou perdu des protons",
+            "Un noyau sans aucun neutron",
+            "Une molécule formée de deux atomes"
+          ],
+          "explanation": "Il perd des électrons : ion positif (Na⁺). Il en gagne : ion négatif (Cl⁻)."
+        },
+        {
+          "type": "classic",
+          "question": "Une solution a un pH de 3. Elle est…",
+          "answer": "acide",
+          "wrong": [
+            "basique",
+            "neutre",
+            "saturée"
+          ],
+          "explanation": "pH < 7 : acide. pH = 7 : neutre. pH > 7 : basique."
+        },
+        {
+          "type": "classic",
+          "question": "Quel ion est responsable de l'acidité ?",
+          "answer": "L'ion hydrogène H⁺",
+          "wrong": [
+            "L'ion hydroxyde HO⁻",
+            "L'ion chlorure Cl⁻",
+            "L'ion sodium Na⁺"
+          ],
+          "explanation": "Dans une solution acide, il y a plus d'ions H⁺ que d'ions HO⁻. C'est l'inverse dans une solution basique."
+        },
+        {
+          "type": "classic",
+          "question": "Que devient le pH d'une solution acide quand on la dilue ?",
+          "answer": "Il augmente et se rapproche de 7",
+          "wrong": [
+            "Il diminue et se rapproche de 0",
+            "Il augmente et dépasse 7",
+            "Il ne change jamais"
+          ],
+          "explanation": "Elle devient moins acide. Sécurité : on verse l'acide dans l'eau, jamais l'inverse."
+        },
+        {
+          "type": "classic",
+          "question": "Quel gaz se forme quand l'acide chlorhydrique attaque le fer ?",
+          "answer": "Le dihydrogène",
+          "wrong": [
+            "Le dioxygène",
+            "Le dioxyde de carbone",
+            "Le diazote"
+          ],
+          "explanation": "On le reconnaît à la petite détonation (« pop ») quand on approche une flamme."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la formule de la masse volumique ?",
+          "answer": "ρ = m / V",
+          "wrong": [
+            "ρ = V / m",
+            "ρ = m × V",
+            "ρ = m × g"
+          ],
+          "explanation": "Masse divisée par volume, par exemple en g/cm³ ou en kg/m³."
+        },
+        {
+          "type": "classic",
+          "question": "Un objet de 540 g occupe 200 cm³. Quelle est sa masse volumique ?",
+          "answer": "2,7 g/cm³",
+          "wrong": [
+            "0,37 g/cm³",
+            "27 g/cm³",
+            "340 g/cm³"
+          ],
+          "explanation": "540 ÷ 200 = 2,7 g/cm³ : c'est celle de l'aluminium."
+        },
+        {
+          "type": "classic",
+          "question": "Équilibre : CH₄ + … O₂ → CO₂ + … H₂O",
+          "answer": "2 et 2",
+          "wrong": [
+            "1 et 2",
+            "2 et 1",
+            "4 et 2"
+          ],
+          "explanation": "CH₄ + 2 O₂ → CO₂ + 2 H₂O. De chaque côté : 1 carbone, 4 hydrogènes, 4 oxygènes."
+        },
+        {
+          "type": "classic",
+          "question": "Que se conserve-t-il toujours dans une réaction chimique ?",
+          "answer": "Les atomes et la masse totale",
+          "wrong": [
+            "Les molécules et la couleur",
+            "Le volume et la température",
+            "Le nombre de gaz"
+          ],
+          "explanation": "Les atomes se réorganisent pour former d'autres molécules. « Rien ne se perd, rien ne se crée, tout se transforme. »"
+        },
+        {
+          "type": "classic",
+          "question": "On ajoute de la soude et un précipité bleu apparaît. Quel ion est présent ?",
+          "answer": "L'ion cuivre II",
+          "wrong": [
+            "L'ion fer II",
+            "L'ion fer III",
+            "L'ion chlorure"
+          ],
+          "explanation": "Fer II : vert. Fer III : rouille. L'ion chlorure se teste avec du nitrate d'argent (précipité blanc)."
+        }
+      ]
+    },
+    {
+      "name": "Physique-chimie 3e · Mouvement, énergie et électricité",
+      "description": "Vitesse, poids, énergies, loi d'Ohm et puissance.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Convertis 90 km/h en m/s.",
+          "answer": "25 m/s",
+          "wrong": [
+            "9 m/s",
+            "32,4 m/s",
+            "324 m/s"
+          ],
+          "explanation": "On divise par 3,6 : 90 ÷ 3,6 = 25."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la formule de l'énergie cinétique ?",
+          "answer": "Ec = ½ × m × v²",
+          "wrong": [
+            "Ec = m × g",
+            "Ec = ½ × m × v",
+            "Ec = m × v²"
+          ],
+          "explanation": "m en kg, v en m/s, Ec en joules. N'oublie ni le ½ ni le carré."
+        },
+        {
+          "type": "classic",
+          "question": "Une voiture roule deux fois plus vite. Son énergie cinétique est multipliée par…",
+          "answer": "4",
+          "wrong": [
+            "2",
+            "3",
+            "8"
+          ],
+          "explanation": "La vitesse est au carré : 2² = 4. Voilà pourquoi la distance de freinage grimpe si vite."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle différence y a-t-il entre masse et poids ?",
+          "answer": "La masse est en kg, le poids en newtons",
+          "wrong": [
+            "La masse est en newtons, le poids en kg",
+            "Aucune, ce sont deux synonymes",
+            "Le poids ne change jamais, la masse oui"
+          ],
+          "explanation": "P = m × g. Sur la Lune, ta masse reste la même mais ton poids est environ six fois plus petit."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le poids d'un élève de 50 kg sur Terre (g = 9,8 N/kg) ?",
+          "answer": "490 N",
+          "wrong": [
+            "5,1 N",
+            "50 N",
+            "59,8 N"
+          ],
+          "explanation": "P = m × g = 50 × 9,8 = 490 N."
+        },
+        {
+          "type": "classic",
+          "question": "De quoi dépend la force de gravitation entre deux objets ?",
+          "answer": "De leurs masses et de leur distance",
+          "wrong": [
+            "De leur couleur et de leur forme",
+            "De leur température et de l'air",
+            "De leur vitesse uniquement"
+          ],
+          "explanation": "Plus les masses sont grandes, plus elle est forte. Plus les objets sont éloignés, plus elle est faible."
+        },
+        {
+          "type": "classic",
+          "question": "Que dit la loi d'Ohm ?",
+          "answer": "U = R × I",
+          "wrong": [
+            "U = R / I",
+            "P = U × I",
+            "I = U × R"
+          ],
+          "explanation": "Tension en volts, résistance en ohms, intensité en ampères."
+        },
+        {
+          "type": "classic",
+          "question": "Un radiateur branché sur 230 V est traversé par 10 A. Quelle est sa puissance ?",
+          "answer": "2 300 W",
+          "wrong": [
+            "23 W",
+            "240 W",
+            "220 W"
+          ],
+          "explanation": "P = U × I = 230 × 10 = 2 300 W."
+        },
+        {
+          "type": "classic",
+          "question": "Un four de 2 000 W fonctionne 30 minutes. Quelle énergie consomme-t-il ?",
+          "answer": "1 kWh",
+          "wrong": [
+            "4 kWh",
+            "60 kWh",
+            "1 000 kWh"
+          ],
+          "explanation": "E = P × t = 2 kW × 0,5 h = 1 kWh. Pense à convertir en kW et en heures."
+        },
+        {
+          "type": "classic",
+          "question": "Dans un circuit en série, l'intensité est…",
+          "answer": "la même partout",
+          "wrong": [
+            "plus forte près du générateur",
+            "nulle après la première lampe",
+            "partagée entre les lampes"
+          ],
+          "explanation": "C'est en dérivation que l'intensité du générateur se partage entre les branches."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle conversion d'énergie réalise une éolienne ?",
+          "answer": "Énergie cinétique en énergie électrique",
+          "wrong": [
+            "Énergie chimique en énergie électrique",
+            "Énergie électrique en énergie cinétique",
+            "Énergie lumineuse en énergie thermique"
+          ],
+          "explanation": "Le vent fait tourner les pales, l'alternateur produit l'électricité."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi n'entend-on aucun son dans l'espace ?",
+          "answer": "Le son a besoin de matière pour se propager",
+          "wrong": [
+            "Le son y va trop vite pour l'oreille",
+            "Il y fait trop froid pour les ondes",
+            "La lumière étouffe tous les bruits"
+          ],
+          "explanation": "Dans l'air, il avance à environ 340 m/s. La lumière, elle, traverse le vide à 300 000 km/s."
+        }
+      ]
+    },
+    {
+      "name": "SVT 3e · Génétique et évolution",
+      "description": "Chromosomes, ADN, gènes, divisions cellulaires, évolution.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Combien de chromosomes contient une cellule humaine, hors gamètes ?",
+          "answer": "46",
+          "wrong": [
+            "23",
+            "44",
+            "92"
+          ],
+          "explanation": "Ils forment 23 paires. Dans chaque paire, l'un vient de la mère, l'autre du père."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un gène ?",
+          "answer": "Une portion d'ADN qui intervient dans un caractère",
+          "wrong": [
+            "Un chromosome entier venu du père",
+            "Une cellule qui se reproduit",
+            "Un caractère visible du corps"
+          ],
+          "explanation": "Chaque chromosome porte de nombreux gènes, toujours au même emplacement."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un allèle ?",
+          "answer": "Une version d'un gène",
+          "wrong": [
+            "Une paire de chromosomes",
+            "Une cellule reproductrice",
+            "Une division cellulaire"
+          ],
+          "explanation": "Exemple : le gène des groupes sanguins a trois allèles, A, B et O."
+        },
+        {
+          "type": "classic",
+          "question": "Une personne a les allèles A et O. Quel est son groupe sanguin ?",
+          "answer": "A",
+          "wrong": [
+            "O",
+            "AB",
+            "B"
+          ],
+          "explanation": "L'allèle A est dominant, O est récessif. Pour être du groupe O, il faut deux allèles O."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le caryotype d'un garçon pour la paire de chromosomes sexuels ?",
+          "answer": "XY",
+          "wrong": [
+            "XX",
+            "YY",
+            "XXY"
+          ],
+          "explanation": "XX chez les filles. C'est le spermatozoïde, porteur d'un X ou d'un Y, qui fait la différence."
+        },
+        {
+          "type": "classic",
+          "question": "Que donne la mitose ?",
+          "answer": "Deux cellules avec 46 chromosomes chacune",
+          "wrong": [
+            "Deux cellules avec 23 chromosomes chacune",
+            "Quatre cellules avec 23 chromosomes chacune",
+            "Une cellule avec 92 chromosomes"
+          ],
+          "explanation": "L'ADN est copié avant la division : les cellules filles ont la même information génétique que la cellule mère."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi sert la méiose ?",
+          "answer": "À former les gamètes",
+          "wrong": [
+            "À cicatriser la peau",
+            "À produire des anticorps",
+            "À digérer les aliments"
+          ],
+          "explanation": "Elle divise par deux le nombre de chromosomes : 23 dans un ovule ou un spermatozoïde."
+        },
+        {
+          "type": "classic",
+          "question": "Que se passe-t-il à la fécondation ?",
+          "answer": "Deux gamètes s'unissent et rétablissent 46 chromosomes",
+          "wrong": [
+            "Une cellule-œuf se divise en deux gamètes",
+            "Deux cellules de 46 chromosomes fusionnent",
+            "L'ovule perd tous ses chromosomes"
+          ],
+          "explanation": "23 + 23 = 46. Le hasard de la méiose et de la fécondation rend chaque individu unique (sauf les vrais jumeaux)."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une mutation ?",
+          "answer": "Une modification de l'ADN",
+          "wrong": [
+            "Un changement d'alimentation",
+            "Une nouvelle espèce",
+            "Une infection par un virus"
+          ],
+          "explanation": "Elle peut créer un nouvel allèle. Seules celles des cellules reproductrices sont transmises aux enfants."
+        },
+        {
+          "type": "classic",
+          "question": "Que signifie la sélection naturelle ?",
+          "answer": "Les individus avantagés se reproduisent davantage",
+          "wrong": [
+            "Les individus choisissent leurs caractères",
+            "Les plus grands mangent toujours les petits",
+            "Les espèces ne changent jamais"
+          ],
+          "explanation": "Leurs allèles deviennent plus fréquents au fil des générations. Personne ne « décide » de s'adapter."
+        },
+        {
+          "type": "classic",
+          "question": "Quel lien y a-t-il entre l'être humain et le chimpanzé ?",
+          "answer": "Ils ont un ancêtre commun",
+          "wrong": [
+            "L'humain descend du chimpanzé",
+            "Le chimpanzé descend de l'humain",
+            "Ils n'ont aucun lien de parenté"
+          ],
+          "explanation": "Le piège classique : nous sommes cousins. Cet ancêtre n'était ni un humain ni un chimpanzé."
+        },
+        {
+          "type": "classic",
+          "question": "Quand disparaissent les dinosaures non aviens ?",
+          "answer": "Il y a 66 millions d'années",
+          "wrong": [
+            "Il y a 6 000 ans",
+            "Il y a 300 000 ans",
+            "Il y a 4,5 milliards d'années"
+          ],
+          "explanation": "Crise liée à une météorite et à un fort volcanisme. 4,5 milliards d'années, c'est l'âge de la Terre."
+        }
+      ]
+    },
+    {
+      "name": "SVT 3e · Santé, corps humain et planète",
+      "description": "Immunité, digestion, système nerveux, climat et risques.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quelle est la première réaction de défense contre des microbes ?",
+          "answer": "La phagocytose",
+          "wrong": [
+            "La production d'anticorps",
+            "La vaccination",
+            "La prise d'antibiotiques"
+          ],
+          "explanation": "Les phagocytes avalent et digèrent les microbes. Réponse rapide, dès l'infection."
+        },
+        {
+          "type": "classic",
+          "question": "Quelles cellules produisent les anticorps ?",
+          "answer": "Les lymphocytes B",
+          "wrong": [
+            "Les lymphocytes T",
+            "Les globules rouges",
+            "Les neurones"
+          ],
+          "explanation": "Les lymphocytes T, eux, détruisent les cellules infectées par un virus."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi un vaccin protège-t-il ?",
+          "answer": "Il crée une mémoire immunitaire avant l'infection",
+          "wrong": [
+            "Il tue les microbes déjà présents",
+            "Il remplace les globules blancs",
+            "Il empêche les microbes de toucher la peau"
+          ],
+          "explanation": "L'organisme rencontre un antigène inoffensif. Au vrai contact, sa réponse est plus rapide et plus forte."
+        },
+        {
+          "type": "classic",
+          "question": "Contre quoi les antibiotiques agissent-ils ?",
+          "answer": "Les bactéries",
+          "wrong": [
+            "Les virus",
+            "Les allergies",
+            "Tous les microbes"
+          ],
+          "explanation": "Inutiles contre la grippe ou le rhume. Mal utilisés, ils rendent des bactéries résistantes."
+        },
+        {
+          "type": "classic",
+          "question": "Quel moyen protège à la fois d'une grossesse et des IST ?",
+          "answer": "Le préservatif",
+          "wrong": [
+            "La pilule",
+            "Le stérilet",
+            "L'implant"
+          ],
+          "explanation": "Les autres empêchent la grossesse mais ne protègent pas des infections comme le VIH."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le rôle des enzymes digestives ?",
+          "answer": "Transformer les aliments en nutriments",
+          "wrong": [
+            "Transporter le dioxygène dans le sang",
+            "Faire avancer les aliments dans l'intestin",
+            "Détruire les microbes de l'air"
+          ],
+          "explanation": "Elles découpent les grosses molécules (amidon…) en petites (glucose…)."
+        },
+        {
+          "type": "classic",
+          "question": "Où les nutriments passent-ils dans le sang ?",
+          "answer": "Dans l'intestin grêle",
+          "wrong": [
+            "Dans l'estomac",
+            "Dans l'œsophage",
+            "Dans le gros intestin"
+          ],
+          "explanation": "Sa paroi plissée offre une immense surface d'échange, fine et riche en vaisseaux."
+        },
+        {
+          "type": "classic",
+          "question": "Comment un message passe-t-il d'un neurone à l'autre ?",
+          "answer": "Par des substances chimiques, au niveau des synapses",
+          "wrong": [
+            "Par le sang, au niveau du cœur",
+            "Par un contact entre deux os",
+            "Par la lumière, au niveau de l'œil"
+          ],
+          "explanation": "Le message est électrique le long du neurone, chimique à la synapse. L'alcool et les drogues le perturbent."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la différence entre météo et climat ?",
+          "answer": "La météo décrit le temps court, le climat des moyennes sur 30 ans",
+          "wrong": [
+            "La météo décrit le monde, le climat une seule ville",
+            "La météo décrit la pluie, le climat la température",
+            "Aucune, les deux mots sont synonymes"
+          ],
+          "explanation": "Une semaine froide ne contredit donc pas le réchauffement climatique."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle activité humaine renforce le plus l'effet de serre ?",
+          "answer": "La combustion des énergies fossiles",
+          "wrong": [
+            "La production d'énergie éolienne",
+            "La plantation de forêts",
+            "Le tri du verre"
+          ],
+          "explanation": "Pétrole, charbon et gaz libèrent du CO₂. L'effet de serre est naturel, mais nous l'amplifions."
+        },
+        {
+          "type": "classic",
+          "question": "Où se produisent la plupart des séismes ?",
+          "answer": "Aux frontières des plaques lithosphériques",
+          "wrong": [
+            "Au centre des océans uniquement",
+            "Partout avec la même fréquence",
+            "Seulement sous les volcans éteints"
+          ],
+          "explanation": "Les plaques bougent de quelques centimètres par an. Les roches cassent brusquement au niveau d'une faille."
+        },
+        {
+          "type": "classic",
+          "question": "Le risque, c'est la rencontre entre un aléa et…",
+          "answer": "des enjeux",
+          "wrong": [
+            "un volcan",
+            "une prévision",
+            "un climat"
+          ],
+          "explanation": "Aléa : le phénomène (séisme, crue). Enjeux : les personnes et les biens. Un séisme dans un désert vide : peu de risque."
+        }
+      ]
+    },
+    {
+      "name": "Technologie 3e · Systèmes, réseaux et programmation",
+      "description": "Chaînes d'information et d'énergie, algorithmes, conception.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quel est le rôle d'un capteur ?",
+          "answer": "Détecter une grandeur physique",
+          "wrong": [
+            "Exécuter un mouvement",
+            "Fournir l'énergie du système",
+            "Enregistrer le programme"
+          ],
+          "explanation": "Température, lumière, distance… Il transmet l'information à l'interface programmable."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le rôle d'un actionneur ?",
+          "answer": "Transformer l'énergie reçue en action",
+          "wrong": [
+            "Mesurer la température",
+            "Stocker les données",
+            "Afficher le cahier des charges"
+          ],
+          "explanation": "Exemples : moteur, vérin, buzzer. Le capteur informe, l'actionneur agit."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est l'ordre de la chaîne d'information ?",
+          "answer": "Acquérir, traiter, communiquer",
+          "wrong": [
+            "Communiquer, acquérir, traiter",
+            "Alimenter, distribuer, convertir",
+            "Traiter, acquérir, alimenter"
+          ],
+          "explanation": "« Alimenter, distribuer, convertir, transmettre », c'est la chaîne d'énergie."
+        },
+        {
+          "type": "classic",
+          "question": "Que contient un cahier des charges ?",
+          "answer": "Les besoins et les contraintes du produit",
+          "wrong": [
+            "Le prix payé par chaque client",
+            "Le nom des ouvriers de l'usine",
+            "Le programme écrit ligne par ligne"
+          ],
+          "explanation": "Il dit ce que l'objet doit faire et dans quelles limites (coût, taille, sécurité…)."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un algorithme ?",
+          "answer": "Une suite d'instructions pour résoudre un problème",
+          "wrong": [
+            "Un langage de programmation",
+            "Une panne informatique",
+            "Un composant électronique"
+          ],
+          "explanation": "Une recette de cuisine en est un. Le programme est sa traduction dans un langage."
+        },
+        {
+          "type": "classic",
+          "question": "En programmation, à quoi sert une boucle ?",
+          "answer": "À répéter des instructions",
+          "wrong": [
+            "À choisir entre deux cas",
+            "À garder une valeur en mémoire",
+            "À arrêter l'ordinateur"
+          ],
+          "explanation": "Choisir : c'est la condition (si… alors… sinon). Garder une valeur : c'est la variable."
+        },
+        {
+          "type": "classic",
+          "question": "Que fait « si distance < 10 alors arrêter le moteur » ?",
+          "answer": "Une instruction conditionnelle",
+          "wrong": [
+            "Une boucle infinie",
+            "Une variable",
+            "Un commentaire"
+          ],
+          "explanation": "L'action n'est faite que si la condition est vraie."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi sert une adresse IP ?",
+          "answer": "À identifier un appareil sur un réseau",
+          "wrong": [
+            "À protéger un mot de passe",
+            "À mesurer la vitesse du Wi-Fi",
+            "À ranger des fichiers"
+          ],
+          "explanation": "Chaque appareil connecté en a une, comme une adresse postale pour recevoir les données."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de bits y a-t-il dans un octet ?",
+          "answer": "8",
+          "wrong": [
+            "2",
+            "10",
+            "1 000"
+          ],
+          "explanation": "Un bit vaut 0 ou 1. Un octet permet donc 256 combinaisons (2⁸)."
+        },
+        {
+          "type": "classic",
+          "question": "Quelles sont les étapes du cycle de vie d'un objet ?",
+          "answer": "De l'extraction des matières à la fin de vie",
+          "wrong": [
+            "De l'achat en magasin à la première panne",
+            "De la publicité à la vente",
+            "De la conception à la fabrication"
+          ],
+          "explanation": "Extraction, fabrication, transport, utilisation, recyclage : chaque étape a un impact sur l'environnement."
+        }
+      ]
+    }
+  ]
+}

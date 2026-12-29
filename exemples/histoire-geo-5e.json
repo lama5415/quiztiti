@@ -1,0 +1,541 @@
+{
+  "format": "quiztiti-deck",
+  "version": 1,
+  "decks": [
+    {
+      "name": "Histoire 5e · Byzance, Carolingiens et islam",
+      "description": "Trois mondes autour de la Méditerranée, du VIe au XIIIe siècle.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quelle est la capitale de l'Empire byzantin ?",
+          "answer": "Constantinople",
+          "wrong": [
+            "Rome",
+            "Athènes",
+            "Bagdad"
+          ],
+          "explanation": "Aujourd'hui, elle s'appelle Istanbul. Elle se trouve entre l'Europe et l'Asie."
+        },
+        {
+          "type": "classic",
+          "question": "Quel empereur byzantin fait construire la basilique Sainte-Sophie ?",
+          "answer": "Justinien",
+          "wrong": [
+            "Charlemagne",
+            "Constantin",
+            "Saladin"
+          ],
+          "explanation": "Il règne au VIe siècle et tente de reconquérir les terres de l'ancien Empire romain."
+        },
+        {
+          "type": "classic",
+          "question": "En quelle année Charlemagne est-il couronné empereur ?",
+          "answer": "800",
+          "wrong": [
+            "476",
+            "987",
+            "1492"
+          ],
+          "hint": "C'est un nombre bien rond.",
+          "explanation": "Le jour de Noël, à Rome, par le pape Léon III."
+        },
+        {
+          "type": "classic",
+          "question": "Où se trouve le palais principal de Charlemagne ?",
+          "answer": "À Aix-la-Chapelle",
+          "wrong": [
+            "À Versailles",
+            "À Constantinople",
+            "À Reims"
+          ],
+          "explanation": "La ville est aujourd'hui en Allemagne, près de la Belgique."
+        },
+        {
+          "type": "classic",
+          "question": "Qui sont les missi dominici ?",
+          "answer": "Des envoyés qui contrôlent les comtes",
+          "wrong": [
+            "Des moines qui recopient les livres",
+            "Des chevaliers partis en croisade",
+            "Des marchands venus d'Italie"
+          ],
+          "explanation": "« Envoyés du maître », en latin. Ils vont par deux dans tout l'Empire de Charlemagne."
+        },
+        {
+          "type": "classic",
+          "question": "Que décide le traité de Verdun, en 843 ?",
+          "answer": "Le partage de l'Empire carolingien",
+          "wrong": [
+            "La fin de l'Empire byzantin",
+            "Le départ de la première croisade",
+            "La création du royaume de Naples"
+          ],
+          "explanation": "Les trois petits-fils de Charlemagne se partagent l'Empire. La Francie occidentale deviendra la France."
+        },
+        {
+          "type": "classic",
+          "question": "Quel événement de 622 marque le début du calendrier musulman ?",
+          "answer": "L'Hégire, le départ de Mahomet pour Médine",
+          "wrong": [
+            "La naissance de Mahomet à La Mecque",
+            "La construction de la mosquée de Cordoue",
+            "La prise de Constantinople par les Turcs"
+          ],
+          "explanation": "Mahomet quitte La Mecque, où il est rejeté, pour Médine. On écrit aussi Muhammad."
+        },
+        {
+          "type": "classic",
+          "question": "Comment s'appelle le livre sacré des musulmans ?",
+          "answer": "Le Coran",
+          "wrong": [
+            "La Torah",
+            "La Bible",
+            "L'Évangile"
+          ],
+          "explanation": "Pour les musulmans, il contient la parole de Dieu révélée à Mahomet."
+        },
+        {
+          "type": "classic",
+          "question": "Qui est le calife ?",
+          "answer": "Le successeur de Mahomet, chef des musulmans",
+          "wrong": [
+            "Le savant qui traduit les textes grecs",
+            "Le gardien qui appelle à la prière",
+            "Le marchand qui dirige les caravanes"
+          ],
+          "explanation": "Il a un pouvoir politique et religieux. Sous les Abbassides, il vit à Bagdad."
+        },
+        {
+          "type": "classic",
+          "question": "Que se passe-t-il en 1054 entre les chrétiens ?",
+          "answer": "Ils se séparent en catholiques et orthodoxes",
+          "wrong": [
+            "Ils partent ensemble délivrer Jérusalem",
+            "Ils élisent un seul pape pour toujours",
+            "Ils se séparent en catholiques et protestants"
+          ],
+          "explanation": "C'est le schisme. À l'Ouest, le pape de Rome ; à l'Est, le patriarche de Constantinople."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le but de la première croisade, lancée en 1095 ?",
+          "answer": "Prendre Jérusalem",
+          "wrong": [
+            "Découvrir l'Amérique",
+            "Conquérir l'Angleterre",
+            "Détruire Rome"
+          ],
+          "explanation": "Le pape Urbain II lance l'appel. Les croisés prennent la ville en 1099."
+        },
+        {
+          "type": "classic",
+          "question": "Que s'échangent aussi chrétiens et musulmans, en dehors des guerres ?",
+          "answer": "Des marchandises et des savoirs",
+          "wrong": [
+            "Des pommes de terre et du maïs",
+            "Des livres imprimés",
+            "Rien du tout"
+          ],
+          "explanation": "Épices, soieries, mathématiques, médecine… La pomme de terre et le maïs viendront d'Amérique, bien plus tard."
+        }
+      ]
+    },
+    {
+      "name": "Histoire 5e · L'Occident féodal",
+      "description": "Seigneurs, paysans, villes, Église et rois, du XIe au XVe siècle.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une seigneurie ?",
+          "answer": "Les terres sur lesquelles un seigneur exerce son pouvoir",
+          "wrong": [
+            "La cérémonie où l'on devient chevalier",
+            "L'impôt payé à l'Église par les paysans",
+            "L'assemblée des marchands d'une ville"
+          ],
+          "explanation": "Elle comprend la réserve (pour le seigneur) et les tenures (cultivées par les paysans)."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que la corvée ?",
+          "answer": "Un travail gratuit dû au seigneur",
+          "wrong": [
+            "Une taxe pour utiliser le moulin",
+            "Un repas offert aux chevaliers",
+            "Une punition donnée par le roi"
+          ],
+          "explanation": "Les paysans travaillent sur la réserve. La taxe pour le moulin ou le four, ce sont les banalités."
+        },
+        {
+          "type": "classic",
+          "question": "Comment appelle-t-on la terre donnée par un suzerain à son vassal ?",
+          "answer": "Un fief",
+          "wrong": [
+            "Une dîme",
+            "Une tenure",
+            "Un bourg"
+          ],
+          "explanation": "En échange, le vassal jure fidélité et aide militaire lors de l'hommage."
+        },
+        {
+          "type": "classic",
+          "question": "Comment appelle-t-on la cérémonie où l'on devient chevalier ?",
+          "answer": "L'adoubement",
+          "wrong": [
+            "Le sacre",
+            "L'hommage",
+            "Le baptême"
+          ],
+          "explanation": "Le jeune noble reçoit son épée et ses armes. Le sacre, c'est pour le roi, à Reims."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle part des récoltes les paysans doivent-ils à l'Église ?",
+          "answer": "La dîme, environ un dixième",
+          "wrong": [
+            "Le cens, environ la moitié",
+            "La gabelle, environ un quart",
+            "La taille, la totalité"
+          ],
+          "explanation": "« Dîme » vient du latin decima, dixième."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle différence y a-t-il entre clergé régulier et séculier ?",
+          "answer": "Le régulier vit en monastère, le séculier parmi les fidèles",
+          "wrong": [
+            "Le régulier est riche, le séculier est pauvre",
+            "Le régulier obéit au roi, le séculier au pape",
+            "Le régulier est marié, le séculier ne l'est pas"
+          ],
+          "explanation": "Les moines suivent une règle (d'où « régulier »). Les prêtres et les évêques vivent dans le monde."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi reconnaît-on une église gothique ?",
+          "answer": "À ses arcs brisés et ses grands vitraux",
+          "wrong": [
+            "À ses murs épais et ses petites fenêtres",
+            "À son toit de chaume et ses murs de terre",
+            "À son dôme doré et son minaret"
+          ],
+          "explanation": "Murs épais, arcs en plein cintre et peu de lumière : c'est l'art roman, plus ancien."
+        },
+        {
+          "type": "classic",
+          "question": "Quel roi fonde la dynastie capétienne en 987 ?",
+          "answer": "Hugues Capet",
+          "wrong": [
+            "Philippe Auguste",
+            "Saint Louis",
+            "Clovis"
+          ],
+          "explanation": "Au début, son domaine royal est minuscule, autour de Paris et d'Orléans."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle bataille Philippe Auguste gagne-t-il en 1214 ?",
+          "answer": "Bouvines",
+          "wrong": [
+            "Azincourt",
+            "Marignan",
+            "Poitiers"
+          ],
+          "explanation": "Il bat l'empereur germanique et les alliés du roi d'Angleterre. Son pouvoir en sort renforcé."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle maladie tue environ un tiers des Européens à partir de 1347 ?",
+          "answer": "La peste noire",
+          "wrong": [
+            "Le choléra",
+            "La variole",
+            "La grippe"
+          ],
+          "explanation": "Elle arrive d'Asie par les bateaux des marchands. En France, elle frappe surtout en 1348."
+        },
+        {
+          "type": "classic",
+          "question": "Quels royaumes s'affrontent pendant la guerre de Cent Ans ?",
+          "answer": "La France et l'Angleterre",
+          "wrong": [
+            "La France et l'Espagne",
+            "L'Angleterre et l'Écosse",
+            "L'Italie et l'Allemagne"
+          ],
+          "explanation": "De 1337 à 1453. Elle a donc duré un peu plus de cent ans, avec des trêves."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle ville Jeanne d'Arc délivre-t-elle en 1429 ?",
+          "answer": "Orléans",
+          "wrong": [
+            "Rouen",
+            "Paris",
+            "Calais"
+          ],
+          "explanation": "Elle fait ensuite sacrer Charles VII à Reims. Capturée, elle est brûlée à Rouen en 1431."
+        }
+      ]
+    },
+    {
+      "name": "Histoire 5e · Renaissance et rois de France",
+      "description": "Grandes découvertes, humanisme, Réforme, François Ier, Henri IV, Louis XIV.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Que découvre Christophe Colomb en 1492 ?",
+          "answer": "L'Amérique, en croyant atteindre les Indes",
+          "wrong": [
+            "L'Australie, en croyant atteindre l'Afrique",
+            "La route des Indes par le sud de l'Afrique",
+            "Le passage vers l'océan Pacifique"
+          ],
+          "explanation": "Il pense être arrivé en Asie : voilà pourquoi il appelle les habitants des « Indiens »."
+        },
+        {
+          "type": "classic",
+          "question": "Que prouve le voyage de Magellan (1519-1522) ?",
+          "answer": "On peut faire le tour du monde par la mer",
+          "wrong": [
+            "La Terre est au centre de l'Univers",
+            "L'Afrique et l'Amérique se touchent",
+            "Il n'existe que deux océans"
+          ],
+          "explanation": "Magellan meurt en route, mais un de ses navires boucle le premier tour du monde."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que l'imprimerie à caractères mobiles de Gutenberg permet ?",
+          "answer": "De diffuser les livres plus vite et moins cher",
+          "wrong": [
+            "De peindre des tableaux en couleurs",
+            "De traduire les livres automatiquement",
+            "De conserver les livres sous l'eau"
+          ],
+          "explanation": "Vers 1450. Auparavant, les moines copiaient les livres à la main."
+        },
+        {
+          "type": "classic",
+          "question": "Qui sont les humanistes ?",
+          "answer": "Des savants qui placent l'être humain au centre de leur pensée",
+          "wrong": [
+            "Des médecins qui soignent les pauvres gratuitement",
+            "Des soldats qui refusent de faire la guerre",
+            "Des prêtres qui partent en Amérique"
+          ],
+          "explanation": "Ils relisent les textes de l'Antiquité et croient à l'éducation. Exemples : Érasme, Rabelais."
+        },
+        {
+          "type": "classic",
+          "question": "Qui a peint la Joconde ?",
+          "answer": "Léonard de Vinci",
+          "wrong": [
+            "Michel-Ange",
+            "Raphaël",
+            "Botticelli"
+          ],
+          "explanation": "Peintre, ingénieur, savant. Il finit sa vie en France, invité par François Ier."
+        },
+        {
+          "type": "classic",
+          "question": "Que dénonce Martin Luther en 1517 ?",
+          "answer": "La vente des indulgences par l'Église",
+          "wrong": [
+            "Les voyages vers l'Amérique",
+            "L'invention de l'imprimerie",
+            "La richesse des marchands"
+          ],
+          "explanation": "On payait pour réduire le temps passé au purgatoire. Sa critique donne naissance au protestantisme."
+        },
+        {
+          "type": "classic",
+          "question": "Que décide François Ier à Villers-Cotterêts en 1539 ?",
+          "answer": "Les textes officiels seront en français",
+          "wrong": [
+            "Les protestants pourront prier librement",
+            "Le château de Versailles sera construit",
+            "Les paysans ne paieront plus d'impôts"
+          ],
+          "explanation": "Le français remplace le latin dans les actes officiels : tout le royaume doit pouvoir être administré."
+        },
+        {
+          "type": "classic",
+          "question": "Que se passe-t-il le 24 août 1572, jour de la Saint-Barthélemy ?",
+          "answer": "Un massacre de protestants à Paris",
+          "wrong": [
+            "Le sacre d'Henri IV à Reims",
+            "La victoire de Marignan",
+            "La mort de Louis XIV"
+          ],
+          "explanation": "C'est l'un des pires moments des guerres de Religion, qui déchirent la France de 1562 à 1598."
+        },
+        {
+          "type": "classic",
+          "question": "Que permet l'édit de Nantes, signé par Henri IV en 1598 ?",
+          "answer": "Une liberté de culte limitée pour les protestants",
+          "wrong": [
+            "Le partage du royaume entre deux religions",
+            "L'interdiction de toutes les religions",
+            "Le mariage du roi avec une protestante"
+          ],
+          "explanation": "Il met fin aux guerres de Religion. Louis XIV le révoque en 1685."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une monarchie absolue ?",
+          "answer": "Un régime où le roi concentre tous les pouvoirs",
+          "wrong": [
+            "Un régime où le roi est élu par le peuple",
+            "Un régime où le roi obéit à un parlement",
+            "Un régime sans roi ni empereur"
+          ],
+          "explanation": "Louis XIV dit tenir son pouvoir de Dieu : c'est la monarchie de droit divin."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi Louis XIV fait-il venir les nobles à Versailles ?",
+          "answer": "Pour les surveiller et montrer sa puissance",
+          "wrong": [
+            "Pour leur apprendre à cultiver la terre",
+            "Pour les protéger de la peste",
+            "Pour leur rendre le pouvoir"
+          ],
+          "explanation": "La cour s'y installe en 1682. Occupés à plaire au roi, les nobles ne complotent plus."
+        }
+      ]
+    },
+    {
+      "name": "Géographie 5e · Population, ressources et environnement",
+      "description": "Démographie, développement, eau, énergie, climat et risques.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Combien d'êtres humains y a-t-il environ sur Terre ?",
+          "answer": "Environ 8 milliards",
+          "wrong": [
+            "Environ 800 millions",
+            "Environ 3 milliards",
+            "Environ 80 milliards"
+          ],
+          "explanation": "Le cap des 8 milliards a été franchi fin 2022."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le pays le plus peuplé du monde depuis 2023 ?",
+          "answer": "L'Inde",
+          "wrong": [
+            "La Chine",
+            "Les États-Unis",
+            "Le Brésil"
+          ],
+          "explanation": "Elle vient de dépasser la Chine. Chacun des deux compte plus de 1,4 milliard d'habitants."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que la croissance démographique ?",
+          "answer": "L'augmentation de la population",
+          "wrong": [
+            "L'augmentation des richesses",
+            "L'agrandissement d'un pays",
+            "La taille moyenne des habitants"
+          ],
+          "explanation": "Elle est forte en Afrique subsaharienne et faible en Europe."
+        },
+        {
+          "type": "classic",
+          "question": "Que mesure l'IDH ?",
+          "answer": "La santé, l'éducation et le niveau de vie",
+          "wrong": [
+            "Le nombre d'habitants au km²",
+            "La température moyenne d'un pays",
+            "La taille de l'armée et du territoire"
+          ],
+          "explanation": "L'indice de développement humain va de 0 à 1. Plus il est proche de 1, plus le pays est développé."
+        },
+        {
+          "type": "classic",
+          "question": "Quels sont les trois piliers du développement durable ?",
+          "answer": "Économique, social et environnemental",
+          "wrong": [
+            "Historique, sportif et culturel",
+            "Militaire, politique et religieux",
+            "Scolaire, médical et agricole"
+          ],
+          "explanation": "Répondre aux besoins d'aujourd'hui sans empêcher les générations futures de répondre aux leurs."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle part de l'eau de la planète est de l'eau douce ?",
+          "answer": "Environ 3 %",
+          "wrong": [
+            "Environ 30 %",
+            "Environ 50 %",
+            "Environ 97 %"
+          ],
+          "explanation": "97 % de l'eau est salée. Et une grande partie de l'eau douce est gelée dans les glaciers."
+        },
+        {
+          "type": "classic",
+          "question": "Laquelle de ces énergies est renouvelable ?",
+          "answer": "L'énergie solaire",
+          "wrong": [
+            "Le pétrole",
+            "Le charbon",
+            "Le gaz naturel"
+          ],
+          "explanation": "Les trois autres sont des énergies fossiles : elles s'épuisent et rejettent du CO₂."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que la sécurité alimentaire ?",
+          "answer": "Avoir accès à une nourriture suffisante et saine",
+          "wrong": [
+            "Fermer sa cuisine à clé la nuit",
+            "Ne manger que des produits locaux",
+            "Interdire les produits importés"
+          ],
+          "explanation": "Des centaines de millions de personnes souffrent encore de la faim, à cause de la pauvreté, des guerres ou du climat."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi le niveau des mers monte-t-il ?",
+          "answer": "L'eau se dilate et des glaciers fondent",
+          "wrong": [
+            "Il pleut davantage sur les océans",
+            "Les fleuves sont de plus en plus longs",
+            "Les poissons sont plus nombreux"
+          ],
+          "explanation": "Le réchauffement menace les littoraux bas, comme au Bangladesh ou aux Maldives."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qui rend un territoire plus vulnérable face à une catastrophe ?",
+          "answer": "La pauvreté et le manque de prévention",
+          "wrong": [
+            "La présence de nombreuses écoles",
+            "Des bâtiments aux normes",
+            "Un bon système d'alerte"
+          ],
+          "explanation": "Un même séisme fait bien plus de victimes là où les bâtiments sont fragiles et les secours rares."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un réfugié climatique ?",
+          "answer": "Une personne qui part à cause de son environnement dégradé",
+          "wrong": [
+            "Un touriste qui cherche le soleil",
+            "Un scientifique qui étudie la météo",
+            "Un habitant qui change de quartier"
+          ],
+          "explanation": "Sécheresses, inondations, montée des eaux… La plupart se déplacent à l'intérieur de leur pays."
+        }
+      ]
+    }
+  ]
+}

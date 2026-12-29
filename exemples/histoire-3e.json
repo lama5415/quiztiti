@@ -304,6 +304,275 @@
           "explanation": "Le 8 mai 1945 met fin à la guerre en Europe. Le Japon, frappé à Hiroshima (6 août) et Nagasaki (9 août), signe sa capitulation le 2 septembre 1945. Le débarquement de Normandie date du 6 juin 1944."
         }
       ]
+    },
+    {
+      "name": "Histoire 3e · Le monde depuis 1945",
+      "description": "Guerre froide, décolonisation, construction européenne, monde d'aujourd'hui.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quelle organisation est créée en 1945 pour maintenir la paix dans le monde ?",
+          "answer": "L'ONU",
+          "wrong": [
+            "La SDN",
+            "L'OTAN",
+            "L'Union européenne"
+          ],
+          "explanation": "L'Organisation des Nations unies remplace la SDN, qui n'avait pas su empêcher la guerre. L'OTAN (1949) est une alliance militaire."
+        },
+        {
+          "type": "classic",
+          "question": "Quels sont les deux blocs qui s'opposent pendant la guerre froide ?",
+          "answer": "Le bloc de l'Ouest et le bloc de l'Est",
+          "wrong": [
+            "L'Axe et les Alliés",
+            "L'Europe et l'Afrique",
+            "La Triple-Entente et la Triple-Alliance"
+          ],
+          "hint": "L'un est mené par les États-Unis, l'autre par l'URSS.",
+          "explanation": "À l'Ouest, les États-Unis (démocratie libérale, capitalisme). À l'Est, l'URSS (régime communiste)."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi parle-t-on de guerre « froide » ?",
+          "answer": "Les deux Grands ne s'affrontent jamais directement",
+          "wrong": [
+            "Les combats ont lieu surtout en Sibérie",
+            "Aucun conflit n'éclate dans le monde entier",
+            "Les deux camps signent la paix chaque hiver"
+          ],
+          "explanation": "La dissuasion nucléaire empêche le choc direct. Mais il y a des conflits indirects, comme en Corée ou au Vietnam."
+        },
+        {
+          "type": "classic",
+          "question": "En quelle année le mur de Berlin est-il construit ?",
+          "answer": "1961",
+          "wrong": [
+            "1945",
+            "1953",
+            "1989"
+          ],
+          "explanation": "La RDA le construit dans la nuit du 12 au 13 août 1961 pour stopper les fuites vers l'Ouest. Il tombe le 9 novembre 1989."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle crise de 1962 fait craindre une guerre nucléaire ?",
+          "answer": "La crise de Cuba",
+          "wrong": [
+            "Le blocus de Berlin",
+            "La crise de Suez",
+            "La guerre du Golfe"
+          ],
+          "hint": "Cela se passe sur une île des Caraïbes.",
+          "explanation": "L'URSS installe des missiles à Cuba, près des États-Unis. Khrouchtchev finit par les retirer."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que la décolonisation ?",
+          "answer": "L'accès des colonies à l'indépendance",
+          "wrong": [
+            "La conquête de nouvelles colonies",
+            "Le départ des colons vers l'Amérique",
+            "Le partage de l'Afrique entre Européens"
+          ],
+          "explanation": "Elle commence en Asie après 1945 (Inde, 1947), puis gagne l'Afrique, surtout vers 1960."
+        },
+        {
+          "type": "classic",
+          "question": "En quelle année l'Algérie devient-elle indépendante ?",
+          "answer": "1962",
+          "wrong": [
+            "1947",
+            "1954",
+            "1958"
+          ],
+          "explanation": "La guerre d'Algérie commence en 1954. Les accords d'Évian (mars 1962) y mettent fin."
+        },
+        {
+          "type": "classic",
+          "question": "Quel pays d'Asie devient indépendant en 1947 ?",
+          "answer": "L'Inde",
+          "wrong": [
+            "Le Japon",
+            "La Chine",
+            "La Thaïlande"
+          ],
+          "explanation": "L'ancienne colonie britannique est partagée en deux États : l'Inde et le Pakistan. Gandhi a mené une lutte non violente."
+        },
+        {
+          "type": "classic",
+          "question": "Que crée le traité de Rome en 1957 ?",
+          "answer": "La Communauté économique européenne",
+          "wrong": [
+            "L'Organisation des Nations unies",
+            "La monnaie unique européenne",
+            "Le Conseil de sécurité"
+          ],
+          "explanation": "La CEE réunit six pays : France, RFA, Italie, Belgique, Pays-Bas et Luxembourg."
+        },
+        {
+          "type": "classic",
+          "question": "Quel traité de 1992 crée l'Union européenne ?",
+          "answer": "Le traité de Maastricht",
+          "wrong": [
+            "Le traité de Rome",
+            "Le traité de Versailles",
+            "Les accords d'Évian"
+          ],
+          "explanation": "Il crée aussi la citoyenneté européenne et prépare l'euro, en circulation depuis 2002."
+        },
+        {
+          "type": "classic",
+          "question": "Quel événement de 1991 marque la fin du monde bipolaire ?",
+          "answer": "La disparition de l'URSS",
+          "wrong": [
+            "La mort de Staline",
+            "La réunification du Vietnam",
+            "La création de l'OTAN"
+          ],
+          "explanation": "L'URSS éclate en quinze États en décembre 1991. Les États-Unis restent la seule superpuissance."
+        },
+        {
+          "type": "classic",
+          "question": "Que se passe-t-il le 11 septembre 2001 ?",
+          "answer": "Des attentats frappent New York et Washington",
+          "wrong": [
+            "Le mur de Berlin s'effondre",
+            "L'euro entre en circulation",
+            "La guerre du Golfe commence"
+          ],
+          "explanation": "Commis par Al-Qaida, ils font près de 3 000 morts et ouvrent une période de lutte contre le terrorisme."
+        }
+      ]
+    },
+    {
+      "name": "Histoire 3e · La France depuis 1944",
+      "description": "Refonder la République, la Ve République, une société qui change.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qui dirige le gouvernement provisoire à la Libération, en 1944 ?",
+          "answer": "Charles de Gaulle",
+          "wrong": [
+            "Philippe Pétain",
+            "Jean Moulin",
+            "François Mitterrand"
+          ],
+          "explanation": "Le GPRF rétablit la République. Jean Moulin est mort en 1943 après son arrestation."
+        },
+        {
+          "type": "classic",
+          "question": "Quand les Françaises obtiennent-elles le droit de vote ?",
+          "answer": "En 1944",
+          "wrong": [
+            "En 1918",
+            "En 1936",
+            "En 1958"
+          ],
+          "explanation": "L'ordonnance date du 21 avril 1944. Elles votent pour la première fois en avril 1945."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qui est créé en 1945 pour protéger les Français face à la maladie et à la vieillesse ?",
+          "answer": "La Sécurité sociale",
+          "wrong": [
+            "Les congés payés",
+            "Le RSA",
+            "L'école gratuite"
+          ],
+          "explanation": "Elle figurait dans le programme du Conseil national de la Résistance. Les congés payés datent de 1936."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle République naît en 1958 ?",
+          "answer": "La Ve République",
+          "wrong": [
+            "La IIIe République",
+            "La IVe République",
+            "La VIe République"
+          ],
+          "explanation": "La IVe République, trop instable, tombe pendant la guerre d'Algérie. De Gaulle fait adopter une nouvelle Constitution."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qui change en 1962 pour l'élection du président ?",
+          "answer": "Il est élu au suffrage universel direct",
+          "wrong": [
+            "Il est élu par les députés et sénateurs",
+            "Il est choisi par le Premier ministre",
+            "Il est élu pour dix ans au lieu de sept"
+          ],
+          "explanation": "Décidé par référendum, ce mode d'élection renforce le poids du président. Première application : 1965."
+        },
+        {
+          "type": "classic",
+          "question": "Que se passe-t-il en mai 1968 ?",
+          "answer": "Une révolte étudiante et une grève générale",
+          "wrong": [
+            "Un coup d'État militaire à Alger",
+            "L'élection de François Mitterrand",
+            "L'abolition de la peine de mort"
+          ],
+          "explanation": "Les jeunes contestent l'autorité et la société de consommation. Des millions de salariés font grève."
+        },
+        {
+          "type": "classic",
+          "question": "Que permet la loi Veil de 1975 ?",
+          "answer": "L'interruption volontaire de grossesse",
+          "wrong": [
+            "Le vote dès 18 ans",
+            "Le mariage pour tous",
+            "Le divorce"
+          ],
+          "explanation": "Simone Veil, ministre de la Santé, défend ce texte à l'Assemblée. La majorité à 18 ans date de 1974."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle réforme Robert Badinter défend-il en 1981 ?",
+          "answer": "L'abolition de la peine de mort",
+          "wrong": [
+            "La semaine de 35 heures",
+            "La création du RMI",
+            "La majorité à 18 ans"
+          ],
+          "explanation": "Il est alors ministre de la Justice de François Mitterrand, élu en mai 1981."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une cohabitation ?",
+          "answer": "Un président et un Premier ministre de bords opposés",
+          "wrong": [
+            "Un gouvernement formé de deux présidents",
+            "Une alliance entre deux pays européens",
+            "Une assemblée sans aucune majorité"
+          ],
+          "explanation": "La première a lieu en 1986 : François Mitterrand (gauche) et Jacques Chirac (droite)."
+        },
+        {
+          "type": "classic",
+          "question": "Comment appelle-t-on la période de forte croissance de 1945 à 1973 ?",
+          "answer": "Les Trente Glorieuses",
+          "wrong": [
+            "La Belle Époque",
+            "Les Années folles",
+            "Les Jours heureux"
+          ],
+          "explanation": "Le niveau de vie augmente, les Français s'équipent. Le choc pétrolier de 1973 y met fin."
+        },
+        {
+          "type": "classic",
+          "question": "Que demande la loi de 2000 sur la parité ?",
+          "answer": "Autant de candidates que de candidats aux élections",
+          "wrong": [
+            "Le même nombre de partis dans chaque ville",
+            "Le même salaire pour tous les métiers",
+            "Autant de jeunes que d'adultes à l'Assemblée"
+          ],
+          "explanation": "Elle favorise l'égal accès des femmes et des hommes aux mandats électoraux."
+        }
+      ]
     }
   ]
 }

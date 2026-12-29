@@ -1,26 +1,39 @@
-/* QuizTiti — fiches question/réponse, quiz (QCM) et énigmes à indices progressifs.
+/* QuizTiti — fiches question/réponse, quiz (QCM) et énigmes à indices progressifs,
+   avec une séance du jour, une série à ne pas casser et des parcours (brevet, 5e).
    Application 100 % statique : les données vivent dans le localStorage. */
 
 (function () {
   "use strict";
 
-  var STORAGE_KEY = "quiztiti.decks.v1";
+  // Plusieurs enfants peuvent partager un appareil : chaque profil a ses propres clés.
+  // Le premier n'a pas de suffixe, pour garder les données d'avant les profils.
+  var PROFILES_KEY = "quiztiti.profiles";
+  var ACTIVE_KEY = "quiztiti.active-profile";
+  var profiles = readJson(PROFILES_KEY) || [{ id: "", name: "" }];
+  var activeProfile = localStorage.getItem(ACTIVE_KEY) || "";
+  if (!profiles.some(function (p) { return p.id === activeProfile; })) activeProfile = "";
+  var KEY_SUFFIX = activeProfile ? "." + activeProfile : "";
+
+  var STORAGE_KEY = "quiztiti.decks.v1" + KEY_SUFFIX;
+  var PROGRESS_KEY = "quiztiti.progress.v1" + KEY_SUFFIX;
   var EXPORT_FORMAT = "quiztiti-deck";
+  var BACKUP_FORMAT = "quiztiti-sauvegarde";
   var EXPORT_VERSION = 1;
 
   var appEl = document.getElementById("app");
   var fileInput = document.getElementById("import-file");
 
-  var decks = load();
+  var decks = readJson(STORAGE_KEY);
+  var progress = null; // série, jokers, parcours (chargé plus bas)
   var session = null; // session d'étude ou d'énigmes en cours
-  var view = "home"; // vue affichée, pour savoir si on peut rafraîchir l'accueil
+  var view = "today"; // vue affichée, pour savoir quoi rafraîchir ("home" = la liste des paquets)
   var examples = null; // manifeste des paquets d'exemple, chargé en arrière-plan
 
   /* ---------------- Persistance ---------------- */
 
-  function load() {
+  function readJson(key) {
     try {
-      var raw = localStorage.getItem(STORAGE_KEY);
+      var raw = localStorage.getItem(key);
       if (raw) return JSON.parse(raw);
     } catch (e) { /* stockage corrompu : on repart de zéro */ }
     return null;
@@ -177,8 +190,10 @@
     });
   }
 
+  // Dans un paquet de parcours, les fiches jamais vues arrivent par la séance du jour :
+  // on ne les compte pas comme des révisions en retard.
   function dueCount(deck) {
-    return dueCards(deck).length;
+    return dueCards(deck).filter(function (c) { return !deck.ref || isSeen(c); }).length;
   }
 
   function totalDue() {
@@ -190,6 +205,7 @@
     if (!card.srs) card.srs = { box: 1, due: todayStr() };
     card.srs.box = known ? Math.min(card.srs.box + 1, LEITNER_MAX_BOX) : 1;
     card.srs.due = addDays(todayStr(), LEITNER_DAYS[card.srs.box]);
+    card.srs.n = (card.srs.n || 0) + 1; // nombre de révisions : 0 = fiche jamais vue
   }
 
   function boxDistribution(deck) {
@@ -247,16 +263,16 @@
     if (view === "home") renderHome();
   }
 
-  // Notifie le nombre de fiches à réviser — au lancement de l'app si des rappels
+  // Rappelle la séance du jour si elle n'est pas faite — au lancement de l'app si des rappels
   // sont activés. (Le web statique ne permet pas de notifier appli fermée ;
   // c'est un rappel « à l'ouverture », fiable partout, iPhone compris en mode PWA.)
   function maybeNotifyDue() {
     if (!remindersOn()) return;
-    var total = totalDue();
-    if (total <= 0) return;
+    if (progress.days[todayStr()] || !(currentPath() || totalDue())) return;
+    var n = streak();
     try {
-      new Notification("QuizTiti 🦉", {
-        body: total + " fiche" + (total > 1 ? "s" : "") + " à réviser aujourd'hui !",
+      new Notification("Titi t'attend", {
+        body: n ? "Dix questions, et ta série de " + plural(n, "jour") + " est sauvée." : "Dix questions, et la rue s'éclaire.",
         icon: "img/icon-192.png"
       });
     } catch (e) { /* ignore */ }
@@ -319,6 +335,7 @@
   });
 
   function importData(data) {
+    if (data && data.format === BACKUP_FORMAT) { restoreBackup(data); return; }
     // Accepte : le format QuizTiti, un paquet seul, ou un tableau de paquets.
     var list;
     if (data && data.format === EXPORT_FORMAT && Array.isArray(data.decks)) list = data.decks;
@@ -386,21 +403,24 @@
           if (c.srs && typeof c.srs === "object" &&
               typeof c.srs.box === "number" && typeof c.srs.due === "string") {
             card.srs = { box: Math.min(Math.max(Math.round(c.srs.box), 1), LEITNER_MAX_BOX), due: c.srs.due };
+            if (typeof c.srs.n === "number" && c.srs.n > 0) card.srs.n = c.srs.n;
           }
           clean.push(card);
         }
       }
     });
-    return {
+    var deck = {
       id: uid(),
       name: raw.name.trim() || "Paquet importé",
       description: typeof raw.description === "string" ? raw.description.trim() : "",
       srsMode: raw.srsMode === "leitner" ? "leitner" : "none",
       cards: clean
     };
+    if (typeof raw.ref === "string") deck.ref = raw.ref; // chapitre de parcours
+    return deck;
   }
 
-  /* ---------------- Vue : accueil ---------------- */
+  /* ---------------- Vue : liste des paquets ---------------- */
 
   function renderHome() {
     session = null;
@@ -431,7 +451,7 @@
     }
 
     if (!decks.length) {
-      html += '<div class="empty"><div class="big">🦉</div>' +
+      html += '<div class="empty"><div class="empty-mascot">' + window.drawMascot("titi", "sulky", progress.hat) + '</div>' +
         '<p>Aucun paquet pour le moment.<br>Créez-en un ou importez un fichier JSON.</p></div>';
     } else {
       html += '<div class="deck-grid">';
@@ -449,7 +469,7 @@
           (isLeitner(d)
             ? (due > 0
                 ? '<span class="badge due">' + due + ' à réviser</span>'
-                : (nClassic ? '<span class="badge ok">à jour ✓</span>' : '')) +
+                : (nClassic && (!d.ref || d.cards.some(isSeen)) ? '<span class="badge ok">à jour ✓</span>' : '')) +
               '<span class="badge leitner">Leitner</span>'
             : '') +
           '</div></div>';
@@ -507,7 +527,7 @@
       '<p class="hint">En mode Leitner, une fiche réussie réapparaît de plus en plus tard (1, 2, 4, 8 puis 16 jours) ; une fiche ratée revient dès le lendemain. L\'accueil indique alors les fiches « à réviser ».</p>' +
       '<div class="row mt">' +
       '<button class="btn primary" onclick="App.saveDeck(' + (deck ? "'" + deck.id + "'" : "null") + ')">💾 Enregistrer</button>' +
-      '<button class="btn ghost" onclick="' + (deck ? "App.openDeck('" + deck.id + "')" : "App.goHome()") + '">Annuler</button>' +
+      '<button class="btn ghost" onclick="' + (deck ? "App.openDeck('" + deck.id + "')" : "App.openDecks()") + '">Annuler</button>' +
       '</div></div>';
     document.getElementById("deck-name").focus();
   }
@@ -555,10 +575,10 @@
     var riddles = cardsOfType(deck, "riddle");
 
     var leitner = isLeitner(deck);
-    var due = leitner ? dueCount(deck) : 0;
+    var due = leitner ? dueCards(deck).length : 0;
 
     var html =
-      '<button class="btn ghost small" onclick="App.goHome()">← Mes paquets</button>' +
+      '<button class="btn ghost small" onclick="App.openDecks()">← Mes paquets</button>' +
       '<div class="row spread mt">' +
       '<div><h1>' + esc(deck.name) + '</h1>' +
       (deck.description ? '<p class="subtitle">' + esc(deck.description) + '</p>' : '') + '</div>' +
@@ -826,6 +846,7 @@
       applyLeitner(card, known);
       save();
     }
+    countAnswer();
     s.index++;
     s.revealed = false;
     renderStudy();
@@ -847,7 +868,7 @@
     // Message Leitner : quand revoir ces fiches.
     if (s.srs) {
       var next = nextDueStr(deck);
-      var remaining = dueCount(deck);
+      var remaining = dueCards(deck).length;
       html += '<p class="subtitle">' +
         (remaining > 0
           ? 'Encore ' + plural(remaining, "fiche") + ' à réviser aujourd\'hui.'
@@ -891,10 +912,12 @@
   /* ---------------- Mode quiz (QCM) ---------------- */
 
   // Une fiche classique sert aussi de question de QCM dès qu'elle a une mauvaise réponse.
+  function isQuizCard(c) {
+    return c.type === "classic" && Array.isArray(c.wrong) && c.wrong.length > 0;
+  }
+
   function quizCards(deck) {
-    return deck.cards.filter(function (c) {
-      return c.type === "classic" && Array.isArray(c.wrong) && c.wrong.length > 0;
-    });
+    return deck.cards.filter(isQuizCard);
   }
 
   function startQuiz(deckId) {
@@ -981,6 +1004,7 @@
     s.picked = i;
     if (s.choices[i] === card.answer) s.score++;
     else s.missed.push(card);
+    countAnswer();
     renderQuiz();
   }
 
@@ -1145,6 +1169,7 @@
       s.streak = 0;
       s.missed.push(card);
     }
+    if (i !== null) countAnswer();
     renderKahoot();
   }
 
@@ -1338,7 +1363,7 @@
     var deckId = m && m.deckId;
     closeMulti();
     clearKahootHash();
-    if (deckId) renderDeck(deckId); else renderHome();
+    if (deckId) renderDeck(deckId); else renderToday();
   }
 
   /* ----- Côté hôte ----- */
@@ -1681,7 +1706,11 @@
     multiKeepAwake();
     if (msg.t === "lobby") { renderLobby(); return; }
     if (msg.t === "end") { renderMultiEnd(); return; }
-    if (msg.t === "result") { renderMultiResult(); return; }
+    if (msg.t === "result") {
+      if (msg.playing && msg.picked !== null) countAnswer();
+      renderMultiResult();
+      return;
+    }
 
     m.count = null;
     m.timeUp = false;
@@ -1922,6 +1951,7 @@
       s.points += riddlePoints(card, s.cluesShown);
       s.state = "solved";
       s.results.push({ card: card, solved: true, clues: s.cluesShown });
+      countAnswer();
       renderRiddle();
     } else {
       // Mauvaise réponse : petit retour visuel, puis indice suivant s'il en reste.
@@ -1951,6 +1981,7 @@
     var s = session;
     s.state = "revealed";
     s.results.push({ card: currentRiddle(), solved: false, clues: s.cluesShown });
+    countAnswer();
     renderRiddle();
   }
 
@@ -1992,10 +2023,994 @@
     window.scrollTo(0, 0);
   }
 
+  /* ---------------- Série de jours, jokers et chapeaux ---------------- */
+
+  var DAILY_GOAL = 10; // réponses à donner, tous modes confondus, pour valider la journée
+  var MAX_FREEZES = 2;
+  var KNOWN_BOX = 3; // boîte à partir de laquelle une fiche est « sue » (deux réussites espacées)
+
+  function defaultProgress() {
+    return {
+      // path : undefined = pas encore choisi, "" = sans parcours
+      days: {}, count: { date: "", n: 0 }, freezes: 1, best: 0,
+      hat: "gavroche", skipped: {}, exams: {}
+    };
+  }
+
+  // Remet d'aplomb une progression lue dans le stockage ou dans une sauvegarde.
+  function sanitizeProgress(raw) {
+    var p = defaultProgress();
+    if (!raw || typeof raw !== "object") return p;
+    if (raw.path === "" || (window.PATHS && window.PATHS.hasOwnProperty(raw.path))) p.path = raw.path;
+    Object.keys(raw.days || {}).forEach(function (d) {
+      if (/^\d{4}-\d\d-\d\d$/.test(d)) p.days[d] = raw.days[d] === "freeze" ? "freeze" : "done";
+    });
+    if (raw.count && typeof raw.count.date === "string") p.count = { date: raw.count.date, n: Number(raw.count.n) || 0 };
+    if (typeof raw.freezes === "number") p.freezes = Math.min(Math.max(Math.round(raw.freezes), 0), MAX_FREEZES);
+    p.best = Math.max(Number(raw.best) || 0, 0);
+    if (window.HATS.some(function (h) { return h.id === raw.hat; })) p.hat = raw.hat;
+    Object.keys(raw.skipped || {}).forEach(function (k) { if (raw.skipped[k]) p.skipped[k] = true; });
+    Object.keys(raw.exams || {}).forEach(function (k) {
+      var e = raw.exams[k];
+      if (e && typeof e.mark === "number" && typeof e.date === "string") p.exams[k] = { mark: e.mark, best: Number(e.best) || e.mark, date: e.date };
+    });
+    return p;
+  }
+
+  function saveProgress() {
+    localStorage.setItem(PROGRESS_KEY, JSON.stringify(progress));
+  }
+
+  function lastActiveDay() {
+    return Object.keys(progress.days).sort().pop() || null;
+  }
+
+  // Jours réussis d'affilée. Un jour sauvé par un joker garde la série sans l'allonger ;
+  // aujourd'hui ne casse rien tant que la journée n'est pas finie.
+  function streak() {
+    var d = todayStr(), n = 0;
+    if (!progress.days[d]) d = addDays(d, -1);
+    while (progress.days[d]) {
+      if (progress.days[d] === "done") n++;
+      d = addDays(d, -1);
+    }
+    return n;
+  }
+
+  // Jours manqués depuis la dernière visite : les jokers les couvrent s'il y en a assez.
+  function useFreezes() {
+    var last = lastActiveDay();
+    if (!last) return;
+    var missed = daysBetween(last, todayStr()) - 1;
+    if (missed < 1 || missed > progress.freezes) return;
+    for (var i = 1; i <= missed; i++) progress.days[addDays(last, i)] = "freeze";
+    progress.freezes -= missed;
+    saveProgress();
+  }
+
+  // Valide la journée. Renvoie ce qui vient d'être gagné, ou null si c'était déjà fait.
+  function markDay() {
+    var today = todayStr();
+    if (progress.days[today]) return null;
+    progress.days[today] = "done";
+    var n = streak(), won = { streak: n, freeze: false, hat: null };
+    if (n % 7 === 0 && progress.freezes < MAX_FREEZES) { progress.freezes++; won.freeze = true; }
+    if (n > progress.best) {
+      progress.best = n;
+      won.hat = window.HATS.filter(function (h) { return h.days === n; })[0] || null;
+      if (won.hat) progress.hat = won.hat.id;
+    }
+    saveProgress();
+    return won;
+  }
+
+  // Chaque réponse compte pour la journée, quel que soit le mode de jeu.
+  function countAnswer() {
+    var today = todayStr();
+    if (progress.count.date !== today) progress.count = { date: today, n: 0 };
+    progress.count.n++;
+    saveProgress();
+    if (progress.count.n < DAILY_GOAL) return null;
+    var won = markDay();
+    if (won && !(session && (session.mode === "daily" || session.mode === "exam"))) {
+      toast("Réverbère allumé : " + daysInARow(won.streak) + " !");
+    }
+    return won;
+  }
+
+  function daysInARow(n) {
+    return n > 1 ? n + " jours d'affilée" : "premier jour";
+  }
+
+  /* ---------------- Parcours : chapitres et progression ---------------- */
+
+  function currentPath() {
+    return (progress.path && window.PATHS[progress.path]) || null;
+  }
+
+  // Le paquet d'un chapitre, retrouvé même si l'enfant l'a renommé.
+  function chapterDeck(chapter) {
+    return decks.filter(function (d) { return d.ref === chapter.deck; })[0] || findDeckByName(chapter.deck);
+  }
+
+  function chapterOf(deck) {
+    var path = currentPath(), found = null;
+    if (path) path.subjects.forEach(function (s) {
+      s.chapters.forEach(function (c) { if (chapterDeck(c) === deck) found = { subject: s, chapter: c }; });
+    });
+    return found;
+  }
+
+  function isSeen(card) {
+    return !!card.srs && ((card.srs.n || 0) > 0 || card.srs.box > 1);
+  }
+
+  function isKnown(card) {
+    return !!card.srs && card.srs.box >= KNOWN_BOX;
+  }
+
+  function deckStats(list) {
+    var st = { total: 0, known: 0, started: 0 };
+    list.forEach(function (deck) {
+      if (deck) cardsOfType(deck, "classic").forEach(function (c) {
+        st.total++;
+        if (isKnown(c)) st.known++; else if (isSeen(c)) st.started++;
+      });
+    });
+    return st;
+  }
+
+  function subjectStats(subject) {
+    return deckStats(subject.chapters.map(chapterDeck));
+  }
+
+  // Barre à deux tons : fiches sues, puis fiches commencées.
+  function masteryBar(st) {
+    var pct = function (n) { return st.total ? n / st.total * 100 : 0; };
+    return '<div class="mastery"><i class="known" style="width:' + pct(st.known) + '%"></i>' +
+      '<i class="started" style="width:' + pct(st.started) + '%"></i></div>';
+  }
+
+  // Choisit un parcours : télécharge les paquets manquants, garde ceux déjà commencés.
+  function joinPath(id) {
+    var path = window.PATHS[id];
+    if (!path) return;
+    var chapters = [];
+    path.subjects.forEach(function (s) { chapters = chapters.concat(s.chapters); });
+    var files = [];
+    chapters.forEach(function (c) {
+      if (!chapterDeck(c) && files.indexOf(c.file) === -1) files.push(c.file);
+    });
+    Promise.all(files.map(function (f) {
+      return fetch("exemples/" + f).then(function (r) {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.json();
+      });
+    })).then(function (loaded) {
+      chapters.forEach(function (c) {
+        var deck = chapterDeck(c);
+        if (!deck) {
+          deck = sanitizeDeck(loaded[files.indexOf(c.file)].decks.filter(function (d) { return d.name === c.deck; })[0]);
+          if (!deck) return;
+          decks.push(deck);
+        }
+        deck.ref = c.deck;
+        deck.srsMode = "leitner";
+        ensureSrs(deck);
+      });
+      progress.path = id;
+      save();
+      saveProgress();
+      // Demande au navigateur de ne pas effacer la progression tout seul.
+      if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {});
+      renderToday();
+    }).catch(function () {
+      toast("Impossible de charger le parcours. Vérifie ta connexion.");
+    });
+  }
+
+  function leavePath() {
+    progress.path = "";
+    saveProgress();
+    renderToday();
+  }
+
+  // Prochaine échéance du parcours : { name, days } avec days = 0 pendant l'épreuve.
+  function nextMilestone() {
+    var path = currentPath(), today = todayStr();
+    if (!path) return null;
+    var m = [path.exam, path.goal].filter(function (x) { return x && x.end && x.end >= today; })[0];
+    return m ? { name: m.name, when: m.when, days: Math.max(daysBetween(today, m.start), 0), isExam: m === path.exam } : null;
+  }
+
+  function milestoneText(m) {
+    return m.days ? m.name + " dans " + plural(m.days, "jour") : "C'est la semaine du " + m.name.toLowerCase();
+  }
+
+  /* ---------------- Ce que disent les mascottes ---------------- */
+
+  function pickLine(lines) {
+    return lines[Math.floor(Math.random() * lines.length)];
+  }
+
+  // Qui parle sur l'accueil, et pour dire quoi. Le soir, Chouquette prend le relais.
+  function mascotToday() {
+    var hour = new Date().getHours(), night = hour >= 20 || hour < 6;
+    var n = streak(), today = todayStr(), m = nextMilestone();
+    var who = night ? "chouquette" : "titi";
+    if (progress.days[today]) {
+      return night
+        ? { who: who, mood: "asleep", text: pickLine(["C'est fait pour aujourd'hui. Au lit, moi je veille.", "Réverbère allumé. Tu peux dormir tranquille."]) }
+        : { who: who, mood: "proud", text: pickLine(["Déjà fini ? Zut, j'avais préparé une remarque cinglante.", "C'est plié pour aujourd'hui. Va jouer, moi je mange une banane.", "Bien joué. Je n'ai plus rien à râler, c'est vexant."]) };
+    }
+    if (progress.days[addDays(today, -1)] === "freeze") {
+      return { who: who, mood: "happy", text: "Hier, personne. J'ai joué ton joker, on n'en parle plus." };
+    }
+    if (!n && lastActiveDay()) {
+      return { who: who, mood: "sulky", text: pickLine(["Tiens, un revenant. On rallume la rue ?", "La rue est toute noire. Dix questions et c'est réparé."]) };
+    }
+    if (night) {
+      return { who: who, mood: "happy", text: n
+        ? pickLine(["L'oiseau de nuit, c'est moi, pas toi. Dix questions et au lit.", "Titi dort déjà. Ta série de " + plural(n, "jour") + ", elle, t'attend."])
+        : "Titi dort déjà. Je m'occupe de toi : dix questions, tout doucement." };
+    }
+    if (m && !m.days) {
+      return { who: who, mood: "proud", text: "C'est la semaine du " + m.name.toLowerCase() + ". Respire. Tu en sais plus que tu crois." };
+    }
+    if (!n) return { who: who, mood: "happy", text: "Dix questions, et je te laisse filer. Parole de ouistiti." };
+    var lines = [
+      "Dix questions, et je te laisse filer. Parole de ouistiti.",
+      "Ta série de " + plural(n, "jour") + " te regarde. Elle ne dit rien, mais elle te regarde.",
+      "J'ai compté : ça prend moins de temps que de choisir une vidéo.",
+      "Je parie une banane que tu fais 10 sur 10."
+    ];
+    if (progress.path === "brevet") {
+      lines.push("Thalès a appelé. Il demande si tu te souviens de lui.", "Le brevet ne sait pas encore ce qui l'attend.");
+    }
+    if (progress.path === "cinquieme") {
+      lines.push("Charlemagne t'attend. Il a dit : « Dix questions, et que ça saute. »", "Un chevalier ne saute pas son entraînement. Un ouistiti, si, mais de branche en branche.");
+    }
+    return { who: who, mood: "happy", text: pickLine(lines) };
+  }
+
+  /* ---------------- Vue : aujourd'hui ---------------- */
+
+  var LAMP_LIT = "lit", LAMP_OFF = "off", LAMP_FROZEN = "frozen";
+
+  function lampSvg(state) {
+    return '<svg class="lamp ' + state + '" viewBox="0 0 48 72" aria-hidden="true">' +
+      '<circle class="halo" cx="24" cy="25" r="23"/>' +
+      '<path class="post" d="M24 40V69M15 69H33"/>' +
+      '<path class="glass" d="M14 14H34L30 40H18Z"/><path class="roof" d="M12 14L24 4L36 14Z"/></svg>';
+  }
+
+  function roofsSvg() {
+    return '<svg class="roofs" viewBox="0 0 390 196" preserveAspectRatio="xMidYMax slice" aria-hidden="true">' +
+      '<path d="M0 196V160H40V146H52V160H96L112 138H190L206 160V196Z" fill="#2a2368"/>' +
+      '<path d="M190 196V176L212 160H390V196Z" fill="#3b3390"/><path d="M330 160V140H362V160Z" fill="#3b3390"/>' +
+      '<path d="M334 140V128H342V140ZM350 140V128H358V140Z" fill="#cf6b4d"/>' +
+      '<path d="M126 196V160H146V196ZM160 196V160H180V196Z" fill="#ffc93c"/>' +
+      '<path d="M24 176H40V196H24ZM62 176H78V196H62Z" fill="#403799"/></svg>';
+  }
+
+  function sceneHtml(talk) {
+    return '<div class="hero-scene">' + roofsSvg() + '<div class="talk"><p class="bubble">' + esc(talk.text) + '</p>' +
+      window.drawMascot(talk.who, talk.mood, talk.who === "titi" ? progress.hat : "") + '</div></div>';
+  }
+
+  function renderToday() {
+    session = null;
+    useFreezes();
+    if (progress.path === undefined) { renderWelcome(); return; }
+    view = "today";
+    var path = currentPath(), today = todayStr(), done = !!progress.days[today], n = streak();
+    var names = ["D", "L", "M", "M", "J", "V", "S"];
+
+    var html = '<section class="hero">' + sceneHtml(mascotToday()) + '<div class="hero-main">' +
+      '<div class="row spread"><h1>' + (n ? n > 1 ? n + " jours d'affilée" : "1 jour, c'est parti" : "Allume ta rue") + '</h1>' +
+      '<span class="freezes">' + (progress.freezes ? plural(progress.freezes, "joker") + " en poche" : "Plus de joker") + '</span></div>' +
+      '<div class="week">';
+    for (var i = -6; i <= 0; i++) {
+      var d = addDays(today, i), state = progress.days[d];
+      html += '<div class="day' + (i ? "" : " now") + '">' +
+        lampSvg(state === "done" ? LAMP_LIT : state === "freeze" ? LAMP_FROZEN : LAMP_OFF) +
+        '<span>' + names[parseDate(d).getDay()] + '</span></div>';
+    }
+    html += '</div>' + (done
+      ? '<button class="big-btn soft" onclick="App.startDaily(5)">Encore cinq, pour la route</button>'
+      : '<button class="big-btn" onclick="App.startDaily()">Allumer le réverbère du jour</button>') +
+      '</div></section>';
+
+    html += installHtml();
+
+    if (path) {
+      var m = nextMilestone();
+      if (m) {
+        var exam = m.isExam && examToday(path);
+        html += '<section class="card milestone"><div><h2>' + esc(milestoneText(m)) + '</h2>' +
+          '<p>' + (exam ? "Aujourd'hui : " + esc(exam.name) + "." : esc(m.when) + "." + (m.isExam ? " Une épreuve par matière, notée sur 20." : "")) + '</p></div>' +
+          (exam ? '<button class="btn primary" onclick="App.openExam(\'' + exam.id + '\')">Passer l\'épreuve</button>'
+            : '<button class="btn" onclick="App.openPath()">Voir le parcours</button>') + '</section>';
+      }
+      html += '<section class="card"><h2>Ce que tu sais vraiment</h2>';
+      path.subjects.forEach(function (s) {
+        var st = subjectStats(s);
+        html += '<div class="subject-line"><span>' + esc(s.name) + '</span>' + masteryBar(st) +
+          '<span class="counter">' + st.known + " sur " + st.total + '</span></div>';
+      });
+      html += '<p class="hint">Une fiche est sue quand tu l\'as réussie deux fois, à quelques jours d\'écart. En clair : les fiches commencées.</p></section>';
+    } else {
+      html += '<section class="card"><h2>Tes paquets</h2><p>La séance du jour pioche dans tous tes paquets de fiches.</p>' +
+        '<div class="row mt"><button class="btn" onclick="App.openDecks()">Voir les paquets</button>' +
+        '<button class="btn" onclick="App.choosePath()">Choisir un parcours</button></div></section>';
+    }
+    appEl.innerHTML = html;
+    window.scrollTo(0, 0);
+  }
+
+  function examToday(path) {
+    return path.subjects.filter(function (s) { return s.examDay === todayStr(); })[0] || null;
+  }
+
+  function parseDate(str) {
+    var p = str.split("-");
+    return new Date(+p[0], +p[1] - 1, +p[2]);
+  }
+
+  /* ---------------- Vue : choix du parcours ---------------- */
+
+  function renderWelcome() {
+    session = null;
+    view = "welcome";
+    // Avant tout sur iPhone : l'appli installée ne partage pas sa progression avec Safari.
+    var html = installHtml() + '<section class="hero">' +
+      sceneHtml({ who: "titi", mood: "proud", text: "Salut ! Moi, c'est Titi. Dis-moi où tu vas, je connais la rue." }) +
+      '<div class="hero-main"><h1>Choisis ton parcours</h1><div class="path-list">';
+    Object.keys(window.PATHS).forEach(function (id) {
+      var p = window.PATHS[id];
+      html += '<button class="path-choice" onclick="App.joinPath(\'' + id + '\')"><strong>' + esc(p.name) + '</strong><span>' + esc(p.summary) + '</span></button>';
+    });
+    html += '</div><button class="link-btn" onclick="App.leavePath()">Sans parcours, juste mes paquets</button></div></section>';
+    appEl.innerHTML = html;
+    window.scrollTo(0, 0);
+  }
+
+  /* ---------------- Séance du jour ---------------- */
+
+  // Fiches candidates, regroupées par matière (ou par paquet s'il n'y a pas de parcours).
+  function dailySubjects(deckId) {
+    var groups, path = currentPath();
+    if (deckId) groups = [[findDeck(deckId)]];
+    else if (path) {
+      groups = path.subjects.map(function (s) {
+        return s.chapters.filter(function (c) { return !progress.skipped[c.deck]; }).map(chapterDeck);
+      });
+    } else groups = decks.map(function (d) { return [d]; });
+    return groups.map(function (list) {
+      var items = [];
+      list.forEach(function (deck) {
+        if (!deck) return;
+        ensureSrs(deck);
+        cardsOfType(deck, "classic").forEach(function (c) { items.push({ card: c, deckId: deck.id }); });
+      });
+      return items;
+    });
+  }
+
+  // Six révisions pour quatre nouvelles fiches : c'est ce qu'il faut pour voir tout le
+  // programme avant mars en dix questions par jour. Les révisions les moins bien sues
+  // passent d'abord ; les nouvelles viennent à tour de rôle de chaque matière, dans
+  // l'ordre des chapitres. S'il en manque, on avance sur les prochaines révisions.
+  function pickDaily(subjects, n) {
+    var today = todayStr(), due = [], later = [], news = [], fresh = [];
+    subjects.forEach(function (items) {
+      var unseen = [];
+      items.forEach(function (it) {
+        if (!isSeen(it.card)) unseen.push(it);
+        else (it.card.srs.due <= today ? due : later).push(it);
+      });
+      fresh.push(unseen);
+    });
+    fresh = shuffle(fresh);
+    var longest = Math.max.apply(null, [0].concat(fresh.map(function (l) { return l.length; })));
+    for (var i = 0; i < longest && news.length < n; i++) {
+      fresh.forEach(function (l) { if (l[i]) news.push(l[i]); });
+    }
+    var byDue = function (a, b) { return a.card.srs.due < b.card.srs.due ? -1 : a.card.srs.due > b.card.srs.due ? 1 : 0; };
+    due = shuffle(due).sort(function (a, b) { return a.card.srs.box - b.card.srs.box || byDue(a, b); });
+    later = shuffle(later).sort(byDue);
+    var nNew = Math.min(news.length, Math.max(Math.ceil(n * 0.4), n - due.length));
+    var picked = due.slice(0, n - nNew).concat(news.slice(0, nNew));
+    return shuffle(picked.concat(later.slice(0, n - picked.length)));
+  }
+
+  function startDaily(n, deckId) {
+    var today = todayStr();
+    var items = pickDaily(dailySubjects(deckId), n || DAILY_GOAL);
+    if (!items.length) { toast("Aucune fiche à réviser. Ajoute un paquet ou un chapitre."); return; }
+    items.forEach(function (it) { it.counts = !isSeen(it.card) || it.card.srs.due <= today; });
+    session = {
+      mode: "daily", items: items, index: 0, planned: items.length,
+      score: 0, learned: 0, missed: 0, won: null
+    };
+    save();
+    openDaily();
+  }
+
+  function openDaily() {
+    var s = session;
+    if (s.index >= s.items.length) { renderDailyEnd(); return; }
+    var card = s.items[s.index].card;
+    s.choices = isQuizCard(card) ? shuffle([card.answer].concat(shuffle(card.wrong).slice(0, 3))) : null;
+    s.picked = null;
+    s.revealed = false;
+    s.good = null; // null tant qu'on n'a pas répondu
+    renderDaily();
+  }
+
+  // Texte français échappé, avec les espaces insécables qui évitent un « ? » seul en début de ligne.
+  function escFr(s) {
+    return esc(s).replace(/ ([;:!?»%])/g, "\u00a0$1").replace(/« /g, "«\u00a0");
+  }
+
+  function answersHtml(choices, picked, answer, handler) {
+    var html = '<div class="answers">';
+    choices.forEach(function (choice, i) {
+      var cls = "", tag = "";
+      if (answer !== null) {
+        if (choice === answer) { cls = " good"; tag = "Bonne réponse"; }
+        else if (i === picked) { cls = " bad"; tag = "Ta réponse"; }
+      } else if (i === picked) cls = " picked";
+      html += '<button class="answer-btn' + cls + '" data-choice onclick="App.' + handler + '(' + i + ')"' + (answer !== null ? " disabled" : "") + '>' +
+        '<span>' + escFr(choice) + '</span>' + (tag ? '<small>' + tag + '</small>' : '') + '</button>';
+    });
+    return html + '</div>';
+  }
+
+  function renderDaily() {
+    view = "daily";
+    var s = session, item = s.items[s.index], card = item.card, answered = s.good !== null;
+    var deck = findDeck(item.deckId), at = chapterOf(deck);
+    var label = item.retry ? "On la retente" : at ? at.subject.name + ", " + at.chapter.name : deck.name;
+
+    var html = '<div class="session"><div class="session-top">' +
+      '<button class="close-btn" aria-label="Quitter la séance" onclick="App.goHome()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5L19 19M19 5L5 19"/></svg></button>' +
+      '<div class="session-bar"><i style="width:' + ((s.index + (answered ? 1 : 0)) / s.items.length * 100) + '%"></i></div>' +
+      '<span class="counter">' + (s.index + 1) + " sur " + s.items.length + '</span></div>' +
+      '<p class="session-label">' + esc(label) + '</p><h1 class="session-question">' + escFr(card.question) + '</h1>';
+
+    if (s.choices) {
+      html += answersHtml(s.choices, s.picked, answered ? card.answer : null, "answerDaily");
+    } else if (s.revealed) {
+      html += '<div class="flip-answer">' + escFr(card.answer) + '</div>';
+    }
+
+    if (answered) {
+      html += '<div class="verdict ' + (s.good ? "good" : "bad") + '"><div class="verdict-head">' +
+        window.drawMascot(s.good ? "titi" : "chouquette", s.good ? "proud" : "happy", s.good ? progress.hat : "") +
+        '<strong>' + esc(s.line) + '</strong></div>' +
+        (card.explanation ? '<p>' + escFr(card.explanation) + '</p>' : '') +
+        '<button class="big-btn blue" id="daily-next" onclick="App.nextDaily()">' + (s.index + 1 < s.items.length ? "Continuer" : "Terminer la séance") + '</button></div>';
+    } else if (!s.choices) {
+      html += '<div class="session-foot">' + (s.revealed
+        ? '<button class="btn danger" onclick="App.gradeDaily(false)">Je ne savais pas</button><button class="btn success" onclick="App.gradeDaily(true)">Je savais</button>'
+        : '<button class="big-btn blue" id="daily-next" onclick="App.revealDaily()">Voir la réponse</button>') + '</div>';
+    } else if (card.hint) {
+      html += '<div class="session-foot">' + (s.hintShown === s.index
+        ? '<p class="quiz-hint">' + escFr(card.hint) + '</p>'
+        : '<button class="btn" onclick="App.showDailyHint()">Un indice ?</button>') + '</div>';
+    }
+    appEl.innerHTML = html + '</div>';
+    var next = document.getElementById("daily-next");
+    if (next) { next.focus({ preventScroll: true }); if (answered) next.scrollIntoView({ block: "nearest" }); }
+    else window.scrollTo(0, 0);
+  }
+
+  function showDailyHint() {
+    session.hintShown = session.index;
+    renderDaily();
+  }
+
+  function revealDaily() {
+    session.revealed = true;
+    renderDaily();
+  }
+
+  function answerDaily(i) {
+    var s = session;
+    if (s.good !== null) return;
+    s.picked = i;
+    gradeDaily(s.choices[i] === s.items[s.index].card.answer);
+  }
+
+  function gradeDaily(good) {
+    var s = session, item = s.items[s.index], card = item.card;
+    if (s.good !== null) return;
+    s.good = good;
+    if (item.retry) {
+      s.line = good ? pickLine(["Et voilà, rattrapée.", "Tu vois, ça rentre."]) : "Elle est coriace. On la revoit demain.";
+    } else {
+      s.line = good ? pickLine(["Dans le mille.", "Pile !", "Exact.", "Ça, c'est su.", "Propre."]) : pickLine(["Pas grave, on la retente à la fin.", "Raté, mais c'est comme ça qu'on retient."]);
+      var knew = isKnown(card);
+      // Une fiche réussie en avance ne monte pas de boîte : il faut un vrai délai.
+      if (!good || item.counts) applyLeitner(card, good);
+      if (!knew && isKnown(card)) s.learned++;
+      if (good) s.score++;
+      else { s.missed++; s.items.push({ card: card, deckId: item.deckId, retry: true }); }
+      save();
+      s.won = countAnswer() || s.won;
+    }
+    renderDaily();
+  }
+
+  function nextDaily() {
+    if (session.good === null) return;
+    session.index++;
+    openDaily();
+  }
+
+  function renderDailyEnd() {
+    view = "daily-end";
+    var s = session;
+    s.won = markDay() || s.won;
+    var n = streak(), won = s.won;
+    var say = s.score + (s.score > 1 ? " bonnes réponses" : " bonne réponse") + " sur " + s.planned + "." +
+      (s.learned ? " " + plural(s.learned, "fiche") + " de plus que tu sais vraiment." : "") +
+      (s.missed ? (s.missed > 1 ? " Les ratées reviennent demain." : " La ratée revient demain.") : "");
+    var nextHat = window.HATS.filter(function (h) { return h.days > progress.best; })[0];
+    var hatLine = won && won.hat ? won.hat.name + " : gagné !"
+      : nextHat ? "Encore " + plural(nextHat.days - n, "jour") + " pour " + nextHat.name.charAt(0).toLowerCase() + nextHat.name.slice(1)
+      : "Tu as gagné tous les chapeaux.";
+
+    appEl.innerHTML = '<section class="hero end"><div class="end-scene">' + roofsSvg() + lampSvg(LAMP_LIT) +
+      window.drawMascot("titi", "proud", progress.hat) + '</div><div class="hero-main">' +
+      '<h1>' + (won ? n > 1 ? n + " jours d'affilée" : "Premier réverbère allumé" : "Encore une de faite") + '</h1><p>' + esc(say) + '</p>' +
+      (won && won.freeze ? '<p>Sept jours de suite : tu gagnes un joker.</p>' : '') +
+      '<div class="hats-panel"><strong>' + esc(hatLine) + '</strong>' + hatsHtml(3) + '</div>' +
+      '<button class="big-btn" onclick="App.goHome()">File, à demain</button>' +
+      '<button class="link-btn" onclick="App.startDaily(5)">Encore cinq, pour la route</button></div></section>';
+    window.scrollTo(0, 0);
+  }
+
+  // max : n'affiche que les chapeaux autour du prochain à gagner.
+  function hatsHtml(max) {
+    var hats = window.HATS, next = 0;
+    while (next < hats.length && hats[next].days <= progress.best) next++;
+    if (max) hats = hats.slice(Math.min(Math.max(next - 1, 0), hats.length - max)).slice(0, max);
+    return '<div class="hats">' + hats.map(function (h) {
+      var got = h.days <= progress.best;
+      var inner = window.drawMascot("titi", got ? "happy" : "asleep", h.id) + '<span>' + (got ? h.name : plural(h.days, "jour")) + '</span>';
+      if (max) return '<div class="hat' + (got ? "" : " locked") + '">' + inner + '</div>';
+      return '<button class="hat' + (got ? "" : " locked") + (h.id === progress.hat ? " on" : "") + '"' + (got ? "" : " disabled") +
+        ' onclick="App.wearHat(\'' + h.id + '\')">' + inner + '</button>';
+    }).join("") + '</div>';
+  }
+
+  /* ---------------- Vue : parcours ---------------- */
+
+  var pathSubject = null; // matière affichée dans le parcours
+
+  function examKey(subject) {
+    return progress.path + ":" + subject.id;
+  }
+
+  function formatMark(n) {
+    return String(n).replace(".", ",") + "/20";
+  }
+
+  function shortDate(str) {
+    return parseDate(str).toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
+  }
+
+  function renderPath(subjectId) {
+    session = null;
+    var path = currentPath();
+    if (!path) { renderWelcome(); return; }
+    view = "path";
+    pathSubject = subjectId || pathSubject;
+    var subject = path.subjects.filter(function (s) { return s.id === pathSubject; })[0] || path.subjects[0];
+
+    var html = '<section class="street"><h1>' + esc(path.title) + '</h1>' +
+      '<p>Un réverbère s\'allume quand tu sais tout le chapitre.</p><div class="subject-tabs">';
+    path.subjects.forEach(function (s) {
+      html += '<button aria-pressed="' + (s === subject) + '" onclick="App.openPath(\'' + s.id + '\')">' + esc(s.name) + '</button>';
+    });
+    html += '</div><div class="chapters">';
+    subject.chapters.forEach(function (c, i) {
+      var deck = chapterDeck(c), st = deckStats([deck]), skipped = progress.skipped[c.deck];
+      html += '<button class="chapter' + (skipped ? " skipped" : "") + '" onclick="App.openChapter(\'' + subject.id + '\',' + i + ')">' +
+        lampSvg(st.total && st.known === st.total ? LAMP_LIT : LAMP_OFF) +
+        '<span class="chapter-name">' + esc(c.name) + '</span>' + (deck ? masteryBar(st) : '<span></span>') +
+        '<span class="chapter-count">' + (!deck ? "à ajouter" : skipped ? "en pause" : st.known + " sur " + st.total) + '</span></button>';
+    });
+    var last = progress.exams[examKey(subject)];
+    html += '</div><div class="exam-card"><div><h2>' + esc(path.exam.name) + " : " + esc(subject.name) + '</h2><p>' +
+      (subject.examDay ? "Prévu " + shortDate(subject.examDay) + "." : esc(path.exam.when) + ".") +
+      (last ? " Dernière note : <strong>" + formatMark(last.mark) + "</strong>, meilleure : <strong>" + formatMark(last.best) + "</strong>." : "") +
+      '</p></div><button class="big-btn" onclick="App.openExam(\'' + subject.id + '\')">' + (last ? "Repasser l'épreuve" : "Voir l'épreuve") + '</button></div>';
+    if (path.goal) html += '<div class="street-end"><strong>' + esc(path.goal.name) + '</strong><span>' + esc(path.goal.when) + '</span></div>';
+    appEl.innerHTML = html + '</section>';
+    window.scrollTo(0, 0);
+  }
+
+  function renderChapter(subjectId, index) {
+    var path = currentPath();
+    var subject = path && path.subjects.filter(function (s) { return s.id === subjectId; })[0];
+    var chapter = subject && subject.chapters[index];
+    if (!chapter) { renderPath(); return; }
+    var deck = chapterDeck(chapter);
+    if (!deck) { joinPath(progress.path); return; } // paquet supprimé : on le remet
+    session = null;
+    view = "chapter";
+    var st = deckStats([deck]), skipped = progress.skipped[chapter.deck], at = "'" + subjectId + "'," + index;
+    appEl.innerHTML = '<button class="btn ghost small" onclick="App.openPath(\'' + subjectId + '\')">← ' + esc(path.title) + '</button>' +
+      '<section class="card mt"><p class="session-label">' + esc(subject.name) + '</p><h1>' + esc(chapter.name) + '</h1>' +
+      '<p class="subtitle">' + st.known + (st.known > 1 ? " fiches sues" : " fiche sue") + " sur " + st.total + ", " + st.started + " en cours.</p>" + masteryBar(st) +
+      '<div class="row mt"><button class="big-btn blue" onclick="App.startDaily(' + DAILY_GOAL + ',\'' + deck.id + '\')">Dix questions sur ce chapitre</button></div>' +
+      '<div class="row mt"><button class="btn" onclick="App.openDeck(\'' + deck.id + '\')">Voir les fiches et les autres jeux</button>' +
+      '<button class="btn" onclick="App.toggleChapter(' + at + ')">' + (skipped ? "Je l'ai vu en classe, on y va" : "Pas encore vu en classe") + '</button></div>' +
+      '<p class="hint">' + (skipped ? "Ce chapitre est en pause : il n'apparaît ni dans la séance du jour ni dans les épreuves." : "Un chapitre mis en pause n'apparaît plus dans la séance du jour ni dans les épreuves.") + '</p></section>';
+    window.scrollTo(0, 0);
+  }
+
+  function toggleChapter(subjectId, index) {
+    var subject = currentPath().subjects.filter(function (s) { return s.id === subjectId; })[0];
+    var key = subject.chapters[index].deck;
+    if (progress.skipped[key]) delete progress.skipped[key]; else progress.skipped[key] = true;
+    saveProgress();
+    renderChapter(subjectId, index);
+  }
+
+  /* ---------------- Épreuves : brevet blanc et grand défi ---------------- */
+
+  var EXAM_QUESTIONS = 20;
+  var EXAM_MINUTES = 20;
+
+  function findSubject(id) {
+    var path = currentPath();
+    return path ? path.subjects.filter(function (s) { return s.id === id; })[0] : null;
+  }
+
+  // Tire les questions à tour de rôle dans chaque chapitre, pour tous les couvrir.
+  function pickExam(subject) {
+    var lists = subject.chapters.filter(function (c) { return !progress.skipped[c.deck]; }).map(function (c) {
+      var deck = chapterDeck(c);
+      return deck ? shuffle(quizCards(deck)) : [];
+    });
+    var out = [], more = true;
+    for (var i = 0; more; i++) {
+      more = false;
+      shuffle(lists).forEach(function (l) { if (l[i]) { more = true; out.push(l[i]); } });
+    }
+    return shuffle(out.slice(0, EXAM_QUESTIONS));
+  }
+
+  function renderExamIntro(subjectId) {
+    var path = currentPath(), subject = findSubject(subjectId);
+    if (!subject) { renderPath(); return; }
+    session = null;
+    view = "exam-intro";
+    var n = pickExam(subject).length;
+    appEl.innerHTML = '<button class="btn ghost small" onclick="App.openPath(\'' + subject.id + '\')">← ' + esc(path.title) + '</button>' +
+      '<section class="card exam-intro mt">' + window.drawMascot("chouquette", "happy", "") + '<div><p class="session-label">' + esc(path.exam.name) + '</p><h1>' + esc(subject.name) + '</h1>' +
+      (n ? '<ul><li>' + plural(n, "question") + ', ' + EXAM_MINUTES + ' minutes, une note sur 20.</li><li>Pas de correction avant la fin, mais tu peux revenir en arrière.</li>' +
+        (subject.examNote ? '<li>' + esc(subject.examNote) + '</li>' : '') +
+        '<li>Les questions ratées reviendront dans tes prochaines séances.</li></ul>' +
+        (subject.examDay && subject.examDay > todayStr() ? '<p>Le jour prévu est ' + shortDate(subject.examDay) + '. Tu peux déjà faire une répétition.</p>' : '') +
+        '<button class="big-btn blue" onclick="App.startExam(\'' + subject.id + '\')">Commencer</button>'
+        : '<p>Tous les chapitres sont en pause : remets-en au moins un pour passer l\'épreuve.</p>') + '</div></section>';
+    window.scrollTo(0, 0);
+  }
+
+  function startExam(subjectId) {
+    var subject = findSubject(subjectId), cards = subject ? pickExam(subject) : [];
+    if (!cards.length) return;
+    var s = session = {
+      mode: "exam", subjectId: subjectId, key: examKey(subject), cards: cards, index: 0,
+      choices: cards.map(function (c) { return shuffle([c.answer].concat(shuffle(c.wrong).slice(0, 3))); }),
+      picks: cards.map(function () { return null; }),
+      deadline: Date.now() + EXAM_MINUTES * 60000
+    };
+    s.timer = setInterval(function () {
+      if (session !== s || s.finished) { clearInterval(s.timer); return; }
+      if (Date.now() >= s.deadline) { finishExam(); return; }
+      var el = document.getElementById("exam-time");
+      if (el) el.textContent = examTime();
+    }, 500);
+    renderExam();
+  }
+
+  function examTime() {
+    var left = Math.max(Math.ceil((session.deadline - Date.now()) / 1000), 0), sec = left % 60;
+    return Math.floor(left / 60) + ":" + (sec < 10 ? "0" : "") + sec;
+  }
+
+  function renderExam() {
+    view = "exam";
+    var s = session, end = s.index >= s.cards.length;
+    var blank = s.picks.filter(function (p) { return p === null; }).length;
+    var html = '<div class="session"><div class="session-top">' +
+      '<button class="close-btn" aria-label="Quitter l\'épreuve" onclick="App.goHome()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5L19 19M19 5L5 19"/></svg></button>' +
+      '<div class="session-bar"><i style="width:' + (s.index / s.cards.length * 100) + '%"></i></div>' +
+      '<span class="exam-time" id="exam-time">' + examTime() + '</span></div>';
+    if (end) {
+      html += '<h1 class="session-question">On rend la copie ?</h1><p>' +
+        (blank ? "Il reste " + plural(blank, "question") + " sans réponse. Autant tenter ta chance." : "Tu as répondu à tout. Il te reste du temps pour relire.") + '</p>' +
+        '<div class="session-foot"><button class="btn" onclick="App.goExam(-1)">Relire</button><button class="big-btn blue" onclick="App.finishExam()">Rendre ma copie</button></div>';
+    } else {
+      html += '<p class="session-label">Question ' + (s.index + 1) + " sur " + s.cards.length + '</p><h1 class="session-question">' + escFr(s.cards[s.index].question) + '</h1>' +
+        answersHtml(s.choices[s.index], s.picks[s.index], null, "answerExam") +
+        '<div class="session-foot"><button class="btn"' + (s.index ? "" : " disabled") + ' onclick="App.goExam(-1)">Précédente</button>' +
+        '<button class="btn" onclick="App.goExam(1)">' + (s.picks[s.index] === null ? "Passer" : "Suivante") + '</button></div>';
+    }
+    appEl.innerHTML = html + '</div>';
+    window.scrollTo(0, 0);
+  }
+
+  function answerExam(i) {
+    session.picks[session.index] = i;
+    session.index++;
+    renderExam();
+  }
+
+  function goExam(step) {
+    var s = session;
+    s.index = Math.min(Math.max(s.index + step, 0), s.cards.length);
+    // « Relire » depuis la fin : on commence par la première question sans réponse.
+    if (step < 0 && s.index === s.cards.length - 1 && s.picks.indexOf(null) !== -1) s.index = s.picks.indexOf(null);
+    renderExam();
+  }
+
+  function finishExam() {
+    var s = session, today = todayStr(), score = 0;
+    if (s.finished) return;
+    s.finished = true;
+    clearInterval(s.timer);
+    s.wrong = [];
+    s.cards.forEach(function (card, i) {
+      var pick = s.picks[i] === null ? null : s.choices[i][s.picks[i]], good = pick === card.answer;
+      if (good) score++; else s.wrong.push({ card: card, pick: pick });
+      if (!good || !isSeen(card) || card.srs.due <= today) applyLeitner(card, good);
+      if (pick !== null) s.won = countAnswer() || s.won;
+    });
+    save();
+    var mark = Math.round(score / s.cards.length * 40) / 2, old = progress.exams[s.key];
+    progress.exams[s.key] = { mark: mark, best: Math.max(mark, old ? old.best : 0), date: today };
+    saveProgress();
+    renderExamEnd(mark, old);
+  }
+
+  function renderExamEnd(mark, old) {
+    view = "exam-end";
+    var s = session;
+    var say = mark >= 16 ? "Mention très bien dans la poche. Je n'ai rien vu, promis."
+      : mark >= 12 ? "C'est solide. On consolide le reste, tranquillement."
+      : mark >= 10 ? "La moyenne est là. Les fiches ratées vont revenir, et elles vont le regretter."
+      : "Un brevet blanc, ça sert à ça : savoir quoi revoir. On s'y remet demain.";
+    if (progress.path !== "brevet") say = mark >= 16 ? "Impressionnant. Même Chouquette a applaudi." : mark >= 10 ? "Bien joué. Encore quelques séances et c'est plié." : "Maintenant, on sait quoi revoir. On s'y remet demain.";
+    var html = '<section class="card exam-end">' + window.drawMascot(mark >= 10 ? "titi" : "chouquette", mark >= 10 ? "proud" : "happy", mark >= 10 ? progress.hat : "") +
+      '<div><h1>' + formatMark(mark) + '</h1><p>' + esc(say) + '</p>' +
+      (old ? '<p class="counter">La fois d\'avant : ' + formatMark(old.mark) + '</p>' : '') +
+      (s.won ? '<p class="counter">Et ton réverbère du jour est allumé.</p>' : '') +
+      '<div class="row mt"><button class="btn primary" onclick="App.openPath(\'' + s.subjectId + '\')">Retour au parcours</button></div></div></section>';
+    if (s.wrong.length) {
+      html += '<section class="card mt"><h2>La correction</h2>';
+      s.wrong.forEach(function (w) {
+        html += '<div class="correction"><strong>' + escFr(w.card.question) + '</strong>' +
+          '<span class="was">' + (w.pick === null ? "Pas de réponse" : "Ta réponse : " + escFr(w.pick)) + '</span>' +
+          '<span class="is">Bonne réponse : ' + escFr(w.card.answer) + '</span>' +
+          (w.card.explanation ? '<p>' + escFr(w.card.explanation) + '</p>' : '') + '</div>';
+      });
+      html += '</section>';
+    }
+    appEl.innerHTML = html;
+    window.scrollTo(0, 0);
+  }
+
+  /* ---------------- Vue : moi (chapeaux, profils, sauvegarde) ---------------- */
+
+  function profileName(p) {
+    return p.name || "Joueur 1";
+  }
+
+  function renderMe() {
+    session = null;
+    view = "me";
+    var me = profiles.filter(function (p) { return p.id === activeProfile; })[0];
+    var path = currentPath();
+    var html = '<h1>' + esc(profileName(me)) + '</h1>' +
+      '<p class="subtitle">Record : ' + plural(progress.best, "jour") + " d'affilée. Parcours : " + (path ? esc(path.name) : "aucun") + '.</p>' +
+      '<section class="card"><h2>Les chapeaux de Titi</h2>' + hatsHtml(0) + '</section>' +
+      '<section class="card"><h2>Mon parcours</h2><div class="row">';
+    Object.keys(window.PATHS).forEach(function (id) {
+      html += '<button class="btn' + (progress.path === id ? " primary" : "") + '" onclick="App.joinPath(\'' + id + '\')">' + esc(window.PATHS[id].name) + '</button>';
+    });
+    html += '<button class="btn' + (path ? "" : " primary") + '" onclick="App.leavePath()">Sans parcours</button></div>' +
+      '<p class="hint">Changer de parcours n\'efface rien : chaque paquet garde sa progression.</p></section>' +
+      '<section class="card"><h2>Qui joue sur cet appareil ?</h2><div class="row">';
+    profiles.forEach(function (p) {
+      html += '<button class="btn' + (p === me ? " primary" : "") + '" onclick="App.switchProfile(\'' + p.id + '\')">' + esc(profileName(p)) + '</button>';
+    });
+    html += '</div><label for="my-name">Mon prénom ou mon surnom</label><div class="guess-row"><input type="text" id="my-name" maxlength="20" autocomplete="off" value="' + esc(me.name) + '"><button class="btn" onclick="App.renameProfile()">Enregistrer</button></div>' +
+      '<label for="new-name">Ajouter quelqu\'un</label><div class="guess-row"><input type="text" id="new-name" maxlength="20" autocomplete="off" placeholder="Son prénom"><button class="btn" onclick="App.addProfile()">Ajouter</button></div>' +
+      '<p class="hint">Chacun a ses paquets, sa série et son parcours.' + (me.id ? ' <button class="text-btn" onclick="App.removeProfile()">Supprimer le profil ' + esc(profileName(me)) + '</button>' : '') + '</p></section>' +
+      installHtml() +
+      '<section class="card"><h2>Changer d\'appareil</h2><p>La progression reste sur cet appareil. Pour la retrouver ailleurs, enregistre une sauvegarde ici, puis ouvre-la sur l\'autre.</p>' +
+      '<div class="row mt"><button class="btn" onclick="App.exportBackup()">Enregistrer une sauvegarde</button><button class="btn" onclick="App.askImport()">Ouvrir une sauvegarde</button></div></section>';
+    appEl.innerHTML = html;
+    window.scrollTo(0, 0);
+  }
+
+  function wearHat(id) {
+    progress.hat = id;
+    saveProgress();
+    renderMe();
+  }
+
+  function saveProfiles() {
+    localStorage.setItem(PROFILES_KEY, JSON.stringify(profiles));
+  }
+
+  function renameProfile() {
+    profiles.forEach(function (p) {
+      if (p.id === activeProfile) p.name = document.getElementById("my-name").value.trim();
+    });
+    saveProfiles();
+    renderMe();
+  }
+
+  function addProfile() {
+    var name = document.getElementById("new-name").value.trim();
+    if (!name) { toast("Écris d'abord un prénom."); return; }
+    var p = { id: uid(), name: name };
+    profiles.push(p);
+    saveProfiles();
+    switchProfile(p.id);
+  }
+
+  // Chaque profil a ses propres clés de stockage : on recharge la page pour repartir au propre.
+  function switchProfile(id) {
+    if (id === activeProfile) return;
+    localStorage.setItem(ACTIVE_KEY, id);
+    location.reload();
+  }
+
+  function removeProfile() {
+    var me = profiles.filter(function (p) { return p.id === activeProfile; })[0];
+    if (!me.id || !confirm("Supprimer le profil « " + profileName(me) + " », ses paquets et sa progression ?")) return;
+    localStorage.removeItem(STORAGE_KEY);
+    localStorage.removeItem(PROGRESS_KEY);
+    profiles = profiles.filter(function (p) { return p !== me; });
+    saveProfiles();
+    switchProfile("");
+  }
+
+  function exportBackup() {
+    var me = profiles.filter(function (p) { return p.id === activeProfile; })[0];
+    downloadJson("quiztiti-sauvegarde-" + slugify(profileName(me)) + "-" + todayStr() + ".json", {
+      format: BACKUP_FORMAT, version: EXPORT_VERSION, name: me.name, decks: decks, progress: progress
+    });
+    toast("Sauvegarde enregistrée.");
+  }
+
+  function restoreBackup(data) {
+    if (!Array.isArray(data.decks)) { toast("Sauvegarde illisible."); return; }
+    if (!confirm("Remplacer les paquets et la progression de ce profil par ceux de la sauvegarde ?")) return;
+    decks = data.decks.map(sanitizeDeck).filter(Boolean);
+    progress = sanitizeProgress(data.progress);
+    save();
+    saveProgress();
+    toast("Sauvegarde restaurée.");
+    renderToday();
+  }
+
+  /* ---------------- Installation sur l'écran d'accueil ---------------- */
+
+  var installEvent = null; // proposé par Chrome et Edge (Android, PC)
+
+  function isInstalled() {
+    return navigator.standalone === true || (window.matchMedia && matchMedia("(display-mode: standalone)").matches);
+  }
+
+  function isIos() {
+    return /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  }
+
+  function installHtml() {
+    if (isInstalled()) return "";
+    if (isIos()) {
+      return '<section class="card install"><h2>Mets Titi sur ton écran d\'accueil</h2>' +
+        '<p>Dans Safari, touche Partager, puis « Sur l\'écran d\'accueil ». Fais-le avant de commencer : l\'appli installée a sa propre progression, et l\'iPhone ne l\'effacera pas.</p></section>';
+    }
+    return installEvent
+      ? '<section class="card install"><h2>Installe QuizTiti</h2><p>L\'appli s\'ouvrira d\'un geste, même sans connexion.</p><button class="btn primary" onclick="App.install()">Installer</button></section>'
+      : "";
+  }
+
+  function install() {
+    if (!installEvent) return;
+    installEvent.prompt();
+    installEvent = null;
+  }
+
+  window.addEventListener("beforeinstallprompt", function (e) {
+    e.preventDefault();
+    installEvent = e;
+    if (view === "today") renderToday(); else if (view === "welcome") renderWelcome();
+  });
+
+  /* ---------------- Barre de navigation ---------------- */
+
+  // Onglet allumé pour chaque vue ; une vue absente est une partie en cours (plein écran sur mobile).
+  var TAB_OF = {
+    today: "today", welcome: "today", path: "path", chapter: "path", "exam-intro": "path", "exam-end": "path",
+    home: "decks", deck: "decks", "deck-form": "decks", "card-form": "decks", me: "me"
+  };
+
+  function updateNav() {
+    var tab = TAB_OF[view];
+    document.body.classList.toggle("playing", !tab);
+    document.querySelectorAll(".tabs button").forEach(function (b) {
+      if (b.getAttribute("data-tab") === tab) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current");
+    });
+    var m = nextMilestone(), chip = document.getElementById("countdown");
+    chip.hidden = !m;
+    chip.textContent = m ? milestoneText(m) : "";
+  }
+  new MutationObserver(updateNav).observe(appEl, { childList: true });
+
+  // Change d'onglet, après confirmation si on abandonne une partie à plusieurs ou une épreuve.
+  function goTo(render) {
+    if (session && session.mode === "exam" && !session.finished && !confirm("Quitter l'épreuve ? Tes réponses seront perdues.")) return;
+    if (multi || view === "join") leaveMulti();
+    if (!multi) render();
+  }
+
+  // Au clavier : 1 à 4 pour répondre (Entrée valide le bouton suivant, déjà sélectionné).
+  document.addEventListener("keydown", function (e) {
+    if (e.ctrlKey || e.metaKey || e.altKey || !/^[1-9]$/.test(e.key) || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+    var btn = document.querySelectorAll("[data-choice]")[e.key - 1];
+    if (btn && !btn.disabled) btn.click();
+  });
+
+  // Appli restée ouverte pendant la nuit : on remet l'accueil à jour au retour.
+  var shownDay = todayStr();
+  document.addEventListener("visibilitychange", function () {
+    if (document.hidden || shownDay === todayStr()) return;
+    shownDay = todayStr();
+    if (view === "today") renderToday();
+  });
+
   /* ---------------- API publique (handlers des boutons) ---------------- */
 
   window.App = {
-    goHome: function () { if (multi || view === "join") leaveMulti(); if (!multi) renderHome(); },
+    goHome: function () { goTo(renderToday); },
+    openDecks: function () { goTo(renderHome); },
+    openPath: function (subjectId) { goTo(function () { renderPath(subjectId); }); },
+    openMe: function () { goTo(renderMe); },
+    choosePath: renderWelcome,
+    joinPath: joinPath,
+    leavePath: leavePath,
+    openChapter: renderChapter,
+    toggleChapter: toggleChapter,
+    startDaily: startDaily,
+    answerDaily: answerDaily,
+    revealDaily: revealDaily,
+    gradeDaily: gradeDaily,
+    showDailyHint: showDailyHint,
+    nextDaily: nextDaily,
+    openExam: renderExamIntro,
+    startExam: startExam,
+    answerExam: answerExam,
+    goExam: goExam,
+    finishExam: finishExam,
+    wearHat: wearHat,
+    renameProfile: renameProfile,
+    addProfile: addProfile,
+    switchProfile: switchProfile,
+    removeProfile: removeProfile,
+    exportBackup: exportBackup,
+    install: install,
     newDeck: function () { renderDeckForm(null); },
     editDeck: renderDeckForm,
     saveDeck: saveDeck,
@@ -2045,7 +3060,8 @@
   };
 
   // Un lien d'invitation (#kahoot=CODE) ouvre directement l'écran « Rejoindre ».
-  if (hashCode()) renderJoin(hashCode()); else renderHome();
+  progress = sanitizeProgress(readJson(PROGRESS_KEY));
+  if (hashCode()) renderJoin(hashCode()); else renderToday();
   window.addEventListener("hashchange", function () {
     if (hashCode() && !multi) renderJoin(hashCode());
   });

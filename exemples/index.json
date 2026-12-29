@@ -110,8 +110,32 @@
   {
     "file": "histoire-3e.json",
     "name": "Carnet Histoire 3e",
-    "description": "3 paquets avec quiz : Première Guerre mondiale, entre-deux-guerres, Seconde Guerre mondiale.",
-    "badge": "3 paquets · 24 fiches"
+    "description": "Avec quiz : de 1914 à nos jours, le monde et la France.",
+    "badge": "5 paquets · 47 fiches"
+  },
+  {
+    "file": "geographie-emc-3e.json",
+    "name": "Carnet Géographie et EMC 3e",
+    "description": "Avec quiz : la France, l'Union européenne, la République et la démocratie.",
+    "badge": "3 paquets · 33 fiches"
+  },
+  {
+    "file": "sciences-3e.json",
+    "name": "Carnet Sciences 3e",
+    "description": "Avec quiz : physique-chimie, SVT et technologie pour le brevet.",
+    "badge": "5 paquets · 58 fiches"
+  },
+  {
+    "file": "histoire-geo-5e.json",
+    "name": "Carnet Histoire-géo 5e",
+    "description": "Avec quiz : le Moyen Âge, la Renaissance, population et ressources.",
+    "badge": "4 paquets · 46 fiches"
+  },
+  {
+    "file": "sciences-5e.json",
+    "name": "Carnet Sciences 5e",
+    "description": "Avec quiz : physique-chimie et SVT.",
+    "badge": "2 paquets · 24 fiches"
   },
   {
     "file": "anglais-verbes-irreguliers.json",

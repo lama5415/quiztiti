@@ -1,0 +1,391 @@
+{
+  "format": "quiztiti-deck",
+  "version": 1,
+  "decks": [
+    {
+      "name": "Géographie 3e · Villes, campagnes et espaces productifs",
+      "description": "Aires urbaines, activités, espaces de faible densité.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que la métropolisation ?",
+          "answer": "La concentration des habitants et des activités dans les grandes villes",
+          "wrong": [
+            "Le retour des citadins vers les villages isolés",
+            "La construction du métro dans toutes les villes",
+            "Le déplacement des usines vers l'étranger"
+          ],
+          "explanation": "Les métropoles comme Paris, Lyon ou Toulouse attirent emplois, universités et sièges d'entreprises."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que la périurbanisation ?",
+          "answer": "L'extension de la ville sur les campagnes voisines",
+          "wrong": [
+            "La rénovation des vieux centres-villes",
+            "La destruction des grands ensembles",
+            "Le départ des habitants vers l'étranger"
+          ],
+          "explanation": "Les gens s'y installent pour la maison avec jardin et les prix plus bas, mais dépendent de la voiture."
+        },
+        {
+          "type": "classic",
+          "question": "Comment appelle-t-on les trajets quotidiens entre domicile et travail ?",
+          "answer": "Les migrations pendulaires",
+          "wrong": [
+            "Les migrations saisonnières",
+            "L'exode rural",
+            "Les flux touristiques"
+          ],
+          "hint": "Pense au balancier d'une horloge.",
+          "explanation": "Comme un pendule : aller le matin, retour le soir. Elles causent embouteillages et pollution."
+        },
+        {
+          "type": "classic",
+          "question": "En France, quelle part de la population vit sous l'influence d'une ville ?",
+          "answer": "Environ 9 habitants sur 10",
+          "wrong": [
+            "Environ 3 habitants sur 10",
+            "Environ 5 habitants sur 10",
+            "La totalité des habitants"
+          ],
+          "explanation": "D'après l'Insee, 93 % des habitants vivent dans l'aire d'attraction d'une ville."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un technopôle ?",
+          "answer": "Un site réunissant recherche, université et entreprises innovantes",
+          "wrong": [
+            "Un port spécialisé dans les conteneurs",
+            "Un magasin géant d'appareils électroniques",
+            "Une usine entièrement robotisée"
+          ],
+          "explanation": "Exemple : Sophia Antipolis, près de Nice."
+        },
+        {
+          "type": "classic",
+          "question": "Quel secteur emploie le plus de Français ?",
+          "answer": "Les services",
+          "wrong": [
+            "L'industrie",
+            "L'agriculture",
+            "La construction"
+          ],
+          "explanation": "Le secteur tertiaire (commerce, santé, transports, administration…) regroupe plus de trois emplois sur quatre."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une délocalisation ?",
+          "answer": "Le transfert d'une activité vers un autre pays",
+          "wrong": [
+            "L'ouverture d'une ferme en ville",
+            "Le déménagement d'un salarié",
+            "La vente de produits locaux au marché"
+          ],
+          "explanation": "Les entreprises cherchent souvent des coûts plus bas. Cela participe à la désindustrialisation."
+        },
+        {
+          "type": "classic",
+          "question": "À partir de quel seuil parle-t-on d'espace de faible densité ?",
+          "answer": "Moins de 30 habitants par km²",
+          "wrong": [
+            "Moins de 300 habitants par km²",
+            "Moins de 3 000 habitants par km²",
+            "Moins de 3 habitants par km²"
+          ],
+          "explanation": "Montagnes, forêts, campagnes éloignées des villes. La moyenne en France métropolitaine dépasse 100 hab./km²."
+        },
+        {
+          "type": "classic",
+          "question": "Quel atout peut faire revivre un espace de faible densité ?",
+          "answer": "Le tourisme vert",
+          "wrong": [
+            "La fermeture des écoles",
+            "Le manque de médecins",
+            "L'absence de réseau mobile"
+          ],
+          "explanation": "Nature, calme, télétravail ou produits de terroir attirent visiteurs et néoruraux. Les trois autres sont des handicaps."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle place la France occupe-t-elle dans l'agriculture de l'Union européenne ?",
+          "answer": "Premier producteur",
+          "wrong": [
+            "Cinquième producteur",
+            "Dixième producteur",
+            "Dernier producteur"
+          ],
+          "explanation": "Son agriculture est productive, mais elle emploie de moins en moins de monde."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi les grands ports et les frontières attirent-ils des entreprises ?",
+          "answer": "Ce sont des interfaces, ouvertes aux échanges",
+          "wrong": [
+            "Les impôts y sont interdits par la loi",
+            "Il n'y a pas de concurrence étrangère",
+            "Le climat y est toujours plus doux"
+          ],
+          "explanation": "Une interface est une zone de contact entre deux espaces. Exemple : Le Havre, sur la façade maritime du Nord-Ouest."
+        }
+      ]
+    },
+    {
+      "name": "Géographie 3e · Aménager le territoire, la France et l'Europe",
+      "description": "Inégalités entre territoires, outre-mer, Union européenne.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "À quoi sert l'aménagement du territoire ?",
+          "answer": "À réduire les inégalités entre les territoires",
+          "wrong": [
+            "À supprimer les petites communes",
+            "À fixer le prix des logements",
+            "À dessiner les frontières du pays"
+          ],
+          "explanation": "On construit des transports, des équipements, on soutient l'emploi là où c'est nécessaire."
+        },
+        {
+          "type": "classic",
+          "question": "Combien la France compte-t-elle de régions depuis 2016 ?",
+          "answer": "18",
+          "wrong": [
+            "13",
+            "22",
+            "101"
+          ],
+          "explanation": "13 en métropole (avec la Corse) et 5 outre-mer. 101 est le nombre de départements."
+        },
+        {
+          "type": "classic",
+          "question": "Lequel de ces territoires n'est pas un DROM ?",
+          "answer": "La Nouvelle-Calédonie",
+          "wrong": [
+            "La Guadeloupe",
+            "Mayotte",
+            "La Guyane"
+          ],
+          "explanation": "Les cinq DROM : Guadeloupe, Martinique, Guyane, La Réunion, Mayotte. La Nouvelle-Calédonie a un statut particulier."
+        },
+        {
+          "type": "classic",
+          "question": "Quel handicap partagent souvent les territoires ultramarins ?",
+          "answer": "L'éloignement de la métropole",
+          "wrong": [
+            "Un hiver très long",
+            "L'absence de littoral",
+            "Une population trop âgée partout"
+          ],
+          "explanation": "Éloignement et insularité rendent les produits chers. Leurs atouts : biodiversité, tourisme, espace maritime."
+        },
+        {
+          "type": "classic",
+          "question": "Que donnent les outre-mer à la France sur le plan maritime ?",
+          "answer": "La deuxième ZEE du monde",
+          "wrong": [
+            "Le plus grand port du monde",
+            "Le contrôle du canal de Panama",
+            "La plus longue barrière de corail"
+          ],
+          "explanation": "La zone économique exclusive s'étend jusqu'à 370 km des côtes. Celle de la France vient juste après celle des États-Unis."
+        },
+        {
+          "type": "classic",
+          "question": "Combien d'États l'Union européenne compte-t-elle depuis le départ du Royaume-Uni ?",
+          "answer": "27",
+          "wrong": [
+            "12",
+            "28",
+            "50"
+          ],
+          "explanation": "Le Brexit a pris effet le 31 janvier 2020. L'UE comptait 28 membres auparavant."
+        },
+        {
+          "type": "classic",
+          "question": "Que permet l'espace Schengen ?",
+          "answer": "Circuler sans contrôle aux frontières intérieures",
+          "wrong": [
+            "Payer avec la même monnaie partout",
+            "Voter pour le même président",
+            "Étudier dans la même langue"
+          ],
+          "explanation": "Ne confonds pas avec la zone euro, qui partage la monnaie. Les deux espaces n'ont pas les mêmes membres."
+        },
+        {
+          "type": "classic",
+          "question": "Dans quelle ville le Parlement européen a-t-il son siège officiel ?",
+          "answer": "Strasbourg",
+          "wrong": [
+            "Paris",
+            "Berlin",
+            "Genève"
+          ],
+          "explanation": "Des réunions ont aussi lieu à Bruxelles, où siège la Commission européenne."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle place la France occupe-t-elle au Conseil de sécurité de l'ONU ?",
+          "answer": "Membre permanent avec droit de veto",
+          "wrong": [
+            "Membre élu pour deux ans",
+            "Simple observateur sans droit de vote",
+            "Présidente à vie du Conseil"
+          ],
+          "explanation": "Les cinq permanents : États-Unis, Russie, Chine, Royaume-Uni et France."
+        },
+        {
+          "type": "classic",
+          "question": "Comment appelle-t-on l'influence d'un pays par sa culture et son image ?",
+          "answer": "Le soft power",
+          "wrong": [
+            "Le hard power",
+            "Le veto",
+            "Le protectionnisme"
+          ],
+          "explanation": "Pour la France : langue, gastronomie, luxe, musées, sport. Le hard power, c'est la force militaire ou économique."
+        }
+      ]
+    },
+    {
+      "name": "EMC 3e · Faire vivre la démocratie",
+      "description": "Institutions, droits, information et engagement.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Selon la Constitution, la France est une République…",
+          "answer": "indivisible, laïque, démocratique et sociale",
+          "wrong": [
+            "unie, royale, libre et sociale",
+            "fédérale, laïque, juste et égalitaire",
+            "indivisible, catholique, libre et sociale"
+          ],
+          "explanation": "C'est l'article 1er de la Constitution de 1958. À savoir par cœur."
+        },
+        {
+          "type": "classic",
+          "question": "Que signifie la laïcité ?",
+          "answer": "L'État est neutre et chacun est libre de croire ou non",
+          "wrong": [
+            "Les religions sont interdites en France",
+            "L'État finance toutes les religions à égalité",
+            "Chaque ville choisit sa religion officielle"
+          ],
+          "explanation": "Elle s'appuie sur la loi de 1905, qui sépare les Églises et l'État."
+        },
+        {
+          "type": "classic",
+          "question": "Qui vote les lois ?",
+          "answer": "Le Parlement",
+          "wrong": [
+            "Le président de la République",
+            "Le Conseil constitutionnel",
+            "Les préfets"
+          ],
+          "explanation": "Il réunit l'Assemblée nationale (députés) et le Sénat (sénateurs). Le gouvernement fait appliquer les lois."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi sert la séparation des pouvoirs ?",
+          "answer": "À empêcher qu'une seule personne ait tous les pouvoirs",
+          "wrong": [
+            "À partager le pays en plusieurs régions",
+            "À séparer les hommes et les femmes au vote",
+            "À confier la justice au gouvernement"
+          ],
+          "explanation": "Législatif (faire la loi), exécutif (l'appliquer), judiciaire (juger ceux qui ne la respectent pas)."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un État de droit ?",
+          "answer": "Un État où tous, dirigeants compris, respectent la loi",
+          "wrong": [
+            "Un État où la police fait la loi",
+            "Un État où le chef décide seul du droit",
+            "Un État sans impôts ni règlements"
+          ],
+          "explanation": "Les droits de chacun y sont protégés par des juges indépendants."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le rôle du Conseil constitutionnel ?",
+          "answer": "Vérifier que les lois respectent la Constitution",
+          "wrong": [
+            "Écrire les lois à la place des députés",
+            "Juger les crimes les plus graves",
+            "Nommer les ministres du gouvernement"
+          ],
+          "explanation": "Il compte neuf membres nommés. Les crimes sont jugés par la cour d'assises ou la cour criminelle."
+        },
+        {
+          "type": "classic",
+          "question": "À quel âge doit-on se faire recenser en mairie ?",
+          "answer": "16 ans",
+          "wrong": [
+            "14 ans",
+            "18 ans",
+            "21 ans"
+          ],
+          "explanation": "C'est la première étape du parcours de citoyenneté. À 18 ans, on est ensuite inscrit d'office sur les listes électorales."
+        },
+        {
+          "type": "classic",
+          "question": "À quelles élections un citoyen d'un autre pays de l'UE peut-il voter en France ?",
+          "answer": "Municipales et européennes",
+          "wrong": [
+            "Présidentielle et législatives",
+            "Législatives et municipales",
+            "Toutes les élections"
+          ],
+          "explanation": "La présidentielle et les législatives sont réservées aux citoyens français majeurs."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que le pluralisme ?",
+          "answer": "L'existence d'opinions et de partis différents",
+          "wrong": [
+            "Le fait de voter plusieurs fois",
+            "L'élection de plusieurs présidents",
+            "L'obligation d'adhérer à un parti"
+          ],
+          "explanation": "Sans choix possible ni débat, il n'y a pas de démocratie."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le bon réflexe avant de partager une information ?",
+          "answer": "Vérifier sa source et la recouper",
+          "wrong": [
+            "Regarder combien de fois elle est partagée",
+            "Vérifier que les images sont en couleurs",
+            "Demander à un ami s'il y croit"
+          ],
+          "explanation": "Qui parle ? Quand ? D'autres médias sérieux le confirment-ils ? Le nombre de partages ne prouve rien."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle liberté la loi du 29 juillet 1881 garantit-elle ?",
+          "answer": "La liberté de la presse",
+          "wrong": [
+            "La liberté d'association",
+            "La liberté de culte",
+            "Le droit de grève"
+          ],
+          "explanation": "Elle a des limites : l'injure, la diffamation et l'incitation à la haine sont punies. La liberté d'association date de 1901."
+        },
+        {
+          "type": "classic",
+          "question": "Comment s'engager dans la vie démocratique avant 18 ans ?",
+          "answer": "Adhérer à une association",
+          "wrong": [
+            "Voter aux élections municipales",
+            "Se présenter comme député",
+            "Voter au référendum"
+          ],
+          "explanation": "On peut aussi être délégué de classe, siéger dans un conseil de jeunes ou signer une pétition."
+        }
+      ]
+    }
+  ]
+}

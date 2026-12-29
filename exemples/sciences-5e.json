@@ -1,0 +1,284 @@
+{
+  "format": "quiztiti-deck",
+  "version": 1,
+  "decks": [
+    {
+      "name": "Physique-chimie 5e · Matière, mélanges et circuits",
+      "description": "États de l'eau, solutions, air, électricité et vitesse.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Comment s'appelle le passage de l'état solide à l'état liquide ?",
+          "answer": "La fusion",
+          "wrong": [
+            "La solidification",
+            "La vaporisation",
+            "La liquéfaction"
+          ],
+          "explanation": "Le glaçon qui fond. L'inverse, du liquide au solide, est la solidification."
+        },
+        {
+          "type": "classic",
+          "question": "À quelle température l'eau pure bout-elle au niveau de la mer ?",
+          "answer": "100 °C",
+          "wrong": [
+            "0 °C",
+            "50 °C",
+            "200 °C"
+          ],
+          "explanation": "En altitude, la pression baisse et l'eau bout à une température plus basse."
+        },
+        {
+          "type": "classic",
+          "question": "Que fait la température d'un corps pur pendant sa fusion ?",
+          "answer": "Elle reste constante",
+          "wrong": [
+            "Elle monte régulièrement",
+            "Elle descend lentement",
+            "Elle change au hasard"
+          ],
+          "explanation": "Sur le graphique, on observe un palier. Pour l'eau pure : 0 °C."
+        },
+        {
+          "type": "classic",
+          "question": "L'eau et l'huile forment un mélange…",
+          "answer": "hétérogène",
+          "wrong": [
+            "homogène",
+            "pur",
+            "saturé"
+          ],
+          "explanation": "On distingue les constituants à l'œil nu. Un sirop bien mélangé est homogène."
+        },
+        {
+          "type": "classic",
+          "question": "On dissout 5 g de sel dans 100 g d'eau. Quelle est la masse de la solution ?",
+          "answer": "105 g",
+          "wrong": [
+            "95 g",
+            "100 g",
+            "500 g"
+          ],
+          "explanation": "Le sel ne disparaît pas : la masse se conserve pendant une dissolution."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une solution saturée ?",
+          "answer": "Une solution où l'on ne peut plus dissoudre de soluté",
+          "wrong": [
+            "Une solution qui contient très peu de soluté",
+            "Une solution que l'on a filtrée deux fois",
+            "Une solution qui vient de geler"
+          ],
+          "explanation": "Si on ajoute encore du sel, il reste au fond du récipient."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle technique sépare le sable de l'eau ?",
+          "answer": "La filtration",
+          "wrong": [
+            "La dissolution",
+            "La fusion",
+            "L'évaporation du sable"
+          ],
+          "explanation": "Pour séparer le sel dissous dans l'eau, un filtre ne suffit pas : il faut évaporer l'eau."
+        },
+        {
+          "type": "classic",
+          "question": "Quel gaz est le plus abondant dans l'air ?",
+          "answer": "Le diazote",
+          "wrong": [
+            "Le dioxygène",
+            "Le dioxyde de carbone",
+            "L'hydrogène"
+          ],
+          "explanation": "Environ 78 % de diazote et 21 % de dioxygène, celui dont nous avons besoin pour respirer."
+        },
+        {
+          "type": "classic",
+          "question": "Que se passe-t-il quand un interrupteur est ouvert ?",
+          "answer": "Le courant ne circule pas",
+          "wrong": [
+            "Le courant circule plus vite",
+            "La lampe brille plus fort",
+            "La pile se recharge"
+          ],
+          "explanation": "Le piège : « ouvert » veut dire que le circuit est coupé. C'est l'inverse d'une porte !"
+        },
+        {
+          "type": "classic",
+          "question": "Lequel de ces matériaux est un conducteur électrique ?",
+          "answer": "Le cuivre",
+          "wrong": [
+            "Le bois sec",
+            "Le verre",
+            "Le plastique"
+          ],
+          "explanation": "Les métaux conduisent. Les autres sont des isolants : la gaine d'un fil est en plastique."
+        },
+        {
+          "type": "classic",
+          "question": "Dans une maison, pourquoi les lampes sont-elles branchées en dérivation ?",
+          "answer": "Si l'une grille, les autres restent allumées",
+          "wrong": [
+            "Elles consomment moins de verre",
+            "Elles s'allument toutes en même temps",
+            "Le courant ne passe que dans une seule"
+          ],
+          "explanation": "En série, une lampe grillée ouvre tout le circuit et tout s'éteint."
+        },
+        {
+          "type": "classic",
+          "question": "Un cycliste parcourt 30 km en 2 h. Quelle est sa vitesse moyenne ?",
+          "answer": "15 km/h",
+          "wrong": [
+            "28 km/h",
+            "32 km/h",
+            "60 km/h"
+          ],
+          "explanation": "Vitesse = distance ÷ durée = 30 ÷ 2 = 15."
+        }
+      ]
+    },
+    {
+      "name": "SVT 5e · La Terre, le vivant et le corps humain",
+      "description": "Respiration, sang, digestion, cellules, volcans et séismes.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Où le dioxygène passe-t-il dans le sang ?",
+          "answer": "Dans les alvéoles des poumons",
+          "wrong": [
+            "Dans la trachée",
+            "Dans l'estomac",
+            "Dans le cœur"
+          ],
+          "explanation": "Leur paroi est très fine et entourée de petits vaisseaux. Le dioxyde de carbone fait le chemin inverse."
+        },
+        {
+          "type": "classic",
+          "question": "Quel gaz rejetons-nous davantage en expirant ?",
+          "answer": "Le dioxyde de carbone",
+          "wrong": [
+            "Le dioxygène",
+            "Le diazote",
+            "L'hélium"
+          ],
+          "explanation": "Nos organes le produisent en utilisant le dioxygène et les nutriments pour avoir de l'énergie."
+        },
+        {
+          "type": "classic",
+          "question": "Que se passe-t-il pendant un effort ?",
+          "answer": "Le cœur et la respiration accélèrent",
+          "wrong": [
+            "Le cœur ralentit et la respiration accélère",
+            "La température du corps chute",
+            "Les muscles n'ont plus besoin de sang"
+          ],
+          "explanation": "Les muscles reçoivent ainsi plus de dioxygène et de nutriments."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le rôle du cœur ?",
+          "answer": "Faire circuler le sang comme une pompe",
+          "wrong": [
+            "Fabriquer les nutriments",
+            "Filtrer l'air que l'on respire",
+            "Commander les mouvements"
+          ],
+          "explanation": "Il se contracte environ 70 fois par minute au repos."
+        },
+        {
+          "type": "classic",
+          "question": "Quels vaisseaux partent du cœur vers les organes ?",
+          "answer": "Les artères",
+          "wrong": [
+            "Les veines",
+            "Les nerfs",
+            "Les bronches"
+          ],
+          "explanation": "Astuce : A comme artère, A comme aller. Les veines ramènent le sang au cœur."
+        },
+        {
+          "type": "classic",
+          "question": "Que deviennent les aliments pendant la digestion ?",
+          "answer": "Des nutriments",
+          "wrong": [
+            "Des globules rouges",
+            "Du dioxygène",
+            "Des vitamines uniquement"
+          ],
+          "explanation": "Ils passent dans le sang au niveau de l'intestin grêle."
+        },
+        {
+          "type": "classic",
+          "question": "Comment les poissons respirent-ils ?",
+          "answer": "Avec des branchies",
+          "wrong": [
+            "Avec des poumons",
+            "Par la queue",
+            "Ils ne respirent pas"
+          ],
+          "explanation": "Ils prennent le dioxygène dissous dans l'eau. La baleine, un mammifère, a des poumons."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est l'unité commune à tous les êtres vivants ?",
+          "answer": "La cellule",
+          "wrong": [
+            "Le squelette",
+            "Le sang",
+            "La graine"
+          ],
+          "explanation": "Une bactérie n'en a qu'une, ton corps en a des milliers de milliards."
+        },
+        {
+          "type": "classic",
+          "question": "De quoi les plantes vertes ont-elles besoin pour fabriquer leur matière ?",
+          "answer": "De lumière, d'eau, de CO₂ et de sels minéraux",
+          "wrong": [
+            "De terre, d'insectes et de vent seulement",
+            "De sucre et de dioxygène, la nuit",
+            "D'eau salée et d'obscurité"
+          ],
+          "explanation": "C'est la photosynthèse. Elle libère du dioxygène."
+        },
+        {
+          "type": "classic",
+          "question": "Comment classe-t-on les êtres vivants aujourd'hui ?",
+          "answer": "Selon les caractères qu'ils partagent",
+          "wrong": [
+            "Selon leur taille",
+            "Selon le lieu où ils vivent",
+            "Selon leur régime alimentaire"
+          ],
+          "explanation": "Deux espèces qui partagent beaucoup de caractères ont une parenté proche."
+        },
+        {
+          "type": "classic",
+          "question": "Comment appelle-t-on le point en surface situé juste au-dessus du foyer d'un séisme ?",
+          "answer": "L'épicentre",
+          "wrong": [
+            "Le cratère",
+            "La faille",
+            "Le magma"
+          ],
+          "explanation": "C'est souvent là que les dégâts sont les plus importants."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la différence entre une éruption effusive et explosive ?",
+          "answer": "Effusive : coulées de lave ; explosive : cendres et nuées",
+          "wrong": [
+            "Effusive : sous la mer ; explosive : sur terre",
+            "Effusive : la nuit ; explosive : le jour",
+            "Effusive : sans magma ; explosive : avec magma"
+          ],
+          "explanation": "Tout dépend du magma : fluide dans le premier cas, visqueux et riche en gaz dans le second."
+        }
+      ]
+    }
+  ]
+}

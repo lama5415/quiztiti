@@ -2,16 +2,22 @@
    hors-ligne. Les chemins sont relatifs pour fonctionner aussi bien à la
    racine qu'en sous-dossier (ex. : https://user.github.io/quiztiti/). */
 
-var CACHE = "quiztiti-v4";
+var CACHE = "quiztiti-v5";
 
-// Coquille de l'application, mise en cache dès l'installation.
+// Coquille de l'application, mise en cache dès l'installation. À chaque version, changer
+// CACHE et les « ?v= » ici et dans index.html : sans ça, la première ouverture après une
+// mise à jour mélange la nouvelle page et les anciens scripts.
 var SHELL = [
   "./",
   "./index.html",
-  "./css/style.css",
-  "./js/app.js",
+  "./css/style.css?v=5",
+  "./css/fonts/bricolage-grotesque.woff2",
+  "./js/mascottes.js?v=5",
+  "./js/parcours.js?v=5",
+  "./js/app.js?v=5",
   "./js/vendor/peerjs.min.js",
   "./manifest.webmanifest",
+  "./img/icon.svg",
   "./img/icon-192.png",
   "./img/icon-512.png"
 ];
@@ -20,7 +26,7 @@ self.addEventListener("install", function (e) {
   e.waitUntil(
     caches.open(CACHE).then(function (c) {
       // add() individuel + catch : un asset manquant ne fait pas échouer l'install.
-      return Promise.all(SHELL.map(function (u) { return c.add(u).catch(function () {}); }));
+      return Promise.all(SHELL.map(function (u) { return c.add(new Request(u, { cache: "reload" })).catch(function () {}); }));
     }).then(function () { return self.skipWaiting(); })
   );
 });

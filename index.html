@@ -2,20 +2,28 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>QuizTiti — Apprendre avec des fiches et des énigmes</title>
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🦉</text></svg>">
+  <link rel="stylesheet" href="css/style.css?v=5">
+  <link rel="icon" type="image/svg+xml" href="img/icon.svg">
   <link rel="manifest" href="manifest.webmanifest">
-  <meta name="theme-color" content="#4f46e5">
+  <meta name="theme-color" content="#1b1650">
   <link rel="apple-touch-icon" href="img/icon-180.png">
+  <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="QuizTiti">
 </head>
 <body>
   <header class="topbar">
-    <button class="brand" onclick="App.goHome()">🦉 QuizTiti</button>
-    <span class="tagline">Fiches &amp; énigmes pour apprendre</span>
+    <button class="brand" onclick="App.goHome()">QuizTiti</button>
+    <nav class="tabs" aria-label="Navigation">
+      <button data-tab="today" onclick="App.goHome()">Aujourd'hui</button>
+      <button data-tab="path" onclick="App.openPath()">Parcours</button>
+      <button data-tab="decks" onclick="App.openDecks()">Paquets</button>
+      <button data-tab="me" onclick="App.openMe()">Moi</button>
+    </nav>
+    <span class="countdown" id="countdown" hidden></span>
   </header>
 
   <main id="app"></main>
@@ -26,6 +34,8 @@
 
   <input type="file" id="import-file" accept=".json,application/json" hidden>
 
-  <script src="js/app.js"></script>
+  <script src="js/mascottes.js?v=5"></script>
+  <script src="js/parcours.js?v=5"></script>
+  <script src="js/app.js?v=5"></script>
 </body>
 </html>
