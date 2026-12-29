@@ -7,7 +7,7 @@ crons = ["0 * * * *"]
 
 [[kv_namespaces]]
 binding = "STORE"
-id = "A_REMPLACER"
+id = "4b5e4f6bb3a3455b906b0ef9ca1d44d8"
 
 # Journal des erreurs du service seulement : pas de trace des visites (adresses IP…).
 [observability]

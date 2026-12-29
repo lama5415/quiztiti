@@ -238,7 +238,7 @@
 
   // Un petit service (rappels/worker.js) réveille l'appareil à l'heure choisie ; le
   // service worker affiche alors un message de Titi (js/rappels.js), appli fermée.
-  var REMINDER_URL = "";
+  var REMINDER_URL = "https://quiztiti-rappels.quiztiti.workers.dev";
   var REMINDER_KEY = "quiztiti.rappels"; // { hour, synced, done } ; absent = pas de rappel
   var REMINDER_HOURS = [17, 18, 19];
 
