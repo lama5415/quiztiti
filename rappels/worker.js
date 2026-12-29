@@ -11,6 +11,7 @@ const SITE = "https://quiztiti.magnien.net";
 const PUSH_HOSTS = /(^|\.)(fcm\.googleapis\.com|push\.services\.mozilla\.com|push\.apple\.com|notify\.windows\.com)$/;
 const LAST_CALL = 20; // second et dernier rappel, si la séance n'est toujours pas faite
 const MAX_DEVICES = 200;
+const MAX_BODY = 4000;
 
 const encoder = new TextEncoder();
 
@@ -149,9 +150,11 @@ export default {
     }
     if (request.method !== "POST" || !Object.hasOwn(ACTIONS, action)) return reply(404);
     if (request.headers.get("Origin") !== SITE) return reply(403);
-    if (!(Number(request.headers.get("Content-Length")) <= 4000)) return reply(413);
+    if (Number(request.headers.get("Content-Length")) > MAX_BODY) return reply(413);
+    const text = await request.text();
+    if (text.length > MAX_BODY) return reply(413); // taille non annoncée
     let body;
-    try { body = JSON.parse(await request.text()); } catch (e) { return reply(400); }
+    try { body = JSON.parse(text); } catch (e) { return reply(400); }
     if (!body || !validEndpoint(body.endpoint)) return reply(400);
     const id = await deviceId(body.endpoint);
     return reply(await ACTIONS[action](env, id, await env.STORE.get(id, "json"), body));
