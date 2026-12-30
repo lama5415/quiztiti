@@ -42,6 +42,12 @@
     "badge": "18 fiches"
   },
   {
+    "file": "informatique.json",
+    "name": "Informatique — Les bases",
+    "description": "Avec quiz : la machine, les fichiers, le terminal, le réseau de la maison, Internet et le Web. Ce sont les paquets du parcours Informatique.",
+    "badge": "8 paquets · 105 fiches"
+  },
+  {
     "file": "linux-avance.json",
     "name": "Linux — Avancé",
     "description": "Avec quiz : processus, permissions, réseau, redirections.",

@@ -339,10 +339,11 @@
     var players = profiles.map(function (p) {
       var prog = p.id === activeProfile ? progress
         : sanitizeProgress(readJson("quiztiti.progress.v1" + (p.id ? "." + p.id : "")));
-      var path = window.PATHS[prog.path];
+      var ids = lightingPaths(prog), goals = [];
+      ids.forEach(function (id) { goals.push(window.PATHS[id].exam, window.PATHS[id].goal); });
       return {
-        name: p.name, path: prog.path || "", streak: streak(prog), last: lastActiveDay(prog), freezes: prog.freezes,
-        goals: path ? [path.exam, path.goal].filter(function (g) { return g && g.start; }).map(function (g) { return { name: g.name, start: g.start }; }) : []
+        name: p.name, path: ids[0] || "", streak: streak(prog), last: lastActiveDay(prog), freezes: prog.freezes,
+        goals: goals.filter(function (g) { return g && g.start; }).map(function (g) { return { name: g.name, start: g.start }; })
       };
     }).filter(function (p) { return p.path || p.last; });
     var today = todayStr(), json = JSON.stringify(players), set = reminderSettings();
@@ -401,20 +402,22 @@
     gemini: { name: "Gemini", url: "https://gemini.google.com/app" },
     claude: { name: "Claude", url: "https://claude.ai/new?q=", prefill: true, adult: true }
   };
-  var details = {}; // explications détaillées du parcours, par question (dossier explications/)
-  var detailsPath = "";
+  var details = {}; // explications détaillées des parcours suivis, par question (dossier explications/)
+  var detailsAsked = {};
 
   function loadDetails() {
-    var id = progress.path;
-    if (!id || id === detailsPath || !window.fetch) return;
-    detailsPath = id;
-    fetch("explications/" + id + ".json").then(function (r) {
-      if (!r.ok) throw new Error("HTTP " + r.status);
-      return r.json();
-    }).then(function (data) {
-      if (detailsPath === id) details = data;
-    }).catch(function () {
-      if (detailsPath === id) detailsPath = ""; // on réessaiera au prochain passage par l'accueil
+    if (!window.fetch) return;
+    progress.paths.forEach(function (id) {
+      if (detailsAsked[id]) return;
+      detailsAsked[id] = true;
+      fetch("explications/" + id + ".json").then(function (r) {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.json();
+      }).then(function (data) {
+        Object.keys(data).forEach(function (question) { details[question] = data[question]; });
+      }).catch(function () {
+        detailsAsked[id] = false; // on réessaiera au prochain passage par l'accueil
+      });
     });
   }
 
@@ -430,10 +433,20 @@
       aiHtml(card, picked) + '</div></details>';
   }
 
+  // Le parcours suivi qui contient cette fiche.
+  function pathOf(card) {
+    var id = progress.paths.filter(function (id) {
+      return window.PATHS[id].subjects.some(function (s) {
+        return s.chapters.some(function (c) { var deck = chapterDeck(c); return !!deck && deck.cards.indexOf(card) !== -1; });
+      });
+    })[0];
+    return id ? window.PATHS[id] : null;
+  }
+
   // Ni prénom ni résultats : seulement la classe, la question et les réponses.
   function aiPrompt(card, picked) {
-    var path = currentPath();
-    return (path ? "Je suis en " + path.level + (progress.path === "brevet" ? " et je prépare le brevet." : ".") : "Je révise mon cours.") +
+    var path = pathOf(card) || currentPath();
+    return (path ? path.intro : "Je révise mon cours.") +
       " Question : « " + card.question + " »" +
       (picked === null ? " Je ne savais pas répondre." : picked !== card.answer ? " J'ai répondu : « " + picked + " »." : "") +
       " La bonne réponse est : « " + card.answer + " »." +
@@ -2230,12 +2243,14 @@
 
   function defaultProgress() {
     return {
-      // path : undefined = pas encore choisi, "" = sans parcours
+      // path : le parcours affiché ; undefined = pas encore choisi, "" = sans parcours
+      paths: [], // parcours suivis
       days: {}, count: { date: "", n: 0 }, freezes: 1, best: 0,
       hat: "gavroche", exams: {},
       skipped: {}, // chapitres en pause, par paquet : { since, until }
       tours: {}, // tournée en cours, par parcours (voir « La tournée »)
-      bananas: 0, // tournées finies
+      missions: {}, // missions réussies, par "parcours:étape" : la date
+      bananas: 0, // tournées finies et missions réussies
       ais: [] // IA allumées pour ce profil (voir AIS)
     };
   }
@@ -2244,7 +2259,12 @@
   function sanitizeProgress(raw) {
     var p = defaultProgress();
     if (!raw || typeof raw !== "object") return p;
-    if (raw.path === "" || (window.PATHS && window.PATHS.hasOwnProperty(raw.path))) p.path = raw.path;
+    if (raw.path === "" || window.PATHS.hasOwnProperty(raw.path)) p.path = raw.path;
+    // Avant, un profil ne suivait qu'un parcours, dans « path ».
+    (Array.isArray(raw.paths) ? raw.paths : []).concat(p.path || []).forEach(function (id) {
+      if (typeof id === "string" && window.PATHS.hasOwnProperty(id) && p.paths.indexOf(id) === -1) p.paths.push(id);
+    });
+    if (!p.path && p.paths.length) p.path = p.paths[0];
     Object.keys(raw.days || {}).forEach(function (d) {
       if (/^\d{4}-\d\d-\d\d$/.test(d)) p.days[d] = raw.days[d] === "freeze" ? "freeze" : "done";
     });
@@ -2265,6 +2285,7 @@
       p.tours[id] = { done: Array.isArray(t.done) ? t.done.map(String) : [], redo: !!t.redo, last: {} };
       Object.keys(t.last || {}).forEach(function (s) { p.tours[id].last[s] = String(t.last[s]); });
     });
+    Object.keys(raw.missions || {}).forEach(function (k) { if (isDay(raw.missions[k])) p.missions[k] = raw.missions[k]; });
     p.bananas = Math.max(Math.round(Number(raw.bananas)) || 0, 0);
     // La première version ne gardait qu'une IA, dans « ai ».
     var ais = Array.isArray(raw.ais) ? raw.ais : [raw.ai];
@@ -2349,6 +2370,40 @@
     return (progress.path && window.PATHS[progress.path]) || null;
   }
 
+  // Les parcours qui allument le réverbère : les scolaires d'abord, sinon tous ceux qu'on suit.
+  function lightingPaths(p) {
+    var school = p.paths.filter(function (id) { return window.PATHS[id].school; });
+    return school.length ? school : p.paths;
+  }
+
+  // Le parcours affiché allume-t-il le réverbère ?
+  function lights() {
+    return lightingPaths(progress).indexOf(progress.path) !== -1;
+  }
+
+  function lightingNames() {
+    return lightingPaths(progress).map(function (id) { return window.PATHS[id].name; }).join(" ou ");
+  }
+
+  // Tant que le jour n'est pas fait, on commence par un parcours qui allume le réverbère.
+  function startOnLightingPath() {
+    if (progress.path && !lights() && !progress.days[todayStr()]) progress.path = lightingPaths(progress)[0];
+  }
+
+  function showPath(id) {
+    progress.path = id;
+    saveProgress();
+    if (view === "path") renderPath(); else if (view === "choice") renderChoice(); else renderToday();
+  }
+
+  // Onglets pour passer d'un parcours suivi à l'autre.
+  function pathTabsHtml() {
+    if (progress.paths.length < 2) return "";
+    return '<div class="path-tabs" role="group" aria-label="Mes parcours">' + progress.paths.map(function (id) {
+      return '<button aria-pressed="' + (id === progress.path) + '" onclick="App.showPath(\'' + id + '\')">' + esc(window.PATHS[id].name) + '</button>';
+    }).join("") + '</div>';
+  }
+
   // Le paquet d'un chapitre, retrouvé même si l'enfant l'a renommé.
   function chapterDeck(chapter) {
     return decks.filter(function (d) { return d.ref === chapter.deck; })[0] || findDeckByName(chapter.deck);
@@ -2410,7 +2465,49 @@
   }
 
   function activeChapters(subject) {
-    return subject.chapters.filter(function (c) { return !isPaused(c); });
+    return subject.chapters.filter(function (c) { return !isPaused(c) && !isLocked(c); });
+  }
+
+  /* Parcours par étapes (ordered) : pas de tournée, les chapitres s'ouvrent dans l'ordre. */
+
+  function isDiscovered(chapter) {
+    var st = deckStats([chapterDeck(chapter)]);
+    return st.total > 0 && seenCount(st) === st.total;
+  }
+
+  // Le premier chapitre qui reste à découvrir : { subject, chapter }, ou null si tout est vu.
+  function currentStage() {
+    var found = null;
+    currentPath().subjects.some(function (s) {
+      var c = s.chapters.filter(function (c) { return !isDiscovered(c); })[0];
+      if (c) found = { subject: s, chapter: c };
+      return !!c;
+    });
+    return found;
+  }
+
+  function pathChapters() {
+    return flatten(currentPath().subjects.map(function (s) { return s.chapters; }));
+  }
+
+  // Un chapitre déjà entamé reste ouvert, même si on ajoute une fiche à un chapitre d'avant.
+  function isLocked(chapter) {
+    if (!currentPath().ordered) return false;
+    var at = currentStage(), all = pathChapters();
+    return !!at && all.indexOf(chapter) > all.indexOf(at.chapter) && !seenCount(deckStats([chapterDeck(chapter)]));
+  }
+
+  function isStageDone(subject) {
+    return subject.chapters.every(isDiscovered);
+  }
+
+  function missionKey(subject) {
+    return progress.path + ":" + subject.id;
+  }
+
+  // La mission d'une étape découverte, pas encore faite.
+  function pendingMission() {
+    return currentPath().subjects.filter(function (s) { return s.mission && isStageDone(s) && !progress.missions[missionKey(s)]; })[0] || null;
   }
 
   function stepsLeft() {
@@ -2431,6 +2528,7 @@
   // Chapitres proposés dans une matière : ceux qui ne sont pas entièrement découverts,
   // puis ceux qui ne sont pas encore sus, sans reprendre deux fois de suite le même.
   function openChapters(subject) {
+    if (currentPath().ordered) return activeChapters(subject);
     var list = activeChapters(subject), last = tour().last[subject.id];
     var fresh = list.filter(function (c) {
       var deck = chapterDeck(c), st = deckStats([deck]);
@@ -2449,6 +2547,10 @@
 
   // Ce que Titi conseille : la matière la moins vue, puis le chapitre entamé le moins su.
   function advisedStep() {
+    if (currentPath().ordered) {
+      var at = currentStage();
+      return at ? { id: at.subject.id, chapter: at.chapter } : { id: MIX };
+    }
     var left = stepsLeft();
     var subjects = currentPath().subjects.filter(function (s) { return left.indexOf(s.id) !== -1; });
     if (!subjects.length) return { id: MIX };
@@ -2462,13 +2564,24 @@
   // "tour" : fait avancer la tournée ; "redo" : la reprise pour un contrôle ;
   // "bonus" : ne compte que pour les fiches.
   function stepKind(id, chapter, test) {
+    if (currentPath().ordered) {
+      var at = currentStage();
+      return id === MIX || !at || at.chapter === chapter ? "tour" : "bonus";
+    }
     var counts = stepsLeft().indexOf(id) !== -1 && (!chapter || openChapters(findSubject(id)).indexOf(chapter) !== -1);
     return counts ? "tour" : test && !tour().redo ? "redo" : "bonus";
   }
 
-  // Étape réussie : elle est cochée et la journée est validée.
+  // Étape réussie : elle est cochée, et la journée est validée si le parcours allume le réverbère.
   function finishStep(step) {
     if (step.kind === "bonus") return;
+    if (!currentPath().ordered) tickTour(step);
+    step.finished = true;
+    if (lights()) session.won = markDay();
+    saveProgress();
+  }
+
+  function tickTour(step) {
     var t = tour();
     if (t.done.indexOf(step.id) === -1) t.done.push(step.id);
     if (step.chapter) t.last[step.id] = step.chapter.deck;
@@ -2479,9 +2592,6 @@
       progress.bananas++;
       session.tourDone = true;
     }
-    step.finished = true;
-    session.won = markDay();
-    saveProgress();
   }
 
   // Barre à deux tons : fiches sues, puis fiches commencées.
@@ -2491,7 +2601,7 @@
       '<i class="started" style="width:' + pct(st.started) + '%"></i></div>';
   }
 
-  // Choisit un parcours : télécharge les paquets manquants, garde ceux déjà commencés.
+  // Ajoute un parcours et l'affiche : télécharge les paquets manquants, garde ceux déjà commencés.
   function joinPath(id) {
     var path = window.PATHS[id];
     if (!path) return;
@@ -2518,6 +2628,7 @@
         deck.srsMode = "leitner";
         ensureSrs(deck);
       });
+      if (progress.paths.indexOf(id) === -1) progress.paths.push(id);
       progress.path = id;
       save();
       saveProgress();
@@ -2529,18 +2640,34 @@
     });
   }
 
+  // Dans « Moi » : commence ou arrête un parcours. Arrêter ne touche ni aux paquets ni à la tournée.
+  function togglePath(id) {
+    var y = window.scrollY;
+    if (progress.paths.indexOf(id) === -1) { joinPath(id); return; }
+    progress.paths = progress.paths.filter(function (p) { return p !== id; });
+    if (progress.path === id) progress.path = progress.paths[0] || "";
+    saveProgress();
+    renderMe();
+    window.scrollTo(0, y);
+  }
+
   function leavePath() {
+    progress.paths = [];
     progress.path = "";
     saveProgress();
     renderToday();
   }
 
-  // Prochaine échéance du parcours : { name, days } avec days = 0 pendant l'épreuve.
+  // Prochaine échéance de tous les parcours suivis ; days = 0 pendant l'épreuve.
   function nextMilestone() {
-    var path = currentPath(), today = todayStr();
-    if (!path) return null;
-    var m = [path.exam, path.goal].filter(function (x) { return x && x.end && x.end >= today; })[0];
-    return m ? { name: m.name, when: m.when, days: Math.max(daysBetween(today, m.start), 0), isExam: m === path.exam } : null;
+    var today = todayStr(), list = [];
+    progress.paths.forEach(function (id) {
+      var path = window.PATHS[id];
+      [path.exam, path.goal].forEach(function (x) {
+        if (x && x.end && x.end >= today) list.push({ path: id, name: x.name, when: x.when, days: Math.max(daysBetween(today, x.start), 0), isExam: x === path.exam });
+      });
+    });
+    return list.sort(function (a, b) { return a.days - b.days; })[0] || null;
   }
 
   function milestoneText(m) {
@@ -2577,7 +2704,7 @@
     if (m && !m.days) {
       return { who: who, mood: "proud", text: "C'est la semaine du " + m.name.toLowerCase() + ". Respire. Tu en sais plus que tu crois." };
     }
-    var left = currentPath() ? stepsLeft() : [];
+    var left = currentPath() && !currentPath().ordered ? stepsLeft() : [];
     if (left.length === 1) {
       return { who: who, mood: "proud", text: left[0] === MIX
         ? "Plus que la séance en vrac, et la banane est à moi."
@@ -2595,6 +2722,9 @@
     }
     if (progress.path === "cinquieme") {
       lines.push("Charlemagne t'attend. Il a dit : « Dix questions, et que ça saute. »", "Un chevalier ne saute pas son entraînement. Un ouistiti, si, mais de branche en branche.");
+    }
+    if (progress.path === "informatique") {
+      lines.push("J'ai tapé rm banane. Je le regrette déjà.", "Dans un terminal, un ouistiti se déplace de branche en branche. Avec cd.");
     }
     return { who: who, mood: "happy", text: pickLine(lines) };
   }
@@ -2627,16 +2757,33 @@
 
   // Où en est la tournée, sur l'accueil.
   function tourHtml() {
+    if (currentPath().ordered) return stageHtml();
     var left = stepsLeft(), done = tour().done;
     var steps = currentPath().subjects.map(function (s) { return s.id; }).concat(MIX)
       .filter(function (id) { return left.indexOf(id) !== -1 || done.indexOf(id) !== -1; });
-    return '<section class="card"><div class="row spread"><h2>Ta tournée</h2>' +
-      (progress.bananas ? '<span class="bananas">' + bananaSvg() + plural(progress.bananas, "banane") + '</span>' : '') + '</div><ul class="tour">' +
+    return '<section class="card"><div class="row spread"><h2>Ta tournée</h2>' + bananasHtml() + '</div><ul class="tour">' +
       steps.map(function (id) {
         var ok = left.indexOf(id) === -1;
         return '<li' + (ok ? ' class="done"' : '') + '>' + (ok ? '<span aria-hidden="true">✓</span> ' : '') + esc(stepName(id)) + (ok ? '<span class="sr-only"> : fait</span>' : '') + '</li>';
       }).join("") + '</ul><p class="hint">Chaque matière passe une fois, dans l\'ordre que tu veux. À la fin, une banane pour Titi. ' +
       'Seules ces séances et les épreuves allument le réverbère ; le reste, c\'est du bonus.</p></section>';
+  }
+
+  function bananasHtml() {
+    return progress.bananas ? '<span class="bananas">' + bananaSvg() + plural(progress.bananas, "banane") + '</span>' : '';
+  }
+
+  // Où en est un parcours par étapes, sur l'accueil : l'étape en cours, puis la mission qui attend.
+  function stageHtml() {
+    var subjects = currentPath().subjects, at = currentStage(), subject = at ? at.subject : subjects[subjects.length - 1], todo = pendingMission();
+    return '<section class="card"><div class="row spread"><h2>Étape ' + (subjects.indexOf(subject) + 1) + " sur " + subjects.length + " : " + esc(subject.name) + '</h2>' + bananasHtml() + '</div><ul class="tour">' +
+      subject.chapters.map(function (c) {
+        var ok = isDiscovered(c);
+        return '<li' + (ok ? ' class="done"' : isLocked(c) ? ' class="later"' : '') + '>' + (ok ? '<span aria-hidden="true">✓</span> ' : '') + esc(c.name) +
+          '<span class="sr-only"> : ' + (ok ? "découvert" : isLocked(c) ? "à venir" : "en cours") + '</span></li>';
+      }).join("") + '</ul><p class="hint">Les chapitres s\'ouvrent un par un : chacun prépare le suivant. À la fin de l\'étape, une mission à faire en vrai.</p></section>' +
+      (todo ? '<section class="card milestone"><div><h2>Mission : ' + esc(todo.mission.name) + '</h2><p>' + esc(todo.name) + ", c'est découvert. À faire avec un parent, " + esc(todo.mission.time) + '.</p></div>' +
+        '<button class="btn primary" onclick="App.openMission(\'' + todo.id + '\')">Voir la mission</button></section>' : '');
   }
 
   // Une pause arrive au bout : Titi demande si le chapitre a été vu en classe.
@@ -2665,10 +2812,10 @@
     if (progress.path === undefined) { renderWelcome(); return; }
     loadDetails();
     view = "today";
-    var path = currentPath(), today = todayStr(), done = !!progress.days[today], n = streak();
+    var path = currentPath(), today = todayStr(), done = !!progress.days[today], n = streak(), aside = path && !lights();
     var names = ["D", "L", "M", "M", "J", "V", "S"];
 
-    var html = '<section class="hero">' + sceneHtml(mascotToday()) + '<div class="hero-main">' +
+    var html = pathTabsHtml() + '<section class="hero">' + sceneHtml(mascotToday()) + '<div class="hero-main">' +
       '<div class="row spread"><h1>' + (n ? n > 1 ? n + " jours d'affilée" : "1 jour, c'est parti" : "Allume ta rue") + '</h1>' +
       '<span class="freezes">' + (progress.freezes ? plural(progress.freezes, "joker") + " en poche" : "Plus de joker") + '</span></div>' +
       '<div class="week">';
@@ -2678,7 +2825,10 @@
         lampSvg(state === "done" ? LAMP_LIT : state === "freeze" ? LAMP_FROZEN : LAMP_OFF) +
         '<span>' + names[parseDate(d).getDay()] + '</span></div>';
     }
-    html += '</div>' + (done
+    html += '</div>' + (aside
+      ? '<button class="big-btn" onclick="App.openChoice()">Dix questions : ' + esc(path.name) + '</button>' +
+        (done ? '' : '<p class="lamp-note">Le réverbère du jour, lui, attend ' + esc(lightingNames()) + '.</p>')
+      : done
       ? '<button class="big-btn soft" onclick="App.startDaily(5)">Encore cinq, pour la route</button>' +
         (path ? '<button class="link-btn" onclick="App.openChoice()">Choisir un chapitre</button>' : '')
       : '<button class="big-btn" onclick="App.' + (path ? "openChoice" : "startDaily") + '()">Allumer le réverbère du jour</button>') +
@@ -2689,7 +2839,7 @@
     if (path) {
       html += pauseQuestionHtml();
       var m = nextMilestone();
-      if (m) {
+      if (m && m.path === progress.path) {
         var exam = m.isExam && examToday(path);
         html += '<section class="card milestone"><div><h2>' + esc(milestoneText(m)) + '</h2>' +
           '<p>' + (exam ? "Aujourd'hui : " + esc(exam.name) + "." : esc(m.when) + "." + (m.isExam ? " Une épreuve par matière, notée sur 20." : "")) + '</p></div>' +
@@ -2733,18 +2883,14 @@
     if (!path) { renderToday(); return; }
     session = null;
     view = "choice";
+    if (path.ordered) { renderStages(openId); return; }
     var left = stepsLeft(), lit = progress.days[todayStr()] === "done", free = lit || test, flag = test ? ",true" : "";
 
-    var html = '<section class="street choice"><div class="choice-intro"><h1>' + (test ? "Tu as un contrôle ?" : lit ? "On continue ?" : "On travaille quoi ?") + '</h1><p>' +
+    var html = pathTabsHtml() + '<section class="street choice"><div class="choice-intro"><h1>' + (test ? "Tu as un contrôle ?" : lit ? "On continue ?" : "On travaille quoi ?") + '</h1><p>' +
       (test ? "Choisis la matière et le chapitre : tout est ouvert. Ça marche une fois par tournée."
         : lit ? "Ton réverbère est allumé : choisis ce que tu veux."
         : "Une matière faite revient à la prochaine tournée.") + '</p>';
-    if (!free) {
-      var advice = advisedStep(), at = advice.chapter ? findSubject(advice.id).chapters.indexOf(advice.chapter) : 0;
-      html += '<button class="path-choice advice" onclick="App.startStep(\'' + advice.id + '\',' + at + ')">' + window.drawMascot("titi", "happy", progress.hat) +
-        '<span class="advice-text"><span>Titi conseille</span><strong>' + esc(advice.chapter ? advice.chapter.name : "Tout en vrac") + '</strong><span>' +
-        esc(advice.chapter ? stepName(advice.id) : "Dix questions de toutes les matières") + '</span></span></button>';
-    }
+    if (!free) html += adviceHtml();
     html += '</div><div class="steps">';
     path.subjects.forEach(function (s) {
       var done = left.indexOf(s.id) === -1, shut = done && !free, open = !shut && s.id === openId, st = subjectStats(s);
@@ -2761,6 +2907,35 @@
     html += '</div>';
     if (test) html += '<button class="link-btn" onclick="App.openChoice()">Revenir à la tournée</button>';
     else if (!free && !tour().redo) html += '<button class="link-btn" onclick="App.openChoice(null,true)">J\'ai un contrôle bientôt</button>';
+    showChoice(html);
+  }
+
+  // Le choix d'un parcours par étapes : on avance, ou on revient sur un chapitre déjà ouvert.
+  function renderStages(openId) {
+    var subjects = currentPath().subjects, begun = subjects.some(function (s) { return seenCount(subjectStats(s)); });
+    var html = pathTabsHtml() + '<section class="street choice"><div class="choice-intro"><h1>On avance ?</h1><p>Chaque chapitre prépare le suivant. Tu peux toujours revenir en arrière.</p>' + adviceHtml() + '</div><div class="steps">';
+    subjects.forEach(function (s, i) {
+      var shut = !activeChapters(s).length, open = !shut && s.id === openId, st = subjectStats(s);
+      html += '<button class="chapter" aria-expanded="' + open + '"' + (shut ? " disabled" : "") + ' onclick="App.openChoice(' + (open ? "null" : "'" + s.id + "'") + ')">' +
+        lampSvg(isStageDone(s) ? LAMP_LIT : LAMP_OFF) + '<span class="chapter-name">' + (i + 1) + ". " + esc(s.name) + '</span>' + masteryBar(st) +
+        '<span class="chapter-count">' + (shut ? "à venir" : st.known + " sur " + st.total) + '</span></button>';
+      if (open) html += choiceChaptersHtml(s, false, "");
+    });
+    if (begun) {
+      html += '<button class="chapter" onclick="App.startStep(\'' + MIX + '\')">' + lampSvg(LAMP_OFF) +
+        '<span class="chapter-name">En vrac</span><span class="chapter-note">Des révisions de partout, et la suite du chapitre en cours</span></button>';
+    }
+    showChoice(html + '</div>');
+  }
+
+  function adviceHtml() {
+    var advice = advisedStep(), at = advice.chapter ? findSubject(advice.id).chapters.indexOf(advice.chapter) : 0;
+    return '<button class="path-choice advice" onclick="App.startStep(\'' + advice.id + '\',' + at + ')">' + window.drawMascot("titi", "happy", progress.hat) +
+      '<span class="advice-text"><span>Titi conseille</span><strong>' + esc(advice.chapter ? advice.chapter.name : "Tout en vrac") + '</strong><span>' +
+      esc(advice.chapter ? stepName(advice.id) : "Dix questions de " + (currentPath().ordered ? "toutes les étapes" : "toutes les matières")) + '</span></span></button>';
+  }
+
+  function showChoice(html) {
     appEl.innerHTML = html + '</section>';
     var shown = document.querySelector('.steps [aria-expanded="true"]');
     if (!shown) { window.scrollTo(0, 0); return; }
@@ -2769,14 +2944,15 @@
   }
 
   function choiceChaptersHtml(subject, free, flag) {
-    var open = openChapters(subject), closed = false;
+    var open = openChapters(subject), closed = false, ordered = currentPath().ordered;
     var html = '<div class="step-chapters">' + subject.chapters.map(function (c, i) {
       var st = deckStats([chapterDeck(c)]), seen = seenCount(st), paused = isPaused(c), ok = open.indexOf(c) !== -1;
       if (!ok && !paused) closed = true;
-      var state = paused ? "en pause" : !seen ? "nouveau" : seen < st.total ? seen + " vues sur " + st.total : st.known + " sues sur " + st.total;
+      var state = paused ? "en pause" : ordered && !ok ? "à venir" : !seen ? "nouveau" : seen < st.total ? seen + " vues sur " + st.total : st.known + " sues sur " + st.total;
       return '<button' + (ok || free ? "" : " disabled") + ' onclick="App.startStep(\'' + subject.id + '\',' + i + flag + ')"><strong>' + esc(c.name) + '</strong><span>' + state + '</span></button>';
     }).join("");
-    if (closed && !free) html += '<p>Les chapitres grisés sont déjà parcourus : Titi te les fait réviser dans les autres séances.</p>';
+    if (closed && !free) html += '<p>' + (ordered ? "Les chapitres grisés s'ouvriront un par un, dans l'ordre."
+      : "Les chapitres grisés sont déjà parcourus : Titi te les fait réviser dans les autres séances.") + '</p>';
     return html + '</div>';
   }
 
@@ -2793,7 +2969,7 @@
       var p = window.PATHS[id];
       html += '<button class="path-choice" onclick="App.joinPath(\'' + id + '\')"><strong>' + esc(p.name) + '</strong><span>' + esc(p.summary) + '</span></button>';
     });
-    html += '</div><button class="link-btn" onclick="App.leavePath()">Sans parcours, juste mes paquets</button></div></section>';
+    html += '</div><p class="lamp-note">Tu pourras en suivre plusieurs : les autres t\'attendent dans « Moi ».</p><button class="link-btn" onclick="App.leavePath()">Sans parcours, juste mes paquets</button></div></section>';
     appEl.innerHTML = html;
     window.scrollTo(0, 0);
   }
@@ -2861,11 +3037,18 @@
     var nTheme = n - Math.min(THEME_REVIEWS, others.due.length);
     var nNew = Math.min(theme.fresh.length, Math.max(THEME_NEW, nTheme - theme.due.length));
     var main = theme.due.slice(0, nTheme - nNew).concat(theme.fresh.slice(0, nNew));
-    main = main.concat(theme.later.slice(0, nTheme - main.length));
     others.due.forEach(function (it) { it.aside = true; });
-    // Chapitre trop court : on entame le suivant dans la même matière.
-    var next = others.fresh.filter(function (it) { return own.indexOf(it.deckId) !== -1; });
-    return shuffle(main).concat(others.due.concat(next, others.later).slice(0, n - main.length));
+    // Chapitre trop court : on entame le suivant, dans la même matière ou dans l'ordre des étapes.
+    var ordered = currentPath().ordered;
+    var next = ordered ? followingFresh(deck).slice(0, nTheme - main.length) : others.fresh.filter(function (it) { return own.indexOf(it.deckId) !== -1; });
+    main = main.concat(theme.later.slice(0, nTheme - main.length - (ordered ? next.length : 0)));
+    return shuffle(main).concat((ordered ? next.concat(others.due) : others.due.concat(next)).concat(others.later).slice(0, n - main.length));
+  }
+
+  // Parcours par étapes : les fiches jamais vues du chapitre qui suit.
+  function followingFresh(deck) {
+    var all = pathChapters().map(chapterDeck), after = all[all.indexOf(deck) + 1];
+    return after ? sortItems(deckItems(after)).fresh : [];
   }
 
   // Sans parcours, ou en bonus une fois la journée validée.
@@ -2889,8 +3072,9 @@
     var today = todayStr();
     if (!items.length) { toast("Aucune fiche à réviser. Ajoute un paquet ou un chapitre."); return; }
     items.forEach(function (it) { it.counts = !isSeen(it.card) || it.card.srs.due <= today; });
+    var at = currentPath() && currentPath().ordered ? currentStage() : null;
     session = {
-      mode: "daily", step: step, items: items, index: 0, planned: items.length,
+      mode: "daily", step: step, stage: at, items: items, index: 0, planned: items.length,
       score: 0, learned: 0, missed: 0, won: null, tourDone: false
     };
     save();
@@ -3018,13 +3202,17 @@
     var path = currentPath();
     if (!path) s.won = markDay() || s.won;
     var n = streak(), won = s.won, lit = progress.days[todayStr()] === "done";
-    var left = path && s.step && s.step.kind !== "bonus" ? stepsLeft() : [];
+    var aside = path && !lights();
+    var left = path && !path.ordered && s.step && s.step.kind !== "bonus" ? stepsLeft() : [];
     var say = s.score + (s.score > 1 ? " bonnes réponses" : " bonne réponse") + " sur " + s.planned + "." +
       (s.learned ? " " + plural(s.learned, "fiche") + " de plus que tu sais vraiment." : "") +
       (s.missed ? (s.missed > 1 ? " Les ratées reviennent demain." : " La ratée revient demain.") : "");
     var tourLine = s.tourDone ? "Tournée finie : une banane pour Titi !"
       : left.length ? stepName(s.step.id) + ", c'est fait. Il reste : " + left.map(stepName).join(", ") + "."
-      : !lit ? "C'était du bonus : le réverbère du jour attend toujours sa séance." : "";
+      : s.stage ? stageLine(s.stage)
+      : !lit && !aside ? "C'était du bonus : le réverbère du jour attend toujours sa séance." : "";
+    var mission = path && path.ordered ? pendingMission() : null;
+    var lampLine = lit ? "" : aside ? "Le réverbère du jour, lui, attend " + lightingNames() + "." : s.stage ? "C'était du bonus : le réverbère du jour attend le chapitre en cours." : "";
     var nextHat = window.HATS.filter(function (h) { return h.days > progress.best; })[0];
     var hatLine = won && won.hat ? won.hat.name + " : gagné !"
       : nextHat ? "Encore " + plural(nextHat.days - n, "jour") + " pour " + nextHat.name.charAt(0).toLowerCase() + nextHat.name.slice(1)
@@ -3035,6 +3223,8 @@
       '<h1>' + (won ? n > 1 ? n + " jours d'affilée" : "Premier réverbère allumé" : "Encore une de faite") + '</h1><p>' + esc(say) + '</p>' +
       (won && won.freeze ? '<p>Sept jours de suite : tu gagnes un joker.</p>' : '') +
       (tourLine ? '<p class="tour-line">' + (s.tourDone ? bananaSvg() : "") + '<span>' + esc(tourLine) + '</span></p>' : '') +
+      (lampLine ? '<p>' + esc(lampLine) + '</p>' : '') +
+      (mission ? '<div class="hats-panel"><strong>Mission : ' + esc(mission.mission.name) + '</strong><div class="row"><button class="btn" onclick="App.openMission(\'' + mission.id + '\')">Voir la mission</button></div></div>' : '') +
       '<div class="hats-panel"><strong>' + esc(hatLine) + '</strong>' + hatsHtml(3) + '</div>' +
       (remindersSupported() && !remindersOn() && Notification.permission !== "denied"
         ? '<div class="hats-panel"><strong>Je te préviens demain ?</strong><div class="row">' + REMINDER_HOURS.map(function (h) {
@@ -3042,10 +3232,30 @@
         }).join("") + '</div></div>'
         : '') +
       (lit ? '<button class="big-btn" onclick="App.goHome()">File, à demain</button>' +
-        '<button class="link-btn" onclick="App.startDaily(5)">Encore cinq, pour la route</button>'
-        : '<button class="big-btn" onclick="App.openChoice()">Allumer le réverbère du jour</button>' +
+        '<button class="link-btn" onclick="App.startDaily(5)">Encore cinq, pour la route</button>' + otherPathsHtml()
+        : '<button class="big-btn" onclick="App.lightUp()">Allumer le réverbère du jour</button>' +
         '<button class="link-btn" onclick="App.goHome()">Plus tard</button>') + '</div></section>';
     window.scrollTo(0, 0);
+  }
+
+  // Ce qui a avancé dans un parcours par étapes. before : le chapitre en cours au début de la séance.
+  function stageLine(before) {
+    var at = currentStage(), st = deckStats([chapterDeck(before.chapter)]);
+    if (at && at.chapter === before.chapter) return "Encore " + plural(st.total - seenCount(st), "fiche") + " à découvrir dans « " + before.chapter.name + " ».";
+    return "Chapitre découvert : " + before.chapter.name + ". " + (!at ? "Tu as fait tout le chemin !"
+      : at.subject === before.subject ? "Le suivant : " + at.chapter.name + "." : "Étape suivante : " + at.subject.name + ".");
+  }
+
+  function otherPathsHtml() {
+    return progress.paths.filter(function (id) { return id !== progress.path; }).map(function (id) {
+      return '<button class="link-btn" onclick="App.continueWith(\'' + id + '\')">Continuer avec ' + esc(window.PATHS[id].name) + '</button>';
+    }).join("");
+  }
+
+  function continueWith(id) {
+    progress.path = id;
+    saveProgress();
+    renderChoice();
   }
 
   // max : n'affiche que les chapeaux autour du prochain à gagner.
@@ -3084,29 +3294,71 @@
     if (!path) { renderWelcome(); return; }
     view = "path";
     pathSubject = subjectId || pathSubject;
-    var subject = path.subjects.filter(function (s) { return s.id === pathSubject; })[0] || path.subjects[0];
+    var stage = path.ordered && currentStage();
+    var subject = findSubject(pathSubject) || (stage ? stage.subject : path.subjects[0]);
 
-    var html = '<section class="street"><h1>' + esc(path.title) + '</h1>' +
-      '<p>Un réverbère s\'allume quand tu sais tout le chapitre.</p><div class="subject-tabs">';
-    path.subjects.forEach(function (s) {
-      html += '<button aria-pressed="' + (s === subject) + '" onclick="App.openPath(\'' + s.id + '\')">' + esc(s.name) + '</button>';
+    var html = pathTabsHtml() + '<section class="street"><h1>' + esc(path.title) + '</h1>' +
+      '<p>' + (path.ordered ? "Les chapitres s\'ouvrent dans l\'ordre. " : "") + 'Un réverbère s\'allume quand tu sais tout le chapitre.</p><div class="subject-tabs">';
+    path.subjects.forEach(function (s, i) {
+      html += '<button aria-pressed="' + (s === subject) + '" onclick="App.openPath(\'' + s.id + '\')">' + (path.ordered ? i + 1 + ". " : "") + esc(s.name) + '</button>';
     });
     html += '</div><div class="chapters">';
     subject.chapters.forEach(function (c, i) {
-      var deck = chapterDeck(c), st = deckStats([deck]), skipped = isPaused(c);
-      html += '<button class="chapter' + (skipped ? " skipped" : "") + '" onclick="App.openChapter(\'' + subject.id + '\',' + i + ')">' +
+      var deck = chapterDeck(c), st = deckStats([deck]), skipped = isPaused(c), locked = isLocked(c);
+      html += '<button class="chapter' + (skipped ? " skipped" : "") + '"' + (locked ? " disabled" : "") + ' onclick="App.openChapter(\'' + subject.id + '\',' + i + ')">' +
         lampSvg(st.total && st.known === st.total ? LAMP_LIT : LAMP_OFF) +
         '<span class="chapter-name">' + esc(c.name) + '</span>' + (deck ? masteryBar(st) : '<span></span>') +
-        '<span class="chapter-count">' + (!deck ? "à ajouter" : skipped ? "en pause" : st.known + " sur " + st.total) + '</span></button>';
+        '<span class="chapter-count">' + (!deck ? "à ajouter" : skipped ? "en pause" : locked ? "à venir" : st.known + " sur " + st.total) + '</span></button>';
     });
+    html += '</div>';
+    if (subject.mission) html += missionCardHtml(subject);
     var last = progress.exams[examKey(subject)];
-    html += '</div><div class="exam-card"><div><h2>' + esc(path.exam.name) + " : " + esc(subject.name) + '</h2><p>' +
+    if (!path.ordered || isStageDone(subject)) html += '<div class="exam-card"><div><h2>' + esc(path.exam.name) + " : " + esc(subject.name) + '</h2><p>' +
       (subject.examDay ? "Prévu " + shortDate(subject.examDay) + "." : esc(path.exam.when) + ".") +
       (last ? " Dernière note : <strong>" + formatMark(last.mark) + "</strong>, meilleure : <strong>" + formatMark(last.best) + "</strong>." : "") +
       '</p></div><button class="big-btn" onclick="App.openExam(\'' + subject.id + '\')">' + (last ? "Repasser l'épreuve" : "Voir l'épreuve") + '</button></div>';
     if (path.goal) html += '<div class="street-end"><strong>' + esc(path.goal.name) + '</strong><span>' + esc(path.goal.when) + '</span></div>';
+    if (path.next) html += '<div class="street-end"><strong>Bientôt</strong><span>' + esc(path.next) + '</span></div>';
     appEl.innerHTML = html + '</section>' + pausesHtml();
     window.scrollTo(0, 0);
+  }
+
+  /* ---------------- Missions : la pratique, à la fin d'une étape ---------------- */
+
+  function missionCardHtml(subject) {
+    var m = subject.mission, open = activeChapters(subject).length, date = progress.missions[missionKey(subject)];
+    return '<div class="exam-card"><div><h2>Mission : ' + esc(m.name) + '</h2><p>' +
+      (date ? "Réussie le " + dayMonth(date) + "." : !open ? "Elle s'ouvre avec l'étape." : esc(m.goal)) + '</p></div>' +
+      (open ? '<button class="big-btn" onclick="App.openMission(\'' + subject.id + '\')">Voir la mission</button>' : '') + '</div>';
+  }
+
+  function renderMission(subjectId) {
+    var path = currentPath(), subject = findSubject(subjectId), m = subject && subject.mission;
+    if (!m) { renderPath(); return; }
+    session = null;
+    view = "mission";
+    var date = progress.missions[missionKey(subject)];
+    appEl.innerHTML = '<button class="btn ghost small" onclick="App.openPath(\'' + subject.id + '\')">← ' + esc(path.title) + '</button>' +
+      '<section class="card mission mt"><p class="session-label">Mission de l\'étape ' + (path.subjects.indexOf(subject) + 1) + " : " + esc(subject.name) + '</p><h1>' + esc(m.name) + '</h1>' +
+      '<p class="subtitle">' + escFr(m.goal) + '</p><p><strong>Durée :</strong> ' + esc(m.time) + '.<br><strong>Matériel :</strong> ' + esc(m.need) + '.</p>' +
+      (isStageDone(subject) ? '' : '<p class="hint">Il te reste des fiches à découvrir dans cette étape : la mission sera plus facile après.</p>') +
+      '<ol>' + m.steps.map(function (step) {
+        return '<li><p>' + escFr(step.text) + '</p>' + (step.code ? '<pre>' + step.code.split("\n").map(function (line) { return '<code>' + esc(line) + '</code>'; }).join("\n") + '</pre>' : '') + '</li>';
+      }).join("") + '</ol>' +
+      '<details class="more"><summary>Pour le parent</summary><div class="more-body"><ul>' + m.parent.map(function (t) { return '<li>' + escFr(t) + '</li>'; }).join("") + '</ul></div></details>' +
+      '<div class="row mt">' + (date ? '<strong>Mission réussie le ' + dayMonth(date) + '.</strong>'
+        : '<button class="big-btn blue" onclick="App.finishMission(\'' + subject.id + '\')">Mission réussie</button>') + '</div></section>';
+    window.scrollTo(0, 0);
+  }
+
+  function finishMission(subjectId) {
+    var key = missionKey(findSubject(subjectId));
+    if (progress.missions[key] || !confirm("Tout est fait, et un parent est d'accord ?")) return;
+    progress.missions[key] = todayStr();
+    progress.bananas++;
+    saveProgress();
+    renderMission(subjectId);
+    toast("Mission réussie : une banane pour Titi !");
   }
 
   // Toutes les pauses en cours, toutes matières confondues : visibles d'un coup d'œil par les parents.
@@ -3131,17 +3383,17 @@
     session = null;
     view = "chapter";
     var st = deckStats([deck]), skipped = isPaused(chapter), at = "'" + subjectId + "'," + index;
-    var bonus = progress.days[todayStr()] !== "done" && stepKind(subjectId, chapter) === "bonus";
+    var bonus = progress.days[todayStr()] !== "done" && (!lights() || stepKind(subjectId, chapter) === "bonus");
     appEl.innerHTML = '<button class="btn ghost small" onclick="App.openPath(\'' + subjectId + '\')">← ' + esc(path.title) + '</button>' +
       '<section class="card mt"><p class="session-label">' + esc(subject.name) + '</p><h1>' + esc(chapter.name) + '</h1>' +
       '<p class="subtitle">' + st.known + (st.known > 1 ? " fiches sues" : " fiche sue") + " sur " + st.total + ", " + st.started + " en cours.</p>" + masteryBar(st) +
       '<div class="row mt"><button class="big-btn blue" onclick="App.startStep(' + at + ')">Dix questions sur ce chapitre</button></div>' +
       (bonus ? '<p class="hint">En bonus : cette séance n\'allumera pas le réverbère du jour, car ' +
-        (skipped ? "le chapitre est en pause" : tour().done.indexOf(subjectId) !== -1 ? "cette matière est déjà faite dans ta tournée" : "ce chapitre est déjà parcouru") + '.</p>' : '') +
-      '<div class="row mt"><button class="btn" onclick="App.openDeck(\'' + deck.id + '\')">Voir les fiches et les autres jeux</button>' +
+        (!lights() ? "il attend " + esc(lightingNames()) : path.ordered ? "ce chapitre est déjà découvert" : skipped ? "le chapitre est en pause" : tour().done.indexOf(subjectId) !== -1 ? "cette matière est déjà faite dans ta tournée" : "ce chapitre est déjà parcouru") + '.</p>' : '') +
+      '<div class="row mt"><button class="btn" onclick="App.openDeck(\'' + deck.id + '\')">Voir les fiches et les autres jeux</button>' + (path.ordered ? '</div>' :
       '<button class="btn" onclick="App.toggleChapter(' + at + ')">' + (skipped ? "Je l'ai vu en classe, on y va" : "Pas encore vu en classe") + '</button></div>' +
       '<p class="hint">' + (skipped ? "En pause jusqu'au " + dayMonth(progress.skipped[chapter.deck].until) + " : il ne sort ni dans les séances ni dans les épreuves."
-        : "Une pause dure trois semaines. Ensuite, Titi demande si tu l'as vu en classe.") + '</p></section>';
+        : "Une pause dure trois semaines. Ensuite, Titi demande si tu l'as vu en classe.") + '</p>') + '</section>';
     window.scrollTo(0, 0);
   }
 
@@ -3196,7 +3448,9 @@
       (n ? '<ul><li>' + plural(n, "question") + ', ' + EXAM_MINUTES + ' minutes, une note sur 20.</li><li>Pas de correction avant la fin, mais tu peux revenir en arrière.</li>' +
         (subject.examNote ? '<li>' + esc(subject.examNote) + '</li>' : '') +
         '<li>Les questions ratées reviendront dans tes prochaines séances.</li>' +
-        '<li>' + (examCounts(subject) ? "Elle compte pour ta tournée et allume le réverbère du jour." : "En bonus : cette matière est déjà faite dans ta tournée.") + '</li></ul>' +
+        '<li>' + (!lights() ? "Le réverbère du jour, lui, attend " + esc(lightingNames()) + "."
+          : path.ordered ? (examCounts(subject) ? "La première fois, elle allume le réverbère du jour." : "En bonus : elle a déjà compté une fois.")
+          : examCounts(subject) ? "Elle compte pour ta tournée et allume le réverbère du jour." : "En bonus : cette matière est déjà faite dans ta tournée.") + '</li></ul>' +
         (subject.examDay && subject.examDay > todayStr() ? '<p>Le jour prévu est ' + shortDate(subject.examDay) + '. Tu peux déjà faire une répétition.</p>' : '') +
         '<button class="big-btn blue" onclick="App.startExam(\'' + subject.id + '\')">Commencer</button>'
         : '<p>Tous les chapitres sont en pause : remets-en au moins un pour passer l\'épreuve.</p>') + '</div></section>';
@@ -3204,7 +3458,9 @@
   }
 
   // Une épreuve vaut la séance de sa matière dans la tournée ; le jour prévu, elle compte toujours.
+  // Dans un parcours par étapes, un défi compte une fois, puis quand tout est découvert.
   function examCounts(subject) {
+    if (currentPath().ordered) return !progress.exams[examKey(subject)] || !currentStage();
     return subject.examDay === todayStr() || stepsLeft().indexOf(subject.id) !== -1;
   }
 
@@ -3280,9 +3536,9 @@
       if (pick !== null) { answered++; countAnswer(); }
     });
     save();
-    var mark = Math.round(score / s.cards.length * 40) / 2, old = progress.exams[s.key];
+    var mark = Math.round(score / s.cards.length * 40) / 2, old = progress.exams[s.key], counts = examCounts(findSubject(s.subjectId));
     progress.exams[s.key] = { mark: mark, best: Math.max(mark, old ? old.best : 0), date: today };
-    if (answered >= Math.min(DAILY_GOAL, s.cards.length) && examCounts(findSubject(s.subjectId))) finishStep({ id: s.subjectId, kind: "tour" });
+    if (answered >= Math.min(DAILY_GOAL, s.cards.length) && counts) finishStep({ id: s.subjectId, kind: "tour" });
     saveProgress();
     renderExamEnd(mark, old);
   }
@@ -3325,23 +3581,23 @@
     session = null;
     view = "me";
     var me = profiles.filter(function (p) { return p.id === activeProfile; })[0];
-    var path = currentPath();
     var html = '<h1>' + esc(profileName(me)) + '</h1>' +
-      '<p class="subtitle">Record : ' + plural(progress.best, "jour") + " d'affilée. " + (progress.bananas ? "Tournées finies : " + progress.bananas + ". " : "") + "Parcours : " + (path ? esc(path.name) : "aucun") + '.</p>' +
+      '<p class="subtitle">Record : ' + plural(progress.best, "jour") + " d'affilée. " + (progress.bananas ? "Bananes gagnées : " + progress.bananas + ". " : "") + "Parcours : " +
+      (progress.paths.map(function (id) { return esc(window.PATHS[id].name); }).join(", ") || "aucun") + '.</p>' +
       '<section class="card"><h2>Les chapeaux de Titi</h2>' + hatsHtml(0) + '</section>' +
-      '<section class="card"><h2>Mon parcours</h2><div class="row">';
+      '<section class="card"><h2>Mes parcours</h2><p>Tu peux en suivre plusieurs à la fois.</p><div class="row mt">';
     Object.keys(window.PATHS).forEach(function (id) {
-      html += '<button class="btn' + (progress.path === id ? " primary" : "") + '" onclick="App.joinPath(\'' + id + '\')">' + esc(window.PATHS[id].name) + '</button>';
+      var on = progress.paths.indexOf(id) !== -1;
+      html += '<button class="btn' + (on ? " primary" : "") + '" aria-pressed="' + on + '" onclick="App.togglePath(\'' + id + '\')">' + esc(window.PATHS[id].name) + (on ? " : suivi" : "") + '</button>';
     });
-    html += '<button class="btn' + (path ? "" : " primary") + '" onclick="App.leavePath()">Sans parcours</button></div>' +
-      '<p class="hint">Changer de parcours n\'efface rien : chaque paquet garde sa progression.</p></section>' +
+    html += '</div><p class="hint">Quand tu suis un parcours scolaire (brevet ou 5e), c\'est lui qui allume le réverbère du jour. Arrêter un parcours n\'efface rien : chaque paquet garde sa progression.</p></section>' +
       '<section class="card"><h2>Qui joue sur cet appareil ?</h2><div class="row">';
     profiles.forEach(function (p) {
       html += '<button class="btn' + (p === me ? " primary" : "") + '" onclick="App.switchProfile(\'' + p.id + '\')">' + esc(profileName(p)) + '</button>';
     });
     html += '</div><label for="my-name">Mon prénom ou mon surnom</label><div class="guess-row"><input type="text" id="my-name" maxlength="20" autocomplete="off" value="' + esc(me.name) + '"><button class="btn" onclick="App.renameProfile()">Enregistrer</button></div>' +
       '<label for="new-name">Ajouter quelqu\'un</label><div class="guess-row"><input type="text" id="new-name" maxlength="20" autocomplete="off" placeholder="Son prénom"><button class="btn" onclick="App.addProfile()">Ajouter</button></div>' +
-      '<p class="hint">Chacun a ses paquets, sa série et son parcours.' + (me.id ? ' <button class="text-btn" onclick="App.removeProfile()">Supprimer le profil ' + esc(profileName(me)) + '</button>' : '') + '</p></section>' +
+      '<p class="hint">Chacun a ses paquets, sa série et ses parcours.' + (me.id ? ' <button class="text-btn" onclick="App.removeProfile()">Supprimer le profil ' + esc(profileName(me)) + '</button>' : '') + '</p></section>' +
       aiSettingsHtml() + remindersHtml() + installHtml() +
       '<section class="card"><h2>Changer d\'appareil</h2><p>La progression reste sur cet appareil. Pour la retrouver ailleurs, enregistre une sauvegarde ici, puis ouvre-la sur l\'autre.</p>' +
       '<div class="row mt"><button class="btn" onclick="App.exportBackup()">Enregistrer une sauvegarde</button><button class="btn" onclick="App.askImport()">Ouvrir une sauvegarde</button></div></section>';
@@ -3451,7 +3707,7 @@
 
   // Onglet allumé pour chaque vue ; une vue absente est une partie en cours (plein écran sur mobile).
   var TAB_OF = {
-    today: "today", welcome: "today", choice: "today", path: "path", chapter: "path", "exam-intro": "path", "exam-end": "path",
+    today: "today", welcome: "today", choice: "today", path: "path", chapter: "path", mission: "path", "exam-intro": "path", "exam-end": "path",
     home: "decks", deck: "decks", "deck-form": "decks", "card-form": "decks", me: "me"
   };
 
@@ -3471,7 +3727,8 @@
   function goTo(render) {
     if (session && session.mode === "exam" && !session.finished && !confirm("Quitter l'épreuve ? Tes réponses seront perdues.")) return;
     var step = session && session.step;
-    if (step && step.kind !== "bonus" && !step.finished && session.index && !confirm("Quitter la séance ? Il faut la finir pour allumer le réverbère.")) return;
+    if (step && step.kind !== "bonus" && !step.finished && session.index && (lights() || !currentPath().ordered) &&
+      !confirm("Quitter la séance ? Il faut la finir pour " + (lights() ? "allumer le réverbère." : "cocher cette matière."))) return;
     if (multi || view === "join") leaveMulti();
     if (!multi) render();
   }
@@ -3488,6 +3745,7 @@
   document.addEventListener("visibilitychange", function () {
     if (document.hidden || shownDay === todayStr()) return;
     shownDay = todayStr();
+    if (view === "today") startOnLightingPath();
     if (view === "today") renderToday();
   });
 
@@ -3501,6 +3759,12 @@
     choosePath: renderWelcome,
     joinPath: joinPath,
     leavePath: leavePath,
+    togglePath: togglePath,
+    showPath: showPath,
+    continueWith: continueWith,
+    lightUp: function () { startOnLightingPath(); continueWith(progress.path); },
+    openMission: renderMission,
+    finishMission: finishMission,
     openChapter: renderChapter,
     toggleChapter: toggleChapter,
     answerPause: function (subjectId, index, seen) { answerPause(subjectId, index, seen); renderToday(); },
@@ -3577,6 +3841,7 @@
 
   // Un lien d'invitation (#kahoot=CODE) ouvre directement l'écran « Rejoindre ».
   progress = sanitizeProgress(readJson(PROGRESS_KEY));
+  startOnLightingPath();
   if (hashCode()) renderJoin(hashCode()); else renderToday();
   window.addEventListener("hashchange", function () {
     if (hashCode() && !multi) renderJoin(hashCode());

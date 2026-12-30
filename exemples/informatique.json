@@ -1,0 +1,1322 @@
+{
+  "format": "quiztiti-deck",
+  "version": 1,
+  "decks": [
+    {
+      "name": "Informatique · Dans la machine",
+      "description": "Processeur, mémoire, disque et périphériques.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quel composant exécute les instructions des programmes ?",
+          "answer": "Le processeur",
+          "wrong": [
+            "Le disque",
+            "L'écran",
+            "L'alimentation"
+          ],
+          "hint": "On l'appelle aussi CPU.",
+          "explanation": "Il exécute des milliards d'opérations très simples par seconde."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi sert la mémoire vive (RAM) ?",
+          "answer": "À garder ce que les programmes utilisent en ce moment",
+          "wrong": [
+            "À garder les photos quand l'ordinateur est éteint",
+            "À afficher les couleurs à l'écran",
+            "À fournir du courant aux composants"
+          ],
+          "hint": "Pense au plateau d'un bureau, pas à l'armoire.",
+          "explanation": "Elle est très rapide, mais elle ne garde rien sans courant."
+        },
+        {
+          "type": "classic",
+          "question": "Que devient le contenu de la mémoire vive quand on éteint l'ordinateur ?",
+          "answer": "Il est effacé",
+          "wrong": [
+            "Il est envoyé sur Internet",
+            "Il est rangé dans le processeur",
+            "Il attend le prochain démarrage"
+          ],
+          "hint": "C'est pour ça qu'il faut enregistrer son travail.",
+          "explanation": "La mémoire vive a besoin de courant pour garder ses données."
+        },
+        {
+          "type": "classic",
+          "question": "Où sont rangés tes fichiers quand l'ordinateur est éteint ?",
+          "answer": "Sur le disque (SSD ou disque dur)",
+          "wrong": [
+            "Dans la mémoire vive (la RAM)",
+            "Dans le processeur, au frais",
+            "Dans la carte graphique"
+          ],
+          "hint": "Il garde tout, même sans courant.",
+          "explanation": "Le disque garde les données sans électricité, pendant des années."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle différence entre un SSD et un disque dur ?",
+          "answer": "Le SSD n'a aucune pièce qui tourne et va plus vite",
+          "wrong": [
+            "Le SSD perd ses fichiers quand on l'éteint",
+            "Le disque dur n'a pas de pièce qui tourne",
+            "Le SSD est une sorte de mémoire vive plus lente"
+          ],
+          "hint": "L'un des deux fait un petit bruit de moteur.",
+          "explanation": "Le disque dur lit un plateau qui tourne. Le SSD utilise des puces."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle pièce relie tous les composants entre eux ?",
+          "answer": "La carte mère",
+          "wrong": [
+            "La carte graphique",
+            "La carte SIM",
+            "La carte microSD"
+          ],
+          "hint": "C'est la plus grande carte de l'ordinateur.",
+          "explanation": "Processeur, mémoire et disque s'y branchent pour se parler."
+        },
+        {
+          "type": "classic",
+          "question": "Quel composant est spécialisé dans le calcul des images ?",
+          "answer": "La carte graphique",
+          "wrong": [
+            "La carte mère",
+            "La carte microSD",
+            "La carte réseau"
+          ],
+          "hint": "On l'appelle aussi GPU.",
+          "explanation": "Elle calcule la couleur de millions de points, plusieurs dizaines de fois par seconde."
+        },
+        {
+          "type": "classic",
+          "question": "Clavier, souris, micro : quel genre de périphériques est-ce ?",
+          "answer": "Des périphériques d'entrée",
+          "wrong": [
+            "Des périphériques de sortie",
+            "Des périphériques de stockage",
+            "Des périphériques de réseau"
+          ],
+          "hint": "Regarde dans quel sens vont les données.",
+          "explanation": "Ils font entrer des données dans l'ordinateur."
+        },
+        {
+          "type": "classic",
+          "question": "Lequel de ces appareils est un périphérique de sortie ?",
+          "answer": "Une imprimante",
+          "wrong": [
+            "Un microphone",
+            "Une webcam",
+            "Un scanner"
+          ],
+          "hint": "Il transforme des données en quelque chose que tu vois.",
+          "explanation": "L'ordinateur lui envoie des données, elle en fait une page."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un Raspberry Pi ?",
+          "answer": "Un ordinateur complet sur une petite carte",
+          "wrong": [
+            "Un langage pour débuter la programmation",
+            "Une clé USB qui accélère un ordinateur",
+            "Une box Internet qu'on programme soi-même"
+          ],
+          "hint": "Il tient dans la main.",
+          "explanation": "Il a un processeur, de la mémoire et des ports, comme un grand."
+        },
+        {
+          "type": "classic",
+          "question": "Un ordinateur a 8 Go de RAM et un SSD de 512 Go. Quelle place as-tu au plus pour tes jeux et tes photos ?",
+          "answer": "512 Go",
+          "wrong": [
+            "8 Go",
+            "520 Go",
+            "4 096 Go"
+          ],
+          "hint": "Où range-t-on les fichiers ?",
+          "explanation": "Les fichiers vont sur le SSD. La RAM ne sert que pendant l'utilisation."
+        },
+        {
+          "type": "classic",
+          "question": "Tu ouvres beaucoup de programmes et tout ralentit. Que manque-t-il le plus souvent ?",
+          "answer": "De la mémoire vive",
+          "wrong": [
+            "Un écran plus grand",
+            "Une nouvelle souris",
+            "Une clé USB"
+          ],
+          "hint": "Le plateau du bureau est plein.",
+          "explanation": "Quand elle est pleine, l'ordinateur se sert du disque, bien plus lent."
+        }
+      ]
+    },
+    {
+      "name": "Informatique · Bits, octets et fichiers",
+      "description": "Comment un ordinateur range les nombres, les textes et les images.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un bit ?",
+          "answer": "La plus petite information : 0 ou 1",
+          "wrong": [
+            "Un groupe de huit lettres ou chiffres",
+            "Un petit programme très rapide",
+            "Un caractère : lettre, chiffre ou signe"
+          ],
+          "hint": "Il n'a que deux valeurs possibles.",
+          "explanation": "Un interrupteur : éteint ou allumé."
+        },
+        {
+          "type": "classic",
+          "question": "Un octet, c'est un paquet de combien de bits ?",
+          "answer": "8",
+          "wrong": [
+            "2",
+            "10",
+            "16"
+          ],
+          "hint": "Comme les bras d'une pieuvre.",
+          "explanation": "Octet vient du latin « octo », huit."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de valeurs différentes un octet peut-il prendre ?",
+          "answer": "256",
+          "wrong": [
+            "8",
+            "16",
+            "255"
+          ],
+          "hint": "Il faut multiplier 2 par lui-même, huit fois.",
+          "explanation": "2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 = 256."
+        },
+        {
+          "type": "classic",
+          "question": "Que vaut le nombre binaire 101 ?",
+          "answer": "5",
+          "wrong": [
+            "101",
+            "3",
+            "2"
+          ],
+          "hint": "De droite à gauche, les places valent 1, 2, 4.",
+          "explanation": "4 + 0 + 1 = 5."
+        },
+        {
+          "type": "classic",
+          "question": "Comment s'écrit 6 en binaire ?",
+          "answer": "110",
+          "wrong": [
+            "101",
+            "111",
+            "011"
+          ],
+          "hint": "Cherche quelles places additionner : 4, 2 ou 1 ?",
+          "explanation": "6 = 4 + 2 + 0, donc 110."
+        },
+        {
+          "type": "classic",
+          "question": "Dans quel ordre vont ces tailles, de la plus petite à la plus grande ?",
+          "answer": "ko, Mo, Go, To",
+          "wrong": [
+            "Mo, ko, Go, To",
+            "Go, Mo, ko, To",
+            "ko, Go, Mo, To"
+          ],
+          "hint": "Kilo, méga, giga, téra.",
+          "explanation": "Chacune vaut mille fois la précédente."
+        },
+        {
+          "type": "classic",
+          "question": "Combien d'octets y a-t-il dans un kilooctet (ko) ?",
+          "answer": "1 000",
+          "wrong": [
+            "8",
+            "100",
+            "1 000 000"
+          ],
+          "hint": "Comme les mètres dans un kilomètre.",
+          "explanation": "Kilo veut toujours dire mille."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi sert l'extension d'un fichier, comme .jpg ou .py ?",
+          "answer": "À indiquer le type de contenu",
+          "wrong": [
+            "À dire qui a créé le fichier",
+            "À le protéger par un mot de passe",
+            "À le rendre plus rapide"
+          ],
+          "hint": "C'est une étiquette, à la fin du nom.",
+          "explanation": ".jpg pour une photo, .py pour un programme Python, .txt pour du texte."
+        },
+        {
+          "type": "classic",
+          "question": "Tu renommes photo.jpg en photo.mp3. Que se passe-t-il ?",
+          "answer": "Le contenu reste une image",
+          "wrong": [
+            "L'image devient une chanson",
+            "Le fichier est effacé",
+            "L'image prend moins de place"
+          ],
+          "hint": "Changer l'étiquette d'un pot de confiture ne change pas la confiture.",
+          "explanation": "Seul le nom a changé. Les octets sont restés les mêmes."
+        },
+        {
+          "type": "classic",
+          "question": "Lequel de ces fichiers peux-tu lire avec un simple éditeur de texte ?",
+          "answer": "script.py",
+          "wrong": [
+            "photo.png",
+            "film.mp4",
+            "chanson.mp3"
+          ],
+          "hint": "Un programme Python, au départ, c'est du texte.",
+          "explanation": "Le code source est du texte. Les autres sont des données binaires."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi sert la compression, par exemple en .zip ?",
+          "answer": "À faire tenir les fichiers dans moins de place",
+          "wrong": [
+            "À empêcher les autres de lire les fichiers",
+            "À envoyer les fichiers tout seuls par mail",
+            "À réparer les fichiers abîmés ou effacés"
+          ],
+          "hint": "On évite de répéter plusieurs fois la même chose.",
+          "explanation": "Le programme repère ce qui se répète et l'écrit une seule fois."
+        },
+        {
+          "type": "classic",
+          "question": "Comment l'ordinateur garde-t-il la lettre « A » ?",
+          "answer": "Comme un nombre",
+          "wrong": [
+            "Comme un petit dessin",
+            "Comme un son",
+            "Comme une couleur"
+          ],
+          "hint": "Tout finit en 0 et en 1.",
+          "explanation": "Dans le code le plus courant, A est le nombre 65."
+        },
+        {
+          "type": "classic",
+          "question": "De quoi est faite une photo numérique ?",
+          "answer": "De petits points colorés, les pixels",
+          "wrong": [
+            "De traits tracés un par un",
+            "De mots qui décrivent l'image",
+            "De petites vidéos"
+          ],
+          "hint": "Zoome très fort et regarde.",
+          "explanation": "Chaque pixel a sa couleur, gardée sous forme de nombres."
+        }
+      ]
+    },
+    {
+      "name": "Informatique · Système et programmes",
+      "description": "Système d'exploitation, Linux, processus, mises à jour.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quel est le rôle du système d'exploitation ?",
+          "answer": "Faire travailler ensemble le matériel et les programmes",
+          "wrong": [
+            "Protéger l'ordinateur contre tous les virus",
+            "Chercher et afficher les pages sur Internet",
+            "Écrire des textes et faire des tableaux"
+          ],
+          "hint": "Windows, macOS et Linux en font partie.",
+          "explanation": "Il partage le processeur, la mémoire et le disque entre les programmes."
+        },
+        {
+          "type": "classic",
+          "question": "Lequel de ces noms est un système d'exploitation ?",
+          "answer": "Linux",
+          "wrong": [
+            "Firefox",
+            "Python",
+            "Wi-Fi"
+          ],
+          "hint": "Son emblème est un manchot.",
+          "explanation": "Firefox est un navigateur, Python un langage, le Wi-Fi une façon de se connecter."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une distribution Linux, comme Debian ou Ubuntu ?",
+          "answer": "Linux livré avec un choix de programmes",
+          "wrong": [
+            "Un magasin où l'on achète Linux",
+            "Une version de Windows en ligne de commande",
+            "Un antivirus réservé à Linux"
+          ],
+          "hint": "Même moteur, carrosserie différente.",
+          "explanation": "Le même cœur, avec des outils et une apparence choisis par une équipe."
+        },
+        {
+          "type": "classic",
+          "question": "Quel système installe-t-on le plus souvent sur un Raspberry Pi ?",
+          "answer": "Raspberry Pi OS, un Linux",
+          "wrong": [
+            "iOS, comme sur un iPhone",
+            "macOS, comme sur un Mac",
+            "Aucun, il n'en a pas besoin"
+          ],
+          "hint": "Il est construit à partir de Debian.",
+          "explanation": "Il est gratuit et fait exprès pour cette petite carte."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle différence entre un programme et un processus ?",
+          "answer": "Un processus est un programme en train de tourner",
+          "wrong": [
+            "Un processus est un programme qu'on a effacé",
+            "Un processus est un programme gratuit",
+            "Il n'y en a aucune, ce sont deux synonymes"
+          ],
+          "hint": "La recette, et le plat en train de cuire.",
+          "explanation": "Le programme dort sur le disque. Le processus vit en mémoire."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un logiciel libre ?",
+          "answer": "Un logiciel qu'on peut utiliser, étudier, modifier et partager",
+          "wrong": [
+            "Un logiciel gratuit dont le code doit rester secret",
+            "Un logiciel qui n'a jamais ni bug ni mise à jour",
+            "Un logiciel qui marche seulement sans connexion"
+          ],
+          "hint": "Libre comme la liberté, pas comme « entrée libre ».",
+          "explanation": "Son code est ouvert à tous. Linux, Firefox et VLC en sont."
+        },
+        {
+          "type": "classic",
+          "question": "Qui est « root » sur un système Linux ?",
+          "answer": "L'administrateur, qui a tous les droits",
+          "wrong": [
+            "Le premier programme installé",
+            "L'antivirus, qui surveille les fichiers",
+            "L'invité, qui ne peut rien modifier"
+          ],
+          "hint": "Root veut dire racine en anglais.",
+          "explanation": "Il peut tout lire, tout modifier et tout effacer."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi évite-t-on de travailler en root toute la journée ?",
+          "answer": "Une erreur peut abîmer tout le système",
+          "wrong": [
+            "L'ordinateur va deux fois moins vite",
+            "Internet est coupé",
+            "L'écran s'éteint tout seul"
+          ],
+          "hint": "Pense à une faute de frappe dans une commande qui efface.",
+          "explanation": "Avec un compte normal, une bêtise reste limitée à tes fichiers."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi installer les mises à jour ?",
+          "answer": "Elles corrigent des bugs et des failles de sécurité",
+          "wrong": [
+            "Elles effacent les fichiers que tu n'utilises plus",
+            "Elles rendent le processeur deux fois plus rapide",
+            "Elles sont obligatoires pour aller sur Internet"
+          ],
+          "hint": "Une porte mal fermée se répare.",
+          "explanation": "Une faille connue et non réparée est une porte ouverte."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi sert un pilote (driver en anglais) ?",
+          "answer": "À faire dialoguer le système avec un matériel",
+          "wrong": [
+            "À déplacer la souris à distance",
+            "À accélérer la connexion à Internet",
+            "À fermer les programmes bloqués"
+          ],
+          "hint": "C'est un traducteur.",
+          "explanation": "Chaque matériel a sa langue : le pilote traduit."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un bug ?",
+          "answer": "Une erreur dans un programme",
+          "wrong": [
+            "Un virus caché dans un mail",
+            "Une panne de l'alimentation",
+            "Un câble mal branché"
+          ],
+          "hint": "Le mot anglais veut dire insecte.",
+          "explanation": "Le programme fait exactement ce qui est écrit, mais ce qui est écrit est faux."
+        },
+        {
+          "type": "classic",
+          "question": "Que fait-on dans une interface en ligne de commande ?",
+          "answer": "On donne des ordres en les tapant au clavier",
+          "wrong": [
+            "On choisit des icônes avec la souris",
+            "On parle à l'ordinateur dans un micro",
+            "On commande des pièces sur Internet"
+          ],
+          "hint": "On l'appelle aussi terminal.",
+          "explanation": "On écrit une commande, on valide avec Entrée, et l'ordinateur répond par du texte."
+        },
+        {
+          "type": "classic",
+          "question": "Quel noyau fait tourner les téléphones Android ?",
+          "answer": "Linux",
+          "wrong": [
+            "Windows",
+            "macOS",
+            "Aucun"
+          ],
+          "hint": "Le même que sur un Raspberry Pi.",
+          "explanation": "Android est construit au-dessus du noyau Linux."
+        }
+      ]
+    },
+    {
+      "name": "Informatique · Chemins et dossiers",
+      "description": "Racine, dossier personnel, chemins absolus et relatifs, fichiers cachés.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Sous Linux, comment s'écrit le dossier qui contient tous les autres ?",
+          "answer": "/",
+          "wrong": [
+            "~",
+            "..",
+            "C:"
+          ],
+          "hint": "On l'appelle la racine.",
+          "explanation": "Tous les chemins complets partent de la racine."
+        },
+        {
+          "type": "classic",
+          "question": "Que représente ~ dans un chemin ?",
+          "answer": "Ton dossier personnel",
+          "wrong": [
+            "La racine du disque",
+            "La corbeille",
+            "Le dossier parent"
+          ],
+          "hint": "C'est chez toi.",
+          "explanation": "~ est un raccourci pour /home/ suivi de ton nom d'utilisateur."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « .. » dans un chemin ?",
+          "answer": "Le dossier parent",
+          "wrong": [
+            "Le dossier actuel",
+            "Le dossier personnel",
+            "Un fichier caché"
+          ],
+          "hint": "Un étage plus haut.",
+          "explanation": "Un point : ici. Deux points : au-dessus."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « . » tout seul dans une commande ?",
+          "answer": "Le dossier où tu es",
+          "wrong": [
+            "Le dossier parent",
+            "La fin de la commande",
+            "Tous les fichiers"
+          ],
+          "hint": "Il désigne ici.",
+          "explanation": "On s'en sert pour dire « ici » à une commande."
+        },
+        {
+          "type": "classic",
+          "question": "Lequel de ces chemins est absolu ?",
+          "answer": "/home/titi/jeux",
+          "wrong": [
+            "jeux/score.txt",
+            "../photos",
+            "./script.sh"
+          ],
+          "hint": "Il marche quel que soit l'endroit où tu es.",
+          "explanation": "Un chemin absolu commence par / et part de la racine."
+        },
+        {
+          "type": "classic",
+          "question": "Tu es dans /home/titi. Où t'amène la commande cd jeux ?",
+          "answer": "Dans /home/titi/jeux",
+          "wrong": [
+            "Dans /home/jeux",
+            "Dans /jeux/home/titi",
+            "Dans /jeux"
+          ],
+          "hint": "Pas de / au début : on part d'ici.",
+          "explanation": "Un chemin relatif s'ajoute à la fin du dossier actuel."
+        },
+        {
+          "type": "classic",
+          "question": "Tu es dans /home/titi/jeux. Où t'amène la commande cd .. ?",
+          "answer": "Dans /home/titi",
+          "wrong": [
+            "Dans /home",
+            "Dans /",
+            "Dans /home/titi/photos"
+          ],
+          "hint": "On remonte d'un seul étage.",
+          "explanation": "On enlève le dernier morceau du chemin."
+        },
+        {
+          "type": "classic",
+          "question": "Comment afficher aussi les fichiers cachés d'un dossier ?",
+          "answer": "ls -a",
+          "wrong": [
+            "ls -h",
+            "ls ..",
+            "cat -a"
+          ],
+          "hint": "a comme « all », tous.",
+          "explanation": "L'option -a montre tout, même ce qui commence par un point."
+        },
+        {
+          "type": "classic",
+          "question": "Sous Linux, comment un fichier devient-il caché ?",
+          "answer": "Son nom commence par un point",
+          "wrong": [
+            "Son nom finit par .cache",
+            "Il est écrit en blanc",
+            "Il part dans la corbeille"
+          ],
+          "hint": "Regarde le début de son nom.",
+          "explanation": ".bashrc est un fichier caché, bashrc ne l'est pas."
+        },
+        {
+          "type": "classic",
+          "question": "Pour Linux, Photo.jpg et photo.jpg sont…",
+          "answer": "deux fichiers différents",
+          "wrong": [
+            "le même fichier",
+            "une photo et sa copie",
+            "deux noms interdits"
+          ],
+          "hint": "Regarde bien la première lettre.",
+          "explanation": "Linux distingue les majuscules des minuscules."
+        },
+        {
+          "type": "classic",
+          "question": "Comment entrer dans un dossier nommé « mes photos » ?",
+          "answer": "cd \"mes photos\"",
+          "wrong": [
+            "cd mes photos",
+            "cd mes_photos",
+            "cd (mes photos)"
+          ],
+          "hint": "L'espace sépare les mots d'une commande.",
+          "explanation": "Les guillemets disent : ceci est un seul nom."
+        },
+        {
+          "type": "classic",
+          "question": "Comment supprimer un dossier et tout ce qu'il contient ?",
+          "answer": "rm -r dossier",
+          "wrong": [
+            "rm dossier",
+            "cd -r dossier",
+            "mv dossier"
+          ],
+          "hint": "r comme « récursif » : il descend partout.",
+          "explanation": "Sans -r, rm refuse de toucher à un dossier."
+        },
+        {
+          "type": "classic",
+          "question": "Comment créer d'un coup jeux/niveaux/foret, si rien n'existe encore ?",
+          "answer": "mkdir -p jeux/niveaux/foret",
+          "wrong": [
+            "mkdir jeux/niveaux/foret",
+            "touch jeux/niveaux/foret",
+            "cd -p jeux/niveaux/foret"
+          ],
+          "hint": "p comme « parents ».",
+          "explanation": "-p crée aussi les dossiers parents qui manquent."
+        }
+      ]
+    },
+    {
+      "name": "Informatique · Chercher, enchaîner, autoriser",
+      "description": "grep, find, tubes, redirections, sudo et droits.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Comment trouver les lignes qui contiennent « erreur » dans journal.txt ?",
+          "answer": "grep erreur journal.txt",
+          "wrong": [
+            "find erreur journal.txt",
+            "ls erreur journal.txt",
+            "mv erreur journal.txt"
+          ],
+          "hint": "Cette commande cherche dans le contenu.",
+          "explanation": "grep affiche chaque ligne où le mot apparaît."
+        },
+        {
+          "type": "classic",
+          "question": "Que fait le symbole | entre deux commandes ?",
+          "answer": "Il donne le résultat de la première à la seconde",
+          "wrong": [
+            "Il écrit le résultat de la première dans un fichier",
+            "Il lance la seconde si la première a échoué",
+            "Il annule la première et garde la seconde"
+          ],
+          "hint": "On l'appelle un tube, « pipe » en anglais.",
+          "explanation": "Ce qui sort de l'une entre dans l'autre."
+        },
+        {
+          "type": "classic",
+          "question": "Que fait la commande ls > liste.txt ?",
+          "answer": "Elle écrit la liste dans le fichier liste.txt",
+          "wrong": [
+            "Elle affiche le fichier liste.txt",
+            "Elle efface tous les fichiers de la liste",
+            "Elle compare les fichiers et la liste"
+          ],
+          "hint": "La flèche montre où va le texte.",
+          "explanation": "Le résultat ne s'affiche plus : il part dans le fichier."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle différence entre > et >> ?",
+          "answer": "> remplace le contenu, >> ajoute à la fin",
+          "wrong": [
+            "> ajoute à la fin, >> remplace le contenu",
+            "> lit le fichier, >> l'efface",
+            "Il n'y en a aucune"
+          ],
+          "hint": "Deux flèches : on empile.",
+          "explanation": "Avec >>, l'ancien contenu est gardé."
+        },
+        {
+          "type": "classic",
+          "question": "Comment afficher seulement les dernières lignes d'un fichier ?",
+          "answer": "tail fichier.txt",
+          "wrong": [
+            "head fichier.txt",
+            "cat fichier.txt",
+            "ls fichier.txt"
+          ],
+          "hint": "Tail veut dire queue.",
+          "explanation": "tail montre les dix dernières lignes, head les dix premières."
+        },
+        {
+          "type": "classic",
+          "question": "Comment lire un long fichier page par page ?",
+          "answer": "less fichier.txt",
+          "wrong": [
+            "echo fichier.txt",
+            "rm fichier.txt",
+            "pwd fichier.txt"
+          ],
+          "hint": "En anglais, cela veut dire « moins ».",
+          "explanation": "On avance avec Espace et on quitte avec q."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi sert sudo, placé devant une commande ?",
+          "answer": "À la lancer avec les droits d'administrateur",
+          "wrong": [
+            "À la lancer sans qu'elle affiche de résultat",
+            "À la lancer plus vite que d'habitude",
+            "À l'essayer sans rien modifier pour de vrai"
+          ],
+          "hint": "Le chef te prête sa clé, pour une seule commande.",
+          "explanation": "Sudo demande souvent ton mot de passe, puis lance la commande comme root."
+        },
+        {
+          "type": "classic",
+          "question": "Dans les droits « rwx » d'un fichier, que veut dire le x ?",
+          "answer": "Le droit de l'exécuter",
+          "wrong": [
+            "Le droit de l'effacer",
+            "Le droit de l'écrire",
+            "Le droit de le cacher"
+          ],
+          "hint": "r : read. w : write. x : ?",
+          "explanation": "Lire, écrire, exécuter : read, write, execute."
+        },
+        {
+          "type": "classic",
+          "question": "Ton script jeu.sh refuse de se lancer : « Permission non accordée ». Que tapes-tu ?",
+          "answer": "chmod +x jeu.sh",
+          "wrong": [
+            "mv jeu.sh x",
+            "cat jeu.sh",
+            "mkdir jeu.sh"
+          ],
+          "hint": "Il lui manque un droit.",
+          "explanation": "+x ajoute le droit d'exécution."
+        },
+        {
+          "type": "classic",
+          "question": "Comment lancer le script jeu.sh, rangé dans le dossier où tu es ?",
+          "answer": "./jeu.sh",
+          "wrong": [
+            "jeu.sh",
+            "cd jeu.sh",
+            "ls jeu.sh"
+          ],
+          "hint": "Il faut dire où il est : ici.",
+          "explanation": "./ veut dire « dans ce dossier »."
+        },
+        {
+          "type": "classic",
+          "question": "Sur Debian ou Raspberry Pi OS, comment installer le programme cowsay ?",
+          "answer": "sudo apt install cowsay",
+          "wrong": [
+            "sudo rm cowsay",
+            "ls cowsay",
+            "echo install cowsay"
+          ],
+          "hint": "apt est le gestionnaire de paquets.",
+          "explanation": "apt télécharge le programme depuis une source vérifiée et l'installe."
+        },
+        {
+          "type": "classic",
+          "question": "Comment retrouver une commande tapée tout à l'heure ?",
+          "answer": "Avec la flèche du haut",
+          "wrong": [
+            "Avec la touche Échap",
+            "Avec la barre d'espace",
+            "En redémarrant"
+          ],
+          "hint": "Le terminal a de la mémoire.",
+          "explanation": "Chaque appui remonte d'une commande."
+        },
+        {
+          "type": "classic",
+          "question": "Comment chercher un fichier nommé notes.txt dans tout ton dossier personnel ?",
+          "answer": "find ~ -name notes.txt",
+          "wrong": [
+            "grep notes.txt ~",
+            "cd ~ notes.txt",
+            "touch ~/notes.txt"
+          ],
+          "hint": "D'abord où chercher, ensuite quoi.",
+          "explanation": "find fouille le dossier et tous ses sous-dossiers."
+        }
+      ]
+    },
+    {
+      "name": "Informatique · Le réseau de la maison",
+      "description": "Box, Wi-Fi, adresse IP, DHCP, passerelle et ping.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un réseau informatique ?",
+          "answer": "Des appareils reliés qui échangent des données",
+          "wrong": [
+            "Un très gros ordinateur dans une salle froide",
+            "Des programmes installés sur le même disque",
+            "Un site où l'on discute avec ses amis"
+          ],
+          "hint": "Il en faut au moins deux.",
+          "explanation": "Dès que deux appareils se parlent, c'est un réseau."
+        },
+        {
+          "type": "classic",
+          "question": "Que fait la box de la maison ?",
+          "answer": "Elle relie ton réseau à Internet",
+          "wrong": [
+            "Elle garde une copie de tous les sites",
+            "Elle fabrique le courant du réseau",
+            "Elle remplace l'ordinateur"
+          ],
+          "hint": "Elle a un pied dedans et un pied dehors.",
+          "explanation": "Elle fait aussi le Wi-Fi et distribue les adresses."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi ressemble une adresse IPv4 ?",
+          "answer": "192.168.1.20",
+          "wrong": [
+            "www.titi.fr",
+            "4A:6F:00:1B:9C:22",
+            "titi@exemple.fr"
+          ],
+          "hint": "Quatre nombres.",
+          "explanation": "Quatre nombres de 0 à 255, séparés par des points."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le plus grand nombre possible dans chaque partie d'une adresse IPv4 ?",
+          "answer": "255",
+          "wrong": [
+            "100",
+            "999",
+            "1 000"
+          ],
+          "hint": "Pense à ce que peut contenir un octet.",
+          "explanation": "Chaque partie tient sur un octet : de 0 à 255."
+        },
+        {
+          "type": "classic",
+          "question": "Dans une maison, deux appareils peuvent-ils avoir la même adresse IP ?",
+          "answer": "Non, sinon les données se mélangent",
+          "wrong": [
+            "Oui, s'ils sont de la même marque",
+            "Oui, si les deux sont en Wi-Fi",
+            "Oui, c'est même obligatoire"
+          ],
+          "hint": "Imagine deux maisons au même numéro.",
+          "explanation": "Chaque adresse doit être unique dans son réseau."
+        },
+        {
+          "type": "classic",
+          "question": "Qui donne une adresse IP à ton téléphone quand il se connecte au Wi-Fi ?",
+          "answer": "La box, grâce au DHCP",
+          "wrong": [
+            "Le fabricant du téléphone",
+            "Toi, en la tapant",
+            "Le premier site visité"
+          ],
+          "hint": "C'est automatique.",
+          "explanation": "Le DHCP prête une adresse libre à chaque nouvel arrivant."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle adresse le fabricant donne-t-il à une carte réseau ?",
+          "answer": "L'adresse MAC",
+          "wrong": [
+            "L'adresse IP",
+            "L'adresse mail",
+            "L'adresse URL"
+          ],
+          "hint": "Rien à voir avec les ordinateurs d'Apple.",
+          "explanation": "Elle ressemble à 4A:6F:00:1B:9C:22."
+        },
+        {
+          "type": "classic",
+          "question": "Que sais-tu d'une adresse qui commence par 192.168 ?",
+          "answer": "Elle ne sert qu'à l'intérieur d'un réseau local",
+          "wrong": [
+            "Elle appartient forcément à un site web",
+            "Elle désigne toujours la même box dans le monde",
+            "Elle vient d'un appareil piraté"
+          ],
+          "hint": "Des millions de maisons utilisent les mêmes.",
+          "explanation": "C'est une adresse privée : elle ne circule pas sur Internet."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi sert la passerelle (gateway) d'un réseau ?",
+          "answer": "À sortir vers les autres réseaux",
+          "wrong": [
+            "À garder une copie des fichiers",
+            "À relier le clavier et la souris",
+            "À choisir le mot de passe du Wi-Fi"
+          ],
+          "hint": "À la maison, c'est la box.",
+          "explanation": "Tout ce qui n'est pas pour la maison passe par elle."
+        },
+        {
+          "type": "classic",
+          "question": "Câble Ethernet ou Wi-Fi : lequel est en général le plus stable ?",
+          "answer": "Le câble, il craint moins les perturbations",
+          "wrong": [
+            "Le Wi-Fi, car il est plus moderne",
+            "Le Wi-Fi, car il traverse les murs",
+            "Aucun, ils utilisent les mêmes ondes"
+          ],
+          "hint": "L'un des deux partage l'air avec les voisins.",
+          "explanation": "Les murs, la distance et les voisins gênent le Wi-Fi."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi sert un switch (commutateur) dans un réseau ?",
+          "answer": "À relier plusieurs appareils par câble",
+          "wrong": [
+            "À allumer et éteindre le Wi-Fi",
+            "À passer d'un opérateur à un autre",
+            "À traduire les noms en adresses IP"
+          ],
+          "hint": "C'est une sorte de multiprise réseau.",
+          "explanation": "Il envoie les données seulement vers la bonne prise."
+        },
+        {
+          "type": "classic",
+          "question": "Que fait la commande ping 192.168.1.1 ?",
+          "answer": "Elle vérifie que cet appareil répond",
+          "wrong": [
+            "Elle éteint cet appareil à distance",
+            "Elle donne cette adresse à ton PC",
+            "Elle envoie un fichier à cet appareil"
+          ],
+          "hint": "Comme au ping-pong, on attend le retour.",
+          "explanation": "Elle affiche aussi le temps de l'aller-retour."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle adresse désigne toujours ton propre ordinateur ?",
+          "answer": "127.0.0.1",
+          "wrong": [
+            "192.168.1.1",
+            "8.8.8.8",
+            "255.255.255.255"
+          ],
+          "hint": "On l'appelle aussi localhost.",
+          "explanation": "Les données ne sortent même pas de la machine."
+        },
+        {
+          "type": "classic",
+          "question": "Sous Linux, quelle commande affiche les adresses IP de ta machine ?",
+          "answer": "ip a",
+          "wrong": [
+            "whoami",
+            "pwd",
+            "ls -l"
+          ],
+          "hint": "Son nom dit presque tout.",
+          "explanation": "ip a est le raccourci de ip address."
+        }
+      ]
+    },
+    {
+      "name": "Informatique · Internet",
+      "description": "Paquets, routeurs, DNS, ports, clients et serveurs.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'Internet ?",
+          "answer": "Un immense réseau qui relie des réseaux",
+          "wrong": [
+            "Un site géant qui contient tous les autres",
+            "Un satellite qui couvre toute la Terre",
+            "Un très gros ordinateur aux États-Unis"
+          ],
+          "hint": "Inter-net : entre les réseaux.",
+          "explanation": "Personne ne le possède en entier."
+        },
+        {
+          "type": "classic",
+          "question": "Par où passent la plupart des données entre l'Europe et l'Amérique ?",
+          "answer": "Par des câbles au fond de l'océan",
+          "wrong": [
+            "Par des satellites",
+            "Par des avions",
+            "Par des antennes géantes sur les côtes"
+          ],
+          "hint": "Il y a de l'eau autour.",
+          "explanation": "Ces câbles contiennent des fibres optiques, où circule de la lumière."
+        },
+        {
+          "type": "classic",
+          "question": "Comment un gros fichier voyage-t-il sur Internet ?",
+          "answer": "Découpé en petits paquets",
+          "wrong": [
+            "D'un seul bloc",
+            "Une lettre après l'autre, en morse",
+            "Imprimé puis scanné"
+          ],
+          "hint": "Comme un puzzle envoyé par la poste.",
+          "explanation": "Chaque paquet porte l'adresse de départ et celle d'arrivée."
+        },
+        {
+          "type": "classic",
+          "question": "Quel appareil choisit le chemin des paquets d'un réseau à l'autre ?",
+          "answer": "Le routeur",
+          "wrong": [
+            "L'écran",
+            "Le navigateur",
+            "La clé USB"
+          ],
+          "hint": "« Route » est dans son nom.",
+          "explanation": "À chaque carrefour, il lit l'adresse et choisit la sortie."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi sert le DNS ?",
+          "answer": "À trouver l'adresse IP d'un nom de site",
+          "wrong": [
+            "À chiffrer les pages que tu visites",
+            "À donner une adresse IP à ton PC",
+            "À bloquer les sites dangereux"
+          ],
+          "hint": "C'est l'annuaire d'Internet.",
+          "explanation": "Toi, tu retiens un nom. Les machines, elles, ont besoin d'un nombre."
+        },
+        {
+          "type": "classic",
+          "question": "Dans l'adresse fr.wikipedia.org, qu'est-ce que .org ?",
+          "answer": "L'extension du nom de domaine",
+          "wrong": [
+            "Le nom du serveur qui répond",
+            "Le protocole de communication",
+            "Le chemin de la page demandée"
+          ],
+          "hint": "Comme .fr ou .com.",
+          "explanation": "Un nom de domaine se lit de droite à gauche."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle différence entre un client et un serveur ?",
+          "answer": "Le client demande, le serveur répond",
+          "wrong": [
+            "Le client répond, le serveur demande",
+            "Le client est plus gros que le serveur",
+            "Le serveur n'a pas besoin de réseau"
+          ],
+          "hint": "Comme au restaurant.",
+          "explanation": "Le navigateur est un client. Le site se trouve sur un serveur."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi sert un numéro de port sur un serveur ?",
+          "answer": "À choisir à quel programme on s'adresse",
+          "wrong": [
+            "À savoir quel câble est branché",
+            "À mesurer la vitesse de la connexion",
+            "À compter les visiteurs du site"
+          ],
+          "hint": "L'adresse mène à l'immeuble, il reste à trouver la porte.",
+          "explanation": "Une même machine peut rendre plusieurs services, un par port."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle différence entre le débit et la latence ?",
+          "answer": "Le débit est une quantité, la latence est un délai",
+          "wrong": [
+            "Le débit est un délai, la latence est une quantité",
+            "Le débit est pour le Wi-Fi, la latence pour le câble",
+            "Il n'y en a aucune"
+          ],
+          "hint": "Pense à un tuyau : sa largeur, et sa longueur.",
+          "explanation": "Le débit se mesure en mégabits par seconde, la latence en millisecondes."
+        },
+        {
+          "type": "classic",
+          "question": "Dans un jeu en ligne, un « ping » de 200 ms, c'est…",
+          "answer": "un long délai, donc du retard",
+          "wrong": [
+            "une connexion très rapide",
+            "un bon score",
+            "le nombre de joueurs"
+          ],
+          "hint": "Plus ce nombre est petit, mieux c'est.",
+          "explanation": "En dessous de 50 ms, on ne sent presque rien."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle différence entre TCP et UDP ?",
+          "answer": "TCP vérifie que tout arrive, UDP envoie sans vérifier",
+          "wrong": [
+            "UDP vérifie que tout arrive, TCP envoie sans vérifier",
+            "TCP est pour le Wi-Fi, UDP pour le câble",
+            "TCP est récent, UDP n'existe plus"
+          ],
+          "hint": "L'un est une lettre recommandée, l'autre une carte postale.",
+          "explanation": "TCP est plus sûr, UDP plus léger."
+        },
+        {
+          "type": "classic",
+          "question": "Que fait un pare-feu ?",
+          "answer": "Il laisse passer ou bloque des connexions",
+          "wrong": [
+            "Il efface les virus déjà installés",
+            "Il refroidit le processeur en été",
+            "Il chiffre les fichiers du disque"
+          ],
+          "hint": "Il se tient à la porte, avec une liste.",
+          "explanation": "Il applique des règles : qui peut entrer, par quel port."
+        },
+        {
+          "type": "classic",
+          "question": "En IPv4, quelle adresse les sites voient-ils quand tu les visites depuis la maison ?",
+          "answer": "L'adresse publique de la box",
+          "wrong": [
+            "L'adresse 192.168 de ton PC",
+            "L'adresse MAC de ton téléphone",
+            "L'adresse 127.0.0.1"
+          ],
+          "hint": "Toute la famille partage la même.",
+          "explanation": "La box remplace ton adresse privée par la sienne."
+        }
+      ]
+    },
+    {
+      "name": "Informatique · Le Web",
+      "description": "Adresses, HTTP, HTTPS, HTML et serveurs web.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quelle différence entre Internet et le Web ?",
+          "answer": "Le Web est un service qui utilise Internet",
+          "wrong": [
+            "Internet est un service qui utilise le Web",
+            "Le Web est le nom français d'Internet",
+            "Le Web, c'est le Wi-Fi"
+          ],
+          "hint": "Des routes, et ce qui roule dessus.",
+          "explanation": "Les mails et les jeux en ligne utilisent aussi Internet, sans être le Web."
+        },
+        {
+          "type": "classic",
+          "question": "Qui a inventé le Web, en 1989, au CERN ?",
+          "answer": "Tim Berners-Lee",
+          "wrong": [
+            "Steve Jobs",
+            "Linus Torvalds",
+            "Ada Lovelace"
+          ],
+          "hint": "Un informaticien britannique.",
+          "explanation": "Le CERN est un centre de recherche en physique, près de Genève."
+        },
+        {
+          "type": "classic",
+          "question": "Dans https://fr.wikipedia.org/wiki/Ouistiti, que désigne /wiki/Ouistiti ?",
+          "answer": "Le chemin de la page sur le site",
+          "wrong": [
+            "Le nom du serveur à contacter",
+            "La façon de communiquer",
+            "Le nom de domaine du site"
+          ],
+          "hint": "Souviens-toi des chemins du terminal.",
+          "explanation": "Le protocole, puis le serveur, puis le chemin."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire le « s » de https ?",
+          "answer": "La communication est chiffrée",
+          "wrong": [
+            "Le site est super rapide",
+            "Le site est français",
+            "Le site est gratuit"
+          ],
+          "hint": "S comme « secure ».",
+          "explanation": "Personne ne peut lire en route ce que vous échangez."
+        },
+        {
+          "type": "classic",
+          "question": "Un site est en https. Peux-tu lui faire confiance les yeux fermés ?",
+          "answer": "Non, un faux site peut aussi être en https",
+          "wrong": [
+            "Oui, il a été vérifié par la police",
+            "Oui, un site en https ne ment jamais",
+            "Non, car https est une arnaque"
+          ],
+          "hint": "Une lettre fermée peut venir d'un menteur.",
+          "explanation": "Https protège le transport, pas l'honnêteté du site."
+        },
+        {
+          "type": "classic",
+          "question": "Lequel de ces noms est un navigateur web ?",
+          "answer": "Firefox",
+          "wrong": [
+            "Wikipédia",
+            "Gmail",
+            "Linux"
+          ],
+          "hint": "C'est le programme qui affiche les pages.",
+          "explanation": "Chrome, Edge et Safari en sont aussi."
+        },
+        {
+          "type": "classic",
+          "question": "Dans une page web, à quoi sert le HTML ?",
+          "answer": "À décrire le contenu et sa structure",
+          "wrong": [
+            "À choisir les couleurs et les tailles",
+            "À chiffrer ce que tu envoies",
+            "À réagir aux clics de la souris"
+          ],
+          "hint": "Titres, paragraphes, images, liens.",
+          "explanation": "Des balises comme <h1> disent ce qu'est chaque morceau."
+        },
+        {
+          "type": "classic",
+          "question": "Dans une page web, à quoi sert le CSS ?",
+          "answer": "À régler l'apparence",
+          "wrong": [
+            "À écrire le texte",
+            "À envoyer des mails",
+            "À trouver l'adresse du serveur"
+          ],
+          "hint": "Couleurs, tailles, marges.",
+          "explanation": "Le HTML est le squelette, le CSS les vêtements."
+        },
+        {
+          "type": "classic",
+          "question": "Quel langage rend une page interactive dans le navigateur ?",
+          "answer": "JavaScript",
+          "wrong": [
+            "HTML",
+            "CSS",
+            "HTTP"
+          ],
+          "hint": "C'est lui qui réagit à tes clics.",
+          "explanation": "QuizTiti est écrit en JavaScript."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire une erreur 404 ?",
+          "answer": "La page demandée n'existe pas",
+          "wrong": [
+            "Internet est en panne",
+            "Ton mot de passe est faux",
+            "L'ordinateur a un virus"
+          ],
+          "hint": "Le serveur répond, mais il n'a rien trouvé.",
+          "explanation": "Le site marche : c'est cette page-là qui manque."
+        },
+        {
+          "type": "classic",
+          "question": "Sur le Web, qu'est-ce qu'un cookie ?",
+          "answer": "Un petit texte qu'un site garde dans ton navigateur",
+          "wrong": [
+            "Un virus caché dans les pages pour voler tes photos",
+            "Une publicité qui s'ouvre dans une nouvelle fenêtre",
+            "Un raccourci vers un site que tu aimes bien"
+          ],
+          "hint": "Il permet au site de te reconnaître.",
+          "explanation": "Il sert à rester connecté, mais aussi, parfois, à te suivre."
+        },
+        {
+          "type": "classic",
+          "question": "Sur quel port un site en https répond-il d'habitude ?",
+          "answer": "443",
+          "wrong": [
+            "22",
+            "80",
+            "8000"
+          ],
+          "hint": "Ce n'est pas le même que pour http.",
+          "explanation": "Http utilise le port 80, https le port 443."
+        },
+        {
+          "type": "classic",
+          "question": "Un site tourne sur ton Raspberry Pi, d'adresse 192.168.1.30, au port 8000. Que tapes-tu dans le navigateur du PC ?",
+          "answer": "http://192.168.1.30:8000",
+          "wrong": [
+            "http://127.0.0.1:8000",
+            "http://8000.192.168.1.30",
+            "http://192.168.1.30/8000"
+          ],
+          "hint": "L'adresse, puis deux points, puis le port.",
+          "explanation": "Les deux points séparent la machine et le port."
+        },
+        {
+          "type": "classic",
+          "question": "« Le cloud », en vrai, qu'est-ce que c'est ?",
+          "answer": "Des ordinateurs loués, loin de chez toi",
+          "wrong": [
+            "Une mémoire cachée dans le téléphone",
+            "Des satellites qui stockent des photos",
+            "Une copie de tes fichiers sur ta box"
+          ],
+          "hint": "Le nuage a les pieds sur terre.",
+          "explanation": "Tes fichiers sont sur les disques d'une entreprise."
+        }
+      ]
+    }
+  ]
+}
