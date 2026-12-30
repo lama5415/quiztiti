@@ -2396,12 +2396,18 @@
     if (view === "path") renderPath(); else if (view === "choice") renderChoice(); else renderToday();
   }
 
-  // Onglets pour passer d'un parcours suivi à l'autre.
+  // Onglets pour passer d'un parcours suivi à l'autre, et pour en ajouter un.
   function pathTabsHtml() {
-    if (progress.paths.length < 2) return "";
+    var more = view !== "choice" && progress.paths.length && otherPaths().length;
+    if (progress.paths.length < 2 && !more) return "";
     return '<div class="path-tabs" role="group" aria-label="Mes parcours">' + progress.paths.map(function (id) {
       return '<button aria-pressed="' + (id === progress.path) + '" onclick="App.showPath(\'' + id + '\')">' + esc(window.PATHS[id].name) + '</button>';
-    }).join("") + '</div>';
+    }).join("") + (more ? '<button class="add" aria-label="Ajouter un parcours" onclick="App.addPath()">+' + (progress.paths.length < 2 ? " Ajouter un parcours" : "") + '</button>' : '') + '</div>';
+  }
+
+  // Les parcours que ce profil ne suit pas encore.
+  function otherPaths() {
+    return Object.keys(window.PATHS).filter(function (id) { return progress.paths.indexOf(id) === -1; });
   }
 
   // Le paquet d'un chapitre, retrouvé même si l'enfant l'a renommé.
@@ -2628,13 +2634,15 @@
         deck.srsMode = "leitner";
         ensureSrs(deck);
       });
-      if (progress.paths.indexOf(id) === -1) progress.paths.push(id);
+      var added = progress.paths.indexOf(id) === -1;
+      if (added) progress.paths.push(id);
       progress.path = id;
       save();
       saveProgress();
       // Demande au navigateur de ne pas effacer la progression tout seul.
       if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {});
       renderToday();
+      if (added && progress.paths.length > 1) toast(path.name + " ajouté. Change de parcours avec les onglets du haut.");
     }).catch(function () {
       toast("Impossible de charger le parcours. Vérifie ta connexion.");
     });
@@ -2965,12 +2973,27 @@
     var html = installHtml() + '<section class="hero">' +
       sceneHtml({ who: "titi", mood: "proud", text: "Salut ! Moi, c'est Titi. Dis-moi où tu vas, je connais la rue." }) +
       '<div class="hero-main"><h1>Choisis ton parcours</h1><div class="path-list">';
-    Object.keys(window.PATHS).forEach(function (id) {
-      var p = window.PATHS[id];
-      html += '<button class="path-choice" onclick="App.joinPath(\'' + id + '\')"><strong>' + esc(p.name) + '</strong><span>' + esc(p.summary) + '</span></button>';
-    });
-    html += '</div><p class="lamp-note">Tu pourras en suivre plusieurs : les autres t\'attendent dans « Moi ».</p><button class="link-btn" onclick="App.leavePath()">Sans parcours, juste mes paquets</button></div></section>';
+    html += pathChoicesHtml(Object.keys(window.PATHS));
+    html += '</div><p class="lamp-note">Commence par un seul. Tu pourras en ajouter d\'autres ensuite.</p><button class="link-btn" onclick="App.leavePath()">Sans parcours, juste mes paquets</button></div></section>';
     appEl.innerHTML = html;
+    window.scrollTo(0, 0);
+  }
+
+  function pathChoicesHtml(ids) {
+    return ids.map(function (id) {
+      var p = window.PATHS[id];
+      return '<button class="path-choice" onclick="App.joinPath(\'' + id + '\')"><strong>' + esc(p.name) + '</strong><span>' + esc(p.summary) + '</span></button>';
+    }).join("");
+  }
+
+  // Un parcours de plus, à côté de ceux qu'on suit déjà.
+  function renderAddPath() {
+    session = null;
+    view = "add-path";
+    appEl.innerHTML = '<section class="hero">' + sceneHtml({ who: "titi", mood: "proud", text: "Encore une rue ? J'adore. Je garde les autres allumées." }) +
+      '<div class="hero-main"><h1>Ajouter un parcours</h1><p>Il s\'ajoute à ' + progress.paths.map(function (id) { return esc(window.PATHS[id].name); }).join(" et ") +
+      '. Rien ne s\'arrête et rien ne s\'efface.</p><div class="path-list">' + pathChoicesHtml(otherPaths()) +
+      '</div><button class="link-btn" onclick="App.goHome()">Annuler</button></div></section>';
     window.scrollTo(0, 0);
   }
 
@@ -3585,12 +3608,13 @@
       '<p class="subtitle">Record : ' + plural(progress.best, "jour") + " d'affilée. " + (progress.bananas ? "Bananes gagnées : " + progress.bananas + ". " : "") + "Parcours : " +
       (progress.paths.map(function (id) { return esc(window.PATHS[id].name); }).join(", ") || "aucun") + '.</p>' +
       '<section class="card"><h2>Les chapeaux de Titi</h2>' + hatsHtml(0) + '</section>' +
-      '<section class="card"><h2>Mes parcours</h2><p>Tu peux en suivre plusieurs à la fois.</p><div class="row mt">';
+      '<section class="card"><h2>Mes parcours</h2><p>Tu peux en suivre plusieurs à la fois.</p>';
     Object.keys(window.PATHS).forEach(function (id) {
-      var on = progress.paths.indexOf(id) !== -1;
-      html += '<button class="btn' + (on ? " primary" : "") + '" aria-pressed="' + on + '" onclick="App.togglePath(\'' + id + '\')">' + esc(window.PATHS[id].name) + (on ? " : suivi" : "") + '</button>';
+      var on = progress.paths.indexOf(id) !== -1, name = esc(window.PATHS[id].name);
+      html += '<div class="path-line"><span><strong>' + name + '</strong> ' + (on ? "Suivi" : "Pas encore suivi") + '</span>' +
+        '<button class="btn' + (on ? "" : " primary") + '" aria-label="' + (on ? "Arrêter " : "Ajouter ") + name + '" onclick="App.togglePath(\'' + id + '\')">' + (on ? "Arrêter" : "Ajouter") + '</button></div>';
     });
-    html += '</div><p class="hint">Quand tu suis un parcours scolaire (brevet ou 5e), c\'est lui qui allume le réverbère du jour. Arrêter un parcours n\'efface rien : chaque paquet garde sa progression.</p></section>' +
+    html += '<p class="hint">Quand tu suis un parcours scolaire (brevet ou 5e), c\'est lui qui allume le réverbère du jour. Arrêter un parcours n\'efface rien : chaque paquet garde sa progression.</p></section>' +
       '<section class="card"><h2>Qui joue sur cet appareil ?</h2><div class="row">';
     profiles.forEach(function (p) {
       html += '<button class="btn' + (p === me ? " primary" : "") + '" onclick="App.switchProfile(\'' + p.id + '\')">' + esc(profileName(p)) + '</button>';
@@ -3707,7 +3731,7 @@
 
   // Onglet allumé pour chaque vue ; une vue absente est une partie en cours (plein écran sur mobile).
   var TAB_OF = {
-    today: "today", welcome: "today", choice: "today", path: "path", chapter: "path", mission: "path", "exam-intro": "path", "exam-end": "path",
+    today: "today", welcome: "today", "add-path": "today", choice: "today", path: "path", chapter: "path", mission: "path", "exam-intro": "path", "exam-end": "path",
     home: "decks", deck: "decks", "deck-form": "decks", "card-form": "decks", me: "me"
   };
 
@@ -3760,6 +3784,7 @@
     joinPath: joinPath,
     leavePath: leavePath,
     togglePath: togglePath,
+    addPath: renderAddPath,
     showPath: showPath,
     continueWith: continueWith,
     lightUp: function () { startOnLightingPath(); continueWith(progress.path); },

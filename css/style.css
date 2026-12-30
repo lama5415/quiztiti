@@ -745,7 +745,13 @@ button.hat:enabled { cursor: pointer; }
   cursor: pointer;
 }
 .path-tabs button[aria-pressed="true"] { border-color: var(--lamp); background: var(--lamp); }
+.path-tabs .add { border-style: dashed; }
 .path-tabs + .hero, .path-tabs + .street { margin-top: 14px; }
+.path-line { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--border); }
+.path-line span { color: var(--muted); }
+.path-line strong { display: block; color: var(--text); }
+.path-line .btn { min-width: 92px; justify-content: center; }
+.path-line + .hint { margin-top: 12px; }
 .hero-main .lamp-note { font-size: .98rem; }
 
 .subject-tabs { display: flex; gap: 8px; margin: 18px -20px 16px; padding: 0 20px; overflow-x: auto; scrollbar-width: none; }
