@@ -2135,7 +2135,7 @@
 
   /* ---------------- Série de jours, jokers et chapeaux ---------------- */
 
-  var DAILY_GOAL = 10; // réponses à donner, tous modes confondus, pour valider la journée
+  var DAILY_GOAL = 10; // questions d'une séance
   var MAX_FREEZES = 2;
   var KNOWN_BOX = 3; // boîte à partir de laquelle une fiche est « sue » (deux réussites espacées)
 
@@ -2143,7 +2143,10 @@
     return {
       // path : undefined = pas encore choisi, "" = sans parcours
       days: {}, count: { date: "", n: 0 }, freezes: 1, best: 0,
-      hat: "gavroche", skipped: {}, exams: {}
+      hat: "gavroche", exams: {},
+      skipped: {}, // chapitres en pause, par paquet : { since, until }
+      tours: {}, // tournée en cours, par parcours (voir « La tournée »)
+      bananas: 0 // tournées finies
     };
   }
 
@@ -2159,7 +2162,20 @@
     if (typeof raw.freezes === "number") p.freezes = Math.min(Math.max(Math.round(raw.freezes), 0), MAX_FREEZES);
     p.best = Math.max(Number(raw.best) || 0, 0);
     if (window.HATS.some(function (h) { return h.id === raw.hat; })) p.hat = raw.hat;
-    Object.keys(raw.skipped || {}).forEach(function (k) { if (raw.skipped[k]) p.skipped[k] = true; });
+    var isDay = function (d) { return typeof d === "string" && /^\d{4}-\d\d-\d\d$/.test(d); };
+    Object.keys(raw.skipped || {}).forEach(function (k) {
+      var pause = raw.skipped[k];
+      if (!pause) return;
+      // Avant la tournée, une pause n'avait pas de fin (true) : elle démarre maintenant.
+      p.skipped[k] = isDay(pause.since) && isDay(pause.until) ? { since: pause.since, until: pause.until } : newPause();
+    });
+    Object.keys(raw.tours || {}).forEach(function (id) {
+      var t = raw.tours[id];
+      if (!t || !window.PATHS.hasOwnProperty(id)) return;
+      p.tours[id] = { done: Array.isArray(t.done) ? t.done.map(String) : [], redo: !!t.redo, last: {} };
+      Object.keys(t.last || {}).forEach(function (s) { p.tours[id].last[s] = String(t.last[s]); });
+    });
+    p.bananas = Math.max(Math.round(Number(raw.bananas)) || 0, 0);
     Object.keys(raw.exams || {}).forEach(function (k) {
       var e = raw.exams[k];
       if (e && typeof e.mark === "number" && typeof e.date === "string") p.exams[k] = { mark: e.mark, best: Number(e.best) || e.mark, date: e.date };
@@ -2215,15 +2231,16 @@
     return won;
   }
 
-  // Chaque réponse compte pour la journée, quel que soit le mode de jeu.
+  // Sans parcours, dix réponses valident la journée, quel que soit le mode de jeu.
+  // Avec un parcours, seules les séances de la tournée et les épreuves le font (finishStep).
   function countAnswer() {
     var today = todayStr();
     if (progress.count.date !== today) progress.count = { date: today, n: 0 };
     progress.count.n++;
     saveProgress();
-    if (progress.count.n < DAILY_GOAL) return null;
+    if (progress.count.n < DAILY_GOAL || currentPath()) return null;
     var won = markDay();
-    if (won && !(session && (session.mode === "daily" || session.mode === "exam"))) {
+    if (won && !(session && session.mode === "daily")) {
       toast("Réverbère allumé : " + daysInARow(won.streak) + " !");
     }
     return won;
@@ -2273,6 +2290,105 @@
 
   function subjectStats(subject) {
     return deckStats(subject.chapters.map(chapterDeck));
+  }
+
+  /* ---------------- La tournée ----------------
+     Chaque matière passe une fois par tournée, plus une séance en vrac : l'élève
+     choisit l'ordre, mais ne peut pas en sauter une. */
+
+  var MIX = "mix"; // l'étape « en vrac »
+  var PAUSE_DAYS = 21;
+
+  // done : étapes faites ; redo : reprise pour un contrôle déjà utilisée ;
+  // last : dernier chapitre travaillé dans chaque matière.
+  function tour() {
+    var id = progress.path;
+    if (!progress.tours[id]) progress.tours[id] = { done: [], redo: false, last: {} };
+    return progress.tours[id];
+  }
+
+  function newPause(since) {
+    return { since: since || todayStr(), until: addDays(todayStr(), PAUSE_DAYS) };
+  }
+
+  function isPaused(chapter) {
+    var pause = progress.skipped[chapter.deck];
+    return !!pause && pause.until > todayStr();
+  }
+
+  function activeChapters(subject) {
+    return subject.chapters.filter(function (c) { return !isPaused(c); });
+  }
+
+  function stepsLeft() {
+    var done = tour().done;
+    return currentPath().subjects.filter(function (s) { return activeChapters(s).length; })
+      .map(function (s) { return s.id; }).concat(MIX)
+      .filter(function (id) { return done.indexOf(id) === -1; });
+  }
+
+  function stepName(id) {
+    return id === MIX ? "En vrac" : findSubject(id).name;
+  }
+
+  function seenCount(st) {
+    return st.known + st.started;
+  }
+
+  // Chapitres proposés dans une matière : ceux qui ne sont pas entièrement découverts,
+  // puis ceux qui ne sont pas encore sus, sans reprendre deux fois de suite le même.
+  function openChapters(subject) {
+    var list = activeChapters(subject), last = tour().last[subject.id];
+    var fresh = list.filter(function (c) {
+      var deck = chapterDeck(c), st = deckStats([deck]);
+      return !deck || seenCount(st) < st.total;
+    });
+    if (fresh.length) return fresh;
+    var shaky = list.filter(function (c) { var st = deckStats([chapterDeck(c)]); return st.known < st.total; });
+    var others = shaky.filter(function (c) { return c.deck !== last; });
+    return others.length ? others : shaky.length ? shaky : list;
+  }
+
+  // Le premier élément au plus petit score.
+  function lowest(list, score) {
+    return list.reduce(function (best, x) { return score(x) < score(best) ? x : best; });
+  }
+
+  // Ce que Titi conseille : la matière la moins vue, puis le chapitre entamé le moins su.
+  function advisedStep() {
+    var left = stepsLeft();
+    var subjects = currentPath().subjects.filter(function (s) { return left.indexOf(s.id) !== -1; });
+    if (!subjects.length) return { id: MIX };
+    var subject = lowest(subjects, function (s) { var st = subjectStats(s); return st.total ? seenCount(st) / st.total : 0; });
+    var open = openChapters(subject);
+    var begun = open.filter(function (c) { return seenCount(deckStats([chapterDeck(c)])) > 0; });
+    var chapter = lowest(begun.length ? begun : open, function (c) { var st = deckStats([chapterDeck(c)]); return st.total ? st.known / st.total : 0; });
+    return { id: subject.id, chapter: chapter };
+  }
+
+  // "tour" : fait avancer la tournée ; "redo" : la reprise pour un contrôle ;
+  // "bonus" : ne compte que pour les fiches.
+  function stepKind(id, chapter, test) {
+    var counts = stepsLeft().indexOf(id) !== -1 && (!chapter || openChapters(findSubject(id)).indexOf(chapter) !== -1);
+    return counts ? "tour" : test && !tour().redo ? "redo" : "bonus";
+  }
+
+  // Étape réussie : elle est cochée et la journée est validée.
+  function finishStep(step) {
+    if (step.kind === "bonus") return;
+    var t = tour();
+    if (t.done.indexOf(step.id) === -1) t.done.push(step.id);
+    if (step.chapter) t.last[step.id] = step.chapter.deck;
+    if (step.kind === "redo") t.redo = true;
+    if (!stepsLeft().length) {
+      t.done = [];
+      t.redo = false;
+      progress.bananas++;
+      session.tourDone = true;
+    }
+    step.finished = true;
+    session.won = markDay();
+    saveProgress();
   }
 
   // Barre à deux tons : fiches sues, puis fiches commencées.
@@ -2368,6 +2484,12 @@
     if (m && !m.days) {
       return { who: who, mood: "proud", text: "C'est la semaine du " + m.name.toLowerCase() + ". Respire. Tu en sais plus que tu crois." };
     }
+    var left = currentPath() ? stepsLeft() : [];
+    if (left.length === 1) {
+      return { who: who, mood: "proud", text: left[0] === MIX
+        ? "Plus que la séance en vrac, et la banane est à moi."
+        : "Il ne te reste que ça : " + stepName(left[0]) + ". Tu le gardais pour la fin, avoue." };
+    }
     if (!n) return { who: who, mood: "happy", text: "Dix questions, et je te laisse filer. Parole de ouistiti." };
     var lines = [
       "Dix questions, et je te laisse filer. Parole de ouistiti.",
@@ -2404,6 +2526,41 @@
       '<path d="M24 176H40V196H24ZM62 176H78V196H62Z" fill="#403799"/></svg>';
   }
 
+  function bananaSvg() {
+    return '<svg class="banana" viewBox="0 0 40 40" aria-hidden="true">' +
+      '<path d="M8 7C8 24 17 34 34 33C37 33 37 29 34 28C24 27 17 20 14 6Z" fill="#ffc93c" stroke="#c9921a" stroke-width="2" stroke-linejoin="round"/>' +
+      '<path d="M7 7L9 3L14 3L14 7Z" fill="#7a5a14"/></svg>';
+  }
+
+  // Où en est la tournée, sur l'accueil.
+  function tourHtml() {
+    var left = stepsLeft(), done = tour().done;
+    var steps = currentPath().subjects.map(function (s) { return s.id; }).concat(MIX)
+      .filter(function (id) { return left.indexOf(id) !== -1 || done.indexOf(id) !== -1; });
+    return '<section class="card"><div class="row spread"><h2>Ta tournée</h2>' +
+      (progress.bananas ? '<span class="bananas">' + bananaSvg() + plural(progress.bananas, "banane") + '</span>' : '') + '</div><ul class="tour">' +
+      steps.map(function (id) {
+        var ok = left.indexOf(id) === -1;
+        return '<li' + (ok ? ' class="done"' : '') + '>' + (ok ? '<span aria-hidden="true">✓</span> ' : '') + esc(stepName(id)) + (ok ? '<span class="sr-only"> : fait</span>' : '') + '</li>';
+      }).join("") + '</ul><p class="hint">Chaque matière passe une fois, dans l\'ordre que tu veux. À la fin, une banane pour Titi. ' +
+      'Seules ces séances et les épreuves allument le réverbère ; le reste, c\'est du bonus.</p></section>';
+  }
+
+  // Une pause arrive au bout : Titi demande si le chapitre a été vu en classe.
+  function pauseQuestionHtml() {
+    var html = "", today = todayStr();
+    currentPath().subjects.forEach(function (s) {
+      s.chapters.forEach(function (c, i) {
+        var pause = progress.skipped[c.deck];
+        if (!pause || pause.until > today) return;
+        html += '<section class="card milestone"><div><h2>Vu en classe ?</h2><p>' + esc(s.name + ", " + c.name) + ' était en pause depuis le ' + dayMonth(pause.since) + '.</p></div>' +
+          '<div class="row"><button class="btn primary" onclick="App.answerPause(\'' + s.id + '\',' + i + ',true)">Oui, on y va</button>' +
+          '<button class="btn" onclick="App.answerPause(\'' + s.id + '\',' + i + ',false)">Pas encore</button></div></section>';
+      });
+    });
+    return html;
+  }
+
   function sceneHtml(talk) {
     return '<div class="hero-scene">' + roofsSvg() + '<div class="talk"><p class="bubble">' + esc(talk.text) + '</p>' +
       window.drawMascot(talk.who, talk.mood, talk.who === "titi" ? progress.hat : "") + '</div></div>';
@@ -2428,13 +2585,15 @@
         '<span>' + names[parseDate(d).getDay()] + '</span></div>';
     }
     html += '</div>' + (done
-      ? '<button class="big-btn soft" onclick="App.startDaily(5)">Encore cinq, pour la route</button>'
-      : '<button class="big-btn" onclick="App.startDaily()">Allumer le réverbère du jour</button>') +
+      ? '<button class="big-btn soft" onclick="App.startDaily(5)">Encore cinq, pour la route</button>' +
+        (path ? '<button class="link-btn" onclick="App.openChoice()">Choisir un chapitre</button>' : '')
+      : '<button class="big-btn" onclick="App.' + (path ? "openChoice" : "startDaily") + '()">Allumer le réverbère du jour</button>') +
       '</div></section>';
 
     html += installHtml();
 
     if (path) {
+      html += pauseQuestionHtml();
       var m = nextMilestone();
       if (m) {
         var exam = m.isExam && examToday(path);
@@ -2443,7 +2602,7 @@
           (exam ? '<button class="btn primary" onclick="App.openExam(\'' + exam.id + '\')">Passer l\'épreuve</button>'
             : '<button class="btn" onclick="App.openPath()">Voir le parcours</button>') + '</section>';
       }
-      html += '<section class="card"><h2>Ce que tu sais vraiment</h2>';
+      html += tourHtml() + '<section class="card"><h2>Ce que tu sais vraiment</h2>';
       path.subjects.forEach(function (s) {
         var st = subjectStats(s);
         html += '<div class="subject-line"><span>' + esc(s.name) + '</span>' + masteryBar(st) +
@@ -2468,6 +2627,65 @@
     return new Date(+p[0], +p[1] - 1, +p[2]);
   }
 
+  function dayMonth(str) {
+    return parseDate(str).toLocaleDateString("fr-FR", { day: "numeric", month: "long" });
+  }
+
+  /* ---------------- Vue : choix de la séance ---------------- */
+
+  // openId : matière dépliée. test : reprise pour un contrôle, où tout est ouvert.
+  function renderChoice(openId, test) {
+    var path = currentPath();
+    if (!path) { renderToday(); return; }
+    session = null;
+    view = "choice";
+    var left = stepsLeft(), lit = progress.days[todayStr()] === "done", free = lit || test, flag = test ? ",true" : "";
+
+    var html = '<section class="street choice"><div class="choice-intro"><h1>' + (test ? "Tu as un contrôle ?" : lit ? "On continue ?" : "On travaille quoi ?") + '</h1><p>' +
+      (test ? "Choisis la matière et le chapitre : tout est ouvert. Ça marche une fois par tournée."
+        : lit ? "Ton réverbère est allumé : choisis ce que tu veux."
+        : "Une matière faite revient à la prochaine tournée.") + '</p>';
+    if (!free) {
+      var advice = advisedStep(), at = advice.chapter ? findSubject(advice.id).chapters.indexOf(advice.chapter) : 0;
+      html += '<button class="path-choice advice" onclick="App.startStep(\'' + advice.id + '\',' + at + ')">' + window.drawMascot("titi", "happy", progress.hat) +
+        '<span class="advice-text"><span>Titi conseille</span><strong>' + esc(advice.chapter ? advice.chapter.name : "Tout en vrac") + '</strong><span>' +
+        esc(advice.chapter ? stepName(advice.id) : "Dix questions de toutes les matières") + '</span></span></button>';
+    }
+    html += '</div><div class="steps">';
+    path.subjects.forEach(function (s) {
+      var done = left.indexOf(s.id) === -1, shut = done && !free, open = !shut && s.id === openId, st = subjectStats(s);
+      html += '<button class="chapter" aria-expanded="' + open + '"' + (shut ? " disabled" : "") + ' onclick="App.openChoice(' + (open ? "null" : "'" + s.id + "'") + flag + ')">' +
+        lampSvg(done ? LAMP_LIT : LAMP_OFF) + '<span class="chapter-name">' + esc(s.name) + '</span>' + masteryBar(st) +
+        '<span class="chapter-count">' + (done ? "fait" : st.known + " sur " + st.total) + '</span></button>';
+      if (open) html += choiceChaptersHtml(s, free, flag);
+    });
+    if (!test) {
+      var mixed = left.indexOf(MIX) === -1;
+      html += '<button class="chapter"' + (mixed && !free ? " disabled" : "") + ' onclick="App.startStep(\'' + MIX + '\')">' + lampSvg(mixed ? LAMP_LIT : LAMP_OFF) +
+        '<span class="chapter-name">En vrac</span><span class="chapter-note">' + (mixed ? "Fait" : "Dix questions de toutes les matières") + '</span></button>';
+    }
+    html += '</div>';
+    if (test) html += '<button class="link-btn" onclick="App.openChoice()">Revenir à la tournée</button>';
+    else if (!free && !tour().redo) html += '<button class="link-btn" onclick="App.openChoice(null,true)">J\'ai un contrôle bientôt</button>';
+    appEl.innerHTML = html + '</section>';
+    var shown = document.querySelector('.steps [aria-expanded="true"]');
+    if (!shown) { window.scrollTo(0, 0); return; }
+    shown.focus({ preventScroll: true });
+    shown.nextSibling.scrollIntoView({ block: "nearest" });
+  }
+
+  function choiceChaptersHtml(subject, free, flag) {
+    var open = openChapters(subject), closed = false;
+    var html = '<div class="step-chapters">' + subject.chapters.map(function (c, i) {
+      var st = deckStats([chapterDeck(c)]), seen = seenCount(st), paused = isPaused(c), ok = open.indexOf(c) !== -1;
+      if (!ok && !paused) closed = true;
+      var state = paused ? "en pause" : !seen ? "nouveau" : seen < st.total ? seen + " vues sur " + st.total : st.known + " sues sur " + st.total;
+      return '<button' + (ok || free ? "" : " disabled") + ' onclick="App.startStep(\'' + subject.id + '\',' + i + flag + ')"><strong>' + esc(c.name) + '</strong><span>' + state + '</span></button>';
+    }).join("");
+    if (closed && !free) html += '<p>Les chapitres grisés sont déjà parcourus : Titi te les fait réviser dans les autres séances.</p>';
+    return html + '</div>';
+  }
+
   /* ---------------- Vue : choix du parcours ---------------- */
 
   function renderWelcome() {
@@ -2489,60 +2707,97 @@
   /* ---------------- Séance du jour ---------------- */
 
   // Fiches candidates, regroupées par matière (ou par paquet s'il n'y a pas de parcours).
-  function dailySubjects(deckId) {
-    var groups, path = currentPath();
-    if (deckId) groups = [[findDeck(deckId)]];
-    else if (path) {
-      groups = path.subjects.map(function (s) {
-        return s.chapters.filter(function (c) { return !progress.skipped[c.deck]; }).map(chapterDeck);
-      });
-    } else groups = decks.map(function (d) { return [d]; });
-    return groups.map(function (list) {
-      var items = [];
-      list.forEach(function (deck) {
-        if (!deck) return;
-        ensureSrs(deck);
-        cardsOfType(deck, "classic").forEach(function (c) { items.push({ card: c, deckId: deck.id }); });
-      });
-      return items;
-    });
+  function dailySubjects() {
+    var path = currentPath();
+    var groups = path
+      ? path.subjects.map(function (s) { return activeChapters(s).map(chapterDeck); })
+      : decks.map(function (d) { return [d]; });
+    return groups.map(function (list) { return flatten(list.map(deckItems)); });
   }
 
-  // Six révisions pour quatre nouvelles fiches : c'est ce qu'il faut pour voir tout le
-  // programme avant mars en dix questions par jour. Les révisions les moins bien sues
-  // passent d'abord ; les nouvelles viennent à tour de rôle de chaque matière, dans
-  // l'ordre des chapitres. S'il en manque, on avance sur les prochaines révisions.
-  function pickDaily(subjects, n) {
-    var today = todayStr(), due = [], later = [], news = [], fresh = [];
-    subjects.forEach(function (items) {
-      var unseen = [];
-      items.forEach(function (it) {
-        if (!isSeen(it.card)) unseen.push(it);
-        else (it.card.srs.due <= today ? due : later).push(it);
-      });
-      fresh.push(unseen);
+  function flatten(lists) {
+    return [].concat.apply([], lists);
+  }
+
+  function deckItems(deck) {
+    if (!deck) return [];
+    ensureSrs(deck);
+    return cardsOfType(deck, "classic").map(function (c) { return { card: c, deckId: deck.id }; });
+  }
+
+  // due : à revoir, les moins bien sues d'abord ; later : vues, à revoir plus tard ;
+  // fresh : jamais vues, dans l'ordre du paquet.
+  function sortItems(items) {
+    var today = todayStr(), due = [], later = [], fresh = [];
+    items.forEach(function (it) {
+      (!isSeen(it.card) ? fresh : it.card.srs.due <= today ? due : later).push(it);
     });
-    fresh = shuffle(fresh);
-    var longest = Math.max.apply(null, [0].concat(fresh.map(function (l) { return l.length; })));
-    for (var i = 0; i < longest && news.length < n; i++) {
-      fresh.forEach(function (l) { if (l[i]) news.push(l[i]); });
-    }
     var byDue = function (a, b) { return a.card.srs.due < b.card.srs.due ? -1 : a.card.srs.due > b.card.srs.due ? 1 : 0; };
-    due = shuffle(due).sort(function (a, b) { return a.card.srs.box - b.card.srs.box || byDue(a, b); });
-    later = shuffle(later).sort(byDue);
-    var nNew = Math.min(news.length, Math.max(Math.ceil(n * 0.4), n - due.length));
-    var picked = due.slice(0, n - nNew).concat(news.slice(0, nNew));
-    return shuffle(picked.concat(later.slice(0, n - picked.length)));
+    return {
+      due: shuffle(due).sort(function (a, b) { return a.card.srs.box - b.card.srs.box || byDue(a, b); }),
+      later: shuffle(later).sort(byDue),
+      fresh: fresh
+    };
   }
 
-  function startDaily(n, deckId) {
+  // Séance en vrac : six révisions pour quatre nouvelles fiches, prises dans les matières
+  // les moins vues. S'il en manque, on avance sur les prochaines révisions.
+  function pickDaily(groups, n) {
+    var all = sortItems(flatten(groups)), news = [];
+    var lists = shuffle(groups).map(function (g) { return { fresh: sortItems(g).fresh, total: g.length }; });
+    while (news.length < n) {
+      lists = lists.filter(function (l) { return l.fresh.length; });
+      if (!lists.length) break;
+      news.push(lowest(lists, function (l) { return -l.fresh.length / l.total; }).fresh.shift());
+    }
+    var nNew = Math.min(news.length, Math.max(Math.ceil(n * 0.4), n - all.due.length));
+    var picked = all.due.slice(0, n - nNew).concat(news.slice(0, nNew));
+    return shuffle(picked.concat(all.later.slice(0, n - picked.length)));
+  }
+
+  // Séance à thème : le chapitre d'abord, puis trois révisions d'ailleurs, pour que rien
+  // ne s'oublie. Dosage réglé par simulation : tout le brevet est vu avant mars si on
+  // travaille quatre jours sur cinq.
+  var THEME_NEW = 5, THEME_REVIEWS = 3;
+
+  function pickTheme(subject, deck, n) {
+    var own = subject.chapters.map(chapterDeck).filter(Boolean).map(function (d) { return d.id; });
+    var theme = sortItems(deckItems(deck));
+    var others = sortItems(flatten(dailySubjects()).filter(function (it) { return it.deckId !== deck.id; }));
+    var nTheme = n - Math.min(THEME_REVIEWS, others.due.length);
+    var nNew = Math.min(theme.fresh.length, Math.max(THEME_NEW, nTheme - theme.due.length));
+    var main = theme.due.slice(0, nTheme - nNew).concat(theme.fresh.slice(0, nNew));
+    main = main.concat(theme.later.slice(0, nTheme - main.length));
+    others.due.forEach(function (it) { it.aside = true; });
+    // Chapitre trop court : on entame le suivant dans la même matière.
+    var next = others.fresh.filter(function (it) { return own.indexOf(it.deckId) !== -1; });
+    return shuffle(main).concat(others.due.concat(next, others.later).slice(0, n - main.length));
+  }
+
+  // Sans parcours, ou en bonus une fois la journée validée.
+  function startDaily(n) {
+    beginSession(pickDaily(dailySubjects(), n || DAILY_GOAL), null);
+  }
+
+  // Une étape de la tournée : un chapitre d'une matière, ou la séance en vrac.
+  function startStep(id, index, test) {
+    if (id === MIX) {
+      beginSession(pickDaily(dailySubjects(), DAILY_GOAL), { id: MIX, kind: stepKind(MIX) });
+      return;
+    }
+    var subject = findSubject(id), chapter = subject.chapters[index], deck = chapterDeck(chapter);
+    if (!deck) { joinPath(progress.path); return; } // paquet supprimé : on le remet
+    if (test) delete progress.skipped[chapter.deck]; // contrôle prévu : il a été vu en classe
+    beginSession(pickTheme(subject, deck, DAILY_GOAL), { id: id, chapter: chapter, kind: stepKind(id, chapter, test) });
+  }
+
+  function beginSession(items, step) {
     var today = todayStr();
-    var items = pickDaily(dailySubjects(deckId), n || DAILY_GOAL);
     if (!items.length) { toast("Aucune fiche à réviser. Ajoute un paquet ou un chapitre."); return; }
     items.forEach(function (it) { it.counts = !isSeen(it.card) || it.card.srs.due <= today; });
     session = {
-      mode: "daily", items: items, index: 0, planned: items.length,
-      score: 0, learned: 0, missed: 0, won: null
+      mode: "daily", step: step, items: items, index: 0, planned: items.length,
+      score: 0, learned: 0, missed: 0, won: null, tourDone: false
     };
     save();
     openDaily();
@@ -2582,7 +2837,7 @@
     view = "daily";
     var s = session, item = s.items[s.index], card = item.card, answered = s.good !== null;
     var deck = findDeck(item.deckId), at = chapterOf(deck);
-    var label = item.retry ? "On la retente" : at ? at.subject.name + ", " + at.chapter.name : deck.name;
+    var label = item.retry ? "On la retente" : (item.aside ? "Révision éclair : " : "") + (at ? at.subject.name + ", " + at.chapter.name : deck.name);
 
     var html = '<div class="session"><div class="session-top">' +
       '<button class="close-btn" aria-label="Quitter la séance" onclick="App.goHome()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5L19 19M19 5L5 19"/></svg></button>' +
@@ -2650,6 +2905,8 @@
       else { s.missed++; s.items.push({ card: card, deckId: item.deckId, retry: true }); }
       save();
       s.won = countAnswer() || s.won;
+      // Validée dès la dernière question prévue, avant les fiches à retenter.
+      if (s.step && s.index === s.planned - 1) finishStep(s.step);
     }
     renderDaily();
   }
@@ -2663,28 +2920,36 @@
   function renderDailyEnd() {
     view = "daily-end";
     var s = session;
-    s.won = markDay() || s.won;
-    var n = streak(), won = s.won;
+    var path = currentPath();
+    if (!path) s.won = markDay() || s.won;
+    var n = streak(), won = s.won, lit = progress.days[todayStr()] === "done";
+    var left = path && s.step && s.step.kind !== "bonus" ? stepsLeft() : [];
     var say = s.score + (s.score > 1 ? " bonnes réponses" : " bonne réponse") + " sur " + s.planned + "." +
       (s.learned ? " " + plural(s.learned, "fiche") + " de plus que tu sais vraiment." : "") +
       (s.missed ? (s.missed > 1 ? " Les ratées reviennent demain." : " La ratée revient demain.") : "");
+    var tourLine = s.tourDone ? "Tournée finie : une banane pour Titi !"
+      : left.length ? stepName(s.step.id) + ", c'est fait. Il reste : " + left.map(stepName).join(", ") + "."
+      : !lit ? "C'était du bonus : le réverbère du jour attend toujours sa séance." : "";
     var nextHat = window.HATS.filter(function (h) { return h.days > progress.best; })[0];
     var hatLine = won && won.hat ? won.hat.name + " : gagné !"
       : nextHat ? "Encore " + plural(nextHat.days - n, "jour") + " pour " + nextHat.name.charAt(0).toLowerCase() + nextHat.name.slice(1)
       : "Tu as gagné tous les chapeaux.";
 
-    appEl.innerHTML = '<section class="hero end"><div class="end-scene">' + roofsSvg() + lampSvg(LAMP_LIT) +
+    appEl.innerHTML = '<section class="hero end"><div class="end-scene">' + roofsSvg() + lampSvg(lit ? LAMP_LIT : LAMP_OFF) +
       window.drawMascot("titi", "proud", progress.hat) + '</div><div class="hero-main">' +
       '<h1>' + (won ? n > 1 ? n + " jours d'affilée" : "Premier réverbère allumé" : "Encore une de faite") + '</h1><p>' + esc(say) + '</p>' +
       (won && won.freeze ? '<p>Sept jours de suite : tu gagnes un joker.</p>' : '') +
+      (tourLine ? '<p class="tour-line">' + (s.tourDone ? bananaSvg() : "") + '<span>' + esc(tourLine) + '</span></p>' : '') +
       '<div class="hats-panel"><strong>' + esc(hatLine) + '</strong>' + hatsHtml(3) + '</div>' +
       (remindersSupported() && !remindersOn() && Notification.permission !== "denied"
         ? '<div class="hats-panel"><strong>Je te préviens demain ?</strong><div class="row">' + REMINDER_HOURS.map(function (h) {
           return '<button class="btn" onclick="App.enableReminders(' + h + ')">À ' + h + ' h</button>';
         }).join("") + '</div></div>'
         : '') +
-      '<button class="big-btn" onclick="App.goHome()">File, à demain</button>' +
-      '<button class="link-btn" onclick="App.startDaily(5)">Encore cinq, pour la route</button></div></section>';
+      (lit ? '<button class="big-btn" onclick="App.goHome()">File, à demain</button>' +
+        '<button class="link-btn" onclick="App.startDaily(5)">Encore cinq, pour la route</button>'
+        : '<button class="big-btn" onclick="App.openChoice()">Allumer le réverbère du jour</button>' +
+        '<button class="link-btn" onclick="App.goHome()">Plus tard</button>') + '</div></section>';
     window.scrollTo(0, 0);
   }
 
@@ -2733,7 +2998,7 @@
     });
     html += '</div><div class="chapters">';
     subject.chapters.forEach(function (c, i) {
-      var deck = chapterDeck(c), st = deckStats([deck]), skipped = progress.skipped[c.deck];
+      var deck = chapterDeck(c), st = deckStats([deck]), skipped = isPaused(c);
       html += '<button class="chapter' + (skipped ? " skipped" : "") + '" onclick="App.openChapter(\'' + subject.id + '\',' + i + ')">' +
         lampSvg(st.total && st.known === st.total ? LAMP_LIT : LAMP_OFF) +
         '<span class="chapter-name">' + esc(c.name) + '</span>' + (deck ? masteryBar(st) : '<span></span>') +
@@ -2745,8 +3010,20 @@
       (last ? " Dernière note : <strong>" + formatMark(last.mark) + "</strong>, meilleure : <strong>" + formatMark(last.best) + "</strong>." : "") +
       '</p></div><button class="big-btn" onclick="App.openExam(\'' + subject.id + '\')">' + (last ? "Repasser l'épreuve" : "Voir l'épreuve") + '</button></div>';
     if (path.goal) html += '<div class="street-end"><strong>' + esc(path.goal.name) + '</strong><span>' + esc(path.goal.when) + '</span></div>';
-    appEl.innerHTML = html + '</section>';
+    appEl.innerHTML = html + '</section>' + pausesHtml();
     window.scrollTo(0, 0);
+  }
+
+  // Toutes les pauses en cours, toutes matières confondues : visibles d'un coup d'œil par les parents.
+  function pausesHtml() {
+    var lines = "";
+    currentPath().subjects.forEach(function (s) {
+      s.chapters.filter(isPaused).forEach(function (c) {
+        var pause = progress.skipped[c.deck];
+        lines += '<li><strong>' + esc(s.name + ", " + c.name) + '</strong> : depuis le ' + dayMonth(pause.since) + ", jusqu'au " + dayMonth(pause.until) + '</li>';
+      });
+    });
+    return lines && '<section class="card pauses"><h2>Chapitres en pause</h2><p>Pas encore vus en classe : ils ne sortent ni dans les séances ni dans les épreuves.</p><ul>' + lines + '</ul></section>';
   }
 
   function renderChapter(subjectId, index) {
@@ -2758,23 +3035,35 @@
     if (!deck) { joinPath(progress.path); return; } // paquet supprimé : on le remet
     session = null;
     view = "chapter";
-    var st = deckStats([deck]), skipped = progress.skipped[chapter.deck], at = "'" + subjectId + "'," + index;
+    var st = deckStats([deck]), skipped = isPaused(chapter), at = "'" + subjectId + "'," + index;
+    var bonus = progress.days[todayStr()] !== "done" && stepKind(subjectId, chapter) === "bonus";
     appEl.innerHTML = '<button class="btn ghost small" onclick="App.openPath(\'' + subjectId + '\')">← ' + esc(path.title) + '</button>' +
       '<section class="card mt"><p class="session-label">' + esc(subject.name) + '</p><h1>' + esc(chapter.name) + '</h1>' +
       '<p class="subtitle">' + st.known + (st.known > 1 ? " fiches sues" : " fiche sue") + " sur " + st.total + ", " + st.started + " en cours.</p>" + masteryBar(st) +
-      '<div class="row mt"><button class="big-btn blue" onclick="App.startDaily(' + DAILY_GOAL + ',\'' + deck.id + '\')">Dix questions sur ce chapitre</button></div>' +
+      '<div class="row mt"><button class="big-btn blue" onclick="App.startStep(' + at + ')">Dix questions sur ce chapitre</button></div>' +
+      (bonus ? '<p class="hint">En bonus : cette séance n\'allumera pas le réverbère du jour, car ' +
+        (skipped ? "le chapitre est en pause" : tour().done.indexOf(subjectId) !== -1 ? "cette matière est déjà faite dans ta tournée" : "ce chapitre est déjà parcouru") + '.</p>' : '') +
       '<div class="row mt"><button class="btn" onclick="App.openDeck(\'' + deck.id + '\')">Voir les fiches et les autres jeux</button>' +
       '<button class="btn" onclick="App.toggleChapter(' + at + ')">' + (skipped ? "Je l'ai vu en classe, on y va" : "Pas encore vu en classe") + '</button></div>' +
-      '<p class="hint">' + (skipped ? "Ce chapitre est en pause : il n'apparaît ni dans la séance du jour ni dans les épreuves." : "Un chapitre mis en pause n'apparaît plus dans la séance du jour ni dans les épreuves.") + '</p></section>';
+      '<p class="hint">' + (skipped ? "En pause jusqu'au " + dayMonth(progress.skipped[chapter.deck].until) + " : il ne sort ni dans les séances ni dans les épreuves."
+        : "Une pause dure trois semaines. Ensuite, Titi demande si tu l'as vu en classe.") + '</p></section>';
     window.scrollTo(0, 0);
   }
 
   function toggleChapter(subjectId, index) {
-    var subject = currentPath().subjects.filter(function (s) { return s.id === subjectId; })[0];
-    var key = subject.chapters[index].deck;
-    if (progress.skipped[key]) delete progress.skipped[key]; else progress.skipped[key] = true;
-    saveProgress();
+    answerPause(subjectId, index, isPaused(findSubject(subjectId).chapters[index]));
     renderChapter(subjectId, index);
+  }
+
+  // seen : le chapitre a été vu en classe ; sinon, il part (ou repart) en pause.
+  function answerPause(subjectId, index, seen) {
+    var subject = findSubject(subjectId), key = subject.chapters[index].deck, old = progress.skipped[key];
+    if (seen) delete progress.skipped[key];
+    else if (activeChapters(subject).length < 2) {
+      toast("Garde au moins un chapitre ouvert dans cette matière.");
+      return;
+    } else progress.skipped[key] = newPause(old && old.since);
+    saveProgress();
   }
 
   /* ---------------- Épreuves : brevet blanc et grand défi ---------------- */
@@ -2789,7 +3078,7 @@
 
   // Tire les questions à tour de rôle dans chaque chapitre, pour tous les couvrir.
   function pickExam(subject) {
-    var lists = subject.chapters.filter(function (c) { return !progress.skipped[c.deck]; }).map(function (c) {
+    var lists = activeChapters(subject).map(function (c) {
       var deck = chapterDeck(c);
       return deck ? shuffle(quizCards(deck)) : [];
     });
@@ -2811,11 +3100,17 @@
       '<section class="card exam-intro mt">' + window.drawMascot("chouquette", "happy", "") + '<div><p class="session-label">' + esc(path.exam.name) + '</p><h1>' + esc(subject.name) + '</h1>' +
       (n ? '<ul><li>' + plural(n, "question") + ', ' + EXAM_MINUTES + ' minutes, une note sur 20.</li><li>Pas de correction avant la fin, mais tu peux revenir en arrière.</li>' +
         (subject.examNote ? '<li>' + esc(subject.examNote) + '</li>' : '') +
-        '<li>Les questions ratées reviendront dans tes prochaines séances.</li></ul>' +
+        '<li>Les questions ratées reviendront dans tes prochaines séances.</li>' +
+        '<li>' + (examCounts(subject) ? "Elle compte pour ta tournée et allume le réverbère du jour." : "En bonus : cette matière est déjà faite dans ta tournée.") + '</li></ul>' +
         (subject.examDay && subject.examDay > todayStr() ? '<p>Le jour prévu est ' + shortDate(subject.examDay) + '. Tu peux déjà faire une répétition.</p>' : '') +
         '<button class="big-btn blue" onclick="App.startExam(\'' + subject.id + '\')">Commencer</button>'
         : '<p>Tous les chapitres sont en pause : remets-en au moins un pour passer l\'épreuve.</p>') + '</div></section>';
     window.scrollTo(0, 0);
+  }
+
+  // Une épreuve vaut la séance de sa matière dans la tournée ; le jour prévu, elle compte toujours.
+  function examCounts(subject) {
+    return subject.examDay === todayStr() || stepsLeft().indexOf(subject.id) !== -1;
   }
 
   function startExam(subjectId) {
@@ -2878,7 +3173,7 @@
   }
 
   function finishExam() {
-    var s = session, today = todayStr(), score = 0;
+    var s = session, today = todayStr(), score = 0, answered = 0;
     if (s.finished) return;
     s.finished = true;
     clearInterval(s.timer);
@@ -2887,11 +3182,12 @@
       var pick = s.picks[i] === null ? null : s.choices[i][s.picks[i]], good = pick === card.answer;
       if (good) score++; else s.wrong.push({ card: card, pick: pick });
       if (!good || !isSeen(card) || card.srs.due <= today) applyLeitner(card, good);
-      if (pick !== null) s.won = countAnswer() || s.won;
+      if (pick !== null) { answered++; countAnswer(); }
     });
     save();
     var mark = Math.round(score / s.cards.length * 40) / 2, old = progress.exams[s.key];
     progress.exams[s.key] = { mark: mark, best: Math.max(mark, old ? old.best : 0), date: today };
+    if (answered >= Math.min(DAILY_GOAL, s.cards.length) && examCounts(findSubject(s.subjectId))) finishStep({ id: s.subjectId, kind: "tour" });
     saveProgress();
     renderExamEnd(mark, old);
   }
@@ -2908,6 +3204,7 @@
       '<div><h1>' + formatMark(mark) + '</h1><p>' + esc(say) + '</p>' +
       (old ? '<p class="counter">La fois d\'avant : ' + formatMark(old.mark) + '</p>' : '') +
       (s.won ? '<p class="counter">Et ton réverbère du jour est allumé.</p>' : '') +
+      (s.tourDone ? '<p class="counter">Tournée finie : une banane pour Titi !</p>' : '') +
       '<div class="row mt"><button class="btn primary" onclick="App.openPath(\'' + s.subjectId + '\')">Retour au parcours</button></div></div></section>';
     if (s.wrong.length) {
       html += '<section class="card mt"><h2>La correction</h2>';
@@ -2935,7 +3232,7 @@
     var me = profiles.filter(function (p) { return p.id === activeProfile; })[0];
     var path = currentPath();
     var html = '<h1>' + esc(profileName(me)) + '</h1>' +
-      '<p class="subtitle">Record : ' + plural(progress.best, "jour") + " d'affilée. Parcours : " + (path ? esc(path.name) : "aucun") + '.</p>' +
+      '<p class="subtitle">Record : ' + plural(progress.best, "jour") + " d'affilée. " + (progress.bananas ? "Tournées finies : " + progress.bananas + ". " : "") + "Parcours : " + (path ? esc(path.name) : "aucun") + '.</p>' +
       '<section class="card"><h2>Les chapeaux de Titi</h2>' + hatsHtml(0) + '</section>' +
       '<section class="card"><h2>Mon parcours</h2><div class="row">';
     Object.keys(window.PATHS).forEach(function (id) {
@@ -3059,7 +3356,7 @@
 
   // Onglet allumé pour chaque vue ; une vue absente est une partie en cours (plein écran sur mobile).
   var TAB_OF = {
-    today: "today", welcome: "today", path: "path", chapter: "path", "exam-intro": "path", "exam-end": "path",
+    today: "today", welcome: "today", choice: "today", path: "path", chapter: "path", "exam-intro": "path", "exam-end": "path",
     home: "decks", deck: "decks", "deck-form": "decks", "card-form": "decks", me: "me"
   };
 
@@ -3078,6 +3375,8 @@
   // Change d'onglet, après confirmation si on abandonne une partie à plusieurs ou une épreuve.
   function goTo(render) {
     if (session && session.mode === "exam" && !session.finished && !confirm("Quitter l'épreuve ? Tes réponses seront perdues.")) return;
+    var step = session && session.step;
+    if (step && step.kind !== "bonus" && !step.finished && session.index && !confirm("Quitter la séance ? Il faut la finir pour allumer le réverbère.")) return;
     if (multi || view === "join") leaveMulti();
     if (!multi) render();
   }
@@ -3109,6 +3408,9 @@
     leavePath: leavePath,
     openChapter: renderChapter,
     toggleChapter: toggleChapter,
+    answerPause: function (subjectId, index, seen) { answerPause(subjectId, index, seen); renderToday(); },
+    openChoice: renderChoice,
+    startStep: startStep,
     startDaily: startDaily,
     answerDaily: answerDaily,
     revealDaily: revealDaily,
