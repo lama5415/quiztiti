@@ -392,6 +392,90 @@
     return html + '<p class="hint">Le service de rappels garde l\'adresse de notification de l\'appareil, l\'heure choisie, le fuseau horaire et le dernier jour fait. Ni prénom, ni résultats.</p></section>';
   }
 
+  /* ---------------- « Explique-moi mieux » et aide d'une IA ---------------- */
+
+  // prefill : la question tient dans le lien. Sinon il faut la coller. Dans les deux cas elle est copiée.
+  var AIS = {
+    chatgpt: { name: "ChatGPT", url: "https://chatgpt.com/?q=", prefill: true },
+    gemini: { name: "Gemini", url: "https://gemini.google.com/app" }
+  };
+  var details = {}; // explications détaillées du parcours, par question (dossier explications/)
+  var detailsPath = "";
+
+  function loadDetails() {
+    var id = progress.path;
+    if (!id || id === detailsPath || !window.fetch) return;
+    detailsPath = id;
+    fetch("explications/" + id + ".json").then(function (r) {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    }).then(function (data) {
+      if (detailsPath === id) details = data;
+    }).catch(function () {
+      if (detailsPath === id) detailsPath = ""; // on réessaiera au prochain passage par l'accueil
+    });
+  }
+
+  // Sous une correction. picked : la réponse choisie, ou null si l'élève ne savait pas.
+  function helpHtml(card, picked) {
+    var d = details.hasOwnProperty(card.question) ? details[card.question] : null;
+    if (!d) return aiHtml(card, picked);
+    var part = function (title, text) {
+      return text ? '<h3>' + title + '</h3><p>' + escFr(text) + '</p>' : "";
+    };
+    return '<details class="more"><summary>Explique-moi mieux</summary><div class="more-body">' +
+      part("Comprendre", d.comprendre) + part("Par exemple", d.exemple) + part("Pour retenir", d.retenir) + part("Le piège", d.piege) +
+      aiHtml(card, picked) + '</div></details>';
+  }
+
+  // Ni prénom ni résultats : seulement la classe, la question et les réponses.
+  function aiPrompt(card, picked) {
+    var path = currentPath();
+    return (path ? "Je suis en " + path.level + (progress.path === "brevet" ? " et je prépare le brevet." : ".") : "Je révise mon cours.") +
+      " Question : « " + card.question + " »" +
+      (picked === null ? " Je ne savais pas répondre." : picked !== card.answer ? " J'ai répondu : « " + picked + " »." : "") +
+      " La bonne réponse est : « " + card.answer + " »." +
+      " Explique-moi pourquoi, simplement et en moins de 150 mots, avec un exemple." +
+      " Ensuite, pose-moi une question du même genre et attends ma réponse avant de me corriger.";
+  }
+
+  function aiHtml(card, picked) {
+    var ai = AIS[progress.ai];
+    if (!ai) return "";
+    var text = aiPrompt(card, picked);
+    return '<div class="ask-ai"><a class="btn" target="_blank" rel="noopener noreferrer" href="' + esc(ai.url + (ai.prefill ? encodeURIComponent(text) : "")) +
+      '" data-prompt="' + esc(text) + '" onclick="App.copyPrompt(this)">Demander à ' + ai.name + '</a>' +
+      '<small>' + (ai.prefill ? "Ta question est aussi copiée : si elle n'apparaît pas, colle-la." : "Ta question est copiée : il ne reste qu'à la coller.") +
+      ' Une IA peut se tromper, compare avec ton cours.</small></div>';
+  }
+
+  // Le lien s'ouvre tout seul ; ici on copie seulement la question.
+  function copyPrompt(link) {
+    var text = link.getAttribute("data-prompt");
+    var byHand = function () { link.nextSibling.textContent = "La copie n'a pas marché. Sélectionne ce texte et copie-le : " + text; };
+    if (!navigator.clipboard) { byHand(); return; }
+    navigator.clipboard.writeText(text).catch(byHand);
+  }
+
+  function aiSettingsHtml() {
+    var html = '<section class="card"><h2>Demander à une IA</h2>' +
+      '<p>Après une réponse, un bouton peut ouvrir une IA avec la question déjà prête, pour aller plus loin. C\'est à un parent de choisir.</p><div class="row mt">' +
+      '<button class="btn' + (progress.ai ? "" : " primary") + '" onclick="App.setAi(\'\')">Éteint</button>';
+    Object.keys(AIS).forEach(function (id) {
+      html += '<button class="btn' + (progress.ai === id ? " primary" : "") + '" onclick="App.setAi(\'' + id + '\')">' + AIS[id].name + '</button>';
+    });
+    return html + '</div><p class="hint">ChatGPT demande d\'avoir 13 ans et l\'accord d\'un parent. Gemini demande sans doute 15 ans en France, ou un compte enfant autorisé avec Family Link. ' +
+      'QuizTiti transmet la classe, la question et les réponses, jamais le prénom ni les résultats.</p></section>';
+  }
+
+  function setAi(id) {
+    var y = window.scrollY;
+    progress.ai = id;
+    saveProgress();
+    renderMe();
+    window.scrollTo(0, y);
+  }
+
   /* ---------------- Export / Import ---------------- */
 
   function downloadJson(filename, data) {
@@ -932,7 +1016,7 @@
       '<div class="study-card">' +
       '<div class="question">' + esc(card.question) + '</div>' +
       (s.revealed ? '<div class="answer">' + esc(card.answer) + '</div>' +
-        (card.explanation ? '<p class="explanation">' + esc(card.explanation) + '</p>' : '') : '') +
+        (card.explanation ? '<p class="explanation">' + esc(card.explanation) + '</p>' : '') + helpHtml(card, card.answer) : '') +
       '</div>' +
       '<div class="study-actions">' +
       (s.revealed
@@ -1088,7 +1172,7 @@
 
     if (answered) {
       html += '<div class="feedback ' + (good ? 'good">Bonne réponse !' : 'bad">Ce n\'est pas ça.') + '</div>' +
-        (card.explanation ? '<p class="explanation">' + esc(card.explanation) + '</p>' : '');
+        (card.explanation ? '<p class="explanation">' + esc(card.explanation) + '</p>' : '') + helpHtml(card, s.choices[s.picked]);
     } else if (s.hintShown) {
       html += '<p class="quiz-hint">💡 ' + esc(card.hint) + '</p>';
     }
@@ -2146,7 +2230,8 @@
       hat: "gavroche", exams: {},
       skipped: {}, // chapitres en pause, par paquet : { since, until }
       tours: {}, // tournée en cours, par parcours (voir « La tournée »)
-      bananas: 0 // tournées finies
+      bananas: 0, // tournées finies
+      ai: "" // IA choisie par un parent (voir AIS), "" = aucune
     };
   }
 
@@ -2176,6 +2261,7 @@
       Object.keys(t.last || {}).forEach(function (s) { p.tours[id].last[s] = String(t.last[s]); });
     });
     p.bananas = Math.max(Math.round(Number(raw.bananas)) || 0, 0);
+    if (AIS.hasOwnProperty(raw.ai)) p.ai = raw.ai;
     Object.keys(raw.exams || {}).forEach(function (k) {
       var e = raw.exams[k];
       if (e && typeof e.mark === "number" && typeof e.date === "string") p.exams[k] = { mark: e.mark, best: Number(e.best) || e.mark, date: e.date };
@@ -2570,6 +2656,7 @@
     session = null;
     useFreezes();
     if (progress.path === undefined) { renderWelcome(); return; }
+    loadDetails();
     view = "today";
     var path = currentPath(), today = todayStr(), done = !!progress.days[today], n = streak();
     var names = ["D", "L", "M", "M", "J", "V", "S"];
@@ -2856,6 +2943,7 @@
         window.drawMascot(s.good ? "titi" : "chouquette", s.good ? "proud" : "happy", s.good ? progress.hat : "") +
         '<strong>' + esc(s.line) + '</strong></div>' +
         (card.explanation ? '<p>' + escFr(card.explanation) + '</p>' : '') +
+        helpHtml(card, s.good ? card.answer : s.choices ? s.choices[s.picked] : null) +
         '<button class="big-btn blue" id="daily-next" onclick="App.nextDaily()">' + (s.index + 1 < s.items.length ? "Continuer" : "Terminer la séance") + '</button></div>';
     } else if (!s.choices) {
       html += '<div class="session-foot">' + (s.revealed
@@ -3212,7 +3300,7 @@
         html += '<div class="correction"><strong>' + escFr(w.card.question) + '</strong>' +
           '<span class="was">' + (w.pick === null ? "Pas de réponse" : "Ta réponse : " + escFr(w.pick)) + '</span>' +
           '<span class="is">Bonne réponse : ' + escFr(w.card.answer) + '</span>' +
-          (w.card.explanation ? '<p>' + escFr(w.card.explanation) + '</p>' : '') + '</div>';
+          (w.card.explanation ? '<p>' + escFr(w.card.explanation) + '</p>' : '') + helpHtml(w.card, w.pick) + '</div>';
       });
       html += '</section>';
     }
@@ -3247,7 +3335,7 @@
     html += '</div><label for="my-name">Mon prénom ou mon surnom</label><div class="guess-row"><input type="text" id="my-name" maxlength="20" autocomplete="off" value="' + esc(me.name) + '"><button class="btn" onclick="App.renameProfile()">Enregistrer</button></div>' +
       '<label for="new-name">Ajouter quelqu\'un</label><div class="guess-row"><input type="text" id="new-name" maxlength="20" autocomplete="off" placeholder="Son prénom"><button class="btn" onclick="App.addProfile()">Ajouter</button></div>' +
       '<p class="hint">Chacun a ses paquets, sa série et son parcours.' + (me.id ? ' <button class="text-btn" onclick="App.removeProfile()">Supprimer le profil ' + esc(profileName(me)) + '</button>' : '') + '</p></section>' +
-      remindersHtml() + installHtml() +
+      aiSettingsHtml() + remindersHtml() + installHtml() +
       '<section class="card"><h2>Changer d\'appareil</h2><p>La progression reste sur cet appareil. Pour la retrouver ailleurs, enregistre une sauvegarde ici, puis ouvre-la sur l\'autre.</p>' +
       '<div class="row mt"><button class="btn" onclick="App.exportBackup()">Enregistrer une sauvegarde</button><button class="btn" onclick="App.askImport()">Ouvrir une sauvegarde</button></div></section>';
     appEl.innerHTML = html;
@@ -3475,7 +3563,9 @@
     nextRiddle: nextRiddle,
     enableReminders: enableReminders,
     testReminder: testReminder,
-    disableReminders: disableReminders
+    disableReminders: disableReminders,
+    copyPrompt: copyPrompt,
+    setAi: setAi
   };
 
   // Un lien d'invitation (#kahoot=CODE) ouvre directement l'écran « Rejoindre ».

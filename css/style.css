@@ -328,6 +328,37 @@ textarea { resize: vertical; min-height: 70px; }
 
 .explanation { margin: 0; line-height: 1.5; white-space: pre-wrap; }
 
+/* ---------- « Explique-moi mieux » et aide d'une IA ---------- */
+
+.more { text-align: left; }
+.more summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 2px solid var(--accent);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--accent);
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+.more summary::-webkit-details-marker { display: none; }
+.more summary::after { content: ""; width: 8px; height: 8px; border: solid currentColor; border-width: 0 3px 3px 0; transform: translateY(-2px) rotate(45deg); }
+.more[open] summary::after { transform: translateY(2px) rotate(-135deg); }
+.more-body { margin-top: 10px; padding: 14px 16px 16px; border-radius: 16px; background: var(--surface); }
+.more-body h3 { margin: 14px 0 3px; color: var(--accent-dark); font-size: 1rem; }
+.more-body h3:first-child { margin-top: 0; }
+.more-body p { margin: 0; color: var(--text); line-height: 1.5; white-space: pre-line; }
+.ask-ai { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+.ask-ai .btn { text-decoration: none; }
+.ask-ai small { color: var(--muted); line-height: 1.4; user-select: text; }
+.more-body .ask-ai { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border); }
+.study-card .more, .study-card > .ask-ai, .explanation + .more, .explanation + .ask-ai, .feedback + .more { margin-top: 14px; }
+.verdict > .ask-ai small { color: inherit; }
+
 /* ---------- Quiz ---------- */
 
 .quiz-question { font-size: 1.2rem; font-weight: 600; white-space: pre-wrap; }

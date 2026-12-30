@@ -10,6 +10,8 @@ Une petite application web pour apprendre à partir de fiches question/réponse 
 - **Tournée** : dans un parcours, chaque matière passe une fois par tournée, plus une séance en vrac. L'élève choisit l'ordre, mais ne peut pas en sauter une. Un chapitre entièrement parcouru se ferme tant que la matière en a d'autres à découvrir ; ensuite, jamais deux fois de suite le même. Une fois par tournée, « J'ai un contrôle bientôt » permet de reprendre n'importe quel chapitre. Tournée finie : une banane pour Titi.
 - **Série et jokers** : chaque jour réussi allume un réverbère. Dans un parcours, seules les séances de la tournée et les épreuves comptent, et une fois le réverbère allumé tout est libre. Sans parcours, dix réponses dans n'importe quel mode suffisent. Un joker sauve un jour manqué ; on en gagne un tous les sept jours d'affilée (deux au maximum). À 3, 7, 14, 30 et 60 jours, Titi reçoit un nouveau chapeau.
 - **Parcours** : « La rue du Brevet » (3e) et « L'avenue de la 5e », décrits dans [`js/parcours.js`](js/parcours.js). Une fiche est « sue » à partir de la boîte 3 : deux réussites, à quelques jours d'écart. Un chapitre « pas encore vu en classe » se met en pause pour trois semaines, puis Titi repose la question ; les pauses en cours sont listées en bas de l'onglet « Parcours ».
+- **Explique-moi mieux** : après une réponse, chaque fiche des deux parcours propose une explication plus longue (comprendre, un exemple ou un moyen de retenir, le piège). Elle marche hors-ligne. Les textes sont dans [`explications/`](explications/), un fichier par parcours, rangés par question : si l'on modifie la question d'une fiche, il faut la modifier aussi là-bas.
+- **Demander à une IA** : éteint par défaut, à activer par un parent dans l'onglet « Moi », pour chaque profil. Un bouton ouvre alors ChatGPT ou Gemini après une réponse, avec un message prêt : la classe, la question, la réponse donnée et la bonne réponse, jamais le prénom. Le message est aussi copié, car Gemini n'accepte pas de question dans un lien.
 - **Brevet blanc et grand défi** : une épreuve par matière, 20 questions en 20 minutes, une note sur 20 et la correction à la fin. Le brevet blanc est prévu du 8 au 12 mars 2027 ; on peut répéter avant. Ce sont des QCM : ils ne remplacent pas un sujet rédigé.
 - **Profils et sauvegarde** : plusieurs enfants peuvent partager un appareil, chacun avec ses paquets et sa série. Une sauvegarde complète permet de passer d'un appareil à l'autre (onglet « Moi »).
 - **Paquets de fiches** : créez, renommez, supprimez des paquets ; ajoutez des fiches question/réponse. Chaque paquet a un **mode de révision** au choix : *libre* ou *espacée (Leitner)*.
@@ -63,7 +65,7 @@ Vous pouvez donc aussi préparer des paquets « à la main » (ou avec un script
 
 ## Publier une nouvelle version
 
-Les fichiers de l'application sont mis en cache pour marcher hors-ligne. Après une modification, augmentez le numéro de version à deux endroits : `CACHE` et les `?v=` dans [`sw.js`](sw.js), et les `?v=` dans [`index.html`](index.html).
+Les fichiers de l'application, explications comprises, sont mis en cache pour marcher hors-ligne. Après une modification, augmentez le numéro de version à deux endroits : `CACHE` et les `?v=` dans [`sw.js`](sw.js), et les `?v=` dans [`index.html`](index.html).
 
 La police [Bricolage Grotesque](https://github.com/ateliertriay/bricolage) (licence OFL) est servie avec le site, dans `css/fonts/`.
 
