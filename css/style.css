@@ -750,6 +750,7 @@ button.hat:enabled { cursor: pointer; }
 .path-line { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--border); }
 .path-line span { color: var(--muted); }
 .path-line strong { display: block; color: var(--text); }
+.path-line .text-btn { display: block; padding: 8px 0 2px; font-size: 0.9rem; }
 .path-line .btn { min-width: 92px; justify-content: center; }
 .path-line + .hint { margin-top: 12px; }
 .hero-main .lamp-note { font-size: .98rem; }

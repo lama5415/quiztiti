@@ -3610,11 +3610,13 @@
       '<section class="card"><h2>Les chapeaux de Titi</h2>' + hatsHtml(0) + '</section>' +
       '<section class="card"><h2>Mes parcours</h2><p>Tu peux en suivre plusieurs à la fois.</p>';
     Object.keys(window.PATHS).forEach(function (id) {
-      var on = progress.paths.indexOf(id) !== -1, name = esc(window.PATHS[id].name);
-      html += '<div class="path-line"><span><strong>' + name + '</strong> ' + (on ? "Suivi" : "Pas encore suivi") + '</span>' +
+      var on = progress.paths.indexOf(id) !== -1, name = esc(window.PATHS[id].name), work = pathWork(id);
+      html += '<div class="path-line"><span><strong>' + name + '</strong> ' + (on ? "Suivi" : work.any ? "Arrêté" : "Pas encore suivi") +
+        (work.cards.length ? ", " + plural(work.cards.length, "fiche") + " en route" : "") +
+        (work.any ? '<button class="text-btn" aria-label="Effacer les progrès de ' + name + '" onclick="App.erasePath(\'' + id + '\')">Effacer les progrès</button>' : '') + '</span>' +
         '<button class="btn' + (on ? "" : " primary") + '" aria-label="' + (on ? "Arrêter " : "Ajouter ") + name + '" onclick="App.togglePath(\'' + id + '\')">' + (on ? "Arrêter" : "Ajouter") + '</button></div>';
     });
-    html += '<p class="hint">Quand tu suis un parcours scolaire (brevet ou 5e), c\'est lui qui allume le réverbère du jour. Arrêter un parcours n\'efface rien : chaque paquet garde sa progression.</p></section>' +
+    html += '<p class="hint">Quand tu suis un parcours scolaire (brevet ou 5e), c\'est lui qui allume le réverbère du jour. Arrêter un parcours n\'efface rien : tu pourras le reprendre où tu en étais.</p></section>' +
       '<section class="card"><h2>Qui joue sur cet appareil ?</h2><div class="row">';
     profiles.forEach(function (p) {
       html += '<button class="btn' + (p === me ? " primary" : "") + '" onclick="App.switchProfile(\'' + p.id + '\')">' + esc(profileName(p)) + '</button>';
@@ -3661,6 +3663,42 @@
     if (id === activeProfile) return;
     localStorage.setItem(ACTIVE_KEY, id);
     location.reload();
+  }
+
+  // Ce qu'un profil a fait dans un parcours, suivi ou arrêté. Seuls comptent les paquets
+  // que le parcours a pris en charge (ref), pas un paquet perso qui porte le même nom.
+  function pathWork(id) {
+    var subjects = window.PATHS[id].subjects, keys = subjects.map(function (s) { return id + ":" + s.id; });
+    var names = flatten(subjects.map(function (s) { return s.chapters; })).map(function (c) { return c.deck; });
+    var has = function (map) { return function (k) { return map.hasOwnProperty(k); }; };
+    var work = {
+      cards: flatten(decks.filter(function (d) { return names.indexOf(d.ref) !== -1; }).map(function (d) { return d.cards; }))
+        .filter(function (c) { return c.srs && (c.srs.n > 0 || c.srs.box > 1); }),
+      exams: keys.filter(has(progress.exams)),
+      missions: keys.filter(has(progress.missions)),
+      pauses: names.filter(has(progress.skipped)),
+      tour: progress.tours[id]
+    };
+    work.any = work.cards.length + work.exams.length + work.missions.length + work.pauses.length > 0;
+    return work;
+  }
+
+  // Remet un parcours à zéro. La rue, les bananes et les chapeaux sont communs à tous : ils restent.
+  function erasePath(id) {
+    var work = pathWork(id), y = window.scrollY, name = window.PATHS[id].name;
+    var list = [[work.cards, "fiche commencée", "fiches commencées"], [work.exams, "note", "notes"], [work.missions, "mission réussie", "missions réussies"], [work.pauses, "chapitre en pause", "chapitres en pause"]]
+      .filter(function (l) { return l[0].length; }).map(function (l) { return l[0].length + " " + l[l[0].length > 1 ? 2 : 1]; }).join(", ");
+    if (!work.any || !confirm("Effacer les progrès de « " + name + " » ? " + list + ".\n\nOn ne pourra pas revenir en arrière. La série, les bananes et les chapeaux restent.")) return;
+    work.cards.forEach(function (c) { c.srs = { box: 1, due: todayStr() }; });
+    work.exams.forEach(function (k) { delete progress.exams[k]; });
+    work.missions.forEach(function (k) { delete progress.missions[k]; });
+    work.pauses.forEach(function (k) { delete progress.skipped[k]; });
+    delete progress.tours[id];
+    save();
+    saveProgress();
+    renderMe();
+    window.scrollTo(0, y);
+    toast("Progrès effacés : " + name + " repart de zéro.");
   }
 
   function removeProfile() {
@@ -3785,6 +3823,7 @@
     leavePath: leavePath,
     togglePath: togglePath,
     addPath: renderAddPath,
+    erasePath: erasePath,
     showPath: showPath,
     continueWith: continueWith,
     lightUp: function () { startOnLightingPath(); continueWith(progress.path); },
