@@ -395,9 +395,11 @@
   /* ---------------- « Explique-moi mieux » et aide d'une IA ---------------- */
 
   // prefill : la question tient dans le lien. Sinon il faut la coller. Dans les deux cas elle est copiée.
+  // adult : réservée aux adultes, on le demande avant de l'allumer.
   var AIS = {
     chatgpt: { name: "ChatGPT", url: "https://chatgpt.com/?q=", prefill: true },
-    gemini: { name: "Gemini", url: "https://gemini.google.com/app" }
+    gemini: { name: "Gemini", url: "https://gemini.google.com/app" },
+    claude: { name: "Claude", url: "https://claude.ai/new?q=", prefill: true, adult: true }
   };
   var details = {}; // explications détaillées du parcours, par question (dossier explications/)
   var detailsPath = "";
@@ -440,37 +442,40 @@
   }
 
   function aiHtml(card, picked) {
-    var ai = AIS[progress.ai];
-    if (!ai) return "";
+    if (!progress.ais.length) return "";
     var text = aiPrompt(card, picked);
-    return '<div class="ask-ai"><a class="btn" target="_blank" rel="noopener noreferrer" href="' + esc(ai.url + (ai.prefill ? encodeURIComponent(text) : "")) +
-      '" data-prompt="' + esc(text) + '" onclick="App.copyPrompt(this)">Demander à ' + ai.name + '</a>' +
-      '<small>' + (ai.prefill ? "Ta question est aussi copiée : si elle n'apparaît pas, colle-la." : "Ta question est copiée : il ne reste qu'à la coller.") +
-      ' Une IA peut se tromper, compare avec ton cours.</small></div>';
+    var html = '<div class="ask-ai" data-prompt="' + esc(text) + '"><strong>Demander à une IA</strong><div class="row">';
+    progress.ais.forEach(function (id) {
+      var ai = AIS[id];
+      html += '<a class="btn" target="_blank" rel="noopener noreferrer" href="' + esc(ai.url + (ai.prefill ? encodeURIComponent(text) : "")) +
+        '" onclick="App.copyPrompt(this)">' + ai.name + '</a>';
+    });
+    return html + '</div><small>Ta question est aussi copiée : si elle n\'apparaît pas, colle-la. Une IA peut se tromper, compare avec ton cours.</small></div>';
   }
 
   // Le lien s'ouvre tout seul ; ici on copie seulement la question.
   function copyPrompt(link) {
-    var text = link.getAttribute("data-prompt");
-    var byHand = function () { link.nextSibling.textContent = "La copie n'a pas marché. Sélectionne ce texte et copie-le : " + text; };
+    var box = link.closest(".ask-ai"), text = box.getAttribute("data-prompt");
+    var byHand = function () { box.querySelector("small").textContent = "La copie n'a pas marché. Sélectionne ce texte et copie-le : " + text; };
     if (!navigator.clipboard) { byHand(); return; }
     navigator.clipboard.writeText(text).catch(byHand);
   }
 
   function aiSettingsHtml() {
     var html = '<section class="card"><h2>Demander à une IA</h2>' +
-      '<p>Après une réponse, un bouton peut ouvrir une IA avec la question déjà prête, pour aller plus loin. C\'est à un parent de choisir.</p><div class="row mt">' +
-      '<button class="btn' + (progress.ai ? "" : " primary") + '" onclick="App.setAi(\'\')">Éteint</button>';
+      '<p>Après une réponse, un bouton peut ouvrir une IA avec la question déjà prête, pour aller plus loin. Allume celles que ce profil peut utiliser : pour un enfant, c\'est à un parent de choisir.</p><div class="row mt">';
     Object.keys(AIS).forEach(function (id) {
-      html += '<button class="btn' + (progress.ai === id ? " primary" : "") + '" onclick="App.setAi(\'' + id + '\')">' + AIS[id].name + '</button>';
+      var on = progress.ais.indexOf(id) !== -1;
+      html += '<button class="btn' + (on ? " primary" : "") + '" aria-pressed="' + on + '" onclick="App.toggleAi(\'' + id + '\')">' + AIS[id].name + (on ? " : allumé" : " : éteint") + '</button>';
     });
-    return html + '</div><p class="hint">ChatGPT demande d\'avoir 13 ans et l\'accord d\'un parent. Gemini demande sans doute 15 ans en France, ou un compte enfant autorisé avec Family Link. ' +
+    return html + '</div><p class="hint">ChatGPT demande d\'avoir 13 ans et l\'accord d\'un parent. Gemini demande sans doute 15 ans en France, ou un compte enfant autorisé avec Family Link. Claude est réservé aux adultes. ' +
       'QuizTiti transmet la classe, la question et les réponses, jamais le prénom ni les résultats.</p></section>';
   }
 
-  function setAi(id) {
-    var y = window.scrollY;
-    progress.ai = id;
+  function toggleAi(id) {
+    var on = progress.ais.indexOf(id) !== -1, y = window.scrollY;
+    if (!on && AIS[id].adult && !confirm(AIS[id].name + " est réservé aux personnes de 18 ans et plus. Ce profil est-il celui d'un adulte ?")) return;
+    progress.ais = Object.keys(AIS).filter(function (k) { return k === id ? !on : progress.ais.indexOf(k) !== -1; });
     saveProgress();
     renderMe();
     window.scrollTo(0, y);
@@ -2231,7 +2236,7 @@
       skipped: {}, // chapitres en pause, par paquet : { since, until }
       tours: {}, // tournée en cours, par parcours (voir « La tournée »)
       bananas: 0, // tournées finies
-      ai: "" // IA choisie par un parent (voir AIS), "" = aucune
+      ais: [] // IA allumées pour ce profil (voir AIS)
     };
   }
 
@@ -2261,7 +2266,9 @@
       Object.keys(t.last || {}).forEach(function (s) { p.tours[id].last[s] = String(t.last[s]); });
     });
     p.bananas = Math.max(Math.round(Number(raw.bananas)) || 0, 0);
-    if (AIS.hasOwnProperty(raw.ai)) p.ai = raw.ai;
+    // La première version ne gardait qu'une IA, dans « ai ».
+    var ais = Array.isArray(raw.ais) ? raw.ais : [raw.ai];
+    p.ais = Object.keys(AIS).filter(function (id) { return ais.indexOf(id) !== -1; });
     Object.keys(raw.exams || {}).forEach(function (k) {
       var e = raw.exams[k];
       if (e && typeof e.mark === "number" && typeof e.date === "string") p.exams[k] = { mark: e.mark, best: Number(e.best) || e.mark, date: e.date };
@@ -3565,7 +3572,7 @@
     testReminder: testReminder,
     disableReminders: disableReminders,
     copyPrompt: copyPrompt,
-    setAi: setAi
+    toggleAi: toggleAi
   };
 
   // Un lien d'invitation (#kahoot=CODE) ouvre directement l'écran « Rejoindre ».
