@@ -727,6 +727,280 @@ window.PATHS = {
     ]
   },
 
+  foot: {
+    name: "Le foot",
+    ordered: true,
+    intro: "Je débute et je découvre le foot.",
+    title: "La place du Ballon rond",
+    of: "du Ballon rond",
+    summary: "Les règles, le jeu, les grandes compétitions, et les champions à travers les âges, avec une étape sur les championnes et une sur les Français. Dès 10 ans.",
+    exam: { name: "Défi", when: "Quand tu te sens prêt" },
+    tips: "Voir des conseils",
+    subjects: [
+      {
+        id: "bases", name: "Premiers pas",
+        chapters: [
+          { file: "foot.json", deck: "Football · Le terrain et le match", name: "Le terrain et le match" },
+          { file: "foot.json", deck: "Football · Les règles du jeu", name: "Les règles du jeu" },
+          { file: "foot.json", deck: "Football · L'arbitre et les fautes", name: "L'arbitre et les fautes" }
+        ],
+        mission: {
+          name: "Sifflet en bouche",
+          time: "30 minutes",
+          need: "Un match à la télévision ou en vidéo, une feuille, un crayon, un bout de papier jaune et un rouge",
+          goal: "Décider avant l'arbitre, et voir combien de fois vous êtes d'accord.",
+          steps: [
+            { text: "Choisis un match et prépare deux colonnes : « d'accord » et « pas d'accord »." },
+            { text: "Coupe le son : les commentateurs te souffleraient la réponse." },
+            { text: "À chaque coup de sifflet, dis tout de suite ce que c'est : touche, corner, faute, hors-jeu ?" },
+            { text: "Regarde ce que l'arbitre fait, et coche la bonne colonne." },
+            { text: "Pour chaque faute, lève ton carton si tu en donnerais un. Et lui ?" },
+            { text: "Guette un geste d'avantage : les deux bras tendus vers l'avant." },
+            { text: "Au bout de vingt minutes, compte. Au-dessus de sept sur dix, tu peux demander un sifflet à Noël." }
+          ],
+          notes: [
+            "Bras tendu sur le côté : il montre dans quel sens le ballon repart. Bras levé tout droit : coup franc indirect.",
+            "Pour le hors-jeu, arrête la vidéo au moment où la passe part, pas quand elle arrive.",
+            "Tu n'es pas d'accord avec lui ? Regarde le ralenti une seule fois. Lui n'en a pas toujours un.",
+            "Si tu changes d'avis après avoir revu l'action, bravo : c'est exactement ce que fait un bon arbitre vidéo."
+          ]
+        }
+      },
+      {
+        id: "jeu", name: "Balle au pied",
+        chapters: [
+          { file: "foot.json", deck: "Football · Les gestes", name: "Les gestes" },
+          { file: "foot.json", deck: "Football · Les postes", name: "Les postes" },
+          { file: "foot.json", deck: "Football · La tactique", name: "La tactique" }
+        ],
+        mission: {
+          name: "Cent touches de balle",
+          time: "30 minutes, trois fois dans la semaine",
+          need: "Un ballon, un mur solide ou un partenaire, quatre objets pour faire des plots, des chaussures de sport",
+          goal: "Devenir ami avec le ballon, un peu plus à chaque fois.",
+          steps: [
+            { text: "Échauffe-toi cinq minutes : trot, pas chassés, talons-fesses, petits sauts." },
+            { text: "Vingt passes contre le mur de l'intérieur du pied, dix de chaque côté. Combien reviennent droit sur toi ?" },
+            { text: "Vingt contrôles : arrête le ballon, puis oriente-le à droite ou à gauche dès la première touche." },
+            { text: "Pose quatre plots en ligne et slalome, d'abord en marchant, puis en trottinant." },
+            { text: "Jongle : note ton record. Laisse rebondir entre deux touches si tu débutes." },
+            { text: "À deux contre un, ou avec trois amis, jouez à garder le ballon en faisant des triangles." },
+            { text: "Finis par cinq tirs du mauvais pied. Ris, puis recommence." }
+          ],
+          notes: [
+            "Le ballon part de travers ? Regarde ton pied d'appui : il doit pointer vers la cible.",
+            "Le ballon rebondit loin de toi au contrôle ? Recule un peu le pied au moment où il arrive, comme si tu attrapais un œuf.",
+            "Pour jongler, garde la cheville ferme et frappe le ballon quand il est bas, à hauteur du genou.",
+            "Pas de têtes répétées à l'entraînement, surtout si tu es jeune. Et loin des fenêtres, pour tout le reste."
+          ]
+        }
+      },
+      {
+        id: "tournois", name: "Les grandes compétitions",
+        chapters: [
+          { file: "foot.json", deck: "Football · La Coupe du monde", name: "La Coupe du monde" },
+          { file: "foot.json", deck: "Football · Les clubs d'Europe", name: "Les clubs d'Europe" },
+          { file: "foot.json", deck: "Football · Le foot en France", name: "Le foot en France" }
+        ],
+        mission: {
+          name: "Ta Coupe du monde sur une table",
+          time: "un après-midi",
+          need: "Quatre à huit joueurs, une table, une boulette de papier ou un bouchon, des livres pour les buts, une grande feuille",
+          goal: "Organiser une vraie phase de groupes, avec un classement juste, puis une finale.",
+          steps: [
+            { text: "Chacun choisit un pays, et dessine son drapeau." },
+            { text: "Fixe la règle du jeu : on pousse la boulette d'une pichenette, chacun son tour, trois minutes par match." },
+            { text: "Dessine un tableau : joués, gagnés, nuls, perdus, buts pour, buts contre, différence, points." },
+            { text: "Dans un groupe de quatre, chacun rencontre les trois autres. Combien de matchs faut-il jouer ?" },
+            { text: "Mets le classement à jour après chaque match, à voix haute." },
+            { text: "Les deux premiers vont en finale. En cas d'égalité : prolongation d'une minute, puis tirs au but." },
+            { text: "Remets la coupe, chante l'hymne du vainqueur, et serre la main de tout le monde." }
+          ],
+          notes: [
+            "Un groupe de quatre, c'est six matchs. À huit joueurs, fais deux groupes, puis des demi-finales.",
+            "Victoire 3 points, nul 1 point, défaite 0. À égalité de points, regarde la différence de buts, puis les buts marqués.",
+            "Exemple : 5 buts marqués et 3 encaissés, ça donne +2.",
+            "Fais jouer les deux derniers matchs en même temps, si tu peux : c'est comme ça qu'on évite les petits arrangements."
+          ]
+        }
+      },
+      {
+        id: "circuit", name: "Le club et les coulisses",
+        chapters: [
+          { file: "foot.json", deck: "Football · Jouer en club", name: "Jouer en club" },
+          { file: "foot.json", deck: "Football · Les coulisses", name: "Les coulisses" },
+          { file: "foot.json", deck: "Football · Les autres foots", name: "Les autres foots" }
+        ],
+        mission: {
+          name: "Un dimanche au stade du coin",
+          time: "deux heures",
+          need: "Un match amateur près de chez toi, de quoi te couvrir, et un peu de monnaie pour la buvette",
+          goal: "Voir le foot de tout près, là où l'on entend les joueurs respirer.",
+          steps: [
+            { text: "Trouve un match de club dans ta ville ce week-end : l'affiche est souvent au stade, ou sur le site du club." },
+            { text: "Arrive vingt minutes avant, et regarde l'échauffement. Qui parle ? Qui rit ?" },
+            { text: "Choisis un poste, par exemple le milieu défensif, et suis ce joueur pendant dix minutes." },
+            { text: "Écoute : que crient les joueurs entre eux ? Note trois mots." },
+            { text: "Regarde l'arbitre. Il est peut-être seul, sans vidéo. Aurais-tu fait mieux ?" },
+            { text: "À la mi-temps, parle avec un bénévole de la buvette ou du bord du terrain. Que fait-il pour le club ?" },
+            { text: "En partant, demande comment on s'inscrit, pour jouer, arbitrer ou aider." }
+          ],
+          notes: [
+            "Les cris utiles : « seul ! » (tu as le temps), « ça vient ! » (attention, derrière toi), « une-deux ! » (redonne-la-moi), « monte ! » (la défense avance).",
+            "Un club amateur tient grâce à ses bénévoles : laver les maillots, tracer les lignes, conduire les jeunes, faire les crêpes.",
+            "La plupart des matchs amateurs sont gratuits, ou presque.",
+            "Les inscriptions se font surtout de juin à septembre, mais un club répond toujours à une question polie."
+          ]
+        }
+      },
+      {
+        id: "hier", name: "Les légendes d'hier",
+        chapters: [
+          { file: "foot.json", deck: "Football · La naissance du foot", name: "La naissance du foot" },
+          { file: "foot.json", deck: "Football · Les premières Coupes du monde", name: "Les premières Coupes du monde" },
+          { file: "foot.json", deck: "Football · De Pelé à Maradona", name: "De Pelé à Maradona" }
+        ],
+        mission: {
+          name: "Le musée de la famille",
+          time: "une heure",
+          need: "Quelqu'un de plus âgé que toi, de quoi noter, et de bonnes oreilles",
+          goal: "Recueillir un souvenir de foot avant qu'il ne se perde.",
+          steps: [
+            { text: "Choisis quelqu'un qui a connu le foot d'avant : un grand-parent, un voisin, une tante." },
+            { text: "Prépare cinq questions. La meilleure : « Où étais-tu, ce soir-là ? »" },
+            { text: "Demande son premier souvenir de match, puis son plus beau, puis le plus triste." },
+            { text: "Demande ce qui a changé : les stades, les maillots, la télévision, les filles sur le terrain." },
+            { text: "Cherche ensemble les images de ce match. Le souvenir était-il exact ?" },
+            { text: "Écris l'histoire en dix lignes, avec ses mots à lui ou à elle." },
+            { text: "Lis-la-lui. Puis range-la quelque part où quelqu'un la retrouvera." }
+          ],
+          notes: [
+            "Si la personne dit « je n'y connais rien », demande plutôt où elle était le 12 juillet 1998. Tout le monde a une réponse.",
+            "Quelques soirs qui font parler : Séville en 1982, Marseille en 1993, la finale 1998, celle de 2006, celle de 2018.",
+            "Un souvenir se trompe souvent sur les détails, et rarement sur l'émotion. Garde les deux.",
+            "Laisse des silences : c'est souvent après un silence que vient la meilleure phrase."
+          ]
+        }
+      },
+      {
+        id: "aujourdhui", name: "Les stars modernes",
+        chapters: [
+          { file: "foot.json", deck: "Football · Ronaldo et les artistes", name: "Ronaldo et les artistes" },
+          { file: "foot.json", deck: "Football · Messi et Ronaldo", name: "Messi et Ronaldo" },
+          { file: "foot.json", deck: "Football · Les étoiles d'aujourd'hui", name: "Les étoiles d'aujourd'hui" }
+        ],
+        mission: {
+          name: "Dix minutes sans regarder le ballon",
+          time: "un match",
+          need: "Un match à l'écran ou au stade, une feuille et un crayon",
+          goal: "Voir ce que les caméras ne montrent pas : ce que fait une star quand elle n'a pas la balle.",
+          steps: [
+            { text: "Choisis un joueur ou une joueuse que tu admires." },
+            { text: "Dessine un petit terrain sur ta feuille." },
+            { text: "Pendant dix minutes, ne regarde que cette personne, même si le ballon est ailleurs." },
+            { text: "Toutes les minutes, fais une croix sur ton terrain, là où elle se trouve." },
+            { text: "Compte combien de fois elle tourne la tête pour regarder autour d'elle." },
+            { text: "Que fait-elle quand son équipe perd le ballon ? Elle court, elle marche, elle râle ?" },
+            { text: "Regarde tes croix, et explique à quelqu'un ce que tu as compris." }
+          ],
+          notes: [
+            "Au stade, c'est plus facile : à la télévision, le joueur sort souvent de l'image. Choisis alors un milieu de terrain.",
+            "Les meilleurs milieux regardent autour d'eux plusieurs fois avant de recevoir le ballon. Ils savent déjà quoi en faire.",
+            "Sur tout un match, un joueur n'a le ballon qu'une à trois minutes. Le reste du temps, il se place.",
+            "Si toutes tes croix sont au même endroit, ce n'est pas forcément de la paresse : il fixe peut-être un défenseur."
+          ]
+        }
+      },
+      {
+        id: "championnes", name: "Les championnes",
+        chapters: [
+          { file: "foot.json", deck: "Football · Elles ont forcé la porte", name: "Elles ont forcé la porte" },
+          { file: "foot.json", deck: "Football · Les reines du ballon", name: "Les reines du ballon" },
+          { file: "foot.json", deck: "Football · Les championnes d'aujourd'hui", name: "Les championnes d'aujourd'hui" }
+        ],
+        mission: {
+          name: "Un match de championnes",
+          time: "deux heures",
+          need: "Un match de femmes, au stade, à la télévision ou en vidéo, et une feuille",
+          goal: "Regarder un match entier, choisir ta joueuse, et la faire connaître autour de toi.",
+          steps: [
+            { text: "Cherche le prochain match de la Première Ligue féminine, des Bleues ou de la Ligue des champions." },
+            { text: "Avant le coup d'envoi, trouve le nom de trois joueuses, leur poste et leur pays." },
+            { text: "Pendant le match, note la plus belle passe, le plus beau geste défensif et le plus bel arrêt." },
+            { text: "Choisis ta joueuse du match, et trouve deux raisons." },
+            { text: "Cherche son histoire : où a-t-elle commencé ? Avec qui ? Contre quel avis ?" },
+            { text: "Fais son affiche : un nom, un dessin, une phrase qui donne envie." },
+            { text: "Accroche-la quelque part où des gens passent." }
+          ],
+          notes: [
+            "Regarde le match pour lui-même, sans le comparer. On ne compare pas non plus un match de 1970 avec un match d'aujourd'hui.",
+            "Les places pour les matchs féminins sont souvent bon marché, et les joueuses prennent du temps pour les enfants.",
+            "Dans beaucoup d'histoires, tu trouveras la même phrase : « J'étais la seule fille de l'équipe. »",
+            "Prochain grand rendez-vous : la Coupe du monde au Brésil, à l'été 2027."
+          ]
+        }
+      },
+      {
+        id: "bleus", name: "Les Français",
+        chapters: [
+          { file: "foot.json", deck: "Football · De Kopa à Platini", name: "De Kopa à Platini" },
+          { file: "foot.json", deck: "Football · De 1998 à Zidane sélectionneur", name: "De 1998 à Zidane sélectionneur" },
+          { file: "foot.json", deck: "Football · Les Françaises", name: "Les Françaises" }
+        ],
+        mission: {
+          name: "Le onze de France de tous les temps",
+          time: "45 minutes",
+          need: "Une grande feuille, un crayon, et si possible quelqu'un de très sûr de lui",
+          goal: "Composer la meilleure équipe, avec des femmes et des hommes de toutes les époques, et la défendre.",
+          steps: [
+            { text: "Dessine un terrain et choisis ton dessin tactique : 4-3-3, 4-4-2 ou un autre." },
+            { text: "Place ton gardien ou ta gardienne, puis ta défense." },
+            { text: "Place ton milieu. Qui récupère ? Qui invente ? Il faut les deux." },
+            { text: "Place ton attaque. Attention : trois buteurs qui veulent le même ballon, ça fait des histoires." },
+            { text: "Il te faut au moins trois joueuses, et au moins trois époques différentes." },
+            { text: "Choisis ton capitaine et ton sélectionneur." },
+            { text: "Présente ton équipe en deux minutes. L'autre a le droit de poser trois questions vaches." }
+          ],
+          notes: [
+            "Une équipe possible, en 4-3-3 : Barthez ; Thuram, Renard, Blanc, Karchaoui ; Kanté, Platini, Zidane ; Le Sommer, Fontaine, Mbappé.",
+            "Compte bien : quatre, trois, trois, et le gardien. Onze.",
+            "Question vache classique : « Et qui défend, dans ton équipe ? » Prépare ta réponse.",
+            "Il manquera toujours quelqu'un. C'est le problème des pays qui ont eu de la chance."
+          ]
+        }
+      },
+      {
+        id: "tribune", name: "Briller en tribune",
+        chapters: [
+          { file: "foot.json", deck: "Football · Parler comme un commentateur", name: "Parler comme un commentateur" },
+          { file: "foot.json", deck: "Football · Les histoires à raconter", name: "Les histoires à raconter" },
+          { file: "foot.json", deck: "Football · L'esprit du jeu", name: "L'esprit du jeu" }
+        ],
+        mission: {
+          name: "Le match du dimanche",
+          time: "un après-midi",
+          need: "Un ballon, un bout de terrain, au moins six personnes de tous les âges, et quelqu'un pour commenter",
+          goal: "Organiser un vrai match, sans arbitre, où tout le monde s'amuse. Même le plus petit. Même mamie.",
+          steps: [
+            { text: "Trace le terrain avec des sacs ou des pulls, et fais des équipes équilibrées, pas des équipes de copains." },
+            { text: "Fixe trois règles simples ensemble : la taille des buts, les touches, le nombre de minutes." },
+            { text: "Pas d'arbitre : celui qui fait la faute le dit lui-même. Comme Klose." },
+            { text: "Nomme un commentateur au bord du terrain. Il doit placer lucarne, caviar, petit pont et mouiller le maillot." },
+            { text: "À la pause, mélange les équipes si le score est trop large." },
+            { text: "À la fin, tout le monde se serre la main, et chacun dit le plus beau geste d'un adversaire." },
+            { text: "Au goûter, raconte une histoire : le chien de 1962, la boîte à chaussures ou les 149 buts." }
+          ],
+          notes: [
+            "Pour équilibrer, une petite règle suffit : les plus forts ne tirent que du mauvais pied, ou il faut trois passes avant de marquer.",
+            "Une dispute ? On rejoue l'action. C'est plus rapide qu'une réunion.",
+            "Avec des petits ou des personnes âgées, joue au foot en marchant : interdit de courir, et tout le monde rit.",
+            "Tu as fini le parcours. Tu en sais maintenant plus que bien des gens qui crient devant leur télévision. Reste modeste."
+          ]
+        }
+      }
+    ]
+  },
+
   vin: {
     name: "Le vin",
     ordered: true,

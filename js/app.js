@@ -1,5 +1,5 @@
 /* QuizTiti — fiches question/réponse, quiz (QCM) et énigmes à indices progressifs,
-   avec une séance du jour, une série à ne pas casser et des parcours (brevet, 5e, informatique, philosophie, tennis, vin).
+   avec une séance du jour, une série à ne pas casser et des parcours (brevet, 5e, informatique, philosophie, tennis, foot, vin).
    Application 100 % statique : les données vivent dans le localStorage. */
 
 (function () {
@@ -2932,6 +2932,9 @@
     }
     if (progress.path === "tennis") {
       lines.push(who === "titi" ? "Mon revers est à deux mains et une queue." : "Titi s'entraîne à l'amortie. Avec une banane, ça s'entend.", "Dix questions, premier service. Tu as droit à deux balles.");
+    }
+    if (progress.path === "foot") {
+      lines.push(who === "titi" ? "Je joue gardien. Cinq membres, si on compte la queue." : "Titi joue gardien. Il arrête tout, sauf les bananes.", "Dix questions, et tu rentres au vestiaire. Pas de prolongation.");
     }
     if (progress.path === "vin") {
       lines.push(who === "titi" ? "On m'a confié une grappe pour la démonstration. J'ai mangé la démonstration." : "J'ai confié une grappe à Titi pour la démonstration. Il a mangé la démonstration.", "« Long en bouche » : ça marche aussi pour la banane.");

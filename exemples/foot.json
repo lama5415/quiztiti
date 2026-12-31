@@ -1,0 +1,3291 @@
+{
+  "format": "quiztiti-deck",
+  "version": 1,
+  "decks": [
+    {
+      "name": "Football · Le terrain et le match",
+      "description": "Le terrain, les buts, le ballon et l'horloge.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Combien de joueurs chaque équipe aligne-t-elle au coup d'envoi ?",
+          "answer": "11, avec le gardien",
+          "wrong": [
+            "9, avec le gardien",
+            "13, avec le gardien",
+            "15, avec le gardien"
+          ],
+          "hint": "On parle parfois du « onze de départ ».",
+          "explanation": "Dix joueurs de champ et un gardien. Les autres attendent sur le banc."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la longueur d'un grand terrain de foot ?",
+          "answer": "Environ 105 mètres",
+          "wrong": [
+            "Environ 50 mètres",
+            "Environ 75 mètres",
+            "Environ 200 mètres"
+          ],
+          "hint": "Un sprinteur mettrait une dizaine de secondes pour le traverser.",
+          "explanation": "Dans les grands stades, le terrain mesure 105 mètres sur 68. Les petits clubs ont le droit de jouer sur un peu moins."
+        },
+        {
+          "type": "classic",
+          "question": "Quelles sont les dimensions d'un but de foot à onze ?",
+          "answer": "7,32 m sur 2,44 m",
+          "wrong": [
+            "5 m sur 2 m",
+            "9,15 m sur 3 m",
+            "10 m sur 2,50 m"
+          ],
+          "hint": "Ces chiffres bizarres viennent des mesures anglaises.",
+          "explanation": "Un but fait 8 yards de large et 8 pieds de haut. En mètres, ça donne 7,32 sur 2,44."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de temps dure un match, sans compter les arrêts ?",
+          "answer": "Deux fois 45 minutes",
+          "wrong": [
+            "Deux fois 30 minutes",
+            "Trois fois 20 minutes",
+            "Quatre fois 15 minutes"
+          ],
+          "hint": "Avec une pause d'un quart d'heure au milieu.",
+          "explanation": "Quatre-vingt-dix minutes en deux mi-temps, séparées par une pause de quinze minutes au plus."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi sert le temps additionnel ?",
+          "answer": "À rattraper les arrêts de jeu",
+          "wrong": [
+            "À fatiguer l'équipe qui mène",
+            "À attendre encore un but de plus",
+            "À montrer des publicités"
+          ],
+          "hint": "Un remplaçant lève un panneau lumineux avec un chiffre.",
+          "explanation": "L'arbitre ajoute le temps perdu : blessures, remplacements, vidéo, fêtes un peu longues après un but."
+        },
+        {
+          "type": "classic",
+          "question": "Où le gardien a-t-il le droit de prendre le ballon à la main ?",
+          "answer": "Dans sa surface de réparation",
+          "wrong": [
+            "Partout dans sa moitié de terrain",
+            "Seulement sur sa ligne de but",
+            "Dans les deux surfaces de réparation"
+          ],
+          "hint": "C'est le grand rectangle tracé devant lui.",
+          "explanation": "Ce rectangle s'avance de 16,50 mètres dans le terrain. En dehors, le gardien est un joueur comme les autres."
+        },
+        {
+          "type": "classic",
+          "question": "À quelle distance du but se tire un penalty ?",
+          "answer": "11 mètres",
+          "wrong": [
+            "7 mètres",
+            "9 mètres",
+            "16 mètres"
+          ],
+          "hint": "Un petit rond blanc marque l'endroit.",
+          "explanation": "Douze yards, soit onze mètres. Le tireur est seul face au gardien."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi sert le petit arc de cercle, devant la surface ?",
+          "answer": "À éloigner les joueurs sur un penalty",
+          "wrong": [
+            "À placer le mur sur un coup franc",
+            "À montrer jusqu'où le gardien peut courir",
+            "À poser le ballon après une touche"
+          ],
+          "hint": "Mesure la distance depuis le point blanc.",
+          "explanation": "Sur un penalty, tous les autres joueurs doivent être à 9,15 mètres du ballon. L'arc dessine cette limite."
+        },
+        {
+          "type": "classic",
+          "question": "Combien pèse un ballon de match pour adultes ?",
+          "answer": "Un peu plus de 400 grammes",
+          "wrong": [
+            "Un peu moins de 100 grammes",
+            "Un peu moins de 900 grammes",
+            "Un peu plus d'un kilo et demi"
+          ],
+          "hint": "À peu près comme une boîte de conserve de légumes.",
+          "explanation": "Entre 410 et 450 grammes au coup d'envoi, pour 68 à 70 centimètres de tour. C'est la taille 5."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle protection est obligatoire pour jouer un match ?",
+          "answer": "Les protège-tibias",
+          "wrong": [
+            "Le casque léger",
+            "Les genouillères",
+            "Le protège-dents"
+          ],
+          "hint": "On les glisse sous les chaussettes.",
+          "explanation": "Sans protège-tibias, l'arbitre ne te laisse pas entrer. Bagues, montres et colliers doivent aussi rester au vestiaire."
+        }
+      ]
+    },
+    {
+      "name": "Football · Les règles du jeu",
+      "description": "Le but, la touche, le corner et le fameux hors-jeu.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quand un but est-il valable ?",
+          "answer": "Quand tout le ballon a passé la ligne",
+          "wrong": [
+            "Quand la moitié du ballon a passé la ligne",
+            "Quand le ballon touche la ligne",
+            "Quand le ballon touche le filet"
+          ],
+          "hint": "Un millimètre peut tout changer.",
+          "explanation": "Le ballon doit franchir la ligne en entier, entre les poteaux et sous la barre. S'il en touche encore un bout, on joue."
+        },
+        {
+          "type": "classic",
+          "question": "Quand y a-t-il corner ?",
+          "answer": "Un défenseur sort le ballon derrière son but",
+          "wrong": [
+            "Un attaquant sort le ballon derrière le but",
+            "Le gardien arrête le ballon sans le lâcher",
+            "Le ballon sort sur le côté du terrain"
+          ],
+          "hint": "On le tire depuis le petit drapeau.",
+          "explanation": "Si le dernier à toucher le ballon est un défenseur, l'attaque tire un corner. Si c'est un attaquant, le gardien relance."
+        },
+        {
+          "type": "classic",
+          "question": "Comment fait-on une touche ?",
+          "answer": "À deux mains, par-dessus la tête",
+          "wrong": [
+            "À une main, comme au handball",
+            "Au pied, ballon posé sur la ligne",
+            "Avec les poings, bras tendus devant"
+          ],
+          "hint": "Les deux pieds restent au sol.",
+          "explanation": "Le ballon part de derrière la tête, avec les deux mains, et les deux pieds touchent le sol, sur la ligne ou dehors."
+        },
+        {
+          "type": "classic",
+          "question": "Un attaquant reçoit une passe vers l'avant. Quand est-il hors-jeu ?",
+          "answer": "S'il a dépassé l'avant-dernier adversaire",
+          "wrong": [
+            "S'il a dépassé le rond central",
+            "S'il court plus vite que le ballon et la passe",
+            "S'il est seul dans la surface"
+          ],
+          "hint": "Le dernier adversaire, c'est presque toujours le gardien.",
+          "explanation": "Au moment de la passe, il doit avoir deux adversaires entre lui et le but, ou être derrière le ballon. Sinon, il est hors-jeu."
+        },
+        {
+          "type": "classic",
+          "question": "Sur quelle remise en jeu n'y a-t-il jamais de hors-jeu ?",
+          "answer": "La touche",
+          "wrong": [
+            "Le coup franc direct",
+            "Le coup franc indirect",
+            "La relance rapide du gardien"
+          ],
+          "hint": "Elle se joue avec les mains.",
+          "explanation": "On ne peut pas être hors-jeu en recevant directement une touche. C'est pareil sur un corner et sur un coup de pied de but."
+        },
+        {
+          "type": "classic",
+          "question": "Un défenseur passe exprès le ballon du pied à son gardien. Qu'est-ce qui est interdit ?",
+          "answer": "Le prendre à la main",
+          "wrong": [
+            "Le renvoyer au pied",
+            "Le jouer de la tête",
+            "Le laisser sortir"
+          ],
+          "hint": "Cette règle date de 1992.",
+          "explanation": "Le gardien doit jouer au pied. S'il prend la balle à la main, l'autre équipe a un coup franc dans la surface."
+        },
+        {
+          "type": "classic",
+          "question": "Le gardien garde le ballon dans les mains plus de huit secondes. Que se passe-t-il ?",
+          "answer": "L'autre équipe a un corner",
+          "wrong": [
+            "L'autre équipe a un penalty",
+            "Il reçoit un carton rouge",
+            "Il doit sortir une minute"
+          ],
+          "hint": "La règle existe depuis 2025.",
+          "explanation": "L'arbitre compte les cinq dernières secondes avec ses doigts. Trop tard ? Corner pour l'autre équipe."
+        },
+        {
+          "type": "classic",
+          "question": "Dans un match officiel, combien de remplaçants une équipe peut-elle faire entrer ?",
+          "answer": "Cinq, en général",
+          "wrong": [
+            "Un seul",
+            "Deux au maximum",
+            "Autant qu'elle veut"
+          ],
+          "hint": "Longtemps, c'était trois.",
+          "explanation": "Cinq remplacements, en trois moments au plus, pour ne pas hacher le match. Un sixième est souvent permis en prolongation."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de points rapporte une victoire en championnat ?",
+          "answer": "3 points",
+          "wrong": [
+            "1 point",
+            "2 points",
+            "5 points"
+          ],
+          "hint": "Un match nul en rapporte un.",
+          "explanation": "Trois points pour une victoire, un pour un nul, zéro pour une défaite. À la fin, le plus gros total gagne."
+        },
+        {
+          "type": "classic",
+          "question": "Que se passe-t-il en finale si personne ne gagne après 90 minutes ?",
+          "answer": "Prolongation, puis tirs au but",
+          "wrong": [
+            "Le match est rejoué le lendemain",
+            "Les deux équipes gardent la coupe",
+            "On tire le vainqueur à pile ou face"
+          ],
+          "hint": "Deux fois quinze minutes de plus, et les nerfs en pelote.",
+          "explanation": "On joue trente minutes de plus. Toujours égalité ? Cinq tirs chacun, puis un par un jusqu'à ce que quelqu'un rate."
+        }
+      ]
+    },
+    {
+      "name": "Football · L'arbitre et les fautes",
+      "description": "Cartons, coups francs, avantage et vidéo.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Que se passe-t-il après deux cartons jaunes dans le même match ?",
+          "answer": "C'est un carton rouge",
+          "wrong": [
+            "C'est un penalty",
+            "C'est un simple avertissement",
+            "C'est une amende à payer"
+          ],
+          "hint": "Jaune et jaune ne font pas orange.",
+          "explanation": "Le premier jaune avertit. Le deuxième entraîne le rouge, et le joueur quitte le terrain."
+        },
+        {
+          "type": "classic",
+          "question": "Après un carton rouge, que devient l'équipe du joueur exclu ?",
+          "answer": "Elle joue à dix jusqu'à la fin",
+          "wrong": [
+            "Elle fait entrer un remplaçant",
+            "Elle perd le match tout de suite",
+            "Elle joue à dix pendant dix minutes"
+          ],
+          "hint": "Personne ne prend sa place.",
+          "explanation": "Le joueur sort et n'est pas remplacé. Il ratera aussi au moins le match suivant."
+        },
+        {
+          "type": "classic",
+          "question": "De quoi les cartons jaunes et rouges s'inspirent-ils ?",
+          "answer": "Des feux de circulation",
+          "wrong": [
+            "Des cartes à jouer",
+            "Du drapeau espagnol",
+            "Des feuilles d'automne"
+          ],
+          "hint": "L'inventeur était arrêté en voiture, à Londres.",
+          "explanation": "L'arbitre anglais Ken Aston y pense en 1966, à un feu tricolore. Orange : attention. Rouge : stop."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle différence y a-t-il entre un coup franc direct et un indirect ?",
+          "answer": "Sur l'indirect, il faut deux joueurs pour marquer",
+          "wrong": [
+            "Sur l'indirect, on tire forcément de la tête",
+            "Sur l'indirect, le gardien n'a plus le droit de bouger",
+            "Sur l'indirect, on tire les yeux tournés vers son camp"
+          ],
+          "hint": "L'arbitre garde un bras en l'air.",
+          "explanation": "Sur un coup franc direct, on peut marquer tout de suite. Sur un indirect, un autre joueur doit d'abord toucher le ballon."
+        },
+        {
+          "type": "classic",
+          "question": "Quand l'arbitre siffle-t-il penalty ?",
+          "answer": "Pour une faute dans la surface",
+          "wrong": [
+            "Pour une faute au milieu du terrain",
+            "Pour trois corners de suite",
+            "Pour un ballon perdu par le gardien"
+          ],
+          "hint": "Le lieu de la faute change tout.",
+          "explanation": "Une faute qui vaut un coup franc direct devient un penalty si elle est commise par un défenseur dans sa surface."
+        },
+        {
+          "type": "classic",
+          "question": "Quand une main est-elle le plus souvent sifflée ?",
+          "answer": "Quand le bras est écarté du corps",
+          "wrong": [
+            "Quand le bras est collé au corps",
+            "Quand le ballon arrive très vite",
+            "Quand le joueur a des gants"
+          ],
+          "hint": "Imagine un pingouin, puis un avion.",
+          "explanation": "Un bras tendu ou levé agrandit le corps et bloque le passage. Collé contre soi, il n'y a en général pas faute."
+        },
+        {
+          "type": "classic",
+          "question": "L'arbitre voit une faute, tend les bras devant lui et laisse jouer. Pourquoi ?",
+          "answer": "L'équipe victime a une bonne occasion",
+          "wrong": [
+            "Il n'a pas vu qui a fait la faute",
+            "Il a perdu son sifflet dans l'herbe haute",
+            "Il attend que le public se calme"
+          ],
+          "hint": "Siffler rendrait service au fautif.",
+          "explanation": "C'est la règle de l'avantage : arrêter le jeu punirait l'équipe qui a subi la faute. Il la laisse donc continuer."
+        },
+        {
+          "type": "classic",
+          "question": "Que signale l'arbitre assistant quand il lève son drapeau ?",
+          "answer": "Un hors-jeu ou une sortie",
+          "wrong": [
+            "Un but ou un penalty",
+            "Une blessure ou un malaise",
+            "La fin de la mi-temps"
+          ],
+          "hint": "Il court le long de la ligne de touche.",
+          "explanation": "Il aide l'arbitre central pour les hors-jeu, les sorties de balle et les fautes près de lui."
+        },
+        {
+          "type": "classic",
+          "question": "Pour quoi la vidéo (VAR) sert-elle surtout ?",
+          "answer": "Les buts, les penaltys, les rouges",
+          "wrong": [
+            "Les touches, les corners, les fautes",
+            "Les applaudissements et les sifflets",
+            "Les remplacements et les blessures"
+          ],
+          "hint": "On ne la sort que pour les choses graves.",
+          "explanation": "Des arbitres revoient les images et préviennent celui du terrain en cas d'erreur évidente. Lui seul décide à la fin."
+        },
+        {
+          "type": "classic",
+          "question": "Que risque un joueur qui fait semblant d'avoir subi une faute ?",
+          "answer": "Un carton jaune",
+          "wrong": [
+            "Un carton rouge direct",
+            "Rien du tout",
+            "Une minute dehors"
+          ],
+          "hint": "On appelle ça une simulation.",
+          "explanation": "Plonger dans la surface pour gagner un penalty, c'est tricher. L'arbitre donne un jaune et le coup franc à l'autre équipe."
+        }
+      ]
+    },
+    {
+      "name": "Football · Les gestes",
+      "description": "Contrôle, passe, dribble, tir : le ballon t'obéit, ou presque.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Avec quelle partie du pied fait-on la passe la plus précise ?",
+          "answer": "L'intérieur du pied",
+          "wrong": [
+            "La pointe de la chaussure",
+            "Le dessus des orteils",
+            "L'arrière du talon"
+          ],
+          "hint": "C'est la partie la plus large et la plus plate.",
+          "explanation": "Le côté intérieur offre une grande surface de contact. Le ballon part droit, au ras du sol."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi sert un bon contrôle ?",
+          "answer": "À préparer le geste d'après",
+          "wrong": [
+            "À impressionner l'arbitre",
+            "À arrêter le ballon sous sa semelle",
+            "À reposer ses jambes"
+          ],
+          "hint": "Le meilleur n'immobilise pas le ballon.",
+          "explanation": "Un bon contrôle emmène le ballon là où tu veux jouer ensuite, loin de l'adversaire."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un « petit pont » ?",
+          "answer": "Passer le ballon entre les jambes",
+          "wrong": [
+            "Passer le ballon par-dessus la tête",
+            "Faire rouler le ballon sur la ligne",
+            "Faire un pont avec son corps"
+          ],
+          "hint": "Celui qui le subit entend souvent un « olé ».",
+          "explanation": "Le ballon passe entre les jambes de l'adversaire, et tu le récupères derrière lui."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un « grand pont » ?",
+          "answer": "Le ballon d'un côté, le joueur de l'autre",
+          "wrong": [
+            "Deux petits ponts réussis dans la même action",
+            "Une passe qui traverse tout le terrain",
+            "Un ballon qui passe sous deux joueurs"
+          ],
+          "hint": "Il faut courir vite.",
+          "explanation": "Tu pousses le ballon à droite de ton adversaire, tu passes à gauche, et tu le retrouves derrière lui."
+        },
+        {
+          "type": "classic",
+          "question": "Avec quelle partie de la tête frappe-t-on le ballon ?",
+          "answer": "Le front",
+          "wrong": [
+            "Le sommet du crâne",
+            "La tempe",
+            "Le nez"
+          ],
+          "hint": "Garde les yeux ouverts.",
+          "explanation": "Le front est dur et plat : on contrôle mieux la direction, et on se fait moins mal."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi sert de jongler ?",
+          "answer": "À mieux sentir le ballon",
+          "wrong": [
+            "À gagner des points de bonus",
+            "À marquer plus de buts de la tête",
+            "À sécher un ballon mouillé"
+          ],
+          "hint": "On ne jongle presque jamais pendant un match.",
+          "explanation": "Jongler apprend à doser sa force et à toucher le ballon au bon endroit, des deux pieds."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi un ballon frappé sur le côté tourne-t-il dans les airs ?",
+          "answer": "Il tourne sur lui-même",
+          "wrong": [
+            "Il est attiré par le poteau",
+            "Il est plus lourd d'un côté",
+            "Il se vide un peu en vol"
+          ],
+          "hint": "On parle de frappe « enroulée » ou « brossée ».",
+          "explanation": "En tournant sur lui-même, le ballon dévie l'air qui l'entoure, et l'air le pousse sur le côté. Il contourne le mur."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un passement de jambes ?",
+          "answer": "Un pied qui tourne autour du ballon",
+          "wrong": [
+            "Un saut par-dessus l'adversaire",
+            "Un tir avec les deux pieds en même temps",
+            "Une passe derrière la jambe"
+          ],
+          "hint": "On touche à peine le ballon, ou pas du tout.",
+          "explanation": "Le pied passe autour du ballon pour faire croire qu'on part d'un côté. Puis on part de l'autre."
+        },
+        {
+          "type": "classic",
+          "question": "Comment réussir un tacle propre ?",
+          "answer": "En touchant le ballon d'abord",
+          "wrong": [
+            "En visant les deux chevilles",
+            "En fermant les yeux",
+            "En criant pour prévenir"
+          ],
+          "hint": "On glisse par terre, une jambe tendue au ras du sol.",
+          "explanation": "Le pied doit arriver sur le ballon, sans danger pour l'autre. Trop tard ou trop haut, c'est une faute, parfois un rouge."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi travailler son « mauvais » pied ?",
+          "answer": "On devient bien plus dur à défendre",
+          "wrong": [
+            "On use ses deux chaussures pareil",
+            "C'est obligatoire pour les capitaines",
+            "On court plus vite en ligne droite"
+          ],
+          "hint": "Un adversaire malin te pousse vers lui.",
+          "explanation": "Si tu ne sais jouer que du droit, le défenseur ferme ce côté et t'attend. Avec deux pieds, il ne sait plus quoi fermer."
+        }
+      ]
+    },
+    {
+      "name": "Football · Les postes",
+      "description": "Qui fait quoi, du numéro 1 au numéro 10.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "En plus d'arrêter les tirs, que demande-t-on à un gardien moderne ?",
+          "answer": "De bien jouer au pied",
+          "wrong": [
+            "De tirer tous les corners",
+            "De remplacer l'arbitre",
+            "De surveiller le banc"
+          ],
+          "hint": "Il est parfois le premier attaquant.",
+          "explanation": "Le gardien lance les attaques, et sert de joueur en plus quand son équipe garde le ballon."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le rôle principal du défenseur central ?",
+          "answer": "Protéger l'axe, devant son but",
+          "wrong": [
+            "Courir le long de la ligne de touche",
+            "Tirer les penaltys",
+            "Rester près du but adverse"
+          ],
+          "hint": "Ils sont souvent deux, parfois trois.",
+          "explanation": "Il surveille l'avant-centre, gagne les duels de la tête et lance le jeu avec de bonnes passes."
+        },
+        {
+          "type": "classic",
+          "question": "Où joue un arrière latéral ?",
+          "answer": "Sur le côté de la défense",
+          "wrong": [
+            "Au milieu de l'attaque",
+            "Juste devant le gardien",
+            "Dans le rond central"
+          ],
+          "hint": "C'est souvent lui qui court le plus.",
+          "explanation": "Il défend sur l'aile, puis monte aider l'attaque et centrer. Certains font l'aller-retour toute la soirée."
+        },
+        {
+          "type": "classic",
+          "question": "Que fait un milieu défensif ?",
+          "answer": "Il récupère le ballon et le donne",
+          "wrong": [
+            "Il attend le ballon devant le but",
+            "Il garde le but quand on perd",
+            "Il tire de loin à chaque occasion"
+          ],
+          "hint": "On l'appelle aussi « sentinelle ».",
+          "explanation": "Placé devant la défense, il coupe les passes, gagne des duels et relance simplement."
+        },
+        {
+          "type": "classic",
+          "question": "Quel numéro porte souvent le meneur de jeu, celui qui invente les passes ?",
+          "answer": "Le 10",
+          "wrong": [
+            "Le 1",
+            "Le 5",
+            "Le 12"
+          ],
+          "hint": "Pelé, Maradona, Platini et Messi l'ont porté.",
+          "explanation": "Le numéro 10 crée le jeu entre le milieu et l'attaque. Il voit la passe avant les autres."
+        },
+        {
+          "type": "classic",
+          "question": "Que fait un bon ailier ?",
+          "answer": "Il déborde sur le côté et centre",
+          "wrong": [
+            "Il reste collé à son gardien",
+            "Il marque le capitaine adverse",
+            "Il compte les passes de l'équipe"
+          ],
+          "hint": "Il lui faut de la vitesse et du dribble.",
+          "explanation": "Il élargit le jeu, élimine son défenseur en un contre un, puis centre ou rentre pour tirer."
+        },
+        {
+          "type": "classic",
+          "question": "Quel numéro désigne l'avant-centre, le buteur ?",
+          "answer": "Le 9",
+          "wrong": [
+            "Le 2",
+            "Le 6",
+            "Le 16"
+          ],
+          "hint": "On dit parfois « un vrai » suivi du chiffre.",
+          "explanation": "Il joue au plus près du but. On lui demande de finir le travail des dix autres."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un « faux neuf » ?",
+          "answer": "Un avant-centre qui recule",
+          "wrong": [
+            "Un joueur au maillot mal cousu",
+            "Un gardien qui monte tirer",
+            "Un remplaçant qui ne joue jamais"
+          ],
+          "hint": "Le défenseur ne sait plus s'il doit le suivre.",
+          "explanation": "Il part de la pointe, puis descend au milieu. Si le défenseur le suit, il laisse un trou. S'il reste, il le laisse libre."
+        },
+        {
+          "type": "classic",
+          "question": "Comment appelle-t-on un remplaçant qui entre et marque souvent ?",
+          "answer": "Un supersub",
+          "wrong": [
+            "Un bonus de fin",
+            "Un joker à vie",
+            "Un douzième homme"
+          ],
+          "hint": "Le mot vient de l'anglais, pour « super » et « remplaçant ».",
+          "explanation": "Il entre en fin de match, frais, face à des défenseurs fatigués. Certains en ont fait une spécialité."
+        }
+      ]
+    },
+    {
+      "name": "Football · La tactique",
+      "description": "Pressing, bloc, contre-attaque : comprendre ce qui se passe.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Que veut dire « jouer en 4-3-3 » ?",
+          "answer": "4 défenseurs, 3 milieux, 3 attaquants",
+          "wrong": [
+            "4 attaquants, 3 milieux, 3 défenseurs",
+            "4 buts, 3 passes, 3 corners à viser",
+            "4 entraînements, 3 matchs, 3 repos"
+          ],
+          "hint": "On compte en partant de son propre but.",
+          "explanation": "Les chiffres donnent les lignes, de la défense à l'attaque. Le gardien n'est pas compté, puisqu'il est toujours là."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que le pressing ?",
+          "answer": "Se jeter à plusieurs sur le porteur",
+          "wrong": [
+            "Repasser les maillots avant le match",
+            "Courir en arrière dès qu'on perd",
+            "Demander à l'arbitre d'aller vite"
+          ],
+          "hint": "Le but est de voler le ballon très haut.",
+          "explanation": "Dès que l'autre a le ballon, on l'entoure pour lui fermer les passes et le pousser à l'erreur."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une contre-attaque ?",
+          "answer": "Attaquer vite, dès le ballon gagné",
+          "wrong": [
+            "Attaquer deux fois du même côté",
+            "Refuser d'attaquer jusqu'à la fin",
+            "Répondre à l'arbitre après une faute"
+          ],
+          "hint": "L'adversaire n'a pas eu le temps de se replacer.",
+          "explanation": "On récupère le ballon et on file vers le but avant que la défense soit en place."
+        },
+        {
+          "type": "classic",
+          "question": "Comment fonctionne le piège du hors-jeu ?",
+          "answer": "La défense avance d'un coup, ensemble",
+          "wrong": [
+            "Le gardien cache le ballon sous son maillot",
+            "Un défenseur imite le sifflet",
+            "Les attaquants reculent tous"
+          ],
+          "hint": "Il suffit d'un distrait pour que tout rate.",
+          "explanation": "Juste avant la passe, les défenseurs montent en ligne. L'attaquant se retrouve derrière eux : hors-jeu."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « garer le bus » ?",
+          "answer": "Défendre à onze devant son but",
+          "wrong": [
+            "Arriver en retard au stade",
+            "Bloquer le car des adversaires",
+            "Laisser le gardien jouer seul"
+          ],
+          "hint": "Un gros véhicule en travers, ça ne laisse rien passer.",
+          "explanation": "Toute l'équipe reste groupée près de sa surface. On ne gagne pas le prix du spectacle, mais parfois le match."
+        },
+        {
+          "type": "classic",
+          "question": "Quel était le secret de l'Espagne, avec son « tiki-taka » ?",
+          "answer": "Garder le ballon en passes courtes",
+          "wrong": [
+            "Tirer de très loin sans arrêt",
+            "Envoyer de très longs ballons devant",
+            "Jouer avec deux gardiens"
+          ],
+          "hint": "Le nom imite le bruit d'un jouet.",
+          "explanation": "Entre 2008 et 2012, l'Espagne fait tourner le ballon jusqu'à ce qu'un espace s'ouvre. Elle gagne trois grands tournois de suite."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi les entraîneurs répètent-ils « faites des triangles » ?",
+          "answer": "Pour offrir deux passes au porteur",
+          "wrong": [
+            "Pour réviser les maths en courant",
+            "Pour occuper chaque coin du terrain",
+            "Pour que l'arbitre voie mieux"
+          ],
+          "hint": "En ligne droite, un seul adversaire bloque tout.",
+          "explanation": "Si deux partenaires se placent de chaque côté, celui qui a le ballon a toujours une solution."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle part des buts vient des coups de pied arrêtés ?",
+          "answer": "Un sur trois ou quatre",
+          "wrong": [
+            "Un sur cinquante environ",
+            "Presque neuf sur dix",
+            "Deux sur trois au moins"
+          ],
+          "hint": "Corners, coups francs, penaltys, touches.",
+          "explanation": "Selon les compétitions, un quart à un tiers des buts viennent d'un ballon arrêté. Les clubs ont des entraîneurs exprès pour ça."
+        },
+        {
+          "type": "classic",
+          "question": "Que mesure un « xG », ce chiffre affiché à la télévision ?",
+          "answer": "La qualité d'une occasion",
+          "wrong": [
+            "La vitesse du tir",
+            "La taille du gardien adverse",
+            "Le bruit du public"
+          ],
+          "hint": "Un penalty vaut à peu près 0,8.",
+          "explanation": "L'xG dit combien de fois, sur cent, un tir de cet endroit finit au fond. Il va de 0 à 1."
+        },
+        {
+          "type": "classic",
+          "question": "Sur un penalty, quel choix les gardiens évitent-ils, à tort ?",
+          "answer": "Rester au milieu",
+          "wrong": [
+            "Plonger à gauche",
+            "Plonger à droite",
+            "Avancer vers le tireur"
+          ],
+          "hint": "Ils ont peur d'avoir l'air ridicules.",
+          "explanation": "Des chercheurs ont étudié 286 penaltys : le gardien plonge 94 fois sur cent. Pourtant, il en arrête plus quand il ne bouge pas."
+        }
+      ]
+    },
+    {
+      "name": "Football · La Coupe du monde",
+      "description": "Le plus grand rendez-vous du foot, de 1930 à 2026.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Tous les combien a lieu la Coupe du monde ?",
+          "answer": "Tous les quatre ans",
+          "wrong": [
+            "Tous les ans",
+            "Tous les deux ans",
+            "Tous les dix ans"
+          ],
+          "hint": "Comme les Jeux olympiques d'été, mais pas la même année.",
+          "explanation": "Elle revient tous les quatre ans depuis 1930. Seule la Seconde Guerre mondiale l'a arrêtée, en 1942 et 1946."
+        },
+        {
+          "type": "classic",
+          "question": "Où s'est jouée la première Coupe du monde, en 1930 ?",
+          "answer": "En Uruguay",
+          "wrong": [
+            "En Angleterre",
+            "Au Brésil",
+            "En France"
+          ],
+          "hint": "Ce petit pays d'Amérique du Sud était double champion olympique.",
+          "explanation": "L'Uruguay organise et gagne, en battant l'Argentine 4 à 2. Treize équipes seulement avaient fait le voyage."
+        },
+        {
+          "type": "classic",
+          "question": "Quel pays a gagné le plus de Coupes du monde, chez les hommes ?",
+          "answer": "Le Brésil",
+          "wrong": [
+            "L'Allemagne",
+            "L'Italie",
+            "L'Argentine"
+          ],
+          "hint": "Il a cinq étoiles sur son maillot jaune.",
+          "explanation": "Cinq titres : 1958, 1962, 1970, 1994 et 2002. L'Allemagne et l'Italie en ont quatre."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de pays différents ont déjà gagné la Coupe du monde des hommes ?",
+          "answer": "8",
+          "wrong": [
+            "4",
+            "15",
+            "23"
+          ],
+          "hint": "Tous viennent d'Europe ou d'Amérique du Sud.",
+          "explanation": "Brésil, Allemagne, Italie, Argentine, France, Uruguay, Espagne et Angleterre. C'est tout, en 23 éditions."
+        },
+        {
+          "type": "classic",
+          "question": "Combien d'équipes jouent la Coupe du monde depuis 2026 ?",
+          "answer": "48",
+          "wrong": [
+            "16",
+            "24",
+            "32"
+          ],
+          "hint": "Il y en avait un tiers de moins au Qatar.",
+          "explanation": "De 32 en 2022, on est passé à 48, pour 104 matchs en un peu plus de cinq semaines."
+        },
+        {
+          "type": "classic",
+          "question": "Dans combien de pays s'est jouée la Coupe du monde 2026 ?",
+          "answer": "Trois",
+          "wrong": [
+            "Un seul",
+            "Deux",
+            "Cinq"
+          ],
+          "hint": "Ils sont voisins, en Amérique du Nord.",
+          "explanation": "Les États-Unis, le Canada et le Mexique l'ont organisée ensemble. Une première à trois."
+        },
+        {
+          "type": "classic",
+          "question": "Qui a gagné la Coupe du monde 2026 ?",
+          "answer": "L'Espagne",
+          "wrong": [
+            "L'Argentine",
+            "La France",
+            "L'Angleterre"
+          ],
+          "hint": "C'est son deuxième titre, après 2010.",
+          "explanation": "Elle bat l'Argentine de Messi 1 à 0 en finale, en prolongation, près de New York. Ferran Torres marque à la 106e minute."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le plus petit pays à avoir joué une Coupe du monde, en nombre d'habitants ?",
+          "answer": "Curaçao",
+          "wrong": [
+            "L'Islande",
+            "Le Cap-Vert",
+            "Le Qatar"
+          ],
+          "hint": "C'est une île des Caraïbes.",
+          "explanation": "Environ 155 000 habitants, à peu près autant qu'Angers. En 2026, l'île marque un but à l'Allemagne et prend un point contre l'Équateur."
+        },
+        {
+          "type": "classic",
+          "question": "Qui est le meilleur buteur de l'histoire de la Coupe du monde ?",
+          "answer": "Kylian Mbappé",
+          "wrong": [
+            "Lionel Messi",
+            "Miroslav Klose",
+            "Just Fontaine"
+          ],
+          "hint": "Il a marqué dans trois éditions, dont dix buts en 2026.",
+          "explanation": "Avec 22 buts, le Français dépasse Messi (21) et l'Allemand Klose (16). Il avait 27 ans ce jour-là."
+        },
+        {
+          "type": "classic",
+          "question": "Où se jouera surtout la Coupe du monde 2030 ?",
+          "answer": "En Espagne, au Portugal et au Maroc",
+          "wrong": [
+            "En France, en Belgique et en Suisse",
+            "En Chine, au Japon et en Corée du Sud",
+            "En Australie et en Nouvelle-Zélande"
+          ],
+          "hint": "Deux continents, séparés par un petit bras de mer.",
+          "explanation": "Pour les cent ans du tournoi, trois matchs auront aussi lieu en Uruguay, en Argentine et au Paraguay."
+        }
+      ]
+    },
+    {
+      "name": "Football · Les clubs d'Europe",
+      "description": "La Ligue des champions et les grandes rivalités.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qui joue la Ligue des champions ?",
+          "answer": "Les meilleurs clubs d'Europe",
+          "wrong": [
+            "Les équipes nationales d'Europe",
+            "Les anciens joueurs célèbres",
+            "Les champions du monde entier"
+          ],
+          "hint": "Ce sont des clubs, pas des pays.",
+          "explanation": "Les premiers de chaque championnat d'Europe s'affrontent de septembre à fin mai. C'est la coupe dont tous les clubs rêvent."
+        },
+        {
+          "type": "classic",
+          "question": "Qui a eu l'idée de la Coupe d'Europe des clubs ?",
+          "answer": "Un journal français",
+          "wrong": [
+            "Un roi d'Espagne",
+            "Un club italien",
+            "Une marque de ballons"
+          ],
+          "hint": "On y parle encore de sport tous les jours.",
+          "explanation": "En 1954, un journal anglais proclame un club anglais « champion du monde ». Gabriel Hanot, de L'Équipe, répond : et si on vérifiait ?"
+        },
+        {
+          "type": "classic",
+          "question": "Quel club a gagné le plus souvent la Ligue des champions ?",
+          "answer": "Le Real Madrid",
+          "wrong": [
+            "Le FC Barcelone",
+            "Le Bayern Munich",
+            "Liverpool"
+          ],
+          "hint": "Il joue tout en blanc.",
+          "explanation": "Quinze titres, dont les cinq premiers, de 1956 à 1960. L'AC Milan, deuxième, en a sept."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le premier club français à gagner la Ligue des champions ?",
+          "answer": "Marseille",
+          "wrong": [
+            "Reims",
+            "Saint-Étienne",
+            "Le PSG"
+          ],
+          "hint": "C'était le 26 mai 1993, à Munich.",
+          "explanation": "L'OM bat le grand AC Milan 1 à 0, sur une tête de Basile Boli juste avant la pause."
+        },
+        {
+          "type": "classic",
+          "question": "Quel club gagne la Ligue des champions en 2025 et en 2026 ?",
+          "answer": "Le Paris Saint-Germain",
+          "wrong": [
+            "Le Real Madrid",
+            "Arsenal",
+            "L'Inter Milan"
+          ],
+          "hint": "Deux de suite : personne ne l'avait fait depuis 2018.",
+          "explanation": "Paris écrase l'Inter Milan 5 à 0 en 2025, puis bat Arsenal aux tirs au but en 2026, à Budapest."
+        },
+        {
+          "type": "classic",
+          "question": "Comment surnomme-t-on le trophée de la Ligue des champions ?",
+          "answer": "La coupe aux grandes oreilles",
+          "wrong": [
+            "Le grand vase aux mille étoiles",
+            "Le saladier d'argent",
+            "La marmite de l'Europe"
+          ],
+          "hint": "Regarde ses anses.",
+          "explanation": "Ses deux anses énormes lui ont donné ce nom. Elle pèse environ 7,5 kilos et mesure plus de 70 centimètres."
+        },
+        {
+          "type": "classic",
+          "question": "De quoi s'inspire l'hymne de la Ligue des champions ?",
+          "answer": "D'une musique de Haendel",
+          "wrong": [
+            "D'une berceuse espagnole",
+            "D'un chant de supporters",
+            "D'une chanson des Beatles"
+          ],
+          "hint": "Ce compositeur du 18e siècle écrivait pour les rois d'Angleterre.",
+          "explanation": "En 1992, le compositeur Tony Britten s'inspire de Zadok le prêtre, joué au couronnement des rois britanniques."
+        },
+        {
+          "type": "classic",
+          "question": "Quels clubs jouent le « Clasico » ?",
+          "answer": "Le Real Madrid et Barcelone",
+          "wrong": [
+            "Le Bayern et Dortmund",
+            "Liverpool et Manchester United",
+            "La Juventus et l'Inter"
+          ],
+          "hint": "Les deux géants d'Espagne.",
+          "explanation": "C'est l'un des matchs les plus regardés du monde. Derrière le foot, il y a deux villes, deux régions et une longue histoire."
+        },
+        {
+          "type": "classic",
+          "question": "Que s'est-il passé lors de la « remontada » de 2017 ?",
+          "answer": "Barcelone a battu Paris 6 à 1",
+          "wrong": [
+            "Paris a battu Madrid 6 à 1",
+            "Marseille a battu Milan 6 à 1",
+            "Lyon a battu Barcelone 6 à 1"
+          ],
+          "hint": "Au match aller, les Parisiens avaient gagné 4 à 0.",
+          "explanation": "Personne n'avait jamais remonté quatre buts. Barcelone marque trois fois dans les sept dernières minutes."
+        }
+      ]
+    },
+    {
+      "name": "Football · Le foot en France",
+      "description": "Ligue 1, Coupe de France et exploits des petits.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Combien de clubs jouent en Ligue 1 ?",
+          "answer": "18",
+          "wrong": [
+            "12",
+            "16",
+            "24"
+          ],
+          "hint": "Il y en avait deux de plus avant 2023.",
+          "explanation": "Dix-huit clubs, qui se rencontrent deux fois chacun : une fois à domicile, une fois à l'extérieur. Ça fait 34 journées."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'arrive-t-il aux derniers du classement de Ligue 1 ?",
+          "answer": "Ils descendent en Ligue 2",
+          "wrong": [
+            "Ils paient une amende",
+            "Ils changent d'entraîneur",
+            "Ils rejouent toute la saison"
+          ],
+          "hint": "Pendant ce temps, d'autres montent.",
+          "explanation": "Les deux derniers descendent, et celui juste au-dessus joue des matchs de barrage pour sauver sa place."
+        },
+        {
+          "type": "classic",
+          "question": "Quel club a le plus de titres de champion de France ?",
+          "answer": "Le Paris Saint-Germain",
+          "wrong": [
+            "Saint-Étienne",
+            "Marseille",
+            "Lyon"
+          ],
+          "hint": "Il est aussi l'un des plus jeunes : il est né en 1970.",
+          "explanation": "Quatorze titres en 2026, presque tous gagnés depuis 2013. Saint-Étienne en a dix, et Marseille neuf."
+        },
+        {
+          "type": "classic",
+          "question": "Quel club a gagné sept championnats de France de suite, de 2002 à 2008 ?",
+          "answer": "Lyon",
+          "wrong": [
+            "Bordeaux",
+            "Monaco",
+            "Nantes"
+          ],
+          "hint": "Un Brésilien y tirait des coups francs incroyables.",
+          "explanation": "L'Olympique lyonnais n'avait jamais été champion avant 2002. Puis il l'a été sept fois de suite."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'a de spécial la Coupe de France ?",
+          "answer": "Les petits clubs affrontent les grands",
+          "wrong": [
+            "Seuls les anciens champions y participent",
+            "On y joue sans gardien de but",
+            "Les matchs durent trois heures"
+          ],
+          "hint": "Un pompier peut y marquer face à un international.",
+          "explanation": "Plus de 7 000 clubs s'inscrivent, du village à la Ligue 1. Un seul match, et le perdant rentre chez lui."
+        },
+        {
+          "type": "classic",
+          "question": "Quel exploit les amateurs de Calais réussissent-ils en 2000 ?",
+          "answer": "Jouer la finale de la Coupe de France",
+          "wrong": [
+            "Battre l'équipe de France à Paris",
+            "Monter en Ligue 1 en une seule saison",
+            "Gagner la Ligue des champions"
+          ],
+          "hint": "Tous les joueurs avaient un autre métier.",
+          "explanation": "Ce club de quatrième division élimine plusieurs clubs pros, dont Bordeaux, champion en titre. Il perd la finale 2 à 1 contre Nantes."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi Saint-Étienne parle-t-elle encore des « poteaux carrés » de 1976 ?",
+          "answer": "Deux tirs les ont touchés en finale",
+          "wrong": [
+            "Ils avaient été peints en vert",
+            "Ils se sont cassés juste avant le match",
+            "Un joueur s'est assommé dessus"
+          ],
+          "hint": "C'était à Glasgow, contre le Bayern Munich.",
+          "explanation": "En finale de Coupe d'Europe, deux tirs stéphanois tapent la barre et ressortent. Le Bayern gagne 1 à 0."
+        },
+        {
+          "type": "classic",
+          "question": "Quels clubs s'affrontent dans le « Classique » ?",
+          "answer": "Paris et Marseille",
+          "wrong": [
+            "Lyon et Saint-Étienne",
+            "Lille et Lens",
+            "Nice et Monaco"
+          ],
+          "hint": "La capitale contre le grand port du Sud.",
+          "explanation": "C'est l'affiche la plus chaude du championnat. La rivalité est surtout née dans les années 1990."
+        },
+        {
+          "type": "classic",
+          "question": "Que trouve-t-on à Clairefontaine, dans les Yvelines ?",
+          "answer": "Le centre d'entraînement des Bleus",
+          "wrong": [
+            "Le musée du ballon rond",
+            "Le plus grand stade de tout le pays",
+            "L'usine des maillots français"
+          ],
+          "hint": "Il est caché dans une forêt.",
+          "explanation": "Les équipes de France s'y préparent depuis 1988. On y trouve des terrains, un château et une école de jeunes joueurs."
+        }
+      ]
+    },
+    {
+      "name": "Football · Jouer en club",
+      "description": "La licence, les catégories, le matériel et la bonne attitude.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Vers quel âge peut-on commencer le foot en club ?",
+          "answer": "5 ans",
+          "wrong": [
+            "2 ans",
+            "8 ans",
+            "11 ans"
+          ],
+          "hint": "On y joue surtout à courir et à rire.",
+          "explanation": "Les clubs accueillent les enfants à partir de 5 ans. Mais on peut s'inscrire à tout âge, même adulte et débutant."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « U11 », sur le planning du club ?",
+          "answer": "Moins de 11 ans",
+          "wrong": [
+            "Onze contre onze",
+            "Équipe numéro 11",
+            "Terrain de 11 mètres"
+          ],
+          "hint": "Le U vient de l'anglais « under ».",
+          "explanation": "« Under 11 » : les joueurs qui n'ont pas encore fêté leurs onze ans au début de l'année de référence. En gros, des CM1 et CM2."
+        },
+        {
+          "type": "classic",
+          "question": "À combien joue-t-on en U11 et en U13 ?",
+          "answer": "8 contre 8",
+          "wrong": [
+            "5 contre 5",
+            "11 contre 11",
+            "15 contre 15"
+          ],
+          "hint": "C'est entre le petit et le grand format.",
+          "explanation": "Sur un demi-terrain, avec des buts plus petits. Le passage à onze se fait vers 13 ou 14 ans."
+        },
+        {
+          "type": "classic",
+          "question": "Quels crampons choisir pour un terrain synthétique ?",
+          "answer": "Des crampons courts, moulés",
+          "wrong": [
+            "Des crampons longs, vissés",
+            "Des pointes d'athlétisme",
+            "Des semelles toutes lisses"
+          ],
+          "hint": "Le sol est dur et accroche déjà bien.",
+          "explanation": "Les crampons moulés répartissent l'appui. Les longs crampons vissés sont faits pour l'herbe grasse et la boue."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi s'échauffer avant de jouer ?",
+          "answer": "On se blesse moins souvent",
+          "wrong": [
+            "On impressionne les autres",
+            "On vide un peu le ballon",
+            "On use ses crampons neufs"
+          ],
+          "hint": "Les muscles froids n'aiment pas les surprises.",
+          "explanation": "Quinze à vingt minutes de courses, de sauts et d'exercices d'équilibre réduisent nettement les blessures."
+        },
+        {
+          "type": "classic",
+          "question": "Que doit faire un bon parent au bord du terrain ?",
+          "answer": "Encourager, puis se taire un peu",
+          "wrong": [
+            "Donner des consignes sans arrêt",
+            "Expliquer le règlement à l'arbitre",
+            "Filmer et critiquer dans la voiture"
+          ],
+          "hint": "Il n'est pas l'entraîneur.",
+          "explanation": "Un enfant qui entend dix ordres à la fois ne sait plus quoi faire. Un « allez ! » suffit."
+        },
+        {
+          "type": "classic",
+          "question": "Un joueur prend un choc à la tête et se sent bizarre. Que fait-on ?",
+          "answer": "Il sort et ne rejoue pas",
+          "wrong": [
+            "Il boit et il reprend",
+            "Il finit la mi-temps au but",
+            "Il joue, mais sans courir"
+          ],
+          "hint": "Mieux vaut rater un match qu'une saison.",
+          "explanation": "Mal de tête, vertige, trou de mémoire : c'est peut-être une commotion. On s'arrête tout de suite, et on voit un médecin."
+        },
+        {
+          "type": "classic",
+          "question": "Peut-on devenir arbitre quand on est encore au collège ?",
+          "answer": "Oui, dès 13 ans environ",
+          "wrong": [
+            "Non, il faut 18 ans",
+            "Non, il faut être pro",
+            "Oui, dès 6 ans"
+          ],
+          "hint": "On commence par des matchs de plus jeunes que soi.",
+          "explanation": "Une formation courte, un sifflet, et c'est parti. On est accompagné par un arbitre plus expérimenté au début."
+        },
+        {
+          "type": "classic",
+          "question": "Tu es remplaçant et tu voudrais jouer. Quelle est la meilleure idée ?",
+          "answer": "Demander quoi travailler",
+          "wrong": [
+            "Bouder sur le banc",
+            "Changer de sport",
+            "Critiquer celui qui joue"
+          ],
+          "hint": "L'entraîneur aime les questions précises.",
+          "explanation": "« Qu'est-ce que je dois améliorer pour jouer plus ? » Une question simple, posée après l'entraînement, change souvent tout."
+        }
+      ]
+    },
+    {
+      "name": "Football · Les coulisses",
+      "description": "Transferts, pelouse, capteurs : ce qu'on ne voit pas à la télé.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que le « mercato » ?",
+          "answer": "La période des transferts",
+          "wrong": [
+            "Le marché devant le stade",
+            "La fête du dernier match",
+            "Le salaire de l'entraîneur"
+          ],
+          "hint": "Il y en a un grand l'été et un petit en janvier.",
+          "explanation": "Les clubs ne peuvent acheter et vendre des joueurs qu'à deux moments de l'année. Le reste du temps, l'équipe ne change plus."
+        },
+        {
+          "type": "classic",
+          "question": "Lors d'un transfert, qui reçoit la plus grosse somme ?",
+          "answer": "L'ancien club du joueur",
+          "wrong": [
+            "Le joueur lui-même",
+            "Les supporters du club",
+            "L'arbitre du match"
+          ],
+          "hint": "Il laisse partir quelqu'un qui était sous contrat.",
+          "explanation": "Le nouveau club paie l'ancien pour casser le contrat. Le joueur, lui, négocie son salaire à part."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le transfert le plus cher de l'histoire ?",
+          "answer": "Neymar, de Barcelone à Paris",
+          "wrong": [
+            "Zidane, de Turin à Madrid",
+            "Ronaldo, de Madrid à Turin",
+            "Messi, de Barcelone à Paris"
+          ],
+          "hint": "C'était en 2017. Le montant s'écrit avec trois fois le même chiffre.",
+          "explanation": "222 millions d'euros. Fin 2026, personne n'a fait plus. Mbappé, la même année, arrive deuxième, avec 180 millions."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'apprend-on dans un centre de formation ?",
+          "answer": "Le foot et l'école",
+          "wrong": [
+            "Le foot, et rien d'autre",
+            "Le métier d'arbitre",
+            "La couture des ballons"
+          ],
+          "hint": "On y dort souvent en internat.",
+          "explanation": "Des adolescents s'entraînent chaque jour et suivent une scolarité normale. Tous ne deviendront pas pros."
+        },
+        {
+          "type": "classic",
+          "question": "À qui appartiennent le Real Madrid et le FC Barcelone ?",
+          "answer": "À leurs supporters",
+          "wrong": [
+            "Au roi d'Espagne",
+            "À un milliardaire",
+            "À leurs joueurs"
+          ],
+          "hint": "On les appelle les « socios ».",
+          "explanation": "Des dizaines de milliers de membres paient une cotisation et élisent le président du club."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi servent les grandes lampes roulantes sur la pelouse des stades ?",
+          "answer": "À faire pousser l'herbe",
+          "wrong": [
+            "À éclairer les matchs du soir",
+            "À sécher les maillots",
+            "À éloigner les oiseaux"
+          ],
+          "hint": "Les tribunes font beaucoup d'ombre.",
+          "explanation": "Dans les stades modernes, le soleil n'atteint presque plus le sol. Des lampes le remplacent, nuit et jour."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi les pros portent-ils une petite brassière à l'entraînement ?",
+          "answer": "Elle contient un GPS",
+          "wrong": [
+            "Elle tient plus chaud",
+            "Elle cache un micro",
+            "Elle porte leur numéro"
+          ],
+          "hint": "On la voit quand ils enlèvent leur maillot.",
+          "explanation": "Un petit boîtier dans le dos mesure la distance, la vitesse et la fatigue. L'entraîneur sait tout."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle distance un milieu de terrain court-il pendant un match ?",
+          "answer": "Entre 10 et 13 km",
+          "wrong": [
+            "Entre 1 et 2 km",
+            "Entre 4 et 5 km",
+            "Entre 25 et 30 km"
+          ],
+          "hint": "En marchant souvent, et en sprintant parfois.",
+          "explanation": "Une bonne dizaine de kilomètres, dont à peu près un kilomètre à très grande vitesse."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi un club décide-t-il de ne plus jamais donner un numéro ?",
+          "answer": "Pour honorer un joueur",
+          "wrong": [
+            "Pour économiser du tissu",
+            "Parce qu'il porte malheur",
+            "Parce qu'il est trop long"
+          ],
+          "hint": "Naples l'a fait avec le 10.",
+          "explanation": "On « retire » le maillot d'un joueur aimé ou disparu. Personne ne le portera après lui."
+        }
+      ]
+    },
+    {
+      "name": "Football · Les autres foots",
+      "description": "Futsal, cécifoot, beach soccer : il y en a pour tout le monde.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qu'a de spécial le ballon de futsal ?",
+          "answer": "Il rebondit très peu",
+          "wrong": [
+            "Il est ovale",
+            "Il est beaucoup plus grand",
+            "Il flotte dans l'eau"
+          ],
+          "hint": "On joue en salle, sur un sol dur.",
+          "explanation": "Plus petit et plus lourd, il reste au sol. Le jeu se fait en passes rapides, à cinq contre cinq."
+        },
+        {
+          "type": "classic",
+          "question": "Comment les joueurs de cécifoot savent-ils où est le ballon ?",
+          "answer": "Il contient des grelots",
+          "wrong": [
+            "Il brille dans le noir",
+            "Un chien le suit",
+            "Un ami le leur décrit"
+          ],
+          "hint": "Tout le monde joue avec un masque sur les yeux.",
+          "explanation": "Le ballon fait du bruit en roulant. Les joueurs, aveugles ou très malvoyants, le suivent à l'oreille."
+        },
+        {
+          "type": "classic",
+          "question": "Quel exploit l'équipe de France de cécifoot réussit-elle en 2024 ?",
+          "answer": "Gagner l'or paralympique à Paris",
+          "wrong": [
+            "Battre les Bleus de Deschamps",
+            "Gagner la Coupe du monde au Brésil",
+            "Jouer un match de vingt-quatre heures"
+          ],
+          "hint": "La finale s'est jouée au pied de la tour Eiffel.",
+          "explanation": "Les Français battent l'Argentine, championne du monde, aux tirs au but. Frédéric Villeroux marque le dernier."
+        },
+        {
+          "type": "classic",
+          "question": "Comment joue-t-on au beach soccer ?",
+          "answer": "Pieds nus, sur le sable",
+          "wrong": [
+            "En bottes, dans la boue",
+            "En palmes, dans l'eau",
+            "En chaussettes, sur un tapis"
+          ],
+          "hint": "Le ballon y est rarement au sol.",
+          "explanation": "Cinq contre cinq, en trois périodes de douze minutes. Comme le sable freine tout, on joue beaucoup en l'air."
+        },
+        {
+          "type": "classic",
+          "question": "Comment joue-t-on au foot-fauteuil ?",
+          "answer": "En fauteuil électrique",
+          "wrong": [
+            "Assis dans un canapé",
+            "Avec une manette de jeu",
+            "Sur un vélo à trois roues"
+          ],
+          "hint": "Un pare-chocs est fixé à l'avant.",
+          "explanation": "Quatre contre quatre, avec un gros ballon, femmes et hommes ensemble. On frappe en pivotant avec le pare-chocs."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la règle principale du « foot en marchant » ?",
+          "answer": "Il est interdit de courir",
+          "wrong": [
+            "Il faut marcher à reculons",
+            "Il est interdit de marquer",
+            "Il faut porter le ballon"
+          ],
+          "hint": "On le joue souvent après 50 ans, mais pas seulement.",
+          "explanation": "On marche, sans contact ni tacle. Tout le monde peut reprendre plaisir au ballon."
+        },
+        {
+          "type": "classic",
+          "question": "Chez les hommes, qui joue le tournoi de foot des Jeux olympiques ?",
+          "answer": "Surtout des moins de 23 ans",
+          "wrong": [
+            "Uniquement des plus de 30 ans",
+            "Uniquement des amateurs",
+            "Les champions du monde"
+          ],
+          "hint": "Chaque équipe peut ajouter trois joueurs plus âgés.",
+          "explanation": "Les hommes jouent avec une équipe de jeunes. Chez les femmes, il n'y a pas de limite d'âge."
+        },
+        {
+          "type": "classic",
+          "question": "Au football américain, que fait-on surtout du ballon ?",
+          "answer": "On le porte et on le lance",
+          "wrong": [
+            "On le pousse avec la tête",
+            "On le tire au pied sans arrêt",
+            "On le cache sous son maillot"
+          ],
+          "hint": "Il est ovale.",
+          "explanation": "On avance ballon dans les bras, ou par des passes à la main. Le pied ne sert que de temps en temps."
+        },
+        {
+          "type": "classic",
+          "question": "Au baby-foot, qu'est-ce qu'une « roulette », interdite en compétition ?",
+          "answer": "Faire tourner la barre à fond",
+          "wrong": [
+            "Soulever un peu la table",
+            "Mettre deux balles en jeu à la fois",
+            "Souffler sur la balle"
+          ],
+          "hint": "Le joueur fait des tours complets, sans viser.",
+          "explanation": "On n'a pas le droit de faire plus d'un tour complet avant ou après avoir touché la balle."
+        }
+      ]
+    },
+    {
+      "name": "Football · La naissance du foot",
+      "description": "De la Chine ancienne à une taverne de Londres.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Dans quel pays jouait-on déjà avec un ballon au pied il y a plus de 2 000 ans ?",
+          "answer": "En Chine",
+          "wrong": [
+            "En Norvège",
+            "En Australie",
+            "Au Canada"
+          ],
+          "hint": "Le jeu s'appelait le « cuju ».",
+          "explanation": "On frappait une balle de cuir remplie de plumes vers un filet tendu. Les soldats s'entraînaient comme ça."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'était la « soule », jouée autrefois dans les campagnes françaises ?",
+          "answer": "Une bataille de villages pour un ballon",
+          "wrong": [
+            "Une danse lente autour d'un ballon",
+            "Un concours de tirs contre un arbre",
+            "Un jeu de cartes avec un ballon dessiné"
+          ],
+          "hint": "On traversait les champs, les rivières et parfois les maisons.",
+          "explanation": "Deux villages se disputaient une balle, avec des dizaines ou des centaines de joueurs. Le but était de la rapporter chez soi."
+        },
+        {
+          "type": "classic",
+          "question": "Où écrit-on les règles du foot moderne, en 1863 ?",
+          "answer": "Dans une taverne de Londres",
+          "wrong": [
+            "Dans un château d'Écosse",
+            "Dans une église de Paris",
+            "Dans un train pour Manchester"
+          ],
+          "hint": "On y buvait sans doute autre chose que de l'eau.",
+          "explanation": "Le 26 octobre 1863, une douzaine de clubs et d'écoles se réunissent et fondent la « Football Association »."
+        },
+        {
+          "type": "classic",
+          "question": "Sur quoi certains clubs se fâchent-ils en 1863 ?",
+          "answer": "Les coups de pied dans les tibias",
+          "wrong": [
+            "La couleur des maillots de l'équipe",
+            "Le prix des places dans les tribunes",
+            "Le nom du futur champion"
+          ],
+          "hint": "Ça faisait mal, et ils y tenaient beaucoup.",
+          "explanation": "Un club, Blackheath, voulait garder ce droit, ainsi que celui de courir ballon en main. On refuse, et il s'en va."
+        },
+        {
+          "type": "classic",
+          "question": "D'où vient le mot américain « soccer » ?",
+          "answer": "Du mot « association »",
+          "wrong": [
+            "Du mot « chaussette »",
+            "Du nom d'un joueur",
+            "Du bruit du ballon"
+          ],
+          "hint": "Des étudiants anglais raccourcissaient tout.",
+          "explanation": "On disait « association football » pour le distinguer du rugby. « Assoc » est devenu « soccer »."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le score du premier match entre deux pays, en 1872 ?",
+          "answer": "0 à 0",
+          "wrong": [
+            "3 à 2",
+            "7 à 1",
+            "12 à 0"
+          ],
+          "hint": "Écosse contre Angleterre, à Glasgow.",
+          "explanation": "Le 30 novembre 1872, sur un terrain de cricket, 4 000 personnes voient… aucun but."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'y avait-il en haut des premiers buts, avant la barre ?",
+          "answer": "Un simple ruban",
+          "wrong": [
+            "Un filet d'or",
+            "Une planche peinte",
+            "Une corde à linge"
+          ],
+          "hint": "Il bougeait avec le vent.",
+          "explanation": "Au début, il n'y avait que deux poteaux. Puis on a tendu un ruban, et enfin posé une vraie barre."
+        },
+        {
+          "type": "classic",
+          "question": "Qui a eu l'idée du penalty, en 1890 ?",
+          "answer": "Un gardien irlandais",
+          "wrong": [
+            "Un arbitre brésilien",
+            "Un roi d'Écosse",
+            "Un avocat français"
+          ],
+          "hint": "Il en avait assez de voir ses attaquants fauchés devant le but.",
+          "explanation": "William McCrum, gardien d'une équipe de village, propose de punir les fautes près du but. La règle est adoptée en 1891."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le plus vieux club de foot de France ?",
+          "answer": "Le Havre",
+          "wrong": [
+            "Marseille",
+            "Reims",
+            "Paris"
+          ],
+          "hint": "C'est un port, face à l'Angleterre.",
+          "explanation": "Fondé en 1872 par des Anglais qui travaillaient sur le port. On le surnomme le « club doyen »."
+        },
+        {
+          "type": "classic",
+          "question": "Que raconte-t-on de Noël 1914, dans les tranchées ?",
+          "answer": "Des soldats ennemis jouent au ballon",
+          "wrong": [
+            "Un match a décidé de la fin de la guerre",
+            "Un ballon a servi à envoyer des messages",
+            "Des généraux ont tiré des penaltys"
+          ],
+          "hint": "La Première Guerre mondiale avait commencé quelques mois plus tôt.",
+          "explanation": "À certains endroits du front, des Allemands et des Britanniques sortent des tranchées, se parlent, et tapent parfois dans un ballon."
+        }
+      ]
+    },
+    {
+      "name": "Football · Les premières Coupes du monde",
+      "description": "Un bateau, un chien et une boîte à chaussures.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quel Français a lancé la Coupe du monde ?",
+          "answer": "Jules Rimet",
+          "wrong": [
+            "Gustave Eiffel",
+            "Jules Verne",
+            "Pierre de Coubertin"
+          ],
+          "hint": "Le premier trophée portait son nom.",
+          "explanation": "Président de la FIFA pendant 33 ans, il voulait un tournoi où tous les pays joueraient, professionnels compris."
+        },
+        {
+          "type": "classic",
+          "question": "Comment les Français vont-ils à la première Coupe du monde ?",
+          "answer": "En bateau, pendant deux semaines",
+          "wrong": [
+            "En avion, avec cinq ou six escales",
+            "En train, puis à cheval",
+            "En ballon dirigeable"
+          ],
+          "hint": "Le voyage s'est fait sur le Conte Verde.",
+          "explanation": "Le paquebot emmène les équipes de France, de Roumanie et de Belgique. Les joueurs s'entraînent sur le pont."
+        },
+        {
+          "type": "classic",
+          "question": "Qui a marqué le premier but de l'histoire de la Coupe du monde ?",
+          "answer": "Lucien Laurent",
+          "wrong": [
+            "Raymond Kopa",
+            "Pelé",
+            "Just Fontaine"
+          ],
+          "hint": "Un Français, contre le Mexique, le 13 juillet 1930.",
+          "explanation": "D'une volée, à la 19e minute. La France gagne 4 à 1."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi la finale de 1930 s'est-elle jouée avec deux ballons ?",
+          "answer": "Chaque équipe voulait le sien",
+          "wrong": [
+            "Le premier avait éclaté",
+            "Le règlement l'exigeait",
+            "Un spectateur en avait lancé un"
+          ],
+          "hint": "Une mi-temps chacun.",
+          "explanation": "Argentins et Uruguayens n'étaient pas d'accord. On a donc changé de ballon à la pause."
+        },
+        {
+          "type": "classic",
+          "question": "Où la coupe a-t-elle été cachée pendant la Seconde Guerre mondiale ?",
+          "answer": "Dans une boîte à chaussures",
+          "wrong": [
+            "Dans un tonneau de vin",
+            "Dans un ballon recousu",
+            "Dans la statue creuse d'un pape"
+          ],
+          "hint": "Sous un lit, à Rome.",
+          "explanation": "Ottorino Barassi, un dirigeant italien, la sort de la banque et la garde chez lui pour que les nazis ne la trouvent pas."
+        },
+        {
+          "type": "classic",
+          "question": "Quel drame national le Brésil vit-il en 1950 ?",
+          "answer": "Il perd le match du titre chez lui",
+          "wrong": [
+            "Il rate le bateau pour l'Europe",
+            "Il est exclu du tournoi pour triche",
+            "Il se fait voler tous ses maillots"
+          ],
+          "hint": "C'était au stade Maracanã, à Rio.",
+          "explanation": "Un nul suffisait. Devant près de 200 000 personnes, l'Uruguay gagne 2 à 1, et le stade devient muet."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi le Brésil joue-t-il en jaune ?",
+          "answer": "Le blanc rappelait la défaite de 1950",
+          "wrong": [
+            "Le jaune se voit mieux la nuit",
+            "Le jaune était le tissu le moins cher",
+            "Le maillot blanc avait rétréci au lavage"
+          ],
+          "hint": "Un journal a lancé un concours.",
+          "explanation": "Après le drame, on veut un nouveau maillot avec les quatre couleurs du drapeau. Un jeune dessinateur de 19 ans gagne le concours."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que le « miracle de Berne », en 1954 ?",
+          "answer": "L'Allemagne bat la Hongrie en finale",
+          "wrong": [
+            "La Suisse gagne la Coupe du monde",
+            "Un joueur aveugle marque un but",
+            "La neige arrête un match en juillet"
+          ],
+          "hint": "Quinze jours avant, elle avait perdu 8 à 3 contre la même équipe.",
+          "explanation": "La Hongrie de Puskás n'avait plus perdu depuis quatre ans. Menée 2 à 0, l'Allemagne de l'Ouest gagne 3 à 2."
+        },
+        {
+          "type": "classic",
+          "question": "Qui retrouve la coupe volée à Londres, en 1966 ?",
+          "answer": "Un chien nommé Pickles",
+          "wrong": [
+            "Un policier déguisé en gardien",
+            "Une fillette dans un grenier",
+            "Le capitaine de l'équipe"
+          ],
+          "hint": "Il reniflait une haie pendant sa promenade.",
+          "explanation": "Volée dans une exposition, elle est retrouvée une semaine plus tard, emballée dans du papier journal."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi le troisième but anglais de la finale 1966 fait-il encore discuter ?",
+          "answer": "On ne sait pas s'il est entré",
+          "wrong": [
+            "Il a été marqué de la main",
+            "Il a été marqué par un spectateur",
+            "Il a été marqué après la fin"
+          ],
+          "hint": "Le ballon tape la barre, puis le sol.",
+          "explanation": "L'arbitre assistant dit oui, et l'Angleterre bat l'Allemagne 4 à 2. Beaucoup de spécialistes pensent que non."
+        }
+      ]
+    },
+    {
+      "name": "Football · De Pelé à Maradona",
+      "description": "Les légendes, de 1956 à 1990.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quel âge a Pelé quand il devient champion du monde, en 1958 ?",
+          "answer": "17 ans",
+          "wrong": [
+            "15 ans",
+            "21 ans",
+            "24 ans"
+          ],
+          "hint": "Aucun champion du monde n'a été plus jeune.",
+          "explanation": "En Suède, il marque trois buts en demi-finale contre la France, puis deux en finale."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de Coupes du monde Pelé a-t-il gagnées ?",
+          "answer": "Trois",
+          "wrong": [
+            "Une",
+            "Deux",
+            "Cinq"
+          ],
+          "hint": "Aucun autre joueur n'a fait autant.",
+          "explanation": "1958, 1962 et 1970. En 1962, blessé au deuxième match, il a surtout regardé."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'avait de particulier Garrincha, le roi du dribble ?",
+          "answer": "Ses jambes étaient tordues",
+          "wrong": [
+            "Il jouait toujours pieds nus",
+            "Il ne parlait à personne",
+            "Il était aussi gardien"
+          ],
+          "hint": "Les médecins ne croyaient pas en lui.",
+          "explanation": "Ses deux genoux partaient du même côté, et une jambe était plus courte. Les défenseurs ne savaient jamais où il allait."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le seul gardien à avoir gagné le Ballon d'Or ?",
+          "answer": "Lev Yachine",
+          "wrong": [
+            "Gianluigi Buffon",
+            "Manuel Neuer",
+            "Fabien Barthez"
+          ],
+          "hint": "On le surnommait « l'araignée noire ».",
+          "explanation": "Le Soviétique le reçoit en 1963. Aucun gardien ne l'a eu depuis."
+        },
+        {
+          "type": "classic",
+          "question": "Comment Beckenbauer finit-il la demi-finale de 1970 ?",
+          "answer": "Le bras en écharpe",
+          "wrong": [
+            "Avec un seul crampon",
+            "Dans les buts",
+            "Sur le banc"
+          ],
+          "hint": "Son équipe n'avait plus le droit de le remplacer.",
+          "explanation": "Épaule blessée, l'Allemand continue le bras attaché contre lui. L'Italie gagne 4 à 3 en prolongation."
+        },
+        {
+          "type": "classic",
+          "question": "Quel était le secret du « football total » des Pays-Bas ?",
+          "answer": "Tout le monde attaque et défend",
+          "wrong": [
+            "Tout le monde reste à son poste",
+            "Personne ne passe le ballon",
+            "Le gardien joue les yeux bandés"
+          ],
+          "hint": "Johan Cruyff en était le chef d'orchestre, dans les années 1970.",
+          "explanation": "Un défenseur monte, un attaquant prend sa place : les joueurs échangent leurs postes sans arrêt."
+        },
+        {
+          "type": "classic",
+          "question": "Que fait Antonín Panenka pour gagner l'Euro 1976 ?",
+          "answer": "Un penalty tout doux, au milieu",
+          "wrong": [
+            "Un penalty du talon, en courant",
+            "Un but du milieu du terrain",
+            "Un but de la tête, à genoux"
+          ],
+          "hint": "Le gardien avait déjà plongé.",
+          "explanation": "Il pique le ballon par-dessous, et le regarde retomber au centre du but. La Tchécoslovaquie est championne d'Europe."
+        },
+        {
+          "type": "classic",
+          "question": "Avec quoi Maradona marque-t-il son premier but contre l'Angleterre, en 1986 ?",
+          "answer": "Avec la main",
+          "wrong": [
+            "Avec le genou",
+            "Avec le dos",
+            "Avec la tête"
+          ],
+          "hint": "L'arbitre n'a rien vu.",
+          "explanation": "Il saute avec le gardien et pousse le ballon du poing. Il parlera de « la main de Dieu »."
+        },
+        {
+          "type": "classic",
+          "question": "Après avoir triché, que réussit Maradona contre l'Angleterre, en 1986 ?",
+          "answer": "Le « but du siècle »",
+          "wrong": [
+            "Un second but de la main",
+            "Un penalty en Panenka",
+            "Un arrêt sur sa ligne"
+          ],
+          "hint": "Quatre minutes ont passé. Il part de sa moitié de terrain.",
+          "explanation": "En une dizaine de secondes, il traverse le terrain, élimine cinq Anglais et le gardien, et marque."
+        },
+        {
+          "type": "classic",
+          "question": "Quel exploit le Real Madrid réussit-il de 1956 à 1960 ?",
+          "answer": "Gagner cinq Coupes d'Europe de suite",
+          "wrong": [
+            "Ne perdre aucun match à l'extérieur",
+            "Jouer sans remplaçant ni entraîneur",
+            "Marquer dix buts dans chaque finale"
+          ],
+          "hint": "Alfredo Di Stéfano y jouait partout à la fois.",
+          "explanation": "Avec Di Stéfano, puis le Hongrois Puskás et le Français Kopa, le club en blanc écrase l'Europe."
+        }
+      ]
+    },
+    {
+      "name": "Football · Ronaldo et les artistes",
+      "description": "Weah, Ronaldo, Ronaldinho et quelques belles surprises.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quel est le seul joueur africain à avoir gagné le Ballon d'Or ?",
+          "answer": "George Weah",
+          "wrong": [
+            "Didier Drogba",
+            "Samuel Eto'o",
+            "Sadio Mané"
+          ],
+          "hint": "Plus tard, il a changé de métier. Et pas pour un petit.",
+          "explanation": "Le Libérien le gagne en 1995, l'année où il passe du PSG à l'AC Milan."
+        },
+        {
+          "type": "classic",
+          "question": "Que fait Roberto Baggio au bout de la finale de 1994 ?",
+          "answer": "Il rate le dernier tir au but",
+          "wrong": [
+            "Il refuse de serrer la main",
+            "Il marque un but contre son camp",
+            "Il échange ses chaussures"
+          ],
+          "hint": "L'Italien avait pourtant porté son équipe jusque-là.",
+          "explanation": "Son tir passe au-dessus. Le Brésil est champion du monde, et l'image de Baggio, tête baissée, fait le tour de la Terre."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi le Brésilien Ronaldo a-t-il une coiffure ridicule en 2002 ?",
+          "answer": "Pour faire oublier sa blessure",
+          "wrong": [
+            "Pour perdre un pari",
+            "Pour ressembler à son grand-père",
+            "Pour cacher une cicatrice"
+          ],
+          "hint": "Un petit triangle de cheveux sur le front, et rien d'autre.",
+          "explanation": "Les journalistes ne parlaient que de sa jambe. Après cette coupe, ils n'ont plus parlé que de ses cheveux."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'a surmonté le Brésilien Ronaldo avant d'être champion du monde en 2002 ?",
+          "answer": "De graves blessures au genou",
+          "wrong": [
+            "Un an de prison au Brésil",
+            "Un long arrêt pour ses études",
+            "Une guerre dans son pays"
+          ],
+          "hint": "Son retour, en 2000, n'avait duré que quelques minutes.",
+          "explanation": "Opéré deux fois, il a manqué près de deux ans. Beaucoup pensaient sa carrière finie. Il revient et gagne tout."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi le coup franc de Roberto Carlos contre la France, en 1997, est-il célèbre ?",
+          "answer": "Il tourne de façon incroyable",
+          "wrong": [
+            "Il traverse le filet",
+            "Il est tiré depuis le rond central",
+            "Il est tiré sans élan"
+          ],
+          "hint": "Un ramasseur de balles, à côté du but, a baissé la tête.",
+          "explanation": "Le ballon part dix mètres à côté du mur, puis revient et touche le poteau avant d'entrer. Fabien Barthez n'a pas bougé."
+        },
+        {
+          "type": "classic",
+          "question": "Que fait le public de Madrid après deux buts de Ronaldinho, en 2005 ?",
+          "answer": "Il l'applaudit debout",
+          "wrong": [
+            "Il quitte le stade",
+            "Il envahit la pelouse",
+            "Il chante l'hymne du Brésil"
+          ],
+          "hint": "Il jouait pourtant pour le grand rival.",
+          "explanation": "Le Brésilien de Barcelone vient de ridiculiser le Real chez lui. Des supporters madrilènes se lèvent quand même."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle équipe, que personne n'attendait, gagne l'Euro 2004 ?",
+          "answer": "La Grèce",
+          "wrong": [
+            "La Norvège",
+            "Le pays de Galles",
+            "L'Islande"
+          ],
+          "hint": "Elle n'avait jamais gagné un seul match dans un grand tournoi.",
+          "explanation": "Elle bat la France, tenante du titre, puis la République tchèque, puis le Portugal, chez lui. Trois fois 1 à 0."
+        },
+        {
+          "type": "classic",
+          "question": "Quel triplé l'Espagne réussit-elle entre 2008 et 2012 ?",
+          "answer": "Euro, Mondial, Euro",
+          "wrong": [
+            "Trois Coupes du monde",
+            "Mondial, Jeux, Mondial",
+            "Trois Ligues des champions"
+          ],
+          "hint": "Aucune équipe d'Europe ne l'avait fait.",
+          "explanation": "Championne d'Europe en 2008, du monde en 2010 et encore d'Europe en 2012, avec un 4 à 0 contre l'Italie en finale."
+        },
+        {
+          "type": "classic",
+          "question": "Quel score incroyable l'Allemagne inflige-t-elle au Brésil, chez lui, en 2014 ?",
+          "answer": "7 à 1",
+          "wrong": [
+            "3 à 2",
+            "5 à 0",
+            "10 à 0"
+          ],
+          "hint": "C'était en demi-finale de la Coupe du monde.",
+          "explanation": "Cinq buts en moins d'une demi-heure, dont quatre en six minutes. Tout un pays n'en croyait pas ses yeux."
+        },
+        {
+          "type": "classic",
+          "question": "Quel petit club anglais devient champion à la surprise générale, en 2016 ?",
+          "answer": "Leicester",
+          "wrong": [
+            "Arsenal",
+            "Chelsea",
+            "Liverpool"
+          ],
+          "hint": "On pariait plutôt sur sa descente.",
+          "explanation": "Avant la saison, un bookmaker donnait 5 000 contre 1 à son titre. Des gens ont misé, pour rire."
+        }
+      ]
+    },
+    {
+      "name": "Football · Messi et Ronaldo",
+      "description": "Quinze ans de duel entre deux géants.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Combien de Ballons d'Or Lionel Messi a-t-il gagnés ?",
+          "answer": "8",
+          "wrong": [
+            "3",
+            "5",
+            "12"
+          ],
+          "hint": "C'est le record.",
+          "explanation": "Entre 2009 et 2023, l'Argentin en a reçu huit. Personne n'approche."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de Ballons d'Or Cristiano Ronaldo a-t-il gagnés ?",
+          "answer": "5",
+          "wrong": [
+            "2",
+            "4",
+            "9"
+          ],
+          "hint": "Un par doigt de la main.",
+          "explanation": "2008, 2013, 2014, 2016 et 2017. Le Portugais est deuxième de l'histoire."
+        },
+        {
+          "type": "classic",
+          "question": "Sur quoi le premier accord entre Messi et Barcelone a-t-il été écrit ?",
+          "answer": "Une serviette en papier",
+          "wrong": [
+            "Un ballon de foot",
+            "Un ticket de métro",
+            "Une nappe brodée à la main"
+          ],
+          "hint": "Cela s'est passé au restaurant d'un club de tennis.",
+          "explanation": "En décembre 2000, le père de Messi s'impatiente. Un dirigeant attrape ce qu'il a sous la main, écrit sa promesse et signe."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi Messi a-t-il besoin d'un traitement, enfant ?",
+          "answer": "Il ne grandit pas assez",
+          "wrong": [
+            "Il a le vertige",
+            "Il perd la vue",
+            "Il se fatigue beaucoup trop vite"
+          ],
+          "hint": "Son surnom était « la Puce ».",
+          "explanation": "Son corps ne fabriquait pas assez d'hormone de croissance. Il lui fallait une piqûre chaque soir, très chère."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de buts Messi marque-t-il pendant la seule année 2012 ?",
+          "answer": "91",
+          "wrong": [
+            "31",
+            "51",
+            "151"
+          ],
+          "hint": "Un but tous les quatre jours, à peu près.",
+          "explanation": "Il bat le record de l'Allemand Gerd Müller, qui en avait mis 85 en 1972."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de buts Ronaldo a-t-il marqués avec le Portugal, un record chez les hommes ?",
+          "answer": "146",
+          "wrong": [
+            "46",
+            "86",
+            "246"
+          ],
+          "hint": "Il a arrêté l'équipe nationale en novembre 2026, à 41 ans.",
+          "explanation": "Personne n'a marqué autant pour son pays, chez les hommes. Messi suit, avec plus de 120 buts."
+        },
+        {
+          "type": "classic",
+          "question": "Qui met fin, en 2018, à dix ans de règne de Messi et Ronaldo ?",
+          "answer": "Luka Modrić",
+          "wrong": [
+            "Neymar",
+            "Antoine Griezmann",
+            "Eden Hazard"
+          ],
+          "hint": "Ce milieu avait mené la Croatie en finale de la Coupe du monde.",
+          "explanation": "Le Croate gagne le Ballon d'Or 2018. C'est la première fois depuis 2007 qu'un autre nom apparaît."
+        },
+        {
+          "type": "classic",
+          "question": "Que fait Ronaldo pendant la finale de l'Euro 2016, une fois blessé ?",
+          "answer": "Il encourage comme un entraîneur",
+          "wrong": [
+            "Il quitte le stade en taxi",
+            "Il s'endort sur le banc de touche",
+            "Il entre dans les buts"
+          ],
+          "hint": "Il boitait et criait en même temps.",
+          "explanation": "Sorti en larmes après 25 minutes, il revient au bord du terrain et donne des ordres. Le Portugal bat la France 1 à 0."
+        },
+        {
+          "type": "classic",
+          "question": "Quel trophée manquait encore à Messi avant décembre 2022 ?",
+          "answer": "La Coupe du monde",
+          "wrong": [
+            "La Ligue des champions",
+            "Le Ballon d'Or",
+            "La médaille olympique"
+          ],
+          "hint": "Il l'a gagnée au Qatar, à 35 ans.",
+          "explanation": "L'Argentine bat la France aux tirs au but, après un 3 à 3 fou. Messi en marque deux, Mbappé trois."
+        },
+        {
+          "type": "classic",
+          "question": "Que réussit encore Messi à la Coupe du monde 2026, à 39 ans ?",
+          "answer": "Il mène l'Argentine en finale",
+          "wrong": [
+            "Il gagne le tournoi une seconde fois",
+            "Il marque un but de la main",
+            "Il joue avec son propre fils"
+          ],
+          "hint": "Il a marqué huit buts dans ce tournoi.",
+          "explanation": "L'Argentine perd contre l'Espagne en prolongation. Il finit sa Coupe du monde avec 21 buts en tout, juste derrière Mbappé."
+        }
+      ]
+    },
+    {
+      "name": "Football · Les étoiles d'aujourd'hui",
+      "description": "Mbappé, Yamal, Haaland et la folle année 2026.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quel âge a Mbappé quand il marque en finale de la Coupe du monde 2018 ?",
+          "answer": "19 ans",
+          "wrong": [
+            "16 ans",
+            "22 ans",
+            "25 ans"
+          ],
+          "hint": "Avant lui, un seul joueur aussi jeune l'avait fait : Pelé.",
+          "explanation": "La France bat la Croatie 4 à 2. Pelé lui-même l'a félicité, en plaisantant : il allait devoir rechausser ses crampons."
+        },
+        {
+          "type": "classic",
+          "question": "Quel âge a Lamine Yamal quand il marque en demi-finale de l'Euro 2024 ?",
+          "answer": "16 ans",
+          "wrong": [
+            "14 ans",
+            "19 ans",
+            "21 ans"
+          ],
+          "hint": "Il faisait ses devoirs à l'hôtel pendant le tournoi.",
+          "explanation": "Contre la France, d'une frappe enroulée en pleine lucarne. C'est le plus jeune buteur de l'histoire de l'Euro."
+        },
+        {
+          "type": "classic",
+          "question": "Qui donne un bain à Lamine Yamal bébé, sur une photo de 2007 ?",
+          "answer": "Lionel Messi",
+          "wrong": [
+            "Cristiano Ronaldo",
+            "Zinédine Zidane",
+            "Le roi d'Espagne"
+          ],
+          "hint": "C'était pour un calendrier, au profit d'une association.",
+          "explanation": "Sa famille avait gagné un tirage au sort. Un jeune joueur timide de Barcelone pose avec le bébé dans une bassine."
+        },
+        {
+          "type": "classic",
+          "question": "De quel pays vient le buteur Erling Haaland ?",
+          "answer": "De Norvège",
+          "wrong": [
+            "De Suède",
+            "D'Islande",
+            "D'Autriche"
+          ],
+          "hint": "Le pays des fjords.",
+          "explanation": "1,95 mètre, une vitesse folle, et presque un but par match. En 2023, il bat le record du championnat d'Angleterre : 36 buts en une saison."
+        },
+        {
+          "type": "classic",
+          "question": "Quel Français gagne le Ballon d'Or 2025 ?",
+          "answer": "Ousmane Dembélé",
+          "wrong": [
+            "Kylian Mbappé",
+            "Antoine Griezmann",
+            "Michael Olise"
+          ],
+          "hint": "On l'a longtemps connu pour ses blessures.",
+          "explanation": "Champion d'Europe avec Paris, il devient le sixième Français à l'avoir, après Kopa, Platini, Papin, Zidane et Benzema."
+        },
+        {
+          "type": "classic",
+          "question": "Qui gagne le Ballon d'Or masculin 2026 ?",
+          "answer": "Harry Kane",
+          "wrong": [
+            "Kylian Mbappé",
+            "Lamine Yamal",
+            "Rodri"
+          ],
+          "hint": "C'est un buteur anglais du Bayern Munich.",
+          "explanation": "Il devance Mbappé de peu, et Yamal finit troisième. Aucun Anglais ne l'avait eu depuis Michael Owen, en 2001."
+        },
+        {
+          "type": "classic",
+          "question": "À quel poste joue l'Espagnol Rodri, meilleur joueur de la Coupe du monde 2026 ?",
+          "answer": "Milieu défensif",
+          "wrong": [
+            "Avant-centre",
+            "Gardien de but",
+            "Ailier gauche"
+          ],
+          "hint": "Il fait peu de choses spectaculaires. Il les fait toutes bien.",
+          "explanation": "Ballon d'Or 2024, il règle le jeu devant la défense. Gravement blessé au genou juste avant de recevoir ce trophée, il est revenu au sommet."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la première équipe d'Afrique à jouer une demi-finale de Coupe du monde ?",
+          "answer": "Le Maroc",
+          "wrong": [
+            "Le Sénégal",
+            "Le Cameroun",
+            "Le Ghana"
+          ],
+          "hint": "C'était au Qatar, en 2022.",
+          "explanation": "Les Lions de l'Atlas éliminent l'Espagne, puis le Portugal. La France les arrête en demi-finale, 2 à 0."
+        },
+        {
+          "type": "classic",
+          "question": "Quel petit pays tient l'Espagne en échec à la Coupe du monde 2026 ?",
+          "answer": "Le Cap-Vert",
+          "wrong": [
+            "Le Luxembourg",
+            "La Jamaïque",
+            "Malte"
+          ],
+          "hint": "Un archipel au large du Sénégal.",
+          "explanation": "0 à 0 contre les futurs champions. Le gardien Vozinha, 40 ans, fait sept arrêts. L'équipe sort de son groupe sans perdre un match."
+        }
+      ]
+    },
+    {
+      "name": "Football · Elles ont forcé la porte",
+      "description": "Interdites de stade pendant cinquante ans, elles ont joué quand même.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quand une équipe de femmes attire-t-elle 10 000 spectateurs à Londres pour la première fois ?",
+          "answer": "En 1895",
+          "wrong": [
+            "En 1925",
+            "En 1955",
+            "En 1985"
+          ],
+          "hint": "Les joueuses portaient des culottes bouffantes et des bonnets.",
+          "explanation": "Une certaine Nettie Honeyball avait passé une annonce pour former une équipe. Son nom était sans doute inventé."
+        },
+        {
+          "type": "classic",
+          "question": "Où travaillaient les joueuses des Dick, Kerr Ladies, l'équipe star des années 1920 ?",
+          "answer": "Dans une usine de munitions",
+          "wrong": [
+            "Dans une école de danse",
+            "Dans un hôpital de Londres",
+            "Dans une ferme d'Écosse"
+          ],
+          "hint": "Les hommes étaient partis à la guerre.",
+          "explanation": "À Preston, en Angleterre, elles jouaient pendant la pause. Elles ont battu les hommes de l'usine, et tout a commencé."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de spectateurs viennent voir les Dick, Kerr Ladies à Liverpool, fin 1920 ?",
+          "answer": "Environ 50 000",
+          "wrong": [
+            "Environ 500",
+            "Environ 5 000",
+            "Environ 15 000"
+          ],
+          "hint": "Des milliers d'autres sont restés dehors, faute de place.",
+          "explanation": "Le lendemain de Noël, le stade d'Everton est plein. Elles gagnent 4 à 0."
+        },
+        {
+          "type": "classic",
+          "question": "Que décide la fédération anglaise en 1921 ?",
+          "answer": "De fermer ses stades aux femmes",
+          "wrong": [
+            "De créer une Coupe du monde",
+            "De payer les joueuses",
+            "De mélanger hommes et femmes"
+          ],
+          "hint": "L'interdiction a duré un demi-siècle.",
+          "explanation": "Le foot serait « tout à fait inadapté aux femmes ». Aucun club n'a plus le droit de leur prêter son terrain."
+        },
+        {
+          "type": "classic",
+          "question": "Quel était le grand atout de Lily Parr ?",
+          "answer": "Une frappe très puissante",
+          "wrong": [
+            "Une voix très forte",
+            "Une vitesse de sprinteuse",
+            "Une taille de géante"
+          ],
+          "hint": "On raconte qu'elle a cassé le bras d'un gardien.",
+          "explanation": "Cette ailière anglaise a commencé à 14 ans et marqué des centaines de buts, peut-être près de mille."
+        },
+        {
+          "type": "classic",
+          "question": "Dans quel pays, roi du foot, les femmes n'ont-elles pas eu le droit de jouer de 1941 à 1979 ?",
+          "answer": "Le Brésil",
+          "wrong": [
+            "L'Argentine",
+            "L'Italie",
+            "Le Portugal"
+          ],
+          "hint": "Le pays de Pelé, et plus tard de Marta.",
+          "explanation": "Une loi interdisait aux femmes les sports « contraires à leur nature ». Le foot en faisait partie."
+        },
+        {
+          "type": "classic",
+          "question": "Que se passe-t-il au stade Azteca de Mexico, en 1971 ?",
+          "answer": "Une finale de femmes à guichets fermés",
+          "wrong": [
+            "Un match entre hommes et femmes",
+            "Un grand concert à la place d'un match",
+            "Une grève de toutes les joueuses"
+          ],
+          "hint": "Il y avait environ 110 000 personnes.",
+          "explanation": "C'est une Coupe du monde non officielle. Le Danemark bat le Mexique 3 à 0, avec un triplé d'une joueuse de 15 ans, Susanne Augustesen."
+        },
+        {
+          "type": "classic",
+          "question": "Que reçoivent les Allemandes, championnes d'Europe en 1989 ?",
+          "answer": "Un service à café",
+          "wrong": [
+            "Une voiture neuve",
+            "Un million de marks",
+            "Un voyage au Brésil"
+          ],
+          "hint": "On peut aujourd'hui le voir dans un musée.",
+          "explanation": "Pas de grosse prime : une vaisselle décorée de petites fleurs. On raconte même que c'était un lot avec des défauts."
+        },
+        {
+          "type": "classic",
+          "question": "Quand a lieu la première Coupe du monde féminine officielle ?",
+          "answer": "En 1991",
+          "wrong": [
+            "En 1930",
+            "En 1961",
+            "En 2011"
+          ],
+          "hint": "Soit 61 ans après celle des hommes.",
+          "explanation": "Elle se joue en Chine. Les Américaines battent la Norvège 2 à 1 en finale."
+        }
+      ]
+    },
+    {
+      "name": "Football · Les reines du ballon",
+      "description": "Marta, Sinclair, Hegerberg et les autres.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quel pays a gagné le plus de Coupes du monde féminines ?",
+          "answer": "Les États-Unis",
+          "wrong": [
+            "L'Allemagne",
+            "Le Brésil",
+            "La Norvège"
+          ],
+          "hint": "Dans ce pays, beaucoup de filles jouent au foot à l'école.",
+          "explanation": "Quatre titres : 1991, 1999, 2015 et 2019. L'Allemagne en a deux, la Norvège, le Japon et l'Espagne un."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de buts la Brésilienne Marta a-t-elle marqués en Coupe du monde ?",
+          "answer": "17",
+          "wrong": [
+            "7",
+            "12",
+            "27"
+          ],
+          "hint": "C'est le record chez les femmes.",
+          "explanation": "Elle en a marqué dans cinq Coupes du monde différentes. Elle a été élue six fois meilleure joueuse du monde."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi la finale féminine de 1999, près de Los Angeles, est-elle restée célèbre ?",
+          "answer": "Il y avait 90 000 spectateurs",
+          "wrong": [
+            "Il y avait de la neige",
+            "Elle a duré cinq heures",
+            "Aucun des buts n'a été compté"
+          ],
+          "hint": "Le stade avait pourtant été prévu pour le football américain.",
+          "explanation": "Les Américaines battent la Chine aux tirs au but. Brandi Chastain marque le dernier, et tombe à genoux, maillot à la main."
+        },
+        {
+          "type": "classic",
+          "question": "Qui a marqué le plus de buts avec son équipe nationale, hommes et femmes confondus ?",
+          "answer": "Christine Sinclair",
+          "wrong": [
+            "Cristiano Ronaldo",
+            "Lionel Messi",
+            "Marta"
+          ],
+          "hint": "Elle est canadienne.",
+          "explanation": "190 buts, entre 2000 et 2023. Cristiano Ronaldo, le meilleur chez les hommes, s'est arrêté à 146."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi la victoire du Japon, en 2011, a-t-elle ému le monde entier ?",
+          "answer": "Le pays sortait d'un tsunami",
+          "wrong": [
+            "L'équipe n'avait pas de gardienne",
+            "Les joueuses étaient toutes sœurs",
+            "C'était leur premier match"
+          ],
+          "hint": "La catastrophe avait eu lieu quatre mois plus tôt.",
+          "explanation": "Les Japonaises battent les Américaines aux tirs au but, après avoir été menées deux fois. Homare Sawa, 32 ans, finit meilleure joueuse."
+        },
+        {
+          "type": "classic",
+          "question": "À combien de Coupes du monde la Brésilienne Formiga a-t-elle participé ?",
+          "answer": "Sept",
+          "wrong": [
+            "Deux",
+            "Trois",
+            "Quatre"
+          ],
+          "hint": "Son surnom veut dire « fourmi ».",
+          "explanation": "De 1995 à 2019, elle n'en a manqué aucune. Personne, homme ou femme, n'a fait mieux."
+        },
+        {
+          "type": "classic",
+          "question": "Qui reçoit le tout premier Ballon d'Or féminin, en 2018 ?",
+          "answer": "Ada Hegerberg",
+          "wrong": [
+            "Marta",
+            "Megan Rapinoe",
+            "Wendie Renard"
+          ],
+          "hint": "Cette Norvégienne jouait à Lyon.",
+          "explanation": "Le trophée existait depuis 1956 pour les hommes. Elle le reçoit à 23 ans."
+        },
+        {
+          "type": "classic",
+          "question": "Que réclamaient Megan Rapinoe et les Américaines à leur fédération ?",
+          "answer": "D'être payées comme les hommes",
+          "wrong": [
+            "De jouer avec un ballon plus léger",
+            "De choisir leur entraîneur",
+            "De jouer moins de matchs"
+          ],
+          "hint": "Elles gagnaient des Coupes du monde. Les hommes, non.",
+          "explanation": "Après des années de procès, elles obtiennent en 2022 un accord : même paie pour les deux équipes nationales."
+        },
+        {
+          "type": "classic",
+          "question": "Quel métier la buteuse Nadia Nadim a-t-elle appris en plus du foot ?",
+          "answer": "Médecin",
+          "wrong": [
+            "Avocate",
+            "Pilote",
+            "Cuisinière"
+          ],
+          "hint": "Elle étudiait entre deux entraînements.",
+          "explanation": "Née en Afghanistan, elle fuit à 11 ans avec sa mère et ses sœurs. Le Danemark les accueille, et elle marque près de quarante buts pour lui."
+        }
+      ]
+    },
+    {
+      "name": "Football · Les championnes d'aujourd'hui",
+      "description": "Putellas, Bonmatí et la génération qui remplit les stades.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qui gagne le Ballon d'Or féminin 2026 ?",
+          "answer": "Alexia Putellas",
+          "wrong": [
+            "Aitana Bonmatí",
+            "Ewa Pajor",
+            "Khadija Shaw"
+          ],
+          "hint": "Elle l'avait déjà eu en 2021 et 2022.",
+          "explanation": "Entre les deux, l'Espagnole s'est gravement blessée au genou. Quatre ans plus tard, la revoilà tout en haut."
+        },
+        {
+          "type": "classic",
+          "question": "Que réussit Aitana Bonmatí de 2023 à 2025 ?",
+          "answer": "Trois Ballons d'Or de suite",
+          "wrong": [
+            "Trois Coupes du monde de suite",
+            "Trois finales sans toucher le ballon",
+            "Trois saisons sans perdre un duel"
+          ],
+          "hint": "Chez les hommes, Platini et Messi avaient réussi la même chose.",
+          "explanation": "Le milieu de Barcelone gagne tout avec son club, et la Coupe du monde 2023 avec l'Espagne."
+        },
+        {
+          "type": "classic",
+          "question": "Qui gagne la Coupe du monde féminine 2023 ?",
+          "answer": "L'Espagne",
+          "wrong": [
+            "L'Angleterre",
+            "Les États-Unis",
+            "L'Australie"
+          ],
+          "hint": "Elle n'avait jamais dépassé les huitièmes de finale.",
+          "explanation": "En Australie, elle bat l'Angleterre 1 à 0, sur un but d'Olga Carmona."
+        },
+        {
+          "type": "classic",
+          "question": "Comment surnomme-t-on l'équipe d'Angleterre féminine ?",
+          "answer": "Les Lionnes",
+          "wrong": [
+            "Les Roses",
+            "Les Renardes",
+            "Les Tigresses"
+          ],
+          "hint": "Regarde l'écusson du maillot : il y en a trois.",
+          "explanation": "« Lionesses » en anglais. Elles gagnent l'Euro en 2022, chez elles, et encore en 2025, aux tirs au but contre l'Espagne."
+        },
+        {
+          "type": "classic",
+          "question": "Avec quelle blessure Lucy Bronze joue-t-elle tout l'Euro 2025 ?",
+          "answer": "Un tibia fracturé",
+          "wrong": [
+            "Un doigt foulé",
+            "Une dent cassée",
+            "Une épaule démise"
+          ],
+          "hint": "Le tibia, c'est l'os que protègent les protège-tibias.",
+          "explanation": "La défenseure anglaise le savait et ne l'a dit qu'après la finale. Elle a joué près de 600 minutes."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de spectateurs voient Barcelone jouer contre Wolfsburg, en 2022 ?",
+          "answer": "Plus de 91 000",
+          "wrong": [
+            "Moins de 5 000",
+            "Environ 20 000",
+            "Environ 45 000"
+          ],
+          "hint": "C'était au Camp Nou, plein à craquer.",
+          "explanation": "91 648 personnes pour une demi-finale de Ligue des champions féminine : un record pour un match de clubs."
+        },
+        {
+          "type": "classic",
+          "question": "Quel club gagne la Ligue des champions féminine 2026, 4 à 0 contre Lyon ?",
+          "answer": "Barcelone",
+          "wrong": [
+            "Chelsea",
+            "Arsenal",
+            "Wolfsburg"
+          ],
+          "hint": "C'est son quatrième titre.",
+          "explanation": "Ewa Pajor et Salma Paralluelo marquent deux buts chacune. Lyon garde le record, avec huit titres."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'a surmonté la Colombienne Linda Caicedo avant de devenir une star ?",
+          "answer": "Un cancer, à 15 ans",
+          "wrong": [
+            "Une peur des ballons",
+            "Une vie sur une île déserte",
+            "Une interdiction de jouer"
+          ],
+          "hint": "Elle a été opérée et soignée pendant six mois.",
+          "explanation": "Trois ans après, à 18 ans, elle marque un but magnifique contre l'Allemagne, à la Coupe du monde 2023."
+        },
+        {
+          "type": "classic",
+          "question": "Dans quel pays se joue la Coupe du monde féminine 2027 ?",
+          "answer": "Au Brésil",
+          "wrong": [
+            "En France",
+            "Au Japon",
+            "Au Canada"
+          ],
+          "hint": "Un pays qui interdisait autrefois le foot aux femmes.",
+          "explanation": "Du 24 juin au 25 juillet 2027, avec 32 équipes, dont la France. C'est la première en Amérique du Sud."
+        }
+      ]
+    },
+    {
+      "name": "Football · De Kopa à Platini",
+      "description": "Les premiers grands Bleus, de la mine au Ballon d'Or.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qui est le premier Français à gagner le Ballon d'Or ?",
+          "answer": "Raymond Kopa",
+          "wrong": [
+            "Michel Platini",
+            "Just Fontaine",
+            "Zinédine Zidane"
+          ],
+          "hint": "C'était en 1958.",
+          "explanation": "Dribbleur de Reims, puis du Real Madrid, il gagne trois Coupes d'Europe et mène les Bleus à la troisième place mondiale."
+        },
+        {
+          "type": "classic",
+          "question": "Quel métier Raymond Kopa faisait-il à 14 ans ?",
+          "answer": "Mineur",
+          "wrong": [
+            "Boulanger",
+            "Facteur",
+            "Marin"
+          ],
+          "hint": "Il travaillait au fond, dans le noir et la poussière.",
+          "explanation": "À Nœux-les-Mines, dans le Pas-de-Calais, il poussait des wagonnets de charbon. Il y a perdu un morceau de doigt."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de buts Just Fontaine marque-t-il à la Coupe du monde 1958 ?",
+          "answer": "13",
+          "wrong": [
+            "6",
+            "9",
+            "18"
+          ],
+          "hint": "Le record tient encore.",
+          "explanation": "En six matchs seulement, dont quatre buts contre l'Allemagne. Personne n'a fait mieux dans un seul tournoi."
+        },
+        {
+          "type": "classic",
+          "question": "Avec quelles chaussures Just Fontaine marque-t-il ses buts de 1958 ?",
+          "answer": "Celles d'un copain",
+          "wrong": [
+            "Des chaussures de ville",
+            "Des chaussures en or",
+            "Des bottes de pluie"
+          ],
+          "hint": "Les siennes avaient lâché à l'entraînement.",
+          "explanation": "Stéphane Bruey, un remplaçant, faisait la même pointure. Il lui prête ses crampons, et Fontaine les lui rend après le tournoi."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi Rachid Mekhloufi quitte-t-il Saint-Étienne en secret, en 1958 ?",
+          "answer": "Pour l'équipe de l'Algérie en lutte",
+          "wrong": [
+            "Pour signer au Real Madrid en cachette",
+            "Pour échapper à son entraîneur",
+            "Pour faire le tour du monde à pied"
+          ],
+          "hint": "L'Algérie était alors une colonie française, en guerre.",
+          "explanation": "Avec une dizaine d'autres joueurs, il rejoint l'équipe du FLN, qui défend l'indépendance. Il renonce ainsi à la Coupe du monde avec la France."
+        },
+        {
+          "type": "classic",
+          "question": "Comment finit la demi-finale de Séville, France-Allemagne 1982 ?",
+          "answer": "Par une défaite aux tirs au but",
+          "wrong": [
+            "Par une victoire 3 à 1 en prolongation",
+            "Par un match arrêté à cause d'un orage",
+            "Par une bagarre dans le vestiaire"
+          ],
+          "hint": "Les Bleus menaient 3 à 1 en prolongation.",
+          "explanation": "L'Allemagne revient à 3 à 3, puis gagne. Ce sont les premiers tirs au but de l'histoire de la Coupe du monde."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de buts Michel Platini marque-t-il à l'Euro 1984 ?",
+          "answer": "9",
+          "wrong": [
+            "3",
+            "5",
+            "14"
+          ],
+          "hint": "En cinq matchs, et il était milieu de terrain.",
+          "explanation": "Deux fois trois buts, et le premier de la finale, sur coup franc, contre l'Espagne. La France gagne son premier grand titre."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'était le « carré magique » des Bleus des années 1980 ?",
+          "answer": "Quatre milieux qui jouaient les yeux fermés",
+          "wrong": [
+            "Une zone du terrain où l'on marquait toujours",
+            "Un tableau de l'entraîneur avec les consignes secrètes",
+            "Une danse de victoire inventée par les joueurs"
+          ],
+          "hint": "Platini, Giresse et Tigana en étaient.",
+          "explanation": "Avec Luis Fernandez, ils formaient l'un des plus beaux milieux de l'histoire."
+        },
+        {
+          "type": "classic",
+          "question": "Que réussit Michel Platini en 1983, 1984 et 1985 ?",
+          "answer": "Trois Ballons d'Or de suite",
+          "wrong": [
+            "Trois Coupes du monde",
+            "Trois titres avec Marseille",
+            "Trois saisons sans carton"
+          ],
+          "hint": "Il jouait alors à la Juventus de Turin.",
+          "explanation": "Il est le premier à en gagner trois d'affilée. Il finit aussi trois fois meilleur buteur du championnat d'Italie."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une « papinade » ?",
+          "answer": "Une volée spectaculaire et soudaine",
+          "wrong": [
+            "Une passe ratée en retrait",
+            "Une glissade sur les fesses",
+            "Une spécialité de frites venue du Nord"
+          ],
+          "hint": "Le mot vient du nom d'un buteur de Marseille.",
+          "explanation": "Jean-Pierre Papin frappait sans attendre que le ballon touche le sol, sous n'importe quel angle. Il gagne le Ballon d'Or en 1991."
+        }
+      ]
+    },
+    {
+      "name": "Football · De 1998 à Zidane sélectionneur",
+      "description": "Deux étoiles, un coup de tête et beaucoup de larmes.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quel est le score de la finale de la Coupe du monde 1998, France-Brésil ?",
+          "answer": "3 à 0",
+          "wrong": [
+            "1 à 0",
+            "2 à 1",
+            "4 à 3"
+          ],
+          "hint": "Deux coups de tête de Zidane, puis un but d'Emmanuel Petit.",
+          "explanation": "Le 12 juillet 1998, au Stade de France, les Bleus sont champions du monde pour la première fois."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'ont d'incroyable les deux buts de Lilian Thuram en demi-finale 1998 ?",
+          "answer": "Ce sont ses seuls en 142 matchs",
+          "wrong": [
+            "Il les a marqués de la main gauche",
+            "Il les a marqués contre son camp",
+            "Il jouait gardien ce jour-là"
+          ],
+          "hint": "C'était un défenseur. Il ne marquait jamais.",
+          "explanation": "La Croatie ouvre le score, en partie par sa faute. Il égalise tout de suite, puis en met un second. La France est en finale."
+        },
+        {
+          "type": "classic",
+          "question": "Que faisait Laurent Blanc avant chaque match de 1998 ?",
+          "answer": "Il embrassait le crâne du gardien",
+          "wrong": [
+            "Il comptait les brins d'herbe",
+            "Il dormait dans le but",
+            "Il mangeait un citron entier, cru"
+          ],
+          "hint": "Fabien Barthez n'avait pas un cheveu.",
+          "explanation": "Un bisou sur le crâne rasé de Barthez, pour porter chance. Comme ça marchait, il n'a plus osé arrêter."
+        },
+        {
+          "type": "classic",
+          "question": "Comment la France gagne-t-elle l'Euro 2000 contre l'Italie ?",
+          "answer": "Sur un but en or de Trezeguet",
+          "wrong": [
+            "Aux tirs au but, grâce à Barthez",
+            "Sur un but de Zidane à la 1re minute",
+            "Par forfait de l'Italie"
+          ],
+          "hint": "À la 93e minute, les Italiens se tenaient déjà par les épaules pour fêter.",
+          "explanation": "Sylvain Wiltord égalise à quelques secondes de la fin. Puis David Trezeguet, d'une reprise du gauche, finit le travail."
+        },
+        {
+          "type": "classic",
+          "question": "Comment s'achève la carrière de joueur de Zidane, en 2006 ?",
+          "answer": "Par un carton rouge en finale",
+          "wrong": [
+            "Par un but à la dernière minute",
+            "Par une blessure au premier match",
+            "Par un discours au Parlement"
+          ],
+          "hint": "Un défenseur italien l'avait insulté.",
+          "explanation": "En finale de la Coupe du monde, il donne un coup de tête dans la poitrine de Marco Materazzi. L'Italie gagne aux tirs au but."
+        },
+        {
+          "type": "classic",
+          "question": "Contre quel pays la France gagne-t-elle la finale de la Coupe du monde 2018 ?",
+          "answer": "La Croatie",
+          "wrong": [
+            "L'Argentine",
+            "La Belgique",
+            "Le Brésil"
+          ],
+          "hint": "Son maillot ressemble à un damier rouge et blanc.",
+          "explanation": "4 à 2, à Moscou, sous l'orage. Griezmann, Pogba et Mbappé marquent. C'est la deuxième étoile."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de buts Mbappé marque-t-il en finale de la Coupe du monde 2022 ?",
+          "answer": "3",
+          "wrong": [
+            "1",
+            "2",
+            "5"
+          ],
+          "hint": "Dont deux en 97 secondes.",
+          "explanation": "La France, menée 2 à 0, revient à 2 partout, puis à 3 partout. Elle perd aux tirs au but contre l'Argentine de Messi."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'ont en commun Didier Deschamps, Franz Beckenbauer et Mário Zagallo ?",
+          "answer": "Champions du monde joueur et entraîneur",
+          "wrong": [
+            "Trois finales perdues dans leur carrière",
+            "Une carrière de gardien, puis d'arbitre",
+            "Le même jour et la même ville de naissance"
+          ],
+          "hint": "Un Français, un Allemand, un Brésilien.",
+          "explanation": "Deschamps soulève la coupe comme capitaine en 1998, puis comme sélectionneur en 2018."
+        },
+        {
+          "type": "classic",
+          "question": "Qui Mbappé dépasse-t-il en juin 2026 pour devenir le meilleur buteur des Bleus ?",
+          "answer": "Olivier Giroud",
+          "wrong": [
+            "Thierry Henry",
+            "Michel Platini",
+            "Antoine Griezmann"
+          ],
+          "hint": "Cet avant-centre barbu s'était arrêté à 57 buts.",
+          "explanation": "Il bat le record pendant la Coupe du monde, et finit l'été avec plus de soixante buts. Thierry Henry en avait 51."
+        },
+        {
+          "type": "classic",
+          "question": "Qui devient sélectionneur des Bleus après la Coupe du monde 2026 ?",
+          "answer": "Zinédine Zidane",
+          "wrong": [
+            "Thierry Henry",
+            "Arsène Wenger",
+            "Laurent Blanc"
+          ],
+          "hint": "Tout le monde l'attendait depuis des années.",
+          "explanation": "Les Bleus de Deschamps finissent quatrièmes, après un match pour la troisième place perdu 6 à 4 contre l'Angleterre. Zidane prend la suite."
+        }
+      ]
+    },
+    {
+      "name": "Football · Les Françaises",
+      "description": "De Fémina Sport à Wendie Renard.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "De quand date le premier match de foot entre femmes connu en France ?",
+          "answer": "De 1917",
+          "wrong": [
+            "De 1936",
+            "De 1968",
+            "De 1998"
+          ],
+          "hint": "C'était en pleine guerre.",
+          "explanation": "Deux équipes du club parisien Fémina Sport s'affrontent. Deux ans plus tard, il y a déjà un championnat."
+        },
+        {
+          "type": "classic",
+          "question": "Qui interdit le foot aux Françaises, en 1941 ?",
+          "answer": "Le régime de Vichy",
+          "wrong": [
+            "Le roi de France",
+            "La FIFA, à Zurich",
+            "Le maire de Paris"
+          ],
+          "hint": "La France était occupée par l'Allemagne nazie.",
+          "explanation": "Le gouvernement de Pétain juge ce sport mauvais pour les femmes. Elles ne retrouvent une vraie place qu'en 1970."
+        },
+        {
+          "type": "classic",
+          "question": "Comment naît la grande équipe féminine de Reims, en 1968 ?",
+          "answer": "Par une annonce dans un journal",
+          "wrong": [
+            "Par un pari entre deux maires",
+            "Par un ordre du ministre",
+            "Par une erreur d'inscription"
+          ],
+          "hint": "Un journaliste cherchait une attraction pour une kermesse.",
+          "explanation": "Pierre Geoffroy, du journal L'Union, demande des joueuses pour un match amusant. Il en vient beaucoup plus que prévu, et elles jouent très bien."
+        },
+        {
+          "type": "classic",
+          "question": "Que gagnent les Françaises à Hazebrouck, le 17 avril 1971 ?",
+          "answer": "Le premier match officiel entre deux pays",
+          "wrong": [
+            "La toute première Coupe du monde féminine",
+            "Une course cycliste contre les hommes",
+            "Le droit de vote dans les clubs de foot"
+          ],
+          "hint": "Les adversaires étaient les Néerlandaises.",
+          "explanation": "Dans cette petite ville du Nord, les Bleues gagnent 4 à 0. La FIFA le reconnaît comme le premier match international féminin."
+        },
+        {
+          "type": "classic",
+          "question": "Qui a marqué le plus de buts pour l'équipe de France, hommes et femmes confondus ?",
+          "answer": "Eugénie Le Sommer",
+          "wrong": [
+            "Kylian Mbappé",
+            "Olivier Giroud",
+            "Thierry Henry"
+          ],
+          "hint": "Cette attaquante bretonne a longtemps joué à Lyon.",
+          "explanation": "94 buts en 200 matchs. Mbappé, le meilleur chez les hommes, n'a pas encore atteint 70 fin 2026."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de Ligues des champions les Lyonnaises ont-elles gagnées ?",
+          "answer": "8",
+          "wrong": [
+            "2",
+            "4",
+            "12"
+          ],
+          "hint": "Dont cinq de suite, de 2016 à 2020.",
+          "explanation": "Aucun club féminin n'a fait autant. Le club s'appelle OL Lyonnes depuis 2025."
+        },
+        {
+          "type": "classic",
+          "question": "Que se passe-t-il quand Wendie Renard, adolescente, passe un essai à Clairefontaine ?",
+          "answer": "Elle est refusée",
+          "wrong": [
+            "Elle est prise tout de suite",
+            "Elle se trompe de train",
+            "Elle demande un autographe"
+          ],
+          "hint": "Elle avait traversé l'océan depuis la Martinique.",
+          "explanation": "Elle tente alors sa chance à Lyon, et elle est prise. Elle y gagne ensuite huit Ligues des champions, et devient capitaine des Bleues."
+        },
+        {
+          "type": "classic",
+          "question": "Que fait Stéphanie Frappart le 1er décembre 2022 ?",
+          "answer": "Elle arbitre un match du Mondial des hommes",
+          "wrong": [
+            "Elle marque un but contre l'équipe d'Allemagne",
+            "Elle devient présidente de la fédération",
+            "Elle entraîne l'équipe de France des hommes"
+          ],
+          "hint": "Aucune femme ne l'avait fait avant elle.",
+          "explanation": "Au Qatar, elle dirige Costa Rica-Allemagne, avec deux assistantes. Trois femmes au milieu, une première."
+        },
+        {
+          "type": "classic",
+          "question": "Que se passe-t-il pendant la Coupe du monde féminine 2019, en France ?",
+          "answer": "Plus de 10 millions regardent les Bleues",
+          "wrong": [
+            "Les Bleues gagnent la finale à Lyon",
+            "Les stades restent tous fermés au public",
+            "Les matchs sont joués en salle"
+          ],
+          "hint": "Jamais un match de femmes n'avait réuni autant de Français.",
+          "explanation": "Les Bleues sont battues 2 à 1 en quart de finale par les Américaines, futures championnes. Mais le pays a changé de regard."
+        },
+        {
+          "type": "classic",
+          "question": "Les Bleues ont-elles déjà gagné un grand tournoi ?",
+          "answer": "Non, pas encore",
+          "wrong": [
+            "Oui, la Coupe du monde 2011",
+            "Oui, l'Euro 2022",
+            "Oui, les Jeux de 2024"
+          ],
+          "hint": "Elles ont souvent été tout près.",
+          "explanation": "Quatrièmes du monde en 2011, demi-finalistes de l'Euro 2022, finalistes de la Ligue des nations 2024 : il manque la dernière marche."
+        }
+      ]
+    },
+    {
+      "name": "Football · Parler comme un commentateur",
+      "description": "Lucarne, caviar, lanterne rouge : les mots du dimanche soir.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Où se trouve la « lucarne » ?",
+          "answer": "Dans un coin en haut du but",
+          "wrong": [
+            "Au milieu de la surface de but",
+            "Au-dessus des tribunes",
+            "Sous le banc de touche"
+          ],
+          "hint": "C'est là que nichent les araignées.",
+          "explanation": "L'angle entre le poteau et la barre. Le gardien n'y arrive presque jamais."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « offrir un caviar » ?",
+          "answer": "Donner une passe parfaite",
+          "wrong": [
+            "Inviter l'équipe au restaurant",
+            "Rater un but tout fait",
+            "Laisser passer un adversaire"
+          ],
+          "hint": "C'est cher, c'est rare, et on le sert à quelqu'un.",
+          "explanation": "La passe est si bonne que le buteur n'a plus qu'à pousser le ballon."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un « coup du chapeau » ?",
+          "answer": "Trois buts du même joueur",
+          "wrong": [
+            "Un ballon reçu sur la tête",
+            "Un but marqué en saluant",
+            "Une faute contre l'arbitre"
+          ],
+          "hint": "Les Anglais disent « hat-trick ».",
+          "explanation": "On dit aussi un triplé. Le joueur a le droit de garder le ballon du match."
+        },
+        {
+          "type": "classic",
+          "question": "Qui est la « lanterne rouge » ?",
+          "answer": "Le dernier du classement",
+          "wrong": [
+            "Le meilleur buteur",
+            "L'arbitre assis sur le banc",
+            "Le gardien exclu"
+          ],
+          "hint": "Pense au dernier wagon d'un train.",
+          "explanation": "Autrefois, une lampe rouge était accrochée à l'arrière du train. Le dernier d'un classement a hérité du nom."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une « feuille morte » ?",
+          "answer": "Un tir qui retombe d'un coup",
+          "wrong": [
+            "Un joueur trop fatigué",
+            "Une pelouse très mal entretenue",
+            "Un match joué en automne"
+          ],
+          "hint": "On la voit surtout sur coup franc.",
+          "explanation": "Le ballon passe au-dessus du mur, puis plonge brusquement sous la barre."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « garder sa cage inviolée » ?",
+          "answer": "N'encaisser aucun but",
+          "wrong": [
+            "Fermer le stade à clé",
+            "Ne pas toucher le ballon",
+            "Dormir avant le match"
+          ],
+          "hint": "Les Anglais disent « clean sheet », feuille propre.",
+          "explanation": "Le gardien et sa défense finissent le match sans avoir pris de but."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un « match à six points » ?",
+          "answer": "Un duel entre rivaux au classement",
+          "wrong": [
+            "Un match qui compte double",
+            "Un match avec six buts",
+            "Un match joué à six contre six, en salle"
+          ],
+          "hint": "Le vainqueur prend trois points. Et l'autre ?",
+          "explanation": "Si tu gagnes, tu prends trois points, et ton rival direct ne les prend pas. L'écart bouge donc de six."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « mouiller le maillot » ?",
+          "answer": "Se donner à fond",
+          "wrong": [
+            "Laver ses affaires",
+            "Jouer sous la pluie",
+            "Renverser sa gourde"
+          ],
+          "hint": "Regarde les joueurs à la 90e minute.",
+          "explanation": "Courir, défendre, se battre pour les autres, jusqu'au bout. Le maillot est trempé de sueur."
+        },
+        {
+          "type": "classic",
+          "question": "2 à 0, est-ce vraiment « le score le plus dangereux » ?",
+          "answer": "Non, on gagne presque toujours",
+          "wrong": [
+            "Oui, on perd une fois sur deux",
+            "Oui, le règlement le punit",
+            "Non, c'est toujours 1 à 1"
+          ],
+          "hint": "Tous les commentateurs l'ont dit au moins une fois.",
+          "explanation": "Une équipe qui mène de deux buts finit par gagner environ neuf fois sur dix. C'est bien mieux que de mener 1 à 0."
+        }
+      ]
+    },
+    {
+      "name": "Football · Les histoires à raconter",
+      "description": "Un chien, un scorpion et 149 buts contre son camp.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Comment finit un match de championnat à Madagascar, en 2002 ?",
+          "answer": "149 à 0",
+          "wrong": [
+            "15 à 14",
+            "31 à 0",
+            "82 à 80"
+          ],
+          "hint": "Les perdants l'ont fait exprès.",
+          "explanation": "Furieux contre l'arbitrage d'un match précédent, les joueurs de l'Emyrne marquent contre leur camp pendant tout le match."
+        },
+        {
+          "type": "classic",
+          "question": "En combien de temps le but le plus rapide de la Coupe du monde a-t-il été marqué ?",
+          "answer": "11 secondes",
+          "wrong": [
+            "2 secondes",
+            "35 secondes",
+            "58 secondes"
+          ],
+          "hint": "Le temps de lire cette question et ses réponses.",
+          "explanation": "En 2002, le Turc Hakan Şükür vole le ballon dès l'engagement de la Corée du Sud, et marque."
+        },
+        {
+          "type": "classic",
+          "question": "Qui interrompt Brésil-Angleterre, à la Coupe du monde 1962 ?",
+          "answer": "Un chien",
+          "wrong": [
+            "Un taureau",
+            "Un parachutiste",
+            "Un orage de grêle"
+          ],
+          "hint": "Même Garrincha n'a pas réussi à l'attraper.",
+          "explanation": "Il dribble tout le monde. L'Anglais Jimmy Greaves se met à quatre pattes et l'attrape. Le chien le remercie en faisant pipi sur lui."
+        },
+        {
+          "type": "classic",
+          "question": "Comment le gardien René Higuita arrête-t-il un tir à Wembley, en 1995 ?",
+          "answer": "Avec les talons, en plongeant",
+          "wrong": [
+            "Avec les dents, en criant",
+            "Avec sa casquette, en courant",
+            "Avec les fesses, en reculant"
+          ],
+          "hint": "On appelle ça le « coup du scorpion ».",
+          "explanation": "Le Colombien saute en avant, laisse passer le ballon au-dessus de lui et le renvoie avec les pieds, derrière son dos."
+        },
+        {
+          "type": "classic",
+          "question": "Que fait Mwepu Ilunga, défenseur du Zaïre, sur un coup franc du Brésil en 1974 ?",
+          "answer": "Il sort du mur et dégage le ballon",
+          "wrong": [
+            "Il s'allonge dans son propre but",
+            "Il échange son maillot avec un Brésilien",
+            "Il tire le coup franc de la tête"
+          ],
+          "hint": "Les Brésiliens n'avaient pas encore tiré.",
+          "explanation": "L'arbitre siffle, et le Zaïrois part en courant et shoote. Tout le stade rit, et on se moque de lui pendant des années."
+        },
+        {
+          "type": "classic",
+          "question": "Quel autre métier exerçait l'un des entraîneurs de l'Islande, à l'Euro 2016 ?",
+          "answer": "Dentiste",
+          "wrong": [
+            "Volcanologue",
+            "Pêcheur",
+            "Père Noël"
+          ],
+          "hint": "Il continuait à voir ses patients.",
+          "explanation": "Heimir Hallgrímsson soignait des dents sur une petite île. Son équipe élimine l'Angleterre 2 à 1 en huitième de finale."
+        },
+        {
+          "type": "classic",
+          "question": "Comment Carlos Kaiser fait-il carrière au Brésil presque sans jouer ?",
+          "answer": "En simulant des blessures",
+          "wrong": [
+            "En changeant souvent de nom",
+            "En payant l'arbitre",
+            "En jouant la nuit"
+          ],
+          "hint": "Il voulait la vie d'un footballeur. Sans le football.",
+          "explanation": "Pendant des années, il signe dans des clubs, dit qu'il a mal à la cuisse, se fait des amis, puis recommence ailleurs."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de buts le gardien brésilien Rogério Ceni a-t-il marqués ?",
+          "answer": "Plus de 100",
+          "wrong": [
+            "Aucun",
+            "Environ 10",
+            "Environ 30"
+          ],
+          "hint": "Il tirait les coups francs et les penaltys.",
+          "explanation": "Fidèle toute sa carrière à São Paulo, il en a mis plus que bien des attaquants."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la plus lourde défaite de l'histoire des Bleus ?",
+          "answer": "17 à 1",
+          "wrong": [
+            "5 à 0",
+            "8 à 2",
+            "31 à 0"
+          ],
+          "hint": "C'était contre le Danemark, aux Jeux de 1908.",
+          "explanation": "À Londres, le Danois Sophus Nielsen marque dix buts à lui tout seul."
+        }
+      ]
+    },
+    {
+      "name": "Football · L'esprit du jeu",
+      "description": "Fair-play, tribunes et belles manières.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Un adversaire est blessé, ton équipe sort exprès le ballon. Que font ensuite les autres ?",
+          "answer": "Ils vous rendent le ballon",
+          "wrong": [
+            "Ils marquent aussitôt",
+            "Ils demandent un penalty",
+            "Ils quittent le terrain"
+          ],
+          "hint": "Ce n'est écrit dans aucune règle.",
+          "explanation": "Sur la touche, ils redonnent le ballon à l'équipe qui s'est arrêtée. C'est une politesse, et tout le monde applaudit."
+        },
+        {
+          "type": "classic",
+          "question": "Que font souvent deux adversaires à la fin d'un grand match ?",
+          "answer": "Ils échangent leurs maillots",
+          "wrong": [
+            "Ils échangent leurs places",
+            "Ils se tirent la langue",
+            "Ils rejouent le dernier but"
+          ],
+          "hint": "Il vaut mieux ne pas craindre la sueur.",
+          "explanation": "C'est un souvenir et une marque de respect. La tradition remonterait à un France-Angleterre de 1931."
+        },
+        {
+          "type": "classic",
+          "question": "Que fait l'équipe de Leeds en 2019, après un but marqué avec un adversaire à terre ?",
+          "answer": "Elle laisse l'autre équipe marquer",
+          "wrong": [
+            "Elle quitte le stade en courant",
+            "Elle appelle la police du stade",
+            "Elle fête le but jusqu'au lendemain"
+          ],
+          "hint": "Son entraîneur, Marcelo Bielsa, criait depuis le banc.",
+          "explanation": "Bielsa trouve le but injuste. Il ordonne à ses joueurs de ne plus bouger, et Aston Villa égalise tranquillement."
+        },
+        {
+          "type": "classic",
+          "question": "Que dit Miroslav Klose à l'arbitre, en 2012, après avoir marqué de la main ?",
+          "answer": "Que son but ne compte pas",
+          "wrong": [
+            "Que le gardien a triché",
+            "Que le ballon est crevé",
+            "Que c'est son anniversaire"
+          ],
+          "hint": "L'arbitre, lui, avait accordé le but.",
+          "explanation": "L'attaquant allemand avoue tout, le but est annulé, et son équipe perd. Même ses adversaires viennent lui serrer la main."
+        },
+        {
+          "type": "classic",
+          "question": "Que font les supporters japonais après les matchs de Coupe du monde ?",
+          "answer": "Ils ramassent les déchets",
+          "wrong": [
+            "Ils envahissent la pelouse",
+            "Ils sifflent les perdants",
+            "Ils plantent un arbre"
+          ],
+          "hint": "Ils apportent de grands sacs.",
+          "explanation": "Même après une défaite, ils nettoient leur tribune. Les joueurs, eux, laissent un vestiaire impeccable."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un « tifo » ?",
+          "answer": "Un grand dessin fait par le public",
+          "wrong": [
+            "Une danse du buteur",
+            "Un sifflet interdit dans les stades",
+            "Un sandwich de stade"
+          ],
+          "hint": "Il faut des milliers de personnes, chacune avec son carton.",
+          "explanation": "Avant le match, une tribune entière lève des feuilles de couleur ou déploie une toile géante."
+        },
+        {
+          "type": "classic",
+          "question": "Quel club chante « You'll Never Walk Alone » avant ses matchs ?",
+          "answer": "Liverpool",
+          "wrong": [
+            "Le Real Madrid",
+            "Le Bayern Munich",
+            "L'Ajax"
+          ],
+          "hint": "Le titre veut dire : « Tu ne marcheras jamais seul ».",
+          "explanation": "Tout le stade d'Anfield chante, écharpes levées. Même les adversaires ont la chair de poule."
+        },
+        {
+          "type": "classic",
+          "question": "Des cris racistes viennent des tribunes. Que peut faire l'arbitre ?",
+          "answer": "Arrêter le match",
+          "wrong": [
+            "Rien, ce n'est pas son rôle",
+            "Donner un penalty au hasard",
+            "Monter dans les tribunes"
+          ],
+          "hint": "Il procède en trois étapes.",
+          "explanation": "D'abord une annonce au micro. Si ça continue, tout le monde rentre au vestiaire. Et si ça recommence, le match est abandonné."
+        },
+        {
+          "type": "classic",
+          "question": "Qui est censé parler à l'arbitre quand une décision étonne l'équipe ?",
+          "answer": "Le capitaine, et lui seul",
+          "wrong": [
+            "Le joueur le plus fâché",
+            "Toute l'équipe, en cercle",
+            "Le gardien, en criant"
+          ],
+          "hint": "On le reconnaît à son brassard.",
+          "explanation": "De plus en plus de compétitions n'autorisent que lui à demander une explication. Les autres s'éloignent."
+        },
+        {
+          "type": "classic",
+          "question": "Que fait-on toujours après un match de foot, qu'on ait gagné ou perdu ?",
+          "answer": "On serre la main des autres",
+          "wrong": [
+            "On cherche un coupable",
+            "On refait tout le classement",
+            "On cache le ballon"
+          ],
+          "hint": "Adversaires, arbitre, tout le monde y passe.",
+          "explanation": "Les deux équipes se croisent et se tapent dans la main. Ensuite, on va goûter, et c'est souvent le meilleur moment."
+        }
+      ]
+    }
+  ]
+}

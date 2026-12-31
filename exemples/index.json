@@ -60,6 +60,12 @@
     "badge": "27 paquets · 238 fiches"
   },
   {
+    "file": "foot.json",
+    "name": "Football — Des règles aux champions",
+    "description": "Avec quiz : les règles, les postes, la tactique, la Coupe du monde, et les champions à travers les âges, avec les championnes et les Français. Ce sont les paquets du parcours Foot.",
+    "badge": "27 paquets · 258 fiches"
+  },
+  {
     "file": "linux-avance.json",
     "name": "Linux — Avancé",
     "description": "Avec quiz : processus, permissions, réseau, redirections.",
