@@ -1,6 +1,7 @@
 /* QuizTiti — les parcours : quels paquets apprendre, dans quel ordre, et pour quand.
    Chaque chapitre désigne un paquet par son nom dans un fichier du dossier exemples/.
-   school : parcours scolaire. Tant qu'un profil en suit un, lui seul allume le réverbère.
+   school : parcours scolaire. Tant qu'un profil en suit un, lui seul valide la journée.
+   of : la fin du nom du parcours quand le thème en donne le début (voir themes.js).
    ordered : les chapitres s'ouvrent un par un, dans l'ordre ; sinon, on suit la tournée.
    intro : comment l'élève se présente à une IA (voir aiPrompt dans app.js). */
 
@@ -10,6 +11,7 @@ window.PATHS = {
     school: true,
     intro: "Je suis en 3e et je prépare le brevet.",
     title: "La rue du Brevet",
+    of: "du Brevet",
     summary: "Français, maths, histoire-géo-EMC et sciences, avec un brevet blanc en mars.",
     // Le brevet blanc : une épreuve par matière, dans la semaine du 12 mars.
     exam: {
@@ -75,6 +77,7 @@ window.PATHS = {
     school: true,
     intro: "Je suis en 5e.",
     title: "L'avenue de la 5e",
+    of: "de la 5e",
     summary: "Français, maths, histoire-géo, sciences et anglais, avec un grand défi par matière.",
     exam: { name: "Grand défi", when: "Quand tu te sens prêt" },
     subjects: [
@@ -127,6 +130,7 @@ window.PATHS = {
     ordered: true,
     intro: "Je suis au collège et j'apprends l'informatique avec Linux.",
     title: "Le passage des Machines",
+    of: "des Machines",
     summary: "L'ordinateur, le terminal Linux et les réseaux, avec une mission pratique par étape.",
     exam: { name: "Défi", when: "Quand tu te sens prêt" },
     next: "la sécurité, programmer en Python, puis Git",
