@@ -1110,6 +1110,411 @@
       ]
     },
     {
+      "name": "Football · Clubs d'Espagne et d'Italie",
+      "description": "Le Real, le Barça, la Juve, Milan : d'où viennent les géants.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Que veut dire « Real » dans Real Madrid ?",
+          "answer": "Royal",
+          "wrong": [
+            "Réel",
+            "Rapide",
+            "Riche"
+          ],
+          "hint": "Regarde ce qui est posé tout en haut de l'écusson.",
+          "explanation": "En 1920, le roi Alphonse XIII donne au club le droit de porter ce titre, et une couronne sur son écusson."
+        },
+        {
+          "type": "classic",
+          "question": "Comment le Suisse Joan Gamper trouve-t-il les premiers joueurs du Barça, en 1899 ?",
+          "answer": "Par une petite annonce",
+          "wrong": [
+            "Par un tirage au sort",
+            "Par un concours de tirs",
+            "Par un ami du roi"
+          ],
+          "hint": "Il l'a publiée dans un journal de sport.",
+          "explanation": "Il venait d'arriver à Barcelone et cherchait des gens pour jouer au ballon. Il a trouvé mieux : un club."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi Barcelone dit-il être « plus qu'un club » ?",
+          "answer": "Il porte aussi la fierté catalane",
+          "wrong": [
+            "Il possède aussi une grande banque",
+            "Il aligne plus de onze joueurs",
+            "Il joue aussi sur la Lune"
+          ],
+          "hint": "La phrase est écrite dans les tribunes : « Més que un club ».",
+          "explanation": "Barcelone est la capitale de la Catalogne, qui a sa langue et ses traditions. Le club en est devenu le symbole."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle règle suit l'Athletic Bilbao pour choisir ses joueurs ?",
+          "answer": "Ils sont liés au Pays basque",
+          "wrong": [
+            "Ils mesurent plus de 1,80 mètre",
+            "Ils ont moins de 25 ans",
+            "Ils sont tous de la même famille"
+          ],
+          "hint": "Le club se prive ainsi de presque tous les joueurs du monde.",
+          "explanation": "Il faut être né au Pays basque, ou y avoir appris le foot. Ce n'est écrit dans aucune loi, mais le club s'y tient depuis plus de cent ans."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi surnomme-t-on l'Atlético Madrid « les matelassiers » ?",
+          "answer": "À cause des rayures du maillot",
+          "wrong": [
+            "À cause d'un joueur endormi",
+            "À cause de la pelouse molle",
+            "À cause d'un ancien patron fabricant"
+          ],
+          "hint": "Rouge et blanc, comme chez grand-mère.",
+          "explanation": "En Espagne, les matelas étaient souvent recouverts d'un tissu à rayures rouges et blanches. « Colchoneros », en espagnol."
+        },
+        {
+          "type": "classic",
+          "question": "D'où viennent les rayures noires et blanches de la Juventus de Turin ?",
+          "answer": "D'un club anglais",
+          "wrong": [
+            "D'un zèbre du zoo",
+            "D'un vieux jeu d'échecs",
+            "D'un costume de prisonnier"
+          ],
+          "hint": "Ce club existe encore : Notts County, à Nottingham.",
+          "explanation": "En 1903, un joueur anglais de la Juventus fait venir des maillots de son pays. Les rayures sont restées."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi l'Inter Milan s'appelle-t-il « Internazionale » ?",
+          "answer": "Pour accueillir les étrangers",
+          "wrong": [
+            "Pour jouer plus souvent hors d'Italie",
+            "Pour plaire au pape",
+            "Pour vendre des voyages"
+          ],
+          "hint": "Le club est né d'une dispute avec l'AC Milan.",
+          "explanation": "En 1908, des membres quittent l'AC Milan, qui se fermait aux joueurs étrangers. Ils créent un club ouvert à tous."
+        },
+        {
+          "type": "classic",
+          "question": "Que partagent l'AC Milan et l'Inter, malgré leur rivalité ?",
+          "answer": "Leur stade",
+          "wrong": [
+            "Leur gardien",
+            "Leur maillot",
+            "Leur entraîneur"
+          ],
+          "hint": "On l'appelle San Siro, du nom du quartier.",
+          "explanation": "Une semaine l'un, une semaine l'autre. Pour le derby, le même stade se coupe en deux couleurs."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle grande équipe italienne disparaît dans un accident d'avion, en 1949 ?",
+          "answer": "Le Torino",
+          "wrong": [
+            "La Roma",
+            "La Fiorentina",
+            "La Lazio"
+          ],
+          "hint": "Elle jouait en grenat, à Turin.",
+          "explanation": "Le 4 mai 1949, l'avion qui la ramène du Portugal heurte la colline de Superga, dans le brouillard. Les 31 personnes à bord meurent."
+        },
+        {
+          "type": "classic",
+          "question": "Quel club n'avait jamais été champion d'Italie avant l'arrivée de Maradona ?",
+          "answer": "Naples",
+          "wrong": [
+            "La Juventus",
+            "L'Inter Milan",
+            "Bologne"
+          ],
+          "hint": "Une ville du Sud, au pied d'un volcan.",
+          "explanation": "Il gagne le titre en 1987, puis en 1990. Le stade porte aujourd'hui le nom de Diego Armando Maradona."
+        }
+      ]
+    },
+    {
+      "name": "Football · Clubs d'Angleterre et d'Allemagne",
+      "description": "Des ouvriers, un mur jaune et des buts à la dernière seconde.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qui a fondé Arsenal, en 1886 ?",
+          "answer": "Des ouvriers d'une usine d'armes",
+          "wrong": [
+            "Des élèves d'une école très chic",
+            "Des marins revenus du Brésil",
+            "Des musiciens d'un orchestre royal"
+          ],
+          "hint": "Il y a un canon sur l'écusson.",
+          "explanation": "Ils travaillaient à l'arsenal royal de Woolwich, à Londres. On les surnomme les « Gunners », les canonniers."
+        },
+        {
+          "type": "classic",
+          "question": "Comment surnomme-t-on l'équipe d'Arsenal championne en 2004 ?",
+          "answer": "Les Invincibles",
+          "wrong": [
+            "Les Immortels",
+            "Les Magnifiques",
+            "Les Fantastiques"
+          ],
+          "hint": "Elle a joué 38 matchs de championnat cette saison-là.",
+          "explanation": "26 victoires, 12 nuls, zéro défaite. L'entraîneur était français, Arsène Wenger, et le buteur aussi, Thierry Henry."
+        },
+        {
+          "type": "classic",
+          "question": "Quel malheur frappe Manchester United à Munich, en février 1958 ?",
+          "answer": "Un accident d'avion",
+          "wrong": [
+            "Un incendie de stade",
+            "Un tremblement de terre",
+            "Une faillite du club"
+          ],
+          "hint": "Il neigeait, et la piste était couverte de boue glacée.",
+          "explanation": "L'avion rate son décollage. Vingt-trois personnes meurent, dont huit joueurs d'une équipe si jeune qu'on l'appelait « les Busby Babes »."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de temps Alex Ferguson entraîne-t-il Manchester United ?",
+          "answer": "Plus de 26 ans",
+          "wrong": [
+            "Environ 5 ans",
+            "Environ 10 ans",
+            "Environ 15 ans"
+          ],
+          "hint": "Il arrive en 1986. Ses derniers joueurs n'étaient pas tous nés.",
+          "explanation": "Il gagne 13 championnats d'Angleterre, puis s'arrête en 2013, champion une dernière fois."
+        },
+        {
+          "type": "classic",
+          "question": "Comment Manchester City devient-il champion d'Angleterre en 2012 ?",
+          "answer": "Par un but dans les dernières secondes",
+          "wrong": [
+            "Par une décision du tribunal",
+            "Par un tirage au sort",
+            "Par un match gagné sur tapis vert, par forfait"
+          ],
+          "hint": "L'Argentin Sergio Agüero a enlevé son maillot et l'a fait tourner.",
+          "explanation": "City perd encore 2 à 1 à la 90e minute. Il marque deux fois dans le temps additionnel, et vole le titre à son voisin, Manchester United."
+        },
+        {
+          "type": "classic",
+          "question": "Que réussit Liverpool en finale de la Ligue des champions 2005 ?",
+          "answer": "Gagner après avoir été mené 3 à 0",
+          "wrong": [
+            "Marquer six buts en première mi-temps",
+            "Finir le match avec sept joueurs",
+            "Gagner sans tirer une seule fois"
+          ],
+          "hint": "On l'appelle « le miracle d'Istanbul ».",
+          "explanation": "À la pause, l'AC Milan mène 3 à 0. Liverpool marque trois fois en six minutes, puis gagne aux tirs au but."
+        },
+        {
+          "type": "classic",
+          "question": "Quel club de Londres gagne la Ligue des champions 2012 dans le stade de son adversaire ?",
+          "answer": "Chelsea",
+          "wrong": [
+            "Arsenal",
+            "Tottenham",
+            "West Ham"
+          ],
+          "hint": "Il joue en bleu.",
+          "explanation": "La finale était prévue à Munich, et le Bayern s'est qualifié. Chelsea égalise à la 88e minute, puis gagne aux tirs au but."
+        },
+        {
+          "type": "classic",
+          "question": "Quel club allemand compte 35 titres de champion ?",
+          "answer": "Le Bayern Munich",
+          "wrong": [
+            "Dortmund",
+            "Hambourg",
+            "Le Werder Brême"
+          ],
+          "hint": "Il joue en rouge, en Bavière.",
+          "explanation": "Il en a même gagné onze de suite, de 2013 à 2023. C'est de loin le club le plus titré d'Allemagne."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que le « mur jaune » de Dortmund ?",
+          "answer": "Une tribune où l'on reste debout",
+          "wrong": [
+            "Un mur peint par les enfants",
+            "Une défense à six joueurs très serrés",
+            "Un rempart autour du stade"
+          ],
+          "hint": "Près de 25 000 personnes y chantent à chaque match.",
+          "explanation": "C'est la plus grande tribune debout d'Europe. Vue du terrain, elle ressemble à une falaise jaune et noire."
+        },
+        {
+          "type": "classic",
+          "question": "Qui a rénové le stade de l'Union Berlin, en 2008 et 2009 ?",
+          "answer": "Ses supporters",
+          "wrong": [
+            "Des soldats",
+            "Des écoliers",
+            "Des robots"
+          ],
+          "hint": "Le club n'avait pas assez d'argent.",
+          "explanation": "Plus de 2 000 bénévoles ont donné 140 000 heures de travail, avec des casques et des pelles."
+        }
+      ]
+    },
+    {
+      "name": "Football · Clubs de France et d'ailleurs",
+      "description": "De Marseille à Buenos Aires, en passant par Le Caire.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "À quel sport l'Olympique de Marseille jouait-il surtout à ses débuts ?",
+          "answer": "Au rugby",
+          "wrong": [
+            "Au tennis",
+            "À la pétanque",
+            "Au water-polo"
+          ],
+          "hint": "Le ballon n'était pas tout à fait rond.",
+          "explanation": "Le club naît en 1899, et le foot n'y passe au premier plan qu'un peu plus tard. Sa devise, « Droit au but », vient de cette époque."
+        },
+        {
+          "type": "classic",
+          "question": "Comment naît le Paris Saint-Germain, en 1970 ?",
+          "answer": "D'une fusion, avec l'aide du public",
+          "wrong": [
+            "D'un pari entre deux ministres",
+            "D'un cadeau du prince du Qatar",
+            "D'une équipe de cinéma en vacances"
+          ],
+          "hint": "On avait lancé un appel à la radio.",
+          "explanation": "Paris n'avait plus de grand club. Plus de 17 000 personnes ont donné de l'argent, et le projet s'est uni au Stade Saint-Germain, un club voisin."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi Saint-Étienne joue-t-il en vert ?",
+          "answer": "C'était la couleur d'une épicerie",
+          "wrong": [
+            "C'était la couleur de la forêt",
+            "C'était la couleur du maire",
+            "C'était le seul tissu en vente"
+          ],
+          "hint": "Des employés de magasin ont lancé le club.",
+          "explanation": "Il a été créé par le personnel des magasins Casino, dont le vert était la couleur. Le stade porte le nom du fondateur, Geoffroy Guichard."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle chanson les supporters de Lens reprennent-ils tous ensemble ?",
+          "answer": "Les Corons",
+          "wrong": [
+            "La Bamba",
+            "Alouette",
+            "Les Champs-Élysées"
+          ],
+          "hint": "Elle parle des maisons où vivaient les mineurs.",
+          "explanation": "Pierre Bachelet l'a chantée en 1982, pour le pays des mines. Tout le stade la reprend à la mi-temps, écharpe tendue."
+        },
+        {
+          "type": "classic",
+          "question": "Quel club français a joué deux finales de Coupe d'Europe dans les années 1950 ?",
+          "answer": "Reims",
+          "wrong": [
+            "Nice",
+            "Sochaux",
+            "Bordeaux"
+          ],
+          "hint": "La ville est connue pour ses bulles.",
+          "explanation": "En 1956 et en 1959, le Stade de Reims s'incline chaque fois contre le Real Madrid. Kopa et Fontaine y ont joué."
+        },
+        {
+          "type": "classic",
+          "question": "D'où vient le nom de l'Ajax d'Amsterdam ?",
+          "answer": "D'un héros grec",
+          "wrong": [
+            "D'un produit ménager",
+            "D'un canal de la ville",
+            "D'un bateau de pêche"
+          ],
+          "hint": "On le voit de profil sur l'écusson.",
+          "explanation": "Ajax est un guerrier de la guerre de Troie, immense et courageux. Son visage est dessiné en onze traits, un par joueur."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle « malédiction » poursuit Benfica, le club de Lisbonne, depuis 1962 ?",
+          "answer": "Ne plus gagner en Europe",
+          "wrong": [
+            "Ne plus marquer le lundi",
+            "Perdre son aigle chaque année",
+            "Jouer toujours sous la pluie"
+          ],
+          "hint": "Un entraîneur fâché l'aurait lancée en partant.",
+          "explanation": "Béla Guttmann venait de gagner deux Coupes d'Europe. On lui refuse une prime, il s'en va, et aurait dit : pas avant cent ans. Benfica a perdu ses huit finales suivantes."
+        },
+        {
+          "type": "classic",
+          "question": "D'où venaient les joueurs du Celtic, champions d'Europe en 1967 ?",
+          "answer": "Tous des environs de Glasgow",
+          "wrong": [
+            "Tous de pays différents",
+            "Tous de la même école",
+            "Tous du village de l'entraîneur"
+          ],
+          "hint": "On les appelle « les Lions de Lisbonne ».",
+          "explanation": "Ils étaient tous nés à moins de cinquante kilomètres du stade. En finale, ils battent l'Inter Milan 2 à 1."
+        },
+        {
+          "type": "classic",
+          "question": "Comment Boca Juniors, à Buenos Aires, a-t-il choisi ses couleurs ?",
+          "answer": "En regardant arriver un bateau",
+          "wrong": [
+            "En votant pour un perroquet",
+            "En mélangeant deux restes de peinture",
+            "En copiant le maillot du Brésil"
+          ],
+          "hint": "Le club est né près du port.",
+          "explanation": "Ne sachant que choisir, ils auraient pris le drapeau du premier navire à entrer. Il était suédois : bleu et jaune."
+        },
+        {
+          "type": "classic",
+          "question": "Où s'est jouée la finale retour entre Boca et River Plate, en 2018 ?",
+          "answer": "À Madrid",
+          "wrong": [
+            "À Paris",
+            "À New York",
+            "À Rio de Janeiro"
+          ],
+          "hint": "Soit à 10 000 kilomètres de leur ville.",
+          "explanation": "Des supporters avaient attaqué le car de Boca à coups de pierres. La finale de la Copa Libertadores, la Ligue des champions d'Amérique du Sud, a dû changer de continent."
+        },
+        {
+          "type": "classic",
+          "question": "Que faisait souvent Santos, le club de Pelé, dans les années 1960 ?",
+          "answer": "Le tour du monde",
+          "wrong": [
+            "La grève",
+            "Des films muets",
+            "Des matchs de rugby"
+          ],
+          "hint": "Tout le monde voulait voir le numéro 10.",
+          "explanation": "Champion d'Amérique du Sud en 1962 et 1963, le club part jouer en Europe, en Afrique, en Asie, parfois tous les deux jours."
+        },
+        {
+          "type": "classic",
+          "question": "Quel club a gagné le plus de Ligues des champions d'Afrique ?",
+          "answer": "Al Ahly",
+          "wrong": [
+            "Le TP Mazembe",
+            "Le Raja Casablanca",
+            "L'Espérance de Tunis"
+          ],
+          "hint": "Il joue en rouge, au Caire.",
+          "explanation": "Le club égyptien en a gagné douze. Il est suivi par des dizaines de millions de supporters."
+        }
+      ]
+    },
+    {
       "name": "Football · Jouer en club",
       "description": "La licence, les catégories, le matériel et la bonne attitude.",
       "srsMode": "leitner",

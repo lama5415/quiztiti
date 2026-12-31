@@ -733,7 +733,7 @@ window.PATHS = {
     intro: "Je débute et je découvre le foot.",
     title: "La place du Ballon rond",
     of: "du Ballon rond",
-    summary: "Les règles, le jeu, les grandes compétitions, et les champions à travers les âges, avec une étape sur les championnes et une sur les Français. Dès 10 ans.",
+    summary: "Les règles, le jeu, les compétitions, les grands clubs, et les champions à travers les âges, avec une étape sur les championnes et une sur les Français. Dès 10 ans.",
     exam: { name: "Défi", when: "Quand tu te sens prêt" },
     tips: "Voir des conseils",
     subjects: [
@@ -821,6 +821,35 @@ window.PATHS = {
             "Victoire 3 points, nul 1 point, défaite 0. À égalité de points, regarde la différence de buts, puis les buts marqués.",
             "Exemple : 5 buts marqués et 3 encaissés, ça donne +2.",
             "Fais jouer les deux derniers matchs en même temps, si tu peux : c'est comme ça qu'on évite les petits arrangements."
+          ]
+        }
+      },
+      {
+        id: "clubs", name: "Les grands clubs",
+        chapters: [
+          { file: "foot.json", deck: "Football · Clubs d'Espagne et d'Italie", name: "Clubs d'Espagne et d'Italie" },
+          { file: "foot.json", deck: "Football · Clubs d'Angleterre et d'Allemagne", name: "Clubs d'Angleterre et d'Allemagne" },
+          { file: "foot.json", deck: "Football · Clubs de France et d'ailleurs", name: "Clubs de France et d'ailleurs" }
+        ],
+        mission: {
+          name: "Fonde ton club",
+          time: "une heure",
+          need: "Une grande feuille, des crayons de couleur, et des amis ou ta famille pour voter",
+          goal: "Inventer un club qui a une vraie histoire, comme les grands.",
+          steps: [
+            { text: "Trouve où il naît : une cour d'école, une boulangerie, une cage d'escalier ? Qui sont les fondateurs ?" },
+            { text: "Choisis son nom. Il peut venir d'une ville, d'un héros, d'un métier ou d'une erreur." },
+            { text: "Choisis deux couleurs, et invente la raison. Regarde par la fenêtre, comme Boca regardait les bateaux." },
+            { text: "Dessine l'écusson : une forme, un symbole, une date. Assez simple pour être refait de mémoire par un enfant de six ans." },
+            { text: "Écris la devise, en cinq mots au plus." },
+            { text: "Donne un surnom aux joueurs et un nom au stade, puis invente un rival. Pourquoi se chamaillent-ils ?" },
+            { text: "Présente ton club en deux minutes. Les autres devinent ce qui est inspiré d'un vrai club, et votent pour la meilleure devise." }
+          ],
+          notes: [
+            "En panne d'idée ? Pense à la Juventus et à ses maillots anglais, à Saint-Étienne et à ses épiciers, à Arsenal et à ses canons.",
+            "Un bon écusson se reconnaît de loin et en noir et blanc. Trois éléments, c'est déjà beaucoup.",
+            "Une bonne devise parle de ce qu'on fait, pas de ce qu'on gagne. « Droit au but » marche mieux que « Toujours premiers ».",
+            "Le rival idéal est tout près, il te ressemble beaucoup, et tu ne l'avoueras jamais."
           ]
         }
       },
