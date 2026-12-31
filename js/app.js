@@ -438,6 +438,7 @@
     };
     return '<details class="more"><summary>Explique-moi mieux</summary><div class="more-body">' +
       part("Comprendre", d.comprendre) + part("Par exemple", d.exemple) + part("Pour retenir", d.retenir) + part("Le piège", d.piege) +
+      '<small class="ai-note">Écrit avec une IA : une erreur est possible. Un doute ? Vérifie.</small>' +
       aiHtml(card, picked) + '</div></details>';
   }
 
@@ -490,6 +491,14 @@
     });
     return html + '</div><p class="hint">ChatGPT demande d\'avoir 13 ans et l\'accord d\'un parent. Gemini demande sans doute 15 ans en France, ou un compte enfant autorisé avec Family Link. Claude est réservé aux adultes. ' +
       'QuizTiti transmet la classe, la question et les réponses, jamais le prénom ni les résultats.</p></section>';
+  }
+
+  // Les contenus fournis sont en grande partie écrits avec une IA. C'est dit ici en entier, et
+  // en une ligne dans le pied de page (index.html) et sous « Explique-moi mieux » (helpHtml).
+  function sourcesHtml() {
+    return '<section class="card"><h2>D\'où viennent les fiches ?</h2>' +
+      '<p>Les parcours, les fiches et les explications fournis avec QuizTiti sont en grande partie écrits avec une IA. Il peut y rester des erreurs. Si ton cours ou ton prof dit autre chose, fais-leur confiance.</p>' +
+      '<p class="hint">Tu as trouvé une erreur ? Tu peux corriger la fiche sur cet appareil : onglet « Paquets », ouvre le paquet, puis touche le crayon.</p></section>';
   }
 
   // Pour une IA ou un parcours réservé aux adultes.
@@ -4253,7 +4262,8 @@
       '<p class="hint">Chacun a ses paquets, sa série et ses parcours.' + (me.id ? ' <button class="text-btn" onclick="App.removeProfile()">Supprimer le profil ' + esc(profileName(me)) + '</button>' : '') + '</p></section>' +
       aiSettingsHtml() + remindersHtml() + installHtml() +
       '<section class="card"><h2>Changer d\'appareil</h2><p>La progression reste sur cet appareil. Pour la retrouver ailleurs, enregistre une sauvegarde ici, puis ouvre-la sur l\'autre.</p>' +
-      '<div class="row mt"><button class="btn" onclick="App.exportBackup()">Enregistrer une sauvegarde</button><button class="btn" onclick="App.askImport()">Ouvrir une sauvegarde</button></div></section>';
+      '<div class="row mt"><button class="btn" onclick="App.exportBackup()">Enregistrer une sauvegarde</button><button class="btn" onclick="App.askImport()">Ouvrir une sauvegarde</button></div></section>' +
+      sourcesHtml();
     appEl.innerHTML = html;
     window.scrollTo(0, 0);
   }

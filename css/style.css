@@ -104,6 +104,7 @@ main {
   font-size: .8rem;
   border-top: 1px solid var(--border);
 }
+.footer span { display: block; }
 
 /* ---------- Generic ---------- */
 
@@ -356,6 +357,7 @@ textarea { resize: vertical; min-height: 70px; }
 .ask-ai .row { gap: 8px; }
 .ask-ai .btn { padding-left: 13px; padding-right: 13px; text-decoration: none; }
 .ask-ai small { color: var(--muted); line-height: 1.4; user-select: text; }
+.more-body .ai-note { display: block; margin-top: 14px; color: var(--muted); line-height: 1.4; }
 .more-body .ask-ai { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border); }
 .study-card .more, .study-card > .ask-ai, .explanation + .more, .explanation + .ask-ai, .feedback + .more { margin-top: 14px; }
 .verdict > .ask-ai small { color: inherit; }
