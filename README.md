@@ -15,7 +15,7 @@ Une petite application web pour apprendre à partir de fiches question/réponse 
 - **Lettres** : un parcours par étapes peut raconter une histoire. Dans celui de philosophie, une lettre s'ouvre avec chaque chapitre, avant la première séance, et une dernière quand tout est découvert ; des indices permettent de deviner qui écrit. On les relit dans l'onglet « Parcours ». Les textes sont dans [`js/lettres.js`](js/lettres.js), rangés par parcours et par nom de paquet.
 - **Parcours réservé aux adultes** (`adult`, comme le vin) : l'appli demande une confirmation avant de l'ajouter. Ses paquets ne sont pas dans la liste des paquets d'exemple, que tous les profils voient.
 - **Créer un parcours** : dans l'onglet « Moi », on range ses paquets et les paquets fournis dans l'ordre voulu, en une ou plusieurs étapes. Le parcours suit les règles d'un parcours par étapes, avec un défi noté si l'étape a au moins cinq fiches en QCM, mais sans mission. Il est propre au profil (`progress.custom`) et contenu dans sa sauvegarde. « Envoyer » l'enregistre avec ses paquets, sans la progression, dans un fichier à ouvrir sur un autre appareil ou profil ; le rouvrir plus tard met le parcours à jour sans toucher aux progrès. Un paquet présent dans plusieurs parcours n'a qu'une progression. Les paquets d'énigmes ne peuvent pas en faire partie.
-- **Explique-moi mieux** : après une réponse, chaque fiche des parcours fournis propose une explication plus longue (comprendre, un exemple ou un moyen de retenir, le piège). Elle marche hors-ligne. Les textes sont dans [`explications/`](explications/), un fichier par parcours, rangés par question : si l'on modifie la question d'une fiche, il faut la modifier aussi là-bas.
+- **Explique-moi mieux** : après une réponse, chaque fiche des parcours fournis propose une explication plus longue (comprendre, un exemple ou un moyen de retenir, le piège). Elle marche hors-ligne. Les textes sont dans [`explications/`](explications/), un fichier par parcours, rangés par question : si l'on modifie la question d'une fiche, il faut la modifier aussi là-bas (voir [Corriger une fiche fournie](#corriger-une-fiche-fournie)).
 - **Contenus écrits avec une IA** : la plupart des parcours, des fiches et des explications fournis le sont, et peuvent contenir des erreurs. L'appli le dit sans insister : une ligne dans le pied de page, une autre à la fin de « Explique-moi mieux », et le détail en bas de l'onglet « Moi ».
 - **Demander à une IA** : ChatGPT, Gemini et Claude, éteints par défaut, s'allument un par un dans l'onglet « Moi », pour chaque profil. Pour un enfant, c'est à un parent de choisir ; Claude, réservé aux adultes, demande une confirmation. Après une réponse, un bouton par IA allumée l'ouvre avec un message prêt : la classe, la question, la réponse donnée et la bonne réponse, jamais le prénom. Le message est aussi copié, car Gemini n'accepte pas de question dans un lien.
 - **Brevet blanc et grand défi** : une épreuve par matière, 20 questions en 20 minutes, une note sur 20 et la correction à la fin. Le brevet blanc est prévu du 8 au 12 mars 2027 ; on peut répéter avant. Ce sont des QCM : ils ne remplacent pas un sujet rédigé.
@@ -68,6 +68,14 @@ Sur une fiche classique, `wrong` (mauvaises réponses), `hint` (indice) et `expl
 `srsMode` vaut `"none"` (révision libre, par défaut) ou `"leitner"` (révision espacée). Pour un paquet Leitner, chaque fiche classique peut porter un objet `"srs": { "box": 1, "due": "2026-07-19" }` qui mémorise sa boîte et sa date de prochaine révision (et `n`, le nombre de révisions déjà faites) ; à l'import, une fiche sans cet objet démarre en boîte 1.
 
 Vous pouvez donc aussi préparer des paquets « à la main » (ou avec un script) et les importer dans l'application.
+
+## Corriger une fiche fournie
+
+Corrigez la fiche dans [`exemples/`](exemples/) et publiez : pas besoin de changer le numéro de version. Ceux qui ont déjà le parcours (fourni ou créé dans l'appli) reçoivent la correction à leur prochain passage par l'accueil, sans perdre leurs progrès.
+
+- **Pour corriger la question elle-même**, gardez l'ancienne dans `was` : `"question": "Nouvelle question ?", "was": "Ancienne question ?"` (ou une liste, s'il y en a eu plusieurs). Sans elle, l'appli ne reconnaît pas la fiche. Changez aussi la question dans [`explications/`](explications/), et cette fois le numéro de version.
+- **Une fiche modifiée par le joueur n'est jamais remplacée.** Pour le savoir, l'appli garde sur chaque fiche l'empreinte (`sig`) du contenu fourni par le site, et la compare au contenu actuel.
+- Une fiche ajoutée ou retirée dans un paquet existant ne change rien chez ceux qui l'ont déjà. Les paquets d'exemple hors parcours ne sont pas mis à jour non plus.
 
 ## Ajouter un thème
 

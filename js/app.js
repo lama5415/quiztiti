@@ -637,6 +637,7 @@
           if (wrong.length) card.wrong = wrong;
           if (typeof c.hint === "string" && c.hint.trim()) card.hint = c.hint.trim();
           if (typeof c.explanation === "string" && c.explanation.trim()) card.explanation = c.explanation.trim();
+          if (typeof c.sig === "string") card.sig = c.sig; // voir cardSig
           // Conserve la progression Leitner si le fichier importé en contient.
           if (c.srs && typeof c.srs === "object" &&
               typeof c.srs.box === "number" && typeof c.srs.due === "string") {
@@ -2825,10 +2826,89 @@
       var old = deck.cards.filter(function (c) { return same(c, card); })[0];
       if (!old) { deck.cards.push(card); return; }
       if (card.type === "riddle") { old.clues = card.clues; return; }
-      ["answer", "wrong", "hint", "explanation"].forEach(function (k) {
-        if (card[k] === undefined) delete old[k]; else old[k] = card[k];
+      copyCard(old, card);
+    });
+  }
+
+  // Remplace le contenu d'une fiche sans toucher à sa progression.
+  function copyCard(old, card) {
+    ["question", "answer", "wrong", "hint", "explanation", "sig"].forEach(function (k) {
+      if (card[k] === undefined) delete old[k]; else old[k] = card[k];
+    });
+  }
+
+  /* ---------------- Corrections des fiches fournies ----------------
+     Une fiche corrigée dans exemples/ arrive aussi chez ceux qui ont déjà le parcours. « sig » est
+     l'empreinte de la fiche telle que le site l'a fournie. Tant que le contenu lui correspond, le
+     joueur n'y a pas touché : on peut le remplacer. Sinon c'est sa version, et elle reste. */
+
+  var bundled = {}; // paquets fournis relus sur le site, par fichier
+  var bundledAsked = {}; // jour où chaque fichier a été demandé
+
+  function cardSig(card) {
+    var text = JSON.stringify([card.question, card.answer, card.wrong || [], card.hint || "", card.explanation || ""]), h = 5381;
+    for (var i = 0; i < text.length; i++) h = (h * 33 ^ text.charCodeAt(i)) >>> 0;
+    return h.toString(36);
+  }
+
+  // Les paquets de ce profil qui viennent d'un parcours, suivi ou non, avec leur fichier d'origine.
+  function bundledDecks() {
+    var names = [], list = [];
+    pathIds().forEach(function (id) {
+      chaptersOf(pathById(id)).forEach(function (c) {
+        if (!c.file || names.indexOf(c.deck) !== -1) return;
+        names.push(c.deck);
+        var deck = chapterDeck(c);
+        if (deck) list.push({ deck: deck, name: c.deck, file: c.file });
       });
     });
+    return list;
+  }
+
+  // À chaque passage par l'accueil ; chaque fichier est relu une fois par jour.
+  function loadFixes() {
+    applyFixes();
+    if (!window.fetch) return;
+    var today = todayStr();
+    bundledDecks().forEach(function (b) {
+      if (bundledAsked[b.file] === today) return;
+      bundledAsked[b.file] = today;
+      loadExample(b.file).then(function (list) {
+        bundled[b.file] = {};
+        list.forEach(function (raw) {
+          bundled[b.file][raw.name] = flatten(raw.cards.map(function (c) {
+            var card = sanitizeDeck({ name: raw.name, cards: [c] }).cards[0];
+            if (!card || card.type !== "classic") return [];
+            card.sig = cardSig(card);
+            return [{ card: card, was: [].concat(c.was || []) }];
+          }));
+        });
+        // Pas pendant une séance : la fiche affichée changerait sous les yeux du joueur.
+        if (view === "today") applyFixes();
+      }).catch(function () {
+        delete bundledAsked[b.file]; // on réessaiera au prochain passage par l'accueil
+      });
+    });
+  }
+
+  function applyFixes() {
+    var changed = false;
+    bundledDecks().forEach(function (b) {
+      ((bundled[b.file] || {})[b.name] || []).forEach(function (source) {
+        var find = function (questions) {
+          return b.deck.cards.filter(function (c) { return c.type === "classic" && questions.indexOf(c.question) !== -1; })[0];
+        };
+        // was : l'ancienne question, quand c'est elle qu'on a corrigée.
+        var card = source.card, old = find([card.question]) || find(source.was);
+        if (!old || old.sig === card.sig) return;
+        var sig = cardSig(old);
+        // Sans empreinte, on ne sait pas qui a changé la fiche : on n'y touche que si elle est identique.
+        if (sig !== card.sig && sig !== old.sig) return;
+        copyCard(old, card);
+        changed = true;
+      });
+    });
+    if (changed) save();
   }
 
   // Suit un parcours et l'affiche. Renvoie true s'il s'ajoute à d'autres.
@@ -3039,6 +3119,7 @@
     useFreezes();
     if (progress.path === undefined) { renderWelcome(); return; }
     loadDetails();
+    loadFixes();
     view = "today";
     var path = currentPath(), today = todayStr(), done = !!progress.days[today], n = streak(), aside = path && !lights(), words = currentTheme().words;
     var names = ["D", "L", "M", "M", "J", "V", "S"];
