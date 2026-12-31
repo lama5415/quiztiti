@@ -453,6 +453,280 @@ window.PATHS = {
     ]
   },
 
+  tennis: {
+    name: "Le tennis",
+    ordered: true,
+    intro: "Je débute et je découvre le tennis.",
+    title: "Le boulevard des Champions",
+    of: "des Champions",
+    summary: "Les règles, les coups, les tournois, et les champions à travers les âges, avec une étape sur les championnes et une sur les Français. Dès 10 ans.",
+    exam: { name: "Défi", when: "Quand tu te sens prêt" },
+    tips: "Voir des conseils",
+    subjects: [
+      {
+        id: "bases", name: "Premiers pas",
+        chapters: [
+          { file: "tennis.json", deck: "Tennis · Le terrain et la raquette", name: "Le terrain et la raquette" },
+          { file: "tennis.json", deck: "Tennis · Compter les points", name: "Compter les points" },
+          { file: "tennis.json", deck: "Tennis · Les règles à connaître", name: "Les règles à connaître" }
+        ],
+        mission: {
+          name: "L'arbitre de salon",
+          time: "30 minutes",
+          need: "Un match à la télévision ou en vidéo, une feuille et un crayon",
+          goal: "Tenir le score d'un set, tout seul, sans te faire souffler par l'écran.",
+          steps: [
+            { text: "Cache le score affiché à l'écran avec une feuille ou un bout de carton." },
+            { text: "Note qui sert au premier jeu. Cette personne aura toujours son score en premier." },
+            { text: "Après chaque point, annonce le score à voix haute : 15-0, 15 partout, 30-15…" },
+            { text: "À chaque fin de jeu, écris le score du set. Les joueurs changent-ils de côté au moment où tu l'attends ?" },
+            { text: "Guette trois choses : un « let », une double faute, un avantage." },
+            { text: "Au bout de six jeux, enlève le carton. Avais-tu le bon score ?" },
+            { text: "Bonus : coupe le son, et annonce « jeu », « set » et « match » comme un vrai arbitre." }
+          ],
+          notes: [
+            "Perdu ? Attends la fin du jeu : on repart de zéro, et le set se compte facilement.",
+            "À 40 partout, dis « égalité », puis « avantage » et le nom du joueur.",
+            "Ils changent de côté quand le total des jeux est impair : 1-0, 2-1, 3-2…",
+            "Si l'arbitre annonce en anglais : « love » c'est zéro, « deuce » c'est égalité, « all » c'est partout."
+          ]
+        }
+      },
+      {
+        id: "jeu", name: "Raquette en main",
+        chapters: [
+          { file: "tennis.json", deck: "Tennis · Les coups", name: "Les coups" },
+          { file: "tennis.json", deck: "Tennis · Les effets", name: "Les effets" },
+          { file: "tennis.json", deck: "Tennis · Jouer malin", name: "Jouer malin" }
+        ],
+        mission: {
+          name: "Vingt échanges",
+          time: "45 minutes",
+          need: "Une raquette, trois balles (molles si possible), des chaussures de sport, et un partenaire ou un mur",
+          goal: "Faire passer la balle vingt fois de suite. Sans frapper fort, c'est tout le secret.",
+          steps: [
+            { text: "Échauffe-toi cinq minutes : petits pas de côté, cercles avec les bras, montées de genoux." },
+            { text: "Fais rebondir la balle sur ta raquette, puis au sol, vingt fois de chaque." },
+            { text: "Mets-toi à quelques mètres du mur ou de ton partenaire, et joue tout doucement. Compte les coups." },
+            { text: "Fais un petit saut sur place juste avant que l'autre frappe, ou que la balle touche le mur." },
+            { text: "Dix échanges de suite ? Recule d'un grand pas, et recommence." },
+            { text: "Essaie de brosser la balle de bas en haut. Que fait-elle après le rebond ?" },
+            { text: "Essaie maintenant de haut en bas. Et là ?" },
+            { text: "Note ton record, avec la date. Reviens le battre dans une semaine." }
+          ],
+          notes: [
+            "Balle liftée : elle plonge, puis rebondit haut. Balle coupée : elle flotte, puis reste basse.",
+            "La balle part toujours trop loin ? Raccourcis ton geste, et vise un point juste au-dessus du filet, ou d'une ligne à un mètre de haut sur le mur.",
+            "Mal au coude ou au poignet : on s'arrête. Une balle plus molle et un geste plus lent règlent souvent le problème.",
+            "Beaucoup de villes ont un mur ou un court en accès libre. Demande à la mairie ou au club."
+          ]
+        }
+      },
+      {
+        id: "tournois", name: "Les grands tournois",
+        chapters: [
+          { file: "tennis.json", deck: "Tennis · Les surfaces", name: "Les surfaces" },
+          { file: "tennis.json", deck: "Tennis · Les quatre Grands Chelems", name: "Les quatre Grands Chelems" },
+          { file: "tennis.json", deck: "Tennis · Roland-Garros", name: "Roland-Garros" }
+        ],
+        mission: {
+          name: "Le Grand Chelem de la maison",
+          time: "un après-midi",
+          need: "Quatre à huit joueurs, une grande feuille, et un jeu rapide : ping-pong, ballon de baudruche, dames ou cartes",
+          goal: "Organiser un vrai tournoi, avec un tableau, des têtes de série et une coupe.",
+          steps: [
+            { text: "Choisis un jeu où une partie dure moins de dix minutes, et donne un nom à ton tournoi." },
+            { text: "Dessine le tableau : huit places, donc trois tours. S'il manque du monde, certains passent le premier tour sans jouer." },
+            { text: "Désigne deux têtes de série, les plus forts à ce jeu. Où faut-il les placer ?" },
+            { text: "Tire les autres au sort, devant tout le monde." },
+            { text: "Garde une place pour une wild-card : qui invites-tu, et pourquoi ?" },
+            { text: "Fixe les règles avant de commencer : score, changement de côté, jeu décisif." },
+            { text: "Joue, remplis le tableau, et remets la coupe. Un saladier fera très bien l'affaire." }
+          ],
+          notes: [
+            "Les deux têtes de série vont aux deux bouts du tableau : elles ne peuvent se croiser qu'en finale.",
+            "Passer un tour sans jouer s'appelle être « exempt ». On l'accorde d'abord aux têtes de série.",
+            "Avec huit joueurs, il faut sept matchs. C'est toujours un de moins que le nombre de joueurs.",
+            "Pour que les premiers battus ne s'ennuient pas, prévois une « consolante » : un petit tableau entre perdants du premier tour."
+          ]
+        }
+      },
+      {
+        id: "circuit", name: "Le circuit et le club",
+        chapters: [
+          { file: "tennis.json", deck: "Tennis · Le classement", name: "Le classement" },
+          { file: "tennis.json", deck: "Tennis · En équipe et en double", name: "En équipe et en double" },
+          { file: "tennis.json", deck: "Tennis · Jouer en club", name: "Jouer en club" }
+        ],
+        mission: {
+          name: "Pousser la porte d'un club",
+          time: "une heure",
+          need: "Un club près de chez toi, et des chaussures de sport au cas où",
+          goal: "Voir du tennis en vrai, à deux mètres, et poser tes questions à ceux qui jouent.",
+          steps: [
+            { text: "Trouve le club le plus proche, et regarde quand il est ouvert au public." },
+            { text: "Sur place, repère la surface. Est-ce de la terre battue, du dur, autre chose ?" },
+            { text: "Regarde un match ou un cours pendant dix minutes. Combien de frappes durent les points ?" },
+            { text: "Demande à quelqu'un son classement, et ce qu'il veut dire. C'est la question qui fait parler tout le monde." },
+            { text: "Demande s'il y a une séance d'essai, et si l'on prête les raquettes." },
+            { text: "Si un court est libre, joue. Même mal. Surtout mal." },
+            { text: "En sortant, décide : est-ce que ça te donne envie ?" }
+          ],
+          notes: [
+            "Beaucoup de clubs proposent une séance d'essai ou des portes ouvertes, souvent en septembre et au printemps.",
+            "De la poudre rouge sur les chaussures : terre battue. Un sol peint, bleu ou vert : dur. Un tapis avec du sable : gazon synthétique ou terre artificielle.",
+            "Chez les amateurs, la plupart des points finissent par une faute, en quelques frappes. Tu le savais déjà.",
+            "Sur terre battue, on passe le filet et on balaie les lignes en partant. Fais-le, on te prendra pour un habitué."
+          ]
+        }
+      },
+      {
+        id: "hier", name: "Les champions d'hier",
+        chapters: [
+          { file: "tennis.json", deck: "Tennis · Du jeu de paume à Wimbledon", name: "Du jeu de paume à Wimbledon" },
+          { file: "tennis.json", deck: "Tennis · Les pionniers", name: "Les pionniers" },
+          { file: "tennis.json", deck: "Tennis · Borg, McEnroe et les fortes têtes", name: "Borg, McEnroe et les fortes têtes" }
+        ],
+        mission: {
+          name: "Le duel des époques",
+          time: "une heure",
+          need: "Un écran, et deux résumés de matchs : une finale des années 1970 ou 1980, et une finale récente",
+          goal: "Voir de tes yeux comment le tennis a changé, puis le raconter à quelqu'un.",
+          steps: [
+            { text: "Cherche un résumé de la finale de Wimbledon 1980, Borg contre McEnroe." },
+            { text: "Regarde les raquettes, les tenues, la couleur des balles. Note trois différences avec aujourd'hui." },
+            { text: "Compte les frappes de cinq points. Qui monte au filet ?" },
+            { text: "Cherche maintenant un résumé de la finale de Roland-Garros 2025, Alcaraz contre Sinner. Compte encore cinq points." },
+            { text: "Lequel des deux matchs te plaît le plus ? Trouve deux raisons." },
+            { text: "Raconte le jeu décisif de 1980 à quelqu'un, en une minute, comme un conte. Ménage le suspense." }
+          ],
+          notes: [
+            "À voir en 1980 : petites raquettes en bois, shorts courts, balles blanches, et un joueur presque toujours au filet, McEnroe.",
+            "À voir en 2025 : des frappes énormes du fond du court, des glissades, des revers à deux mains, très peu de volées.",
+            "Compare ce qui est comparable : l'un se joue sur herbe, l'autre sur terre battue. La surface explique une partie de la différence.",
+            "Pour bien raconter : plante le décor (le glaçon et le volcan), fais durer (18 à 16), et garde le vainqueur du match pour la fin."
+          ]
+        }
+      },
+      {
+        id: "aujourdhui", name: "Le règne des géants",
+        chapters: [
+          { file: "tennis.json", deck: "Tennis · Les années Sampras et Agassi", name: "Les années Sampras et Agassi" },
+          { file: "tennis.json", deck: "Tennis · Federer, Nadal et Djokovic", name: "Federer, Nadal et Djokovic" },
+          { file: "tennis.json", deck: "Tennis · La relève", name: "La relève" }
+        ],
+        mission: {
+          name: "Le carnet du supporter",
+          time: "trois matchs, sur un mois",
+          need: "Un petit carnet, et le programme des prochains tournois",
+          goal: "Choisir un joueur ou une joueuse, le suivre pour de vrai, et savoir pourquoi on l'aime.",
+          steps: [
+            { text: "Choisis quelqu'un qui joue en ce moment. Pas forcément le numéro 1." },
+            { text: "Note son âge, son pays, son classement, sa main et son type de revers." },
+            { text: "Écris d'avance son point fort et son point faible, d'après ce que tu crois." },
+            { text: "Regarde un match, ou un résumé. Corrige ta fiche." },
+            { text: "Recommence avec deux autres matchs, dont un perdu. Que fait-il quand ça va mal ?" },
+            { text: "Écris une phrase : « J'aime sa façon de… »" },
+            { text: "Compare avec quelqu'un qui soutient un autre joueur, et essayez de vous convaincre." }
+          ],
+          notes: [
+            "Une bonne piste : quelqu'un de ton âge ou presque, de ta région, ou qui te ressemble dans le jeu ou le caractère.",
+            "Regarde les matchs perdus : c'est là qu'on voit le caractère.",
+            "Les classements changent chaque lundi, sauf pendant les deux semaines d'un Grand Chelem.",
+            "Être supporter, ce n'est pas siffler les autres. On peut applaudir un beau point de l'adversaire. C'est même assez élégant."
+          ]
+        }
+      },
+      {
+        id: "championnes", name: "Les championnes",
+        chapters: [
+          { file: "tennis.json", deck: "Tennis · Elles ont ouvert la voie", name: "Elles ont ouvert la voie" },
+          { file: "tennis.json", deck: "Tennis · Les reines du court", name: "Les reines du court" },
+          { file: "tennis.json", deck: "Tennis · Les championnes d'aujourd'hui", name: "Les championnes d'aujourd'hui" }
+        ],
+        mission: {
+          name: "L'interview impossible",
+          time: "45 minutes",
+          need: "Une feuille, un crayon, et une personne pour jouer avec toi",
+          goal: "Faire revivre une championne du passé, assez bien pour que les autres veuillent la connaître.",
+          steps: [
+            { text: "Choisis ta championne : Lottie Dod, Althea Gibson, Billie Jean King, Evonne Goolagong, ou une autre." },
+            { text: "Relis ses fiches, et cherche deux faits de plus dans un livre ou sur un site sérieux." },
+            { text: "Écris cinq questions qu'un journaliste lui poserait. Au moins une doit être gênante." },
+            { text: "Écris ses réponses, courtes, comme elle aurait pu les dire." },
+            { text: "Joue l'interview avec quelqu'un. L'un pose les questions, l'autre répond." },
+            { text: "À la fin, dis au public ce qui est vrai, et ce que tu as inventé." },
+            { text: "Pour finir : que lui demanderais-tu, toi, si tu pouvais ?" }
+          ],
+          notes: [
+            "Exemple, pour Althea Gibson : « New York vous a fêtée, et un hôtel vous a refusée. Lequel des deux souvenirs est le plus fort ? »",
+            "Exemple, pour Billie Jean King : « Et si vous aviez perdu contre Bobby Riggs ? »",
+            "Pour vérifier un fait, trouve-le à deux endroits différents, qui ne se recopient pas.",
+            "Séparer le vrai de l'inventé est très important : c'est ce qui fait la différence entre une interview imaginaire et une fausse nouvelle."
+          ]
+        }
+      },
+      {
+        id: "bleus", name: "Les Français",
+        chapters: [
+          { file: "tennis.json", deck: "Tennis · Les Mousquetaires", name: "Les Mousquetaires" },
+          { file: "tennis.json", deck: "Tennis · De Noah à Fils", name: "De Noah à Fils" },
+          { file: "tennis.json", deck: "Tennis · Les Françaises", name: "Les Françaises" }
+        ],
+        mission: {
+          name: "L'équipe de France de tous les temps",
+          time: "30 minutes",
+          need: "Une feuille, un crayon, et si possible quelqu'un qui n'est pas d'accord avec toi",
+          goal: "Composer l'équipe idéale, toutes époques mélangées, et la défendre.",
+          steps: [
+            { text: "Il te faut deux joueuses de simple. Qui choisis-tu, de Broquedis à Boisson ?" },
+            { text: "Il te faut deux joueurs de simple, de Decugis à Fils." },
+            { text: "Compose un double mixte. Pense à ceux qui se complètent, pas seulement aux plus forts." },
+            { text: "Choisis la surface de la rencontre. Elle doit aider ton équipe." },
+            { text: "Nomme un capitaine ou une capitaine. Qui saurait calmer tout le monde ?" },
+            { text: "Présente ton équipe en une minute, avec une bonne raison pour chaque nom." },
+            { text: "Fais composer une autre équipe à quelqu'un, et votez." }
+          ],
+          notes: [
+            "Une équipe qui a de l'allure : Lenglen et Mauresmo, Cochet et Noah.",
+            "Un mixte solide : Lenglen et Decugis. Ils ont vraiment gagné l'or olympique ensemble, en 1920.",
+            "Capitaine : Noah a gagné la Coupe Davis trois fois sur le banc, et la Coupe des femmes en 1997. Simonne Mathieu, elle, a commandé pour de vrai.",
+            "On ne peut pas comparer les époques sérieusement. C'est exactement pour ça que c'est amusant."
+          ]
+        }
+      },
+      {
+        id: "tribune", name: "Briller en tribune",
+        chapters: [
+          { file: "tennis.json", deck: "Tennis · Parler comme un commentateur", name: "Parler comme un commentateur" },
+          { file: "tennis.json", deck: "Tennis · Les histoires à raconter", name: "Les histoires à raconter" },
+          { file: "tennis.json", deck: "Tennis · L'arbitre et les bonnes manières", name: "L'arbitre et les bonnes manières" }
+        ],
+        mission: {
+          name: "Au micro !",
+          time: "30 minutes",
+          need: "Un match à l'écran, le son coupé, et un public, même d'une seule personne",
+          goal: "Commenter un match en direct, comme à la télévision.",
+          steps: [
+            { text: "Avant le match, prépare trois choses sur chaque joueur : son pays, son style, une histoire." },
+            { text: "Coupe le son. Présente les joueurs, la surface et l'enjeu en trente secondes." },
+            { text: "Pendant le point, tais-toi ou presque. Juste après, dis ce qui s'est passé, et pourquoi." },
+            { text: "Place au moins cinq de ces mots : break, jeu blanc, contre-pied, passing, boiser, arroser, débreaker." },
+            { text: "Pendant une pause, raconte une histoire : la buse Rufus, la perruque d'Agassi, ou le match de trois jours." },
+            { text: "Avant un point important, dis où tu penses que le service va partir. Avais-tu raison ?" },
+            { text: "À la fin, interviewe le vainqueur. Quelqu'un dans la pièce fera bien la réponse." }
+          ],
+          notes: [
+            "Le secret des bons commentateurs : ils laissent respirer le match. Le silence fait aussi partie du commentaire.",
+            "Pour expliquer un point, une cause suffit : « Il l'a fait courir à gauche, et tout le côté droit était vide. »",
+            "À éviter : « le septième jeu est décisif ». Tu sais maintenant que c'est faux.",
+            "Réponse classique du vainqueur : « Je prends les matchs les uns après les autres. » Le public est prié de garder son sérieux."
+          ]
+        }
+      }
+    ]
+  },
+
   vin: {
     name: "Le vin",
     ordered: true,

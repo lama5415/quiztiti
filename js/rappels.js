@@ -55,6 +55,7 @@
     if (p.path === "cinquieme") lines.push("Charlemagne t'attend. Il a dit : « Dix questions, et que ça saute. »");
     if (p.path === "informatique") lines.push("Le terminal clignote. Il attend ta commande.");
     if (p.path === "philo") lines.push("Une question t'attend. Elle a 2 600 ans, mais elle commence à s'impatienter.");
+    if (p.path === "tennis") lines.push("Égalité ! Il te manque dix questions pour prendre l'avantage.");
     if (p.path === "vin") lines.push("La cave t'attend. Dix questions, et pas une goutte.");
     var next = (p.goals || []).filter(function (g) { return g.start > today; })[0];
     if (next) {

@@ -54,6 +54,12 @@
     "badge": "22 paquets · 210 fiches"
   },
   {
+    "file": "tennis.json",
+    "name": "Tennis — Des règles aux champions",
+    "description": "Avec quiz : le score, les coups, les surfaces, les Grands Chelems, et les champions à travers les âges, avec les championnes et les Français. Ce sont les paquets du parcours Tennis.",
+    "badge": "27 paquets · 238 fiches"
+  },
+  {
     "file": "linux-avance.json",
     "name": "Linux — Avancé",
     "description": "Avec quiz : processus, permissions, réseau, redirections.",

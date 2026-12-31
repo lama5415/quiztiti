@@ -1,0 +1,3051 @@
+{
+  "format": "quiztiti-deck",
+  "version": 1,
+  "decks": [
+    {
+      "name": "Tennis · Le terrain et la raquette",
+      "description": "Le court, le filet, la raquette et la balle.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quelle est la longueur d'un court de tennis ?",
+          "answer": "Presque 24 mètres",
+          "wrong": [
+            "Presque 12 mètres",
+            "Presque 40 mètres",
+            "Presque 60 mètres"
+          ],
+          "hint": "Un peu plus que deux bus garés l'un derrière l'autre.",
+          "explanation": "Un court mesure 23,77 mètres de long. En simple, il fait 8,23 mètres de large."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi servent les deux couloirs, sur les côtés du court ?",
+          "answer": "À élargir le terrain en double",
+          "wrong": [
+            "À ranger les balles pendant le jeu",
+            "À faire passer l'arbitre et le public",
+            "À compter double les points gagnants"
+          ],
+          "hint": "Ils ne comptent que lorsqu'on est quatre.",
+          "explanation": "En double, le terrain est plus large : les couloirs en font partie. En simple, une balle dans le couloir est faute."
+        },
+        {
+          "type": "classic",
+          "question": "Où le filet est-il le plus bas ?",
+          "answer": "Au milieu, à 91 centimètres",
+          "wrong": [
+            "Près des poteaux, à 91 centimètres",
+            "Nulle part, il est droit comme une règle",
+            "Du côté du joueur qui sert"
+          ],
+          "hint": "Une sangle blanche le tire vers le sol.",
+          "explanation": "Le filet mesure 91 centimètres au centre et 1,07 mètre aux poteaux. Il fait donc un creux."
+        },
+        {
+          "type": "classic",
+          "question": "Où doit tomber le service ?",
+          "answer": "Dans le carré d'en face, en diagonale",
+          "wrong": [
+            "N'importe où de l'autre côté du filet",
+            "Dans le carré d'en face, tout droit",
+            "Derrière la ligne de fond adverse"
+          ],
+          "hint": "On ne sert jamais droit devant soi.",
+          "explanation": "On sert en diagonale, dans le carré de service opposé. On commence à droite, puis on alterne à chaque point."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi sert le petit trait au milieu de la ligne de fond ?",
+          "answer": "À séparer les deux côtés du service",
+          "wrong": [
+            "À montrer où poser son sac",
+            "À marquer la place de l'arbitre",
+            "À indiquer où il faut finir le point"
+          ],
+          "hint": "Regarde où se place celui qui sert.",
+          "explanation": "On l'appelle la marque centrale. Pour servir, il faut rester du bon côté, à droite ou à gauche de ce trait."
+        },
+        {
+          "type": "classic",
+          "question": "Que change un cordage plus tendu ?",
+          "answer": "Plus de contrôle, moins de puissance",
+          "wrong": [
+            "Plus de puissance, moins de contrôle",
+            "Rien du tout, c'est pour la décoration",
+            "La balle devient plus légère"
+          ],
+          "hint": "Pense à un trampoline : est-ce qu'on saute plus haut s'il est raide ?",
+          "explanation": "Un cordage souple renvoie la balle comme un trampoline. Plus tendu, il s'enfonce moins : la balle part moins vite, mais plus droit."
+        },
+        {
+          "type": "classic",
+          "question": "Avec quoi fabrique-t-on les cordages en « boyau naturel » ?",
+          "answer": "Des boyaux de vache",
+          "wrong": [
+            "Des boyaux de chat",
+            "Des crins de cheval",
+            "Des fils de soie"
+          ],
+          "hint": "En anglais, on dit « catgut », et c'est un nom trompeur.",
+          "explanation": "Le boyau naturel vient de l'intestin des vaches. Il est souple et cher. La plupart des cordages sont aujourd'hui en matière synthétique."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi les balles de tennis sont-elles jaunes ?",
+          "answer": "On les voit mieux à la télévision",
+          "wrong": [
+            "C'est la couleur du feutre naturel",
+            "Le jaune les fait rebondir plus haut",
+            "Une reine d'Angleterre adorait le jaune"
+          ],
+          "hint": "Avant les années 1970, elles étaient blanches.",
+          "explanation": "Les balles jaunes sont entrées dans les règles en 1972, car les blanches se voyaient mal sur les écrans. Wimbledon a attendu 1986."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi sert le feutre qui entoure la balle ?",
+          "answer": "À la freiner et à lui donner de l'effet",
+          "wrong": [
+            "À la rendre plus rapide dans l'air",
+            "À protéger les cordes de la pluie",
+            "À faire moins de bruit en tombant"
+          ],
+          "hint": "Imagine la même balle, mais toute lisse.",
+          "explanation": "Les poils du feutre freinent la balle dans l'air et s'accrochent aux cordes. C'est grâce à eux qu'on peut la faire tourner."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi vend-on les balles dans une boîte qui fait « pschitt » ?",
+          "answer": "Pour qu'elles gardent leur rebond",
+          "wrong": [
+            "Pour qu'elles sentent bon plus longtemps",
+            "Pour qu'elles pèsent moins lourd",
+            "Pour qu'elles restent bien au sec"
+          ],
+          "hint": "Le bruit vient de l'air sous pression.",
+          "explanation": "Les balles sont gonflées. Dans une boîte sous pression, l'air ne s'échappe pas. Une fois ouverte, la balle perd peu à peu son rebond."
+        }
+      ]
+    },
+    {
+      "name": "Tennis · Compter les points",
+      "description": "15, 30, 40, jeu, set et match.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Tu gagnes les trois premiers points d'un jeu. Quel est ton score ?",
+          "answer": "40",
+          "wrong": [
+            "45",
+            "30",
+            "60"
+          ],
+          "hint": "La suite n'est pas tout à fait régulière.",
+          "explanation": "On compte 15, puis 30, puis 40. Le point suivant donne le jeu, si l'autre n'est pas à 40 lui aussi."
+        },
+        {
+          "type": "classic",
+          "question": "L'arbitre dit « 15-40 ». Qui mène ?",
+          "answer": "Le joueur qui reçoit",
+          "wrong": [
+            "Le joueur qui sert",
+            "Le joueur le mieux classé",
+            "On ne peut pas le savoir"
+          ],
+          "hint": "L'ordre des deux nombres n'est pas un hasard.",
+          "explanation": "On annonce toujours en premier le score de celui qui sert. À 15-40, le serveur n'a qu'un point, et l'autre en a trois."
+        },
+        {
+          "type": "classic",
+          "question": "À 40 partout, combien de points de suite faut-il pour gagner le jeu ?",
+          "answer": "Deux",
+          "wrong": [
+            "Un seul",
+            "Trois",
+            "Quatre"
+          ],
+          "hint": "Le premier donne seulement un « avantage ».",
+          "explanation": "À 40 partout, on dit « égalité ». Le premier point donne l'avantage, le second donne le jeu. Si on perd l'avantage, retour à égalité."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « avantage dehors » ?",
+          "answer": "Le receveur est à un point du jeu",
+          "wrong": [
+            "Le serveur est à un point du jeu",
+            "La balle vient de sortir du court",
+            "Le match continue sur un court extérieur"
+          ],
+          "hint": "« Dedans », c'est le serveur.",
+          "explanation": "« Dehors » désigne celui qui reçoit. S'il gagne le point suivant, il prend le jeu de service de l'autre."
+        },
+        {
+          "type": "classic",
+          "question": "Quel score permet de gagner un set ?",
+          "answer": "7-5",
+          "wrong": [
+            "6-5",
+            "5-3",
+            "7-6, sans jeu décisif"
+          ],
+          "hint": "Six jeux ne suffisent pas toujours.",
+          "explanation": "Il faut six jeux, avec deux d'avance. À 6-5, on continue : ce sera 7-5, ou bien 6 partout et un jeu décisif."
+        },
+        {
+          "type": "classic",
+          "question": "Comment gagne-t-on un jeu décisif, à 6 partout ?",
+          "answer": "En ayant 7 points et 2 d'avance",
+          "wrong": [
+            "En marquant le premier point",
+            "En ayant 10 jeux et 1 d'avance",
+            "En servant le plus vite possible"
+          ],
+          "hint": "On y compte enfin normalement : un, deux, trois…",
+          "explanation": "Le jeu décisif, ou tie-break, se joue en 7 points, avec deux d'avance. Il peut donc finir à 7-3, ou à 18-16."
+        },
+        {
+          "type": "classic",
+          "question": "En Grand Chelem, que joue-t-on à 6 partout dans le tout dernier set ?",
+          "answer": "Un jeu décisif en 10 points",
+          "wrong": [
+            "Un jeu décisif en 7 points",
+            "Un pile ou face avec l'arbitre",
+            "Des jeux, jusqu'à deux d'écart"
+          ],
+          "hint": "La règle est la même dans les quatre tournois depuis 2022.",
+          "explanation": "Depuis 2022, les quatre Grands Chelems finissent par un « super jeu décisif » : le premier à 10 points, avec deux d'avance."
+        },
+        {
+          "type": "classic",
+          "question": "En Grand Chelem, combien de sets un homme doit-il gagner en simple ?",
+          "answer": "Trois",
+          "wrong": [
+            "Deux",
+            "Quatre",
+            "Cinq"
+          ],
+          "hint": "Le match peut durer cinq sets.",
+          "explanation": "En Grand Chelem, les hommes jouent en trois sets gagnants, donc cinq au maximum. Les femmes jouent en deux sets gagnants."
+        },
+        {
+          "type": "classic",
+          "question": "Peut-on gagner un match en marquant moins de points que l'autre ?",
+          "answer": "Oui, certains points pèsent plus lourd",
+          "wrong": [
+            "Non, le total décide toujours du gagnant",
+            "Non, l'arbitre vérifie à la fin",
+            "Oui, mais seulement si l'autre abandonne"
+          ],
+          "hint": "Compare un point à 40-0 et un point à 6-6 au jeu décisif.",
+          "explanation": "On gagne des jeux et des sets, pas un total de points. On peut perdre un set 6-0 et en gagner deux autres 7-6."
+        },
+        {
+          "type": "classic",
+          "question": "Quand les joueurs changent-ils de côté ?",
+          "answer": "Quand le total des jeux est impair",
+          "wrong": [
+            "Quand le total des jeux est pair",
+            "Après chaque jeu, sans exception",
+            "Seulement à la fin de chaque set"
+          ],
+          "hint": "La première fois, c'est après un seul jeu.",
+          "explanation": "On change après le premier jeu, puis tous les deux jeux : à 1-0, 2-1, 3-2… Chacun a ainsi sa part de soleil et de vent."
+        }
+      ]
+    },
+    {
+      "name": "Tennis · Les règles à connaître",
+      "description": "Le service, les lignes, le filet et les cas bizarres.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Combien d'essais a-t-on pour servir, à chaque point ?",
+          "answer": "Deux",
+          "wrong": [
+            "Un",
+            "Trois",
+            "Autant qu'on veut"
+          ],
+          "hint": "Le second est souvent plus prudent.",
+          "explanation": "On a droit à deux balles. Si les deux sont ratées, c'est une double faute, et le point est perdu."
+        },
+        {
+          "type": "classic",
+          "question": "Ton service touche le filet, puis tombe dans le bon carré. Que fait-on ?",
+          "answer": "On rejoue cette balle",
+          "wrong": [
+            "Le point est pour toi",
+            "Le point est pour l'autre",
+            "On continue l'échange"
+          ],
+          "hint": "On dit « let », ou « filet ».",
+          "explanation": "Au service, si la balle touche le filet et tombe dans le bon carré, on recommence. Ce n'est ni une faute, ni un point."
+        },
+        {
+          "type": "classic",
+          "question": "La balle touche à peine le bord extérieur de la ligne. Est-elle bonne ?",
+          "answer": "Oui, la ligne fait partie du terrain",
+          "wrong": [
+            "Non, elle doit tomber à l'intérieur",
+            "Oui, mais seulement au service",
+            "Non, sauf si l'arbitre est gentil"
+          ],
+          "hint": "Un seul poil de feutre suffit.",
+          "explanation": "La ligne fait partie du court. Il suffit que la balle la touche, même d'un millimètre."
+        },
+        {
+          "type": "classic",
+          "question": "En plein échange, ta balle touche le filet et retombe chez l'autre. Et alors ?",
+          "answer": "Le point continue",
+          "wrong": [
+            "On rejoue le point",
+            "Tu perds le point",
+            "Tu dois servir de nouveau"
+          ],
+          "hint": "Ce n'est pas comme au service.",
+          "explanation": "Pendant l'échange, le filet ne compte pas : si la balle passe et tombe dans le court, on joue. C'est souvent un coup de chance."
+        },
+        {
+          "type": "classic",
+          "question": "As-tu le droit de toucher le filet pendant le point ?",
+          "answer": "Non, tu perds le point",
+          "wrong": [
+            "Oui, avec la raquette seulement",
+            "Oui, si la balle est déjà passée",
+            "Non, mais on rejoue le point"
+          ],
+          "hint": "Même du bout de la chaussure.",
+          "explanation": "Tant que le point n'est pas fini, on ne touche le filet ni avec le corps, ni avec la raquette, ni avec ses vêtements."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de rebonds a-t-on le droit de laisser avant de frapper ?",
+          "answer": "Un seul, au maximum",
+          "wrong": [
+            "Aucun, jamais",
+            "Deux, au maximum",
+            "Trois, au maximum"
+          ],
+          "hint": "Au deuxième, c'est trop tard.",
+          "explanation": "On frappe la balle avant son deuxième rebond. On peut aussi la prendre avant le premier : c'est une volée."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une faute de pied ?",
+          "answer": "Marcher sur la ligne avant de servir",
+          "wrong": [
+            "Taper dans la balle avec sa chaussure",
+            "Jouer avec des lacets défaits",
+            "Glisser sur la terre battue"
+          ],
+          "hint": "Elle n'existe que pour le serveur.",
+          "explanation": "Au moment où il sert, le joueur doit avoir les pieds derrière la ligne de fond. S'il la touche avant de frapper, la balle est faute."
+        },
+        {
+          "type": "classic",
+          "question": "La balle de l'autre partait dehors, mais elle te touche avant de tomber. À qui le point ?",
+          "answer": "À ton adversaire",
+          "wrong": [
+            "À toi, elle sortait",
+            "À personne, on rejoue",
+            "À celui qui servait"
+          ],
+          "hint": "Tant qu'elle n'a pas rebondi, personne ne sait si elle est dehors.",
+          "explanation": "Une balle n'est dehors que lorsqu'elle tombe dehors. Si elle te touche avant, tu perds le point, même deux mètres derrière la ligne."
+        },
+        {
+          "type": "classic",
+          "question": "Sans arbitre, qui dit si la balle est bonne ou dehors ?",
+          "answer": "Celui du côté où elle tombe",
+          "wrong": [
+            "Celui qui l'a frappée",
+            "Celui qui crie le plus fort",
+            "Toujours celui qui sert"
+          ],
+          "hint": "C'est lui le mieux placé pour voir.",
+          "explanation": "Chacun juge les balles de son côté. Et s'il n'est pas sûr, il doit la donner bonne : le doute profite à l'autre."
+        },
+        {
+          "type": "classic",
+          "question": "A-t-on le droit de servir par en dessous, « à la cuillère » ?",
+          "answer": "Oui, c'est permis par les règles",
+          "wrong": [
+            "Non, sauf chez les enfants",
+            "Non, c'est une faute de pied",
+            "Oui, mais une fois par match"
+          ],
+          "hint": "On l'a longtemps trouvé malpoli. Ce n'est pas pareil qu'interdit.",
+          "explanation": "La règle demande de frapper la balle avant qu'elle touche le sol. Par en dessus ou par en dessous, comme on veut."
+        }
+      ]
+    },
+    {
+      "name": "Tennis · Les coups",
+      "description": "Coup droit, revers, volée, service : la boîte à outils.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Tu joues de la main droite, et la balle arrive à ta droite. Quel coup joues-tu ?",
+          "answer": "Un coup droit",
+          "wrong": [
+            "Un revers",
+            "Un smash",
+            "Un coup gauche"
+          ],
+          "hint": "C'est le geste le plus naturel, paume vers l'avant.",
+          "explanation": "Le coup droit se joue du côté de la main qui tient la raquette. De l'autre côté, c'est un revers."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est l'atout du revers à deux mains ?",
+          "answer": "Il est plus solide sur les balles rapides",
+          "wrong": [
+            "Il permet d'aller plus loin sur le côté",
+            "Il oblige à courir beaucoup moins",
+            "Il rapporte deux points d'un coup"
+          ],
+          "hint": "Deux bras tiennent mieux qu'un seul.",
+          "explanation": "Avec deux mains, on résiste mieux aux balles rapides ou hautes. À une main, on va chercher plus loin, et c'est souvent très beau."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une volée ?",
+          "answer": "Une balle frappée avant son rebond",
+          "wrong": [
+            "Une balle frappée très haut",
+            "Une balle frappée en courant",
+            "Une balle qui sort du terrain"
+          ],
+          "hint": "La balle est encore en vol.",
+          "explanation": "À la volée, on prend la balle en l'air, souvent près du filet. On gagne du temps, et l'autre en perd."
+        },
+        {
+          "type": "classic",
+          "question": "Sur quelle balle joue-t-on un smash ?",
+          "answer": "Une balle haute, au-dessus de la tête",
+          "wrong": [
+            "Une balle basse, près des chevilles",
+            "Une balle qui roule sur le filet",
+            "Une balle déjà rebondie deux fois"
+          ],
+          "hint": "Le geste ressemble beaucoup au service.",
+          "explanation": "Le smash punit une balle trop haute et trop courte. On frappe au-dessus de la tête, vers le bas, le plus souvent pour finir le point."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi sert un lob ?",
+          "answer": "À passer au-dessus d'un joueur au filet",
+          "wrong": [
+            "À faire tomber la balle juste derrière le filet",
+            "À frapper le plus fort possible",
+            "À gagner du temps entre deux points"
+          ],
+          "hint": "Il monte très haut et retombe au fond.",
+          "explanation": "Le lob fait passer la balle par-dessus l'adversaire monté au filet. Il doit faire demi-tour et courir."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une amortie ?",
+          "answer": "Une balle douce qui meurt derrière le filet",
+          "wrong": [
+            "Une balle si forte qu'on ne la voit pas",
+            "Une balle qui casse les cordes adverses",
+            "Un service raté qu'on rejoue"
+          ],
+          "hint": "L'autre doit sprinter vers l'avant.",
+          "explanation": "On frappe tout doucement, pour que la balle tombe juste après le filet. Elle surprend celui qui joue loin derrière sa ligne."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un ace ?",
+          "answer": "Un service que l'autre ne touche pas",
+          "wrong": [
+            "Un service qui touche le filet",
+            "Un service frappé par en dessous",
+            "Un service rejoué deux fois"
+          ],
+          "hint": "En anglais, le mot veut dire « as », comme aux cartes.",
+          "explanation": "Un ace est un service bon que l'adversaire n'effleure même pas. Le point est gagné en une frappe."
+        },
+        {
+          "type": "classic",
+          "question": "Comment tient-on sa raquette pour servir ?",
+          "answer": "Comme un marteau",
+          "wrong": [
+            "Comme une poêle à frire",
+            "Comme un stylo",
+            "Comme un parapluie"
+          ],
+          "hint": "Imagine que tu plantes un clou avec la tranche.",
+          "explanation": "On l'appelle la prise marteau, ou prise continentale. Elle permet de claquer le poignet et de donner de l'effet."
+        },
+        {
+          "type": "classic",
+          "question": "Que fait un bon joueur juste avant que l'autre frappe ?",
+          "answer": "Un petit saut sur place",
+          "wrong": [
+            "Un pas en arrière",
+            "Un tour sur lui-même",
+            "Une pause, jambes tendues"
+          ],
+          "hint": "Regarde les pieds des pros, pas la balle.",
+          "explanation": "C'est la reprise d'appuis, ou « split step » : un petit saut qui réveille les jambes, pour partir du bon côté."
+        },
+        {
+          "type": "classic",
+          "question": "Où faut-il frapper la balle, par rapport à soi ?",
+          "answer": "Devant soi",
+          "wrong": [
+            "Derrière soi",
+            "Collée au ventre",
+            "Au-dessus du pied arrière"
+          ],
+          "hint": "Si tu dois tourner la tête pour la voir, c'est trop tard.",
+          "explanation": "On frappe devant soi, bras à bonne distance. Le poids du corps pousse alors la balle vers l'avant."
+        }
+      ]
+    },
+    {
+      "name": "Tennis · Les effets",
+      "description": "Lift, coupé, plat : pourquoi la balle tourne.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Dans quel sens tourne une balle liftée ?",
+          "answer": "Vers l'avant, comme une roue qui roule",
+          "wrong": [
+            "Vers l'arrière, comme une roue qui recule",
+            "Sur le côté, comme une toupie couchée",
+            "Elle ne tourne pas du tout, elle flotte"
+          ],
+          "hint": "Elle « roule » dans l'air vers l'adversaire.",
+          "explanation": "Le lift fait tourner la balle vers l'avant. Elle plonge plus vite, puis rebondit haut et vers l'avant."
+        },
+        {
+          "type": "classic",
+          "question": "Comment donne-t-on du lift à la balle ?",
+          "answer": "En la brossant de bas en haut",
+          "wrong": [
+            "En la brossant de haut en bas",
+            "En la frappant le plus fort possible",
+            "En la touchant avec le cadre"
+          ],
+          "hint": "La raquette commence sous la balle.",
+          "explanation": "On passe la raquette de bas en haut derrière la balle. Les cordes la frottent et la font rouler vers l'avant."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi le lift permet-il de frapper fort sans sortir ?",
+          "answer": "Il fait plonger la balle dans le court",
+          "wrong": [
+            "Il rend la balle deux fois plus lourde",
+            "Il fait freiner la balle sur les lignes",
+            "Il pousse l'autre à reculer trop loin"
+          ],
+          "hint": "Regarde la fin de sa trajectoire.",
+          "explanation": "La rotation pousse la balle vers le bas. On peut donc viser haut au-dessus du filet, taper fort, et la voir retomber dedans."
+        },
+        {
+          "type": "classic",
+          "question": "Comment s'appelle l'effet physique qui courbe la course d'une balle qui tourne ?",
+          "answer": "L'effet Magnus",
+          "wrong": [
+            "L'effet papillon",
+            "L'effet Doppler",
+            "L'effet de serre"
+          ],
+          "hint": "Il porte le nom d'un savant allemand du 19e siècle.",
+          "explanation": "Heinrich Magnus l'a étudié en 1852. Une balle qui tourne dévie l'air, et l'air la dévie en retour."
+        },
+        {
+          "type": "classic",
+          "question": "Que fait une balle coupée après son rebond ?",
+          "answer": "Elle reste basse et glisse",
+          "wrong": [
+            "Elle saute très haut",
+            "Elle s'arrête net",
+            "Elle repart vers le filet"
+          ],
+          "hint": "L'autre doit plier les genoux.",
+          "explanation": "Le coupé, ou slice, fait tourner la balle vers l'arrière. Elle vole lentement, puis rebondit bas."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une frappe « à plat » ?",
+          "answer": "Une frappe presque sans effet",
+          "wrong": [
+            "Une frappe avec une raquette cassée",
+            "Une frappe au ras du sol",
+            "Une frappe avec une balle dégonflée"
+          ],
+          "hint": "La balle va tout droit, et vite.",
+          "explanation": "À plat, la raquette traverse la balle sans la brosser. Elle file très vite, mais passe tout près du filet."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi donne-t-on beaucoup d'effet à la deuxième balle de service ?",
+          "answer": "Pour passer haut et retomber dedans",
+          "wrong": [
+            "Pour faire plus de bruit",
+            "Pour économiser les cordes",
+            "Pour toucher le corps de l'autre"
+          ],
+          "hint": "Une double faute donne le point à l'autre.",
+          "explanation": "Avec du lift, la balle passe loin au-dessus du filet, puis plonge dans le carré. C'est la façon sûre d'attaquer quand même."
+        },
+        {
+          "type": "classic",
+          "question": "À combien de tours par minute tournait, en moyenne, le coup droit de Rafael Nadal ?",
+          "answer": "Environ 3 200",
+          "wrong": [
+            "Environ 32",
+            "Environ 320",
+            "Environ 320 000"
+          ],
+          "hint": "Une machine à laver, à l'essorage, tourne à 1 200.",
+          "explanation": "Des mesures au ralenti ont donné 3 200 tours par minute en moyenne, avec des pointes proches de 5 000."
+        },
+        {
+          "type": "classic",
+          "question": "Tu es en retard, étiré sur le côté. Quel effet te sauve ?",
+          "answer": "Le coupé, long et lent",
+          "wrong": [
+            "Le lift, court et rapide",
+            "L'ace, tout droit",
+            "Aucun, il vaut mieux abandonner"
+          ],
+          "hint": "Il te faut du temps pour te replacer.",
+          "explanation": "Une balle coupée, profonde et lente, te laisse le temps de revenir au centre. C'est la meilleure bouée de sauvetage."
+        }
+      ]
+    },
+    {
+      "name": "Tennis · Jouer malin",
+      "description": "Où viser, où se placer, comment gagner sans frapper fort.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Pourquoi joue-t-on si souvent en diagonale ?",
+          "answer": "Le court y est plus long, le filet plus bas",
+          "wrong": [
+            "Le court y est plus court, le filet plus haut",
+            "L'arbitre donne un point de bonus",
+            "La balle va plus vite dans les coins"
+          ],
+          "hint": "Souviens-toi où le filet fait un creux.",
+          "explanation": "En diagonale, la balle passe au-dessus du milieu, là où le filet est bas, et dispose d'un bon mètre de plus. C'est le coup le plus sûr."
+        },
+        {
+          "type": "classic",
+          "question": "Tu viens de frapper depuis le coin du court. Où vas-tu ?",
+          "answer": "Vers le centre, derrière la ligne",
+          "wrong": [
+            "Nulle part, tu regardes ton beau coup",
+            "Au milieu du court, sur la ligne de service",
+            "Vers ta chaise, pour souffler un peu"
+          ],
+          "hint": "Pense aux endroits où la balle peut revenir.",
+          "explanation": "On se replace pour couvrir les deux côtés, presque toujours derrière la ligne de fond."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une faute directe ?",
+          "answer": "Une erreur que rien n'obligeait à faire",
+          "wrong": [
+            "Une balle qui touche le juge de ligne",
+            "Une double faute sur balle de match",
+            "Une balle trop rapide pour être rendue"
+          ],
+          "hint": "L'autre n'y est pour rien.",
+          "explanation": "On rate une balle facile, sans être pressé ni déplacé. À la télévision, on les compte pour juger un match."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « faire le break » ?",
+          "answer": "Gagner un jeu sur le service de l'autre",
+          "wrong": [
+            "Prendre une pause aux toilettes",
+            "Casser sa raquette sur le sol",
+            "Gagner trois points de suite"
+          ],
+          "hint": "En anglais, « break » veut dire casser.",
+          "explanation": "En général, celui qui sert gagne son jeu. Lui prendre son service, c'est casser l'ordre normal : on prend l'avantage du set."
+        },
+        {
+          "type": "classic",
+          "question": "Entre débutants, comment finissent la plupart des points ?",
+          "answer": "Par une faute",
+          "wrong": [
+            "Par un ace",
+            "Par une amortie",
+            "Par un smash"
+          ],
+          "hint": "Inutile de chercher le coup du siècle.",
+          "explanation": "Quand on débute, on perd beaucoup plus de points qu'on n'en gagne. Remettre la balle une fois de plus que l'autre suffit souvent."
+        },
+        {
+          "type": "classic",
+          "question": "Chez les pros, combien de frappes compte la majorité des points ?",
+          "answer": "Quatre ou moins",
+          "wrong": [
+            "Une dizaine",
+            "Une vingtaine",
+            "Plus de trente"
+          ],
+          "hint": "On se souvient des longs échanges parce qu'ils sont rares.",
+          "explanation": "Environ sept points sur dix se terminent en quatre frappes ou moins, service compris. D'où l'importance du service et du retour."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que le « service-volée » ?",
+          "answer": "Servir, puis courir au filet",
+          "wrong": [
+            "Servir deux fois de suite",
+            "Servir directement de volée",
+            "Servir après une volée ratée"
+          ],
+          "hint": "On n'attend pas le retour au fond du court.",
+          "explanation": "On sert, on se rue vers l'avant, et on finit à la volée. C'était la grande mode sur gazon, jusqu'aux années 1990."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un contre-pied ?",
+          "answer": "Jouer là d'où l'autre vient de partir",
+          "wrong": [
+            "Frapper la balle avec le mauvais pied",
+            "Jouer avec les chaussures inversées",
+            "Viser les pieds de l'adversaire"
+          ],
+          "hint": "L'autre court déjà vers le côté vide.",
+          "explanation": "On joue du côté que l'adversaire vient de quitter. Il est lancé dans l'autre sens, et ne peut plus s'arrêter."
+        },
+        {
+          "type": "classic",
+          "question": "L'autre est collé au filet. Quelles sont tes deux solutions ?",
+          "answer": "Le passing et le lob",
+          "wrong": [
+            "L'amortie et le let",
+            "L'ace et le smash",
+            "Le coupé et la pause"
+          ],
+          "hint": "À côté de lui, ou au-dessus de lui.",
+          "explanation": "Le passing passe à côté, le lob passe au-dessus. Une troisième idée marche bien : viser ses pieds."
+        }
+      ]
+    },
+    {
+      "name": "Tennis · Les surfaces",
+      "description": "Terre battue, gazon, dur : le même sport, ou presque.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "De quoi est faite la poudre rouge d'un court en terre battue ?",
+          "answer": "De brique pilée",
+          "wrong": [
+            "De sable du désert",
+            "De terre de jardin",
+            "D'argile peinte en rouge"
+          ],
+          "hint": "On en fait aussi des murs, avant de la broyer.",
+          "explanation": "La terre battue n'est pas de la terre : c'est de la brique réduite en poudre, étalée sur une couche de calcaire tassé."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est l'épaisseur de la couche rouge à Roland-Garros ?",
+          "answer": "Un à deux millimètres",
+          "wrong": [
+            "Un à deux mètres",
+            "Dix à vingt centimètres",
+            "Quatre à cinq centimètres"
+          ],
+          "hint": "C'est beaucoup plus fin qu'on ne croit.",
+          "explanation": "La brique pilée n'est qu'une fine pellicule. Dessous, il y a six à sept centimètres de calcaire, puis du mâchefer et des graviers."
+        },
+        {
+          "type": "classic",
+          "question": "Sur laquelle de ces surfaces la balle est-elle la plus ralentie ?",
+          "answer": "La terre battue",
+          "wrong": [
+            "Le gazon",
+            "Le parquet",
+            "Le béton peint"
+          ],
+          "hint": "Les échanges y sont les plus longs.",
+          "explanation": "Sur terre battue, la balle accroche le sol, ralentit et rebondit haut. On a plus de temps, donc il faut plus de coups pour gagner un point."
+        },
+        {
+          "type": "classic",
+          "question": "Comment la balle rebondit-elle sur gazon ?",
+          "answer": "Bas et vite",
+          "wrong": [
+            "Haut et lentement",
+            "Haut et vite",
+            "Elle ne rebondit pas"
+          ],
+          "hint": "Il faut plier les genoux, et vite.",
+          "explanation": "Sur l'herbe, la balle glisse et reste basse. Les points sont courts, et un bon service fait très mal."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi les joueurs glissent-ils sur terre battue ?",
+          "answer": "Pour freiner tout en frappant",
+          "wrong": [
+            "Pour amuser le public",
+            "Pour effacer la trace de la balle",
+            "Parce qu'ils ont de mauvaises chaussures"
+          ],
+          "hint": "Ils arrivent sur la balle en pleine course.",
+          "explanation": "La glissade permet d'arriver sur la balle, de frapper, puis de repartir sans faire trois pas de trop."
+        },
+        {
+          "type": "classic",
+          "question": "Sur terre battue, comment vérifie-t-on une balle douteuse ?",
+          "answer": "En regardant sa trace au sol",
+          "wrong": [
+            "En demandant au public",
+            "En rejouant toujours le point",
+            "En pesant la balle"
+          ],
+          "hint": "Le sol garde un souvenir.",
+          "explanation": "La balle laisse une marque dans la poudre. L'arbitre descend de sa chaise et montre du doigt si elle touche la ligne."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi arrose-t-on la terre battue ?",
+          "answer": "Pour que la poudre reste en place",
+          "wrong": [
+            "Pour rafraîchir les spectateurs",
+            "Pour nettoyer les lignes blanches",
+            "Pour faire pousser l'herbe dessous"
+          ],
+          "hint": "Par temps sec et venteux, tout s'envole.",
+          "explanation": "L'eau garde la surface stable, souple et bien rouge. Trop sèche, elle devient poussiéreuse et très glissante."
+        },
+        {
+          "type": "classic",
+          "question": "Sur quelle surface se jouent la plupart des tournois professionnels ?",
+          "answer": "Sur dur",
+          "wrong": [
+            "Sur gazon",
+            "Sur moquette",
+            "Sur terre battue"
+          ],
+          "hint": "C'est celle de Melbourne et de New York.",
+          "explanation": "Le dur, une résine peinte sur du béton ou du bitume, domine le calendrier. Le gazon n'occupe que quelques semaines."
+        },
+        {
+          "type": "classic",
+          "question": "Qui a gagné l'US Open sur trois surfaces différentes ?",
+          "answer": "Jimmy Connors",
+          "wrong": [
+            "Roger Federer",
+            "Björn Borg",
+            "Andre Agassi"
+          ],
+          "hint": "Un Américain gaucher et très bagarreur des années 1970.",
+          "explanation": "Le tournoi a changé deux fois de sol. Connors l'a gagné sur herbe en 1974, sur terre en 1976 et sur dur en 1978."
+        }
+      ]
+    },
+    {
+      "name": "Tennis · Les quatre Grands Chelems",
+      "description": "Melbourne, Paris, Londres, New York.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Dans quel ordre se jouent les quatre Grands Chelems ?",
+          "answer": "Melbourne, Paris, Londres, New York",
+          "wrong": [
+            "Paris, Londres, New York, Melbourne",
+            "Londres, Paris, Melbourne, New York",
+            "New York, Melbourne, Londres, Paris"
+          ],
+          "hint": "L'année commence dans l'été australien.",
+          "explanation": "Open d'Australie en janvier, Roland-Garros en mai et juin, Wimbledon en juillet, US Open à la fin de l'été."
+        },
+        {
+          "type": "classic",
+          "question": "Au sens strict, que veut dire « réussir le Grand Chelem » ?",
+          "answer": "Gagner les quatre la même année",
+          "wrong": [
+            "Gagner quatre fois le même tournoi",
+            "Gagner un seul des quatre tournois",
+            "Gagner les quatre dans sa carrière"
+          ],
+          "hint": "Cinq personnes seulement l'ont fait en simple.",
+          "explanation": "Il faut gagner les quatre tournois dans la même saison. Don Budge, Maureen Connolly, Rod Laver, Margaret Court et Steffi Graf y sont arrivés."
+        },
+        {
+          "type": "classic",
+          "question": "D'où vient le mot « chelem » ?",
+          "answer": "D'un jeu de cartes",
+          "wrong": [
+            "D'une ville anglaise",
+            "D'un cri de guerre",
+            "Du nom d'un champion"
+          ],
+          "hint": "On y joue à quatre, autour d'une table.",
+          "explanation": "Au whist, puis au bridge, faire un « grand chelem » (« slam » en anglais), c'est gagner toutes les levées."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'a réussi Steffi Graf en 1988, que personne n'avait fait ?",
+          "answer": "Le Grand Chelem et l'or olympique",
+          "wrong": [
+            "Quatre finales sans perdre un seul jeu",
+            "Le Grand Chelem en simple et en double",
+            "Quatre tournois avec quatre raquettes"
+          ],
+          "hint": "On appelle ça le « Golden Slam ».",
+          "explanation": "À 19 ans, l'Allemande gagne les quatre tournois et la médaille d'or à Séoul. La même année."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de matchs faut-il gagner pour remporter un Grand Chelem en simple ?",
+          "answer": "Sept",
+          "wrong": [
+            "Quatre",
+            "Dix",
+            "Douze"
+          ],
+          "hint": "Ils sont 128 au départ, et la moitié s'en va à chaque tour.",
+          "explanation": "128, 64, 32, 16, 8, 4, 2, puis un. Il faut sept victoires, en deux semaines environ."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle couleur faut-il porter pour jouer à Wimbledon ?",
+          "answer": "Du blanc",
+          "wrong": [
+            "Du vert",
+            "Du violet",
+            "Du rouge"
+          ],
+          "hint": "La règle est ancienne, et très stricte.",
+          "explanation": "Les joueurs doivent être presque entièrement en blanc. Même la semelle des chaussures est surveillée."
+        },
+        {
+          "type": "classic",
+          "question": "Que mange-t-on par tradition à Wimbledon ?",
+          "answer": "Des fraises à la crème",
+          "wrong": [
+            "Des glaces à la menthe",
+            "Des crêpes au citron",
+            "Des frites au vinaigre"
+          ],
+          "hint": "C'est rouge et blanc.",
+          "explanation": "Les fraises à la crème accompagnent le tournoi depuis ses débuts, ou presque. On en mange plus de deux millions chaque année."
+        },
+        {
+          "type": "classic",
+          "question": "Dans quelle ville se trouve le plus grand court de tennis du monde ?",
+          "answer": "À New York",
+          "wrong": [
+            "À Paris",
+            "À Londres",
+            "À Melbourne"
+          ],
+          "hint": "Il porte le nom d'Arthur Ashe.",
+          "explanation": "Le court Arthur-Ashe, à l'US Open, accueille plus de 23 000 personnes. Le court Philippe-Chatrier, à Paris, environ 15 000."
+        },
+        {
+          "type": "classic",
+          "question": "Contre quoi l'Open d'Australie a-t-il un règlement spécial ?",
+          "answer": "La chaleur",
+          "wrong": [
+            "Les kangourous",
+            "Les marées",
+            "Les moustiques"
+          ],
+          "hint": "Le tournoi se joue en janvier, dans l'hémisphère Sud.",
+          "explanation": "En janvier, c'est l'été à Melbourne. Quand il fait trop chaud, on fait des pauses, on ferme les toits, ou on arrête les matchs."
+        }
+      ]
+    },
+    {
+      "name": "Tennis · Roland-Garros",
+      "description": "Un aviateur, un stade, et beaucoup de poudre rouge.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qui était Roland Garros ?",
+          "answer": "Un aviateur",
+          "wrong": [
+            "Un champion de tennis",
+            "Un architecte",
+            "Un marchand de briques"
+          ],
+          "hint": "Son exploit se passait au-dessus de la mer.",
+          "explanation": "Roland Garros était un pionnier de l'aviation, mort au combat en 1918. Il jouait au tennis, sans être un champion."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'a fait Roland Garros, le premier au monde, en 1913 ?",
+          "answer": "Traverser la Méditerranée en avion",
+          "wrong": [
+            "Traverser l'Atlantique en avion",
+            "Jouer au tennis dans un avion",
+            "Faire le tour du monde en ballon"
+          ],
+          "hint": "Il est parti de Fréjus et a atterri en Tunisie.",
+          "explanation": "Le 23 septembre 1913, il relie Fréjus à Bizerte sans escale, en presque huit heures. Il lui restait à peine quelques litres d'essence."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi a-t-on construit le stade Roland-Garros, en 1928 ?",
+          "answer": "Pour défendre la Coupe Davis",
+          "wrong": [
+            "Pour accueillir les Jeux olympiques",
+            "Pour l'Exposition universelle",
+            "Pour remplacer un aéroport"
+          ],
+          "hint": "Quatre Français venaient de la gagner en Amérique.",
+          "explanation": "En 1927, les Mousquetaires gagnent la Coupe Davis. Il fallait un stade digne de la revanche contre les Américains."
+        },
+        {
+          "type": "classic",
+          "question": "À quelle période se joue Roland-Garros ?",
+          "answer": "Fin mai et début juin",
+          "wrong": [
+            "Fin janvier et début février",
+            "Fin août et début septembre",
+            "Fin juin et début juillet"
+          ],
+          "hint": "C'est le printemps, juste avant Wimbledon.",
+          "explanation": "Le tournoi dure un peu plus de deux semaines, au printemps, porte d'Auteuil, à Paris."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le nom du plus grand court de Roland-Garros ?",
+          "answer": "Le court Philippe-Chatrier",
+          "wrong": [
+            "Le court Suzanne-Lenglen",
+            "Le court Yannick-Noah",
+            "Le court Simonne-Mathieu"
+          ],
+          "hint": "C'était un dirigeant du tennis français, pas une championne.",
+          "explanation": "Philippe Chatrier a présidé la Fédération française, puis la Fédération internationale. Il a relancé le tournoi dans les années 1970 et 1980."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de fois Rafael Nadal a-t-il gagné Roland-Garros ?",
+          "answer": "14 fois",
+          "wrong": [
+            "7 fois",
+            "10 fois",
+            "22 fois"
+          ],
+          "hint": "Il a joué autant de finales, et les a toutes gagnées.",
+          "explanation": "Entre 2005 et 2022, l'Espagnol a gagné 14 titres. Son bilan : 112 victoires, 4 défaites. Une statue le représente dans le stade."
+        },
+        {
+          "type": "classic",
+          "question": "Quel trophée reçoit la gagnante du simple dames ?",
+          "answer": "La Coupe Suzanne-Lenglen",
+          "wrong": [
+            "La Coupe des Mousquetaires",
+            "Le Saladier d'argent",
+            "La Coupe Simonne-Mathieu"
+          ],
+          "hint": "Elle porte le nom de la reine des années 1920.",
+          "explanation": "Les femmes reçoivent la Coupe Suzanne-Lenglen, et les hommes la Coupe des Mousquetaires."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi peut-on maintenant jouer à Roland-Garros sous la pluie ?",
+          "answer": "Le court principal a un toit",
+          "wrong": [
+            "On joue avec des parapluies",
+            "La terre battue ne craint plus l'eau",
+            "Les matchs se jouent au gymnase"
+          ],
+          "hint": "Il se ferme en un quart d'heure environ.",
+          "explanation": "Le court Philippe-Chatrier a un toit depuis 2020, et le court Suzanne-Lenglen depuis 2024."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une « wild-card » ?",
+          "answer": "Une invitation à jouer le tournoi",
+          "wrong": [
+            "Une carte jaune pour mauvaise conduite",
+            "Un billet gratuit pour le public",
+            "Un match gagné sans jouer"
+          ],
+          "hint": "Les organisateurs en ont quelques-unes à offrir.",
+          "explanation": "Le tournoi peut inviter des joueurs trop mal classés pour entrer directement. Souvent des jeunes du pays, ou des champions de retour de blessure."
+        }
+      ]
+    },
+    {
+      "name": "Tennis · Le classement",
+      "description": "Points, têtes de série, numéro 1 : comment ça marche.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quelle est la différence entre l'ATP et la WTA ?",
+          "answer": "Hommes pour l'une, femmes pour l'autre",
+          "wrong": [
+            "Simple pour l'une, double pour l'autre",
+            "Europe pour l'une, Amérique pour l'autre",
+            "Pros pour l'une, amateurs pour l'autre"
+          ],
+          "hint": "Le W de WTA vient d'un mot anglais bien connu.",
+          "explanation": "L'ATP organise le circuit des hommes, la WTA (Women's Tennis Association) celui des femmes. Chacune a son classement."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de points rapporte une victoire en Grand Chelem ?",
+          "answer": "2 000",
+          "wrong": [
+            "200",
+            "1 000",
+            "10 000"
+          ],
+          "hint": "Les tournois juste en dessous en donnent moitié moins.",
+          "explanation": "Gagner un Grand Chelem rapporte 2 000 points. Les plus gros tournois suivants en donnent 1 000, puis 500 et 250."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de temps un joueur garde-t-il ses points au classement ?",
+          "answer": "Un an",
+          "wrong": [
+            "Un mois",
+            "Cinq ans",
+            "Toute sa carrière"
+          ],
+          "hint": "Le même tournoi revient alors au calendrier.",
+          "explanation": "Les points durent 52 semaines. Quand le tournoi revient, ils disparaissent, et il faut en gagner de nouveaux."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi sert d'être « tête de série » ?",
+          "answer": "À éviter les meilleurs au début",
+          "wrong": [
+            "À jouer tous ses matchs le matin",
+            "À commencer avec un set d'avance",
+            "À choisir soi-même ses adversaires"
+          ],
+          "hint": "Le tirage au sort les place loin les uns des autres.",
+          "explanation": "Les mieux classés sont répartis dans le tableau, pour ne pas s'affronter dès les premiers tours. En Grand Chelem, ils sont 32."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire le nombre dans « Masters 1000 » ?",
+          "answer": "Les points donnés au vainqueur",
+          "wrong": [
+            "Le nombre de places dans le stade",
+            "Le nombre de joueurs inscrits",
+            "Le prix du billet, en euros"
+          ],
+          "hint": "C'est la moitié d'un Grand Chelem.",
+          "explanation": "Les Masters 1000 sont les plus grands tournois après les Grands Chelems, comme Indian Wells, Monte-Carlo, Rome ou Paris."
+        },
+        {
+          "type": "classic",
+          "question": "Qui joue le tournoi de fin d'année, les « Finals » ?",
+          "answer": "Les huit meilleurs de la saison",
+          "wrong": [
+            "Les champions des vingt dernières années",
+            "Les vainqueurs des tournois juniors",
+            "Tous les joueurs du top 100"
+          ],
+          "hint": "On l'appelle aussi le tournoi des maîtres.",
+          "explanation": "Seuls les huit qui ont marqué le plus de points dans l'année sont invités. Ils commencent par deux groupes de quatre."
+        },
+        {
+          "type": "classic",
+          "question": "Comment un joueur classé 200e peut-il entrer dans un Grand Chelem ?",
+          "answer": "En passant par les qualifications",
+          "wrong": [
+            "En payant une très grosse somme",
+            "En battant le numéro 1 en privé",
+            "C'est tout à fait impossible"
+          ],
+          "hint": "Il faut gagner trois matchs avant même le début.",
+          "explanation": "Une centaine de joueurs directement admis, quelques invités, et 16 places à gagner dans un tournoi de qualification, la semaine d'avant."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un « lucky loser » ?",
+          "answer": "Un perdant repêché après un forfait",
+          "wrong": [
+            "Un gagnant qui a eu de la chance",
+            "Un joueur qui perd exprès un match",
+            "Un spectateur invité sur le court"
+          ],
+          "hint": "En anglais : « le perdant chanceux ».",
+          "explanation": "Quand un joueur du tableau se blesse au dernier moment, on donne sa place à quelqu'un qui a perdu en qualifications."
+        }
+      ]
+    },
+    {
+      "name": "Tennis · En équipe et en double",
+      "description": "Coupe Davis, double, fauteuil et Jeux olympiques.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que la Coupe Davis ?",
+          "answer": "La coupe du monde par équipes, chez les hommes",
+          "wrong": [
+            "Un tournoi réservé aux joueurs de moins de 18 ans",
+            "Une coupe pour les meilleurs services de l'année",
+            "Le trophée du vainqueur de Wimbledon"
+          ],
+          "hint": "On y joue pour son pays, pas pour soi.",
+          "explanation": "Créée en 1900, elle oppose des équipes nationales, en simple et en double. C'est l'une des plus vieilles compétitions par équipes du monde."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la grande compétition par équipes chez les femmes ?",
+          "answer": "La Billie Jean King Cup",
+          "wrong": [
+            "La Coupe Suzanne-Lenglen",
+            "La Coupe Serena-Williams",
+            "La Fed Cup Davis"
+          ],
+          "hint": "Elle a changé de nom en 2020.",
+          "explanation": "Créée en 1963 sous le nom de Coupe de la Fédération, ou Fed Cup, elle porte depuis 2020 le nom de la championne américaine."
+        },
+        {
+          "type": "classic",
+          "question": "Comment surnomme-t-on le trophée de la Coupe Davis ?",
+          "answer": "Le Saladier d'argent",
+          "wrong": [
+            "La Soupière d'or",
+            "Le Bol de bronze",
+            "L'Assiette royale"
+          ],
+          "hint": "On pourrait y servir une salade pour cent personnes.",
+          "explanation": "C'est un grand saladier en argent, posé sur un socle où l'on grave le nom des vainqueurs. Il a fallu agrandir le socle."
+        },
+        {
+          "type": "classic",
+          "question": "Quel pays a gagné la Coupe Davis quatre fois de suite, de 2023 à 2026 ?",
+          "answer": "L'Italie",
+          "wrong": [
+            "L'Espagne",
+            "L'Australie",
+            "Les États-Unis"
+          ],
+          "hint": "C'est le pays de Jannik Sinner et de Matteo Berrettini.",
+          "explanation": "En novembre 2026, à Bologne, l'Italie bat l'Espagne 2 à 1 et garde le Saladier. Le double a tout décidé."
+        },
+        {
+          "type": "classic",
+          "question": "En double, les deux partenaires doivent-ils frapper chacun leur tour ?",
+          "answer": "Non, l'un ou l'autre, comme on veut",
+          "wrong": [
+            "Oui, sinon le point est perdu",
+            "Oui, mais seulement au filet",
+            "Non, un seul joue par jeu"
+          ],
+          "hint": "Ce n'est pas comme au ping-pong.",
+          "explanation": "En double, n'importe lequel des deux peut frapper. La même personne peut jouer dix coups de suite."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi les joueurs de double se parlent-ils derrière une balle ou une main ?",
+          "answer": "Pour cacher leur plan",
+          "wrong": [
+            "Pour cacher leur fatigue",
+            "Pour cacher leur mauvaise haleine",
+            "Pour respecter le silence"
+          ],
+          "hint": "En face, et à la télévision, on sait lire sur les lèvres.",
+          "explanation": "Avant chaque point, ils décident où servir et qui va bouger. L'autre équipe ne doit rien deviner."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle règle change en tennis fauteuil ?",
+          "answer": "La balle peut rebondir deux fois",
+          "wrong": [
+            "Le filet est plus bas de moitié",
+            "On joue sur un court plus petit",
+            "On sert toujours par en dessous"
+          ],
+          "hint": "Tout le reste est pareil : même court, même filet.",
+          "explanation": "On a droit à deux rebonds, et le second peut tomber hors du court. Pour le reste, les règles sont les mêmes."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'avaient de spécial les frères Bryan, rois du double ?",
+          "answer": "Des jumeaux, l'un droitier, l'autre gaucher",
+          "wrong": [
+            "Des cousins, tous les deux gauchers",
+            "Des frères, avec vingt ans d'écart",
+            "Des jumeaux, avec une seule raquette"
+          ],
+          "hint": "Comme une image et son reflet.",
+          "explanation": "Bob et Mike Bryan, des Américains, ont gagné 16 Grands Chelems ensemble. Ils se fêtaient d'un choc de poitrine en plein saut."
+        },
+        {
+          "type": "classic",
+          "question": "Le tennis a-t-il toujours été aux Jeux olympiques ?",
+          "answer": "Non, il a disparu pendant 64 ans",
+          "wrong": [
+            "Oui, depuis les premiers Jeux de 1896",
+            "Non, il n'y est entré qu'en 2012",
+            "Oui, sauf pendant les deux guerres"
+          ],
+          "hint": "Il est revenu à Séoul.",
+          "explanation": "Présent dès 1896, le tennis disparaît après 1924 et ne revient officiellement qu'en 1988."
+        }
+      ]
+    },
+    {
+      "name": "Tennis · Jouer en club",
+      "description": "Débuter, progresser, et comprendre les classements français.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Pourquoi les enfants commencent-ils avec des balles plus molles ?",
+          "answer": "Elles vont moins vite et rebondissent moins haut",
+          "wrong": [
+            "Elles coûtent beaucoup plus cher à perdre",
+            "Elles font travailler les muscles du dos",
+            "Elles collent mieux aux cordes de la raquette"
+          ],
+          "hint": "Une balle jaune monterait plus haut que leur tête.",
+          "explanation": "Avec une balle lente, un petit terrain et une raquette courte, on joue de vrais échanges dès les premières séances."
+        },
+        {
+          "type": "classic",
+          "question": "Dans les clubs, quelle balle vient juste avant la balle jaune classique ?",
+          "answer": "La verte",
+          "wrong": [
+            "La rouge",
+            "La blanche",
+            "La violette"
+          ],
+          "hint": "On joue déjà sur le grand terrain.",
+          "explanation": "La balle verte est un peu moins dure que la jaune. Elle se joue sur un court entier : c'est la dernière étape."
+        },
+        {
+          "type": "classic",
+          "question": "Pour débuter, quel achat est vraiment utile ?",
+          "answer": "Des chaussures de tennis",
+          "wrong": [
+            "Une raquette de champion",
+            "Une machine à lancer les balles",
+            "Un bandeau et des bracelets"
+          ],
+          "hint": "La raquette, le club peut souvent la prêter.",
+          "explanation": "Au tennis, on court et on freine sur les côtés. De vraies chaussures de tennis tiennent les chevilles. Le reste peut attendre."
+        },
+        {
+          "type": "classic",
+          "question": "Comment choisit-on la raquette d'un enfant ?",
+          "answer": "Selon sa taille",
+          "wrong": [
+            "Selon son poids",
+            "Selon sa couleur préférée",
+            "Selon son niveau à l'école"
+          ],
+          "hint": "Bras le long du corps, elle ne doit pas traîner par terre.",
+          "explanation": "Il existe des raquettes de 43 à 66 centimètres. Debout, bras tendu vers le bas, elle doit frôler le sol, pas plus."
+        },
+        {
+          "type": "classic",
+          "question": "Comment commence-t-on une bonne séance ?",
+          "answer": "Par un petit échange près du filet",
+          "wrong": [
+            "Par des services à pleine puissance",
+            "Par un match au meilleur des cinq sets",
+            "Par une course de dix kilomètres"
+          ],
+          "hint": "On appelle ça le mini-tennis.",
+          "explanation": "On joue doucement, dans les carrés de service, puis on recule peu à peu. Le bras et les yeux se réveillent."
+        },
+        {
+          "type": "classic",
+          "question": "En France, que veut dire « NC » à côté du nom d'un joueur ?",
+          "answer": "Non classé",
+          "wrong": [
+            "Nouveau champion",
+            "Niveau confirmé",
+            "Numéro caché"
+          ],
+          "hint": "Tout le monde commence par là.",
+          "explanation": "On est NC tant qu'on n'a pas assez de résultats en tournoi. Ensuite, on grimpe les échelons, en commençant autour de 40."
+        },
+        {
+          "type": "classic",
+          "question": "En France, lequel de ces joueurs est le mieux classé ?",
+          "answer": "Celui classé 15",
+          "wrong": [
+            "Celui classé 40",
+            "Celui classé 30",
+            "Celui classé 30/1"
+          ],
+          "hint": "Au classement français, plus le nombre est petit, mieux c'est.",
+          "explanation": "On monte de 40 à 30, puis de 30 à 15, puis de 15 à zéro. Au-delà, les nombres deviennent négatifs."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « faire une perf » ?",
+          "answer": "Battre quelqu'un de mieux classé",
+          "wrong": [
+            "Gagner un match sans courir",
+            "Frapper dix aces de suite",
+            "Perdre, mais avec le sourire"
+          ],
+          "hint": "Le contraire s'appelle une « contre ».",
+          "explanation": "Une perf, c'est une victoire contre un joueur mieux classé que toi. Elle rapporte beaucoup de points."
+        },
+        {
+          "type": "classic",
+          "question": "En quoi le padel est-il différent du tennis ?",
+          "answer": "On joue à quatre, entre des murs",
+          "wrong": [
+            "On joue seul, contre un mur",
+            "On joue dans l'eau, avec un ballon",
+            "On joue à dix, sur deux courts"
+          ],
+          "hint": "La balle peut rebondir sur les vitres.",
+          "explanation": "Le padel se joue en double, dans une cage de verre et de grillage, avec une raquette pleine. On compte les points comme au tennis."
+        }
+      ]
+    },
+    {
+      "name": "Tennis · Du jeu de paume à Wimbledon",
+      "description": "D'où vient le tennis, et pourquoi il parle un peu français.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "De quel jeu français vient le tennis ?",
+          "answer": "Du jeu de paume",
+          "wrong": [
+            "Du jeu de l'oie",
+            "De la pétanque",
+            "Du jeu de quilles"
+          ],
+          "hint": "Au début, on frappait la balle à main nue.",
+          "explanation": "Au Moyen Âge, en France, on se renvoie une balle avec la paume de la main. Puis viennent le gant et la raquette."
+        },
+        {
+          "type": "classic",
+          "question": "D'où vient sans doute le mot « tennis » ?",
+          "answer": "Du mot français « tenez ! »",
+          "wrong": [
+            "De la ville de Tennis, en Écosse",
+            "Du nombre dix, « ten » en anglais",
+            "D'un lord appelé Dennis"
+          ],
+          "hint": "C'est ce qu'on criait avant d'envoyer la balle.",
+          "explanation": "Celui qui servait prévenait l'autre : « Tenez ! » Les Anglais ont gardé le mot, à leur façon."
+        },
+        {
+          "type": "classic",
+          "question": "Sait-on pourquoi on compte 15, 30, 40 ?",
+          "answer": "Non, il n'y a que des hypothèses",
+          "wrong": [
+            "Oui, c'est l'âge des trois inventeurs",
+            "Oui, ce sont les heures des matchs",
+            "Oui, un roi de France l'a décidé"
+          ],
+          "hint": "On parle d'horloge, ou de pieds à avancer.",
+          "explanation": "Ce comptage existait déjà au jeu de paume. On a proposé une horloge, une distance, une monnaie. Rien n'est prouvé."
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « zéro » au tennis, en anglais ?",
+          "answer": "Love",
+          "wrong": [
+            "Zero",
+            "Egg",
+            "Nothing"
+          ],
+          "hint": "C'est aussi un très joli mot.",
+          "explanation": "« Fifteen-love », c'est 15-0. L'origine est discutée : peut-être jouer « pour l'amour », c'est-à-dire pour rien."
+        },
+        {
+          "type": "classic",
+          "question": "D'où vient « deuce », le mot anglais pour « égalité » ?",
+          "answer": "Du français « à deux »",
+          "wrong": [
+            "De l'allemand « du bist »",
+            "Du latin « dulce »",
+            "Du nom d'un arbitre"
+          ],
+          "hint": "Il reste deux points à gagner.",
+          "explanation": "« À deux de jeu » : il fallait encore deux points de suite. Les Anglais en ont fait « deuce »."
+        },
+        {
+          "type": "classic",
+          "question": "Que vendait le major Wingfield, à Londres, en 1874 ?",
+          "answer": "Un jeu de tennis complet, en boîte",
+          "wrong": [
+            "Des billets pour le premier Wimbledon",
+            "Des cours de tennis par la poste",
+            "Des raquettes à neige pour officiers"
+          ],
+          "hint": "Il y avait un filet, des balles, des raquettes et les règles.",
+          "explanation": "Cet officier vend une boîte pour jouer sur la pelouse de son jardin. Le tennis moderne démarre là."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle invention a permis de jouer au tennis sur l'herbe ?",
+          "answer": "La balle en caoutchouc",
+          "wrong": [
+            "La chaussure à crampons",
+            "La lumière électrique",
+            "Le filet en nylon"
+          ],
+          "hint": "Les anciennes balles étaient remplies de poils ou de chiffons.",
+          "explanation": "Une balle de paume ne rebondit pas sur une pelouse. Le caoutchouc, mis au point au 19e siècle, change tout."
+        },
+        {
+          "type": "classic",
+          "question": "En quelle année a lieu le premier tournoi de Wimbledon ?",
+          "answer": "En 1877",
+          "wrong": [
+            "En 1789",
+            "En 1927",
+            "En 1968"
+          ],
+          "hint": "La reine Victoria régnait encore.",
+          "explanation": "Vingt-deux hommes s'inscrivent, et environ deux cents curieux viennent voir la finale. C'est le plus ancien tournoi de tennis du monde."
+        },
+        {
+          "type": "classic",
+          "question": "Que s'est-il passé dans une salle de jeu de paume, à Versailles, en 1789 ?",
+          "answer": "Des députés ont prêté un serment",
+          "wrong": [
+            "Louis XVI a gagné un grand tournoi",
+            "Napoléon a été sacré empereur",
+            "On a inventé la raquette à cordes"
+          ],
+          "hint": "C'est l'un des premiers actes de la Révolution.",
+          "explanation": "Le 20 juin 1789, trouvant leur salle fermée, les députés du tiers état se réunissent dans une salle de paume. Ils jurent de ne pas se séparer avant d'avoir donné une Constitution à la France."
+        }
+      ]
+    },
+    {
+      "name": "Tennis · Les pionniers",
+      "description": "Les champions, de la moustache à la raquette en bois.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Au début de Wimbledon, pourquoi le tenant du titre ne jouait-il qu'un match ?",
+          "answer": "Il attendait le finaliste",
+          "wrong": [
+            "Il était toujours blessé",
+            "Il choisissait un adversaire faible",
+            "Il était aussi l'arbitre"
+          ],
+          "hint": "Tous les autres se battaient pour le défier.",
+          "explanation": "Jusqu'en 1921, le champion était qualifié d'office pour la finale de l'année suivante, le « challenge round »."
+        },
+        {
+          "type": "classic",
+          "question": "Qui a créé la Coupe Davis ?",
+          "answer": "Un étudiant américain, Dwight Davis",
+          "wrong": [
+            "Un lord anglais, Arthur Davis",
+            "Un journaliste français, Paul Davis",
+            "Un orfèvre italien, Davide Davis"
+          ],
+          "hint": "Il était à Harvard, et jouait très bien.",
+          "explanation": "En 1900, Dwight Davis, 20 ans, imagine un match entre les États-Unis et les îles Britanniques. Il offre le trophée et joue dans l'équipe."
+        },
+        {
+          "type": "classic",
+          "question": "Dans quel sport Fred Perry a-t-il été champion du monde avant de gagner Wimbledon ?",
+          "answer": "Le tennis de table",
+          "wrong": [
+            "Le rugby",
+            "La boxe",
+            "La natation"
+          ],
+          "hint": "Une table, une petite balle, un filet.",
+          "explanation": "L'Anglais est champion du monde de tennis de table en 1929, puis gagne Wimbledon trois fois de suite, de 1934 à 1936."
+        },
+        {
+          "type": "classic",
+          "question": "Qui a réussi le premier Grand Chelem de l'histoire, en 1938 ?",
+          "answer": "Don Budge",
+          "wrong": [
+            "Rod Laver",
+            "Bill Tilden",
+            "Fred Perry"
+          ],
+          "hint": "Un Américain aux cheveux roux.",
+          "explanation": "Don Budge gagne les quatre tournois la même année. Il avait préparé son coup en secret, avec son partenaire de double."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle audace a rendu célèbre l'Anglais Bunny Austin, dans les années 1930 ?",
+          "answer": "Jouer en short",
+          "wrong": [
+            "Jouer pieds nus",
+            "Jouer sans raquette",
+            "Jouer en pyjama"
+          ],
+          "hint": "Tous les autres étouffaient en pantalon blanc.",
+          "explanation": "Il en avait assez de jouer avec un pantalon trempé de sueur. Le short a choqué, puis tout le monde l'a copié."
+        },
+        {
+          "type": "classic",
+          "question": "Jusqu'aux années 1970, en quoi étaient faites presque toutes les raquettes ?",
+          "answer": "En bois",
+          "wrong": [
+            "En plastique",
+            "En or",
+            "En bambou tressé"
+          ],
+          "hint": "On les rangeait dans une presse pour qu'elles ne se tordent pas.",
+          "explanation": "Le bois a régné pendant un siècle. Le métal arrive dans les années 1960, puis le graphite, plus léger et plus rigide, dans les années 1980."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi beaucoup des meilleurs manquaient-ils à Wimbledon dans les années 1950 ?",
+          "answer": "Devenus pros, ils n'y avaient plus droit",
+          "wrong": [
+            "Ils trouvaient que les fraises coûtaient trop cher",
+            "Le tournoi était réservé aux Anglais de naissance",
+            "Ils préféraient jouer pendant l'hiver"
+          ],
+          "hint": "Les grands tournois étaient réservés aux amateurs.",
+          "explanation": "Celui qui gagnait sa vie en jouant était exclu des Grands Chelems. Les pros faisaient des tournées, de ville en ville."
+        },
+        {
+          "type": "classic",
+          "question": "Quel joueur a réussi deux fois le Grand Chelem ?",
+          "answer": "Rod Laver",
+          "wrong": [
+            "Don Budge",
+            "Roger Federer",
+            "Björn Borg"
+          ],
+          "hint": "Un petit gaucher australien, roux, surnommé la Fusée.",
+          "explanation": "Rod Laver gagne les quatre tournois en 1962, comme amateur, puis en 1969, contre les pros. Personne d'autre ne l'a fait deux fois."
+        }
+      ]
+    },
+    {
+      "name": "Tennis · Borg, McEnroe et les fortes têtes",
+      "description": "De 1968 à 1989 : l'argent, la télé et les fortes têtes.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qui change dans le tennis en 1968 ?",
+          "answer": "Pros et amateurs jouent ensemble",
+          "wrong": [
+            "Les femmes ont enfin le droit de jouer",
+            "Les matchs passent en trois sets",
+            "Les balles deviennent rouges"
+          ],
+          "hint": "On appelle la suite l'« ère Open ».",
+          "explanation": "Les grands tournois s'ouvrent à tous. Le premier Grand Chelem « open » est Roland-Garros, en mai 1968."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'a réussi Arthur Ashe à Wimbledon, en 1975 ?",
+          "answer": "Battre le grand favori en finale",
+          "wrong": [
+            "Gagner sans perdre un seul jeu",
+            "Gagner à l'âge de 16 ans",
+            "Battre son propre frère en finale"
+          ],
+          "hint": "En face, il y avait Jimmy Connors.",
+          "explanation": "Arthur Ashe devient le premier homme noir champion de Wimbledon, grâce à un plan parfait : ralentir le jeu et varier les effets."
+        },
+        {
+          "type": "classic",
+          "question": "Quel Suédois au calme légendaire a gagné Wimbledon cinq fois de suite ?",
+          "answer": "Björn Borg",
+          "wrong": [
+            "Mats Wilander",
+            "Stefan Edberg",
+            "Robin Söderling"
+          ],
+          "hint": "On le surnommait « Iceborg ».",
+          "explanation": "De 1976 à 1980, Björn Borg gagne cinq Wimbledon d'affilée, et six Roland-Garros en tout. Il s'arrête presque à 26 ans."
+        },
+        {
+          "type": "classic",
+          "question": "Qui a crié « You cannot be serious ! » à un arbitre de Wimbledon ?",
+          "answer": "John McEnroe",
+          "wrong": [
+            "Jimmy Connors",
+            "Björn Borg",
+            "Pete Sampras"
+          ],
+          "hint": "Un gaucher new-yorkais, génial et furieux.",
+          "explanation": "En 1981, il hurle « Vous plaisantez, j'espère ! » pour une balle jugée dehors. La phrase est devenue le titre d'un de ses livres."
+        },
+        {
+          "type": "classic",
+          "question": "Quel jeu décisif est resté le plus célèbre de l'histoire ?",
+          "answer": "Le 18-16 de Borg et McEnroe, en 1980",
+          "wrong": [
+            "Le 7-0 de Connors et Ashe, en 1975",
+            "Le 10-8 de Lendl et Wilander, en 1988",
+            "Le 20-18 de Becker et Edberg, en 1990"
+          ],
+          "hint": "Il a duré plus de vingt minutes, en finale de Wimbledon.",
+          "explanation": "McEnroe sauve plusieurs balles de match et gagne ce quatrième set, 18 points à 16. Borg gagne quand même le cinquième, et le titre."
+        },
+        {
+          "type": "classic",
+          "question": "Quel champion a fait de la préparation physique une science ?",
+          "answer": "Ivan Lendl",
+          "wrong": [
+            "John McEnroe",
+            "Ilie Nastase",
+            "Yannick Noah"
+          ],
+          "hint": "Il venait de Tchécoslovaquie et ne souriait pas beaucoup.",
+          "explanation": "Régime, vélo, entraînement réglé à la minute : dans les années 1980, Lendl s'entraîne comme personne. Il joue huit finales de suite à l'US Open."
+        },
+        {
+          "type": "classic",
+          "question": "Quel âge a Boris Becker quand il gagne Wimbledon, en 1985 ?",
+          "answer": "17 ans",
+          "wrong": [
+            "14 ans",
+            "20 ans",
+            "23 ans"
+          ],
+          "hint": "Il n'avait pas encore le droit de voter.",
+          "explanation": "L'Allemand, inconnu ou presque, devient le plus jeune vainqueur de Wimbledon chez les hommes. Il plongeait sur l'herbe pour attraper les volées."
+        },
+        {
+          "type": "classic",
+          "question": "Quel Suédois a donné son nom au prix du fair-play du circuit masculin ?",
+          "answer": "Stefan Edberg",
+          "wrong": [
+            "Björn Borg",
+            "Mats Wilander",
+            "Thomas Enqvist"
+          ],
+          "hint": "Son revers à une main et ses volées étaient superbes.",
+          "explanation": "Les joueurs votent chaque année pour le plus correct d'entre eux. Edberg l'a reçu si souvent qu'on a donné son nom au prix."
+        }
+      ]
+    },
+    {
+      "name": "Tennis · Les années Sampras et Agassi",
+      "description": "De 1989 à 2003 : le serveur, le rebelle et quelques surprises.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Combien de Grands Chelems Pete Sampras a-t-il gagnés, un record à l'époque ?",
+          "answer": "14",
+          "wrong": [
+            "6",
+            "10",
+            "20"
+          ],
+          "hint": "Le même nombre que Nadal, mais à Paris seulement.",
+          "explanation": "L'Américain gagne 14 titres entre 1990 et 2002, dont sept Wimbledon. Beaucoup pensaient que ce record tiendrait cinquante ans."
+        },
+        {
+          "type": "classic",
+          "question": "Quel grand tournoi Pete Sampras n'a-t-il jamais gagné ?",
+          "answer": "Roland-Garros",
+          "wrong": [
+            "Wimbledon",
+            "L'US Open",
+            "L'Open d'Australie"
+          ],
+          "hint": "Là où son service perdait de sa force.",
+          "explanation": "Sur la terre battue lente de Paris, il n'a jamais fait mieux qu'une demi-finale, en 1996."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'a réussi Andre Agassi en gagnant Roland-Garros, en 1999 ?",
+          "answer": "Avoir gagné les quatre Grands Chelems",
+          "wrong": [
+            "Être le plus vieux gagnant du tournoi",
+            "Gagner sans avoir perdu un seul set",
+            "Battre Pete Sampras en finale"
+          ],
+          "hint": "Il lui manquait une seule pièce à sa collection.",
+          "explanation": "Il était mené de deux sets en finale. En gagnant, il devient le premier homme à avoir gagné les quatre tournois sur trois surfaces différentes."
+        },
+        {
+          "type": "classic",
+          "question": "En finale de Roland-Garros 1990, de quoi Agassi avait-il le plus peur ?",
+          "answer": "De perdre sa perruque",
+          "wrong": [
+            "De casser sa raquette",
+            "De se faire huer par le public",
+            "De manquer son avion"
+          ],
+          "hint": "Sa crinière blonde était très célèbre.",
+          "explanation": "Il l'a raconté dans son livre : ses cheveux étaient faux, et la perruque s'était abîmée la veille, sous la douche. Il a joué avec des épingles, et il a perdu."
+        },
+        {
+          "type": "classic",
+          "question": "Selon Agassi, qu'est-ce qui trahissait la direction du service de Becker ?",
+          "answer": "Sa langue",
+          "wrong": [
+            "Ses lacets",
+            "Ses sourcils",
+            "Son bandeau"
+          ],
+          "hint": "Regarde sa bouche, juste avant qu'il serve.",
+          "explanation": "Agassi raconte qu'il avait repéré un tic : Becker tirait la langue au milieu ou sur le côté, selon l'endroit visé."
+        },
+        {
+          "type": "classic",
+          "question": "Épuisé, à 17 ans, quel coup Michael Chang ose-t-il contre le numéro 1 mondial ?",
+          "answer": "Un service à la cuillère",
+          "wrong": [
+            "Un coup entre les jambes",
+            "Un smash de la main gauche",
+            "Un revers dos au filet"
+          ],
+          "hint": "C'est en 1989, à Roland-Garros, contre Ivan Lendl.",
+          "explanation": "Perclus de crampes, Chang sert par en dessous. Lendl, surpris, perd le point, puis ses nerfs, puis le match. Chang gagne le tournoi."
+        },
+        {
+          "type": "classic",
+          "question": "Quel dessin Gustavo Kuerten trace-t-il sur le court de Roland-Garros, en 2001 ?",
+          "answer": "Un grand cœur",
+          "wrong": [
+            "Une étoile de champion",
+            "Le drapeau du Brésil",
+            "Un énorme smiley"
+          ],
+          "hint": "Il s'est couché dedans.",
+          "explanation": "Le Brésilien venait de sauver une balle de match. Pour remercier le public, il dessine un cœur dans la terre avec sa raquette."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'a d'unique la victoire de Goran Ivanisevic à Wimbledon, en 2001 ?",
+          "answer": "Il était invité, et classé 125e",
+          "wrong": [
+            "Il avait seulement 16 ans",
+            "Il a joué avec un bras dans le plâtre",
+            "Il n'a servi que des deuxièmes balles"
+          ],
+          "hint": "Il avait déjà perdu trois finales au même endroit.",
+          "explanation": "Le Croate n'avait plus le classement pour entrer. Les organisateurs lui offrent une invitation, et il gagne enfin le tournoi de sa vie."
+        }
+      ]
+    },
+    {
+      "name": "Tennis · Federer, Nadal et Djokovic",
+      "description": "Vingt ans de règne à trois.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Combien de Grands Chelems Federer, Nadal et Djokovic ont-ils gagnés, à eux trois ?",
+          "answer": "66",
+          "wrong": [
+            "24",
+            "42",
+            "120"
+          ],
+          "hint": "20, plus 22, plus 24.",
+          "explanation": "Federer 20, Nadal 22, Djokovic 24. Entre 2003 et 2023, ils n'ont presque rien laissé aux autres."
+        },
+        {
+          "type": "classic",
+          "question": "Lequel des trois a gagné le plus de Grands Chelems ?",
+          "answer": "Novak Djokovic",
+          "wrong": [
+            "Roger Federer",
+            "Rafael Nadal",
+            "Ils sont à égalité"
+          ],
+          "hint": "Un Serbe, très souple.",
+          "explanation": "Djokovic en a 24, dont dix à l'Open d'Australie. C'est autant que l'Australienne Margaret Court, le record absolu en simple."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de fois Roger Federer a-t-il gagné Wimbledon ?",
+          "answer": "Huit",
+          "wrong": [
+            "Trois",
+            "Cinq",
+            "Douze"
+          ],
+          "hint": "Un de plus que Sampras et que Renshaw.",
+          "explanation": "Le Suisse y a gagné huit titres entre 2003 et 2017. C'est le record chez les hommes."
+        },
+        {
+          "type": "classic",
+          "question": "Nadal joue de la main gauche. Et pour écrire ?",
+          "answer": "Il se sert de la main droite",
+          "wrong": [
+            "Il se sert aussi de la gauche",
+            "Il dicte tout à son oncle",
+            "Il écrit des deux mains à la fois"
+          ],
+          "hint": "C'est un faux gaucher.",
+          "explanation": "Enfant, il frappait à deux mains des deux côtés. En gardant une seule main, il a choisi la gauche, et ça lui a plutôt réussi."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi la finale de Wimbledon 2008 est-elle si célèbre ?",
+          "answer": "Nadal y bat Federer, à la nuit tombante",
+          "wrong": [
+            "Federer y joue avec une raquette en bois",
+            "Elle n'a duré que trente-cinq minutes",
+            "Un chat a traversé le court central"
+          ],
+          "hint": "Le score du dernier set est 9-7.",
+          "explanation": "Après presque cinq heures et deux pauses de pluie, Nadal met fin à cinq ans de règne de Federer. Beaucoup y voient le plus beau match de l'histoire."
+        },
+        {
+          "type": "classic",
+          "question": "Quel coup de Djokovic les spécialistes admirent-ils le plus ?",
+          "answer": "Son retour de service",
+          "wrong": [
+            "Son amortie du revers",
+            "Son service à la cuillère",
+            "Son smash à deux mains"
+          ],
+          "hint": "C'est la deuxième frappe d'un point.",
+          "explanation": "Il lit très bien le service des autres et renvoie des balles profondes, dans les pieds. L'avantage du serveur disparaît."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'a réussi Andy Murray en 2013, attendu depuis 77 ans ?",
+          "answer": "Un titre britannique à Wimbledon",
+          "wrong": [
+            "Un Grand Chelem sans perdre un set",
+            "Un match gagné avant midi",
+            "Une victoire contre son frère Jamie"
+          ],
+          "hint": "Le précédent s'appelait Fred Perry.",
+          "explanation": "L'Écossais bat Djokovic en finale. Il a aussi gagné deux médailles d'or olympiques en simple, un record chez les hommes."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de fois Federer a-t-il abandonné en plein match, dans sa carrière ?",
+          "answer": "Jamais",
+          "wrong": [
+            "Une fois",
+            "Dix fois",
+            "Vingt fois"
+          ],
+          "hint": "Plus de 1 500 matchs officiels, et un chiffre très rond.",
+          "explanation": "En plus de 1 500 matchs, il n'a jamais arrêté en plein milieu. Il lui est arrivé de déclarer forfait, mais avant de commencer."
+        }
+      ]
+    },
+    {
+      "name": "Tennis · La relève",
+      "description": "Alcaraz, Sinner et les autres, jusqu'à la fin 2026.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quel record Carlos Alcaraz bat-il à l'Open d'Australie 2026 ?",
+          "answer": "Plus jeune homme aux quatre Grands Chelems",
+          "wrong": [
+            "Plus grand nombre d'aces dans un seul set",
+            "Plus longue finale jamais jouée à Melbourne",
+            "Plus jeune joueur à battre son entraîneur"
+          ],
+          "hint": "Il lui manquait Melbourne.",
+          "explanation": "À 22 ans, l'Espagnol bat Djokovic en finale. Il a maintenant gagné chacun des quatre tournois, plus jeune que tous les hommes avant lui."
+        },
+        {
+          "type": "classic",
+          "question": "Dans quelle situation était Alcaraz avant de gagner Roland-Garros 2025 ?",
+          "answer": "À un point de la défaite, trois fois",
+          "wrong": [
+            "Blessé, avec un bandage à chaque main",
+            "Mené six jeux à zéro au dernier set",
+            "Remplaçant, appelé au dernier moment"
+          ],
+          "hint": "En face, Sinner touchait presque la coupe.",
+          "explanation": "Mené de deux sets, il sauve trois balles de match, puis gagne au super jeu décisif. Il a fallu 5 heures et 29 minutes."
+        },
+        {
+          "type": "classic",
+          "question": "Dans quel autre sport Jannik Sinner était-il champion, enfant ?",
+          "answer": "Le ski",
+          "wrong": [
+            "Le judo",
+            "L'escrime",
+            "Le cyclisme"
+          ],
+          "hint": "Il a grandi dans les montagnes du nord de l'Italie.",
+          "explanation": "Il a été champion d'Italie de slalom géant chez les jeunes. Il a choisi le tennis vers 13 ans."
+        },
+        {
+          "type": "classic",
+          "question": "Comment Sinner réagit-il à sa terrible défaite de Paris, en 2025 ?",
+          "answer": "Il bat Alcaraz à Wimbledon, cinq semaines après",
+          "wrong": [
+            "Il arrête le tennis pendant une année entière",
+            "Il change de raquette, de main et d'entraîneur",
+            "Il refuse de jouer sur terre battue depuis"
+          ],
+          "hint": "La finale suivante opposait les deux mêmes joueurs.",
+          "explanation": "Il avait eu trois balles de titre à Paris. En juillet, il retrouve Alcaraz en finale de Wimbledon, et gagne."
+        },
+        {
+          "type": "classic",
+          "question": "Qui met fin, en 2026, au règne d'Alcaraz et Sinner dans les Grands Chelems ?",
+          "answer": "Alexander Zverev",
+          "wrong": [
+            "Novak Djokovic",
+            "Ben Shelton",
+            "Taylor Fritz"
+          ],
+          "hint": "Un grand Allemand qui attendait depuis longtemps.",
+          "explanation": "Les deux avaient gagné neuf Grands Chelems de suite. Zverev gagne Roland-Garros 2026, puis l'US Open, et finit l'année numéro 1."
+        },
+        {
+          "type": "classic",
+          "question": "Quel exploit Daniil Medvedev empêche-t-il, à l'US Open 2021 ?",
+          "answer": "Le Grand Chelem de Djokovic",
+          "wrong": [
+            "Le dernier titre de Federer",
+            "La centième finale de Nadal",
+            "Le retour d'Agassi à 51 ans"
+          ],
+          "hint": "Il ne restait qu'un match à gagner sur vingt-huit.",
+          "explanation": "Djokovic avait gagné Melbourne, Paris et Londres. Medvedev le bat en finale, en trois sets."
+        },
+        {
+          "type": "classic",
+          "question": "Quel lien unissait les deux finalistes du tournoi de Shanghai, en 2025 ?",
+          "answer": "Ils étaient cousins",
+          "wrong": [
+            "Ils étaient jumeaux",
+            "Ils étaient père et fils",
+            "Ils partageaient le même entraîneur"
+          ],
+          "hint": "Un Monégasque et un Français.",
+          "explanation": "Valentin Vacherot, 204e mondial, venu des qualifications, bat son cousin Arthur Rinderknech. Il n'avait jamais gagné un tournoi de ce circuit."
+        }
+      ]
+    },
+    {
+      "name": "Tennis · Elles ont ouvert la voie",
+      "description": "Les championnes qui ont changé le tennis, et un peu le monde.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qui Maud Watson bat-elle en finale du premier Wimbledon des femmes, en 1884 ?",
+          "answer": "Sa grande sœur",
+          "wrong": [
+            "Sa meilleure amie",
+            "La reine Victoria",
+            "Sa professeure de piano"
+          ],
+          "hint": "Elles jouaient aussi en double, ensemble.",
+          "explanation": "Maud, 19 ans, bat Lilian Watson en trois sets. Les femmes ont dû attendre sept ans de plus que les hommes pour avoir leur tournoi."
+        },
+        {
+          "type": "classic",
+          "question": "Dans quelle tenue jouaient les premières championnes ?",
+          "answer": "En robe longue, corset et chapeau",
+          "wrong": [
+            "En short blanc et en baskets",
+            "En pantalon et en gilet",
+            "En maillot de bain rayé"
+          ],
+          "hint": "Essaie donc de courir avec ça.",
+          "explanation": "Jupe jusqu'aux chevilles, corset serré, manches longues : dans les années 1880, on jouait habillée comme pour une visite."
+        },
+        {
+          "type": "classic",
+          "question": "Quel record Lottie Dod détient-elle à Wimbledon depuis 1887 ?",
+          "answer": "Plus jeune gagnante du simple",
+          "wrong": [
+            "Plus grand nombre de titres",
+            "Plus long match jamais joué",
+            "Plus rapide service féminin"
+          ],
+          "hint": "Elle avait 15 ans.",
+          "explanation": "L'Anglaise gagne à 15 ans et 285 jours, puis encore quatre fois. Personne n'a fait plus jeune en simple."
+        },
+        {
+          "type": "classic",
+          "question": "Que devient Charlotte Cooper à Paris, en 1900 ?",
+          "answer": "La première championne olympique individuelle",
+          "wrong": [
+            "La première femme arbitre d'un tournoi",
+            "La première joueuse payée pour jouer",
+            "La première femme à servir au-dessus"
+          ],
+          "hint": "C'étaient les premiers Jeux ouverts aux femmes.",
+          "explanation": "L'Anglaise gagne le tournoi de tennis des Jeux de Paris. Aucune femme, avant elle, n'avait gagné seule une épreuve olympique."
+        },
+        {
+          "type": "classic",
+          "question": "Qui est la première femme à réussir le Grand Chelem, en 1953 ?",
+          "answer": "Maureen Connolly",
+          "wrong": [
+            "Margaret Court",
+            "Billie Jean King",
+            "Althea Gibson"
+          ],
+          "hint": "On la surnommait « Little Mo ». Elle avait 18 ans.",
+          "explanation": "L'Américaine gagne les quatre tournois en ne perdant qu'un seul set. L'année suivante, un accident de cheval met fin à sa carrière."
+        },
+        {
+          "type": "classic",
+          "question": "Qui est la première personne noire à gagner un tournoi du Grand Chelem ?",
+          "answer": "Althea Gibson",
+          "wrong": [
+            "Arthur Ashe",
+            "Serena Williams",
+            "Yannick Noah"
+          ],
+          "hint": "C'était à Paris, en 1956.",
+          "explanation": "L'Américaine gagne Roland-Garros en 1956, puis deux fois Wimbledon et deux fois les Internationaux des États-Unis."
+        },
+        {
+          "type": "classic",
+          "question": "Pour combien neuf joueuses signent-elles leur premier contrat professionnel, en 1970 ?",
+          "answer": "Un dollar",
+          "wrong": [
+            "Mille dollars",
+            "Dix mille dollars",
+            "Un million de dollars"
+          ],
+          "hint": "Ce n'était pas pour l'argent. Pas encore.",
+          "explanation": "À Houston, elles signent pour un dollar symbolique, afin de créer leur propre circuit. Les tournois payaient alors les hommes jusqu'à dix fois plus."
+        },
+        {
+          "type": "classic",
+          "question": "Qui Billie Jean King bat-elle en 1973, dans la « bataille des sexes » ?",
+          "answer": "Bobby Riggs, un ancien champion",
+          "wrong": [
+            "John McEnroe, le numéro 1 mondial",
+            "Son mari, un joueur de club",
+            "Un robot lanceur de balles"
+          ],
+          "hint": "Il avait 55 ans et répétait que les femmes jouaient mal.",
+          "explanation": "Devant 30 000 personnes et des dizaines de millions de téléspectateurs, elle gagne en trois sets. Le match a compté bien au-delà du sport."
+        },
+        {
+          "type": "classic",
+          "question": "Quel Grand Chelem paie le premier autant les femmes que les hommes ?",
+          "answer": "L'US Open",
+          "wrong": [
+            "Wimbledon",
+            "Roland-Garros",
+            "L'Open d'Australie"
+          ],
+          "hint": "C'était en 1973.",
+          "explanation": "Billie Jean King avait menacé de ne pas venir. L'US Open cède en 1973. Wimbledon ne le fera qu'en 2007."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'a de particulier la victoire d'Evonne Goolagong à Wimbledon, en 1980 ?",
+          "answer": "Elle avait une petite fille",
+          "wrong": [
+            "Elle avait 45 ans",
+            "Elle jouait de la main gauche",
+            "Elle n'avait pas de sponsor"
+          ],
+          "hint": "Aucune maman n'avait gagné là depuis 1914.",
+          "explanation": "L'Australienne, issue d'une famille aborigène, gagne son deuxième Wimbledon trois ans après la naissance de sa fille."
+        }
+      ]
+    },
+    {
+      "name": "Tennis · Les reines du court",
+      "description": "Navratilova, Graf, Serena : quand les femmes battent tous les records.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Combien de fois Chris Evert et Martina Navratilova se sont-elles affrontées ?",
+          "answer": "80 fois",
+          "wrong": [
+            "8 fois",
+            "18 fois",
+            "38 fois"
+          ],
+          "hint": "Leur duel a duré quinze ans.",
+          "explanation": "De 1973 à 1988, elles jouent 80 matchs, dont 60 finales. Navratilova en gagne 43, Evert 37."
+        },
+        {
+          "type": "classic",
+          "question": "Quel tournoi Martina Navratilova a-t-elle gagné neuf fois en simple ?",
+          "answer": "Wimbledon",
+          "wrong": [
+            "Roland-Garros",
+            "L'US Open",
+            "L'Open d'Australie"
+          ],
+          "hint": "Sur l'herbe, une attaquante gauchère est redoutable.",
+          "explanation": "Neuf titres entre 1978 et 1990 : personne, homme ou femme, n'a fait mieux en simple à Wimbledon."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle joueuse a gagné le plus souvent Roland-Garros en simple ?",
+          "answer": "Chris Evert",
+          "wrong": [
+            "Steffi Graf",
+            "Monica Seles",
+            "Iga Świątek"
+          ],
+          "hint": "Une Américaine au revers à deux mains.",
+          "explanation": "Chris Evert a gagné sept fois à Paris, entre 1974 et 1986. Steffi Graf en a gagné six."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle joueuse a été numéro 1 mondiale pendant 377 semaines, un record féminin ?",
+          "answer": "Steffi Graf",
+          "wrong": [
+            "Serena Williams",
+            "Chris Evert",
+            "Martina Hingis"
+          ],
+          "hint": "Son coup droit lui valait le surnom de « Fräulein Forehand ».",
+          "explanation": "L'Allemande a passé plus de sept ans en tout à la première place, et gagné 22 Grands Chelems en simple."
+        },
+        {
+          "type": "classic",
+          "question": "À quel âge Martina Hingis gagne-t-elle son premier Grand Chelem en simple, en 1997 ?",
+          "answer": "16 ans",
+          "wrong": [
+            "13 ans",
+            "19 ans",
+            "22 ans"
+          ],
+          "hint": "Elle devait encore faire ses devoirs.",
+          "explanation": "La Suissesse gagne l'Open d'Australie à 16 ans et trois mois. Elle devient numéro 1 mondiale peu après."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de Grands Chelems Serena Williams a-t-elle gagnés en simple ?",
+          "answer": "23",
+          "wrong": [
+            "9",
+            "15",
+            "31"
+          ],
+          "hint": "Un de moins que le record de Margaret Court.",
+          "explanation": "Entre 1999 et 2017, l'Américaine gagne 23 titres : c'est le record depuis 1968."
+        },
+        {
+          "type": "classic",
+          "question": "Qui a appris le tennis à Venus et Serena Williams ?",
+          "answer": "Leurs parents, sur des courts publics",
+          "wrong": [
+            "Un champion, dans une école très chère",
+            "Personne, elles ont appris à la télévision",
+            "Un oncle, sur le toit d'un immeuble"
+          ],
+          "hint": "Il y avait des trous dans le sol, et parfois du danger autour.",
+          "explanation": "Leur père Richard et leur mère Oracene, qui n'étaient pas joueurs, les ont entraînées à Compton, un quartier difficile de Los Angeles."
+        },
+        {
+          "type": "classic",
+          "question": "Quel secret Serena cache-t-elle en gagnant l'Open d'Australie 2017 ?",
+          "answer": "Elle attend un bébé",
+          "wrong": [
+            "Elle a le poignet cassé",
+            "Elle joue avec la raquette de Venus",
+            "Elle a déjà signé sa retraite"
+          ],
+          "hint": "En finale, elle bat sa sœur Venus.",
+          "explanation": "Elle est enceinte d'environ deux mois. Elle gagne le tournoi sans perdre un set. Sa fille Olympia naît en septembre."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle Belge, au superbe revers à une main, a gagné quatre fois Roland-Garros ?",
+          "answer": "Justine Henin",
+          "wrong": [
+            "Kim Clijsters",
+            "Elise Mertens",
+            "Yanina Wickmayer"
+          ],
+          "hint": "Elle mesure 1,67 mètre, petite face à des géantes.",
+          "explanation": "Justine Henin gagne à Paris en 2003, 2005, 2006 et 2007. Ses duels avec sa compatriote Kim Clijsters ont passionné la Belgique."
+        }
+      ]
+    },
+    {
+      "name": "Tennis · Les championnes d'aujourd'hui",
+      "description": "De Li Na à Mirra Andreeva, jusqu'à la fin 2026.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qui est la première joueuse d'Asie à gagner un Grand Chelem en simple ?",
+          "answer": "Li Na",
+          "wrong": [
+            "Naomi Osaka",
+            "Zheng Qinwen",
+            "Emma Raducanu"
+          ],
+          "hint": "C'était à Roland-Garros, en 2011.",
+          "explanation": "La Chinoise Li Na gagne à Paris, devant plus de cent millions de téléspectateurs dans son pays. Elle gagnera aussi en Australie, en 2014."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'y avait-il d'écrit sur les masques de Naomi Osaka, à l'US Open 2020 ?",
+          "answer": "Des noms de victimes du racisme",
+          "wrong": [
+            "Le nom de ses sponsors",
+            "Le score de ses matchs",
+            "Des blagues en japonais"
+          ],
+          "hint": "Elle en avait préparé sept, un par match.",
+          "explanation": "À chaque tour, la Japonaise portait le nom d'une personne noire tuée aux États-Unis. Elle a gagné le tournoi, et a donc montré les sept."
+        },
+        {
+          "type": "classic",
+          "question": "Quel exploit unique réussit Emma Raducanu à l'US Open 2021 ?",
+          "answer": "Gagner en venant des qualifications",
+          "wrong": [
+            "Gagner le simple et le double mixte",
+            "Gagner contre sa sœur en finale",
+            "Gagner après avoir sauvé dix balles de match"
+          ],
+          "hint": "Elle avait réservé son vol de retour pour la fin des qualifications.",
+          "explanation": "La Britannique, 18 ans, 150e mondiale, gagne dix matchs de suite sans perdre un set. Personne d'autre n'a fait ça."
+        },
+        {
+          "type": "classic",
+          "question": "Sur quel tournoi Iga Świątek a-t-elle bâti sa légende, avec quatre titres ?",
+          "answer": "Roland-Garros",
+          "wrong": [
+            "L'US Open",
+            "Wimbledon",
+            "L'Open d'Australie"
+          ],
+          "hint": "Elle admire Rafael Nadal, et ça se voit.",
+          "explanation": "La Polonaise y gagne en 2020, 2022, 2023 et 2024. Son coup droit très lifté est fait pour la terre battue."
+        },
+        {
+          "type": "classic",
+          "question": "Quel âge a Coco Gauff quand elle bat Venus Williams à Wimbledon, en 2019 ?",
+          "answer": "15 ans",
+          "wrong": [
+            "12 ans",
+            "18 ans",
+            "20 ans"
+          ],
+          "hint": "Venus avait gagné ses premiers grands titres avant sa naissance.",
+          "explanation": "Coco Gauff sort des qualifications et bat son idole au premier tour. Depuis, elle a gagné l'US Open 2023 et Roland-Garros 2025."
+        },
+        {
+          "type": "classic",
+          "question": "Quel animal est l'emblème d'Aryna Sabalenka ?",
+          "answer": "Le tigre",
+          "wrong": [
+            "Le dauphin",
+            "La chouette",
+            "Le hérisson"
+          ],
+          "hint": "Elle en a un tatoué sur l'avant-bras.",
+          "explanation": "La Biélorusse frappe très fort, crie très fort, et danse très bien. Elle a gagné quatre Grands Chelems, tous sur dur, entre 2023 et 2025."
+        },
+        {
+          "type": "classic",
+          "question": "Qui termine l'année 2026 à la première place mondiale chez les femmes ?",
+          "answer": "Elena Rybakina",
+          "wrong": [
+            "Aryna Sabalenka",
+            "Iga Świątek",
+            "Coco Gauff"
+          ],
+          "hint": "Elle joue pour le Kazakhstan, et ne montre presque jamais ses émotions.",
+          "explanation": "Elle gagne l'Open d'Australie et l'US Open 2026, après Wimbledon en 2022. Elle devient numéro 1 en septembre."
+        },
+        {
+          "type": "classic",
+          "question": "Quel âge a Mirra Andreeva quand elle gagne Roland-Garros, en 2026 ?",
+          "answer": "19 ans",
+          "wrong": [
+            "15 ans",
+            "23 ans",
+            "27 ans"
+          ],
+          "hint": "Un an plus tôt, elle perdait à Paris contre Loïs Boisson.",
+          "explanation": "La Russe bat la surprise du tournoi, Maja Chwalińska, 6-3, 6-2. C'est son premier Grand Chelem."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'avait d'inédit la finale féminine de Wimbledon 2026 ?",
+          "answer": "Les deux joueuses étaient tchèques",
+          "wrong": [
+            "Les deux joueuses étaient sœurs",
+            "Elle s'est jouée à huis clos",
+            "Elle s'est jouée en cinq sets"
+          ],
+          "hint": "Le pays de naissance de Navratilova en a l'habitude.",
+          "explanation": "Linda Nosková bat Karolína Muchová en trois sets. La République tchèque, dix millions d'habitants, ne cesse de former des championnes."
+        }
+      ]
+    },
+    {
+      "name": "Tennis · Les Mousquetaires",
+      "description": "Quand quatre Français étaient les maîtres du monde.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qui étaient les « Quatre Mousquetaires » du tennis ?",
+          "answer": "Borotra, Brugnon, Cochet et Lacoste",
+          "wrong": [
+            "Athos, Porthos, Aramis et Lacoste",
+            "Noah, Leconte, Forget et Lacoste",
+            "Borotra, Decugis, Petra et Bernard"
+          ],
+          "hint": "Tous jouaient dans les années 1920 et 1930.",
+          "explanation": "Jean Borotra, Jacques Brugnon, Henri Cochet et René Lacoste ont fait de la France la première nation du tennis mondial."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de fois de suite les Mousquetaires ont-ils gagné la Coupe Davis ?",
+          "answer": "Six",
+          "wrong": [
+            "Deux",
+            "Trois",
+            "Dix"
+          ],
+          "hint": "De 1927 à 1932.",
+          "explanation": "Ils la prennent aux États-Unis en 1927, à Philadelphie, et la gardent cinq ans de plus, à Roland-Garros."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi y a-t-il un crocodile sur les polos Lacoste ?",
+          "answer": "C'était le surnom de René Lacoste",
+          "wrong": [
+            "Il en avait un comme animal de compagnie",
+            "C'était l'emblème de sa ville natale",
+            "Il avait gagné un tournoi en Égypte"
+          ],
+          "hint": "Tout commence par un pari, et une valise.",
+          "explanation": "En 1923, son capitaine lui promet une valise en crocodile s'il gagne un match important. Il n'a pas eu la valise, dit-on, mais les journalistes ont gardé le surnom."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle machine René Lacoste a-t-il inventée pour s'entraîner ?",
+          "answer": "Une machine à lancer les balles",
+          "wrong": [
+            "Une machine à compter les points",
+            "Une machine à couper le gazon",
+            "Une machine à glacer la citronnade"
+          ],
+          "hint": "Elle ne se fatigue jamais, contrairement à un partenaire.",
+          "explanation": "Il bricole, à la fin des années 1920, un appareil qui envoie des balles l'une après l'autre. Tous les clubs en ont une aujourd'hui."
+        },
+        {
+          "type": "classic",
+          "question": "Quel exploit Henri Cochet réussit-il à Wimbledon, en 1927 ?",
+          "answer": "Trois remontées après deux sets perdus",
+          "wrong": [
+            "Trois matchs gagnés le même après-midi",
+            "Trois finales jouées avec trois raquettes",
+            "Trois sets gagnés sans perdre un point"
+          ],
+          "hint": "En quart, en demi et en finale.",
+          "explanation": "Il perd les deux premiers sets de ses trois derniers matchs, et les gagne tous. En finale, il sauve six balles de match contre Borotra."
+        },
+        {
+          "type": "classic",
+          "question": "Quel accessoire Jean Borotra portait-il pour jouer ?",
+          "answer": "Un béret basque",
+          "wrong": [
+            "Un nœud papillon",
+            "Un monocle",
+            "Un foulard de pirate"
+          ],
+          "hint": "Il venait de Biarritz.",
+          "explanation": "On le surnommait « le Basque bondissant » : il courait au filet et sautait partout. Le public anglais l'adorait."
+        },
+        {
+          "type": "classic",
+          "question": "Quel Français gagnait déjà à Paris avant les Mousquetaires, huit fois en simple ?",
+          "answer": "Max Decugis",
+          "wrong": [
+            "Yvon Petra",
+            "Marcel Bernard",
+            "Philippe Chatrier"
+          ],
+          "hint": "Il jouait avant et après la Première Guerre mondiale.",
+          "explanation": "Entre 1903 et 1914, Max Decugis gagne huit fois les championnats de France. Seul Nadal a fait mieux, cent ans plus tard."
+        },
+        {
+          "type": "classic",
+          "question": "Quel Français gagne Wimbledon en 1946, un an après la guerre ?",
+          "answer": "Yvon Petra",
+          "wrong": [
+            "Henri Cochet",
+            "Jean Borotra",
+            "Marcel Bernard"
+          ],
+          "hint": "Un géant de presque deux mètres, en pantalon long.",
+          "explanation": "Ancien prisonnier de guerre, Yvon Petra gagne à la surprise de tous. C'est, fin 2026, le dernier Français à avoir gagné Wimbledon en simple."
+        }
+      ]
+    },
+    {
+      "name": "Tennis · De Noah à Fils",
+      "description": "Les Français depuis 1983 : une coupe, des larmes et des pouces.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quel Français gagne Roland-Garros en 1983 ?",
+          "answer": "Yannick Noah",
+          "wrong": [
+            "Henri Leconte",
+            "Guy Forget",
+            "Cédric Pioline"
+          ],
+          "hint": "Ses dreadlocks et ses montées au filet ont marqué tout un pays.",
+          "explanation": "Noah bat le Suédois Mats Wilander en finale, en trois sets. Son père saute sur le court, et tous les deux tombent en pleurant."
+        },
+        {
+          "type": "classic",
+          "question": "Qui a repéré Yannick Noah au Cameroun, quand il avait 11 ans ?",
+          "answer": "Arthur Ashe",
+          "wrong": [
+            "Rod Laver",
+            "René Lacoste",
+            "Björn Borg"
+          ],
+          "hint": "Un champion américain, en tournée en Afrique.",
+          "explanation": "En 1971, à Yaoundé, Ashe échange quelques balles avec cet enfant doué. Il lui laisse une raquette et parle de lui en France."
+        },
+        {
+          "type": "classic",
+          "question": "Depuis Noah, combien de Français ont gagné un Grand Chelem en simple, chez les hommes ?",
+          "answer": "Aucun",
+          "wrong": [
+            "Un seul",
+            "Trois",
+            "Cinq"
+          ],
+          "hint": "Certains sont pourtant allés en finale.",
+          "explanation": "Fin 2026, on attend toujours. Leconte, Pioline (deux fois), Clément et Tsonga ont atteint une finale, sans gagner."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'a fait l'équipe de France à Lyon, en 1991 ?",
+          "answer": "Gagner la Coupe Davis, après 59 ans",
+          "wrong": [
+            "Perdre en finale contre la Suède",
+            "Jouer un match contre des robots",
+            "Gagner les Jeux olympiques"
+          ],
+          "hint": "Le capitaine était Yannick Noah.",
+          "explanation": "Guy Forget et Henri Leconte battent les États-Unis d'Agassi et du jeune Sampras. Toute l'équipe fait la chenille sur le court."
+        },
+        {
+          "type": "classic",
+          "question": "Comment Jo-Wilfried Tsonga fêtait-il ses victoires ?",
+          "answer": "En sautant, les pouces vers lui",
+          "wrong": [
+            "En jonglant avec trois balles",
+            "En embrassant le filet",
+            "En faisant une roulade"
+          ],
+          "hint": "On appelait ça la « danse des pouces ».",
+          "explanation": "Le Manceau bondissait en tournant sur lui-même, les deux pouces pointés vers son dos. Il a joué la finale de l'Open d'Australie en 2008."
+        },
+        {
+          "type": "classic",
+          "question": "Quel Français est célèbre pour ses points acrobatiques et ses glissades ?",
+          "answer": "Gaël Monfils",
+          "wrong": [
+            "Gilles Simon",
+            "Fabrice Santoro",
+            "Arnaud Clément"
+          ],
+          "hint": "On l'a surnommé « La Monf ».",
+          "explanation": "Monfils saute, plonge, frappe dans les airs et fait rire le public. Il a atteint la sixième place mondiale en 2016."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'avait de très rare le jeu de Fabrice Santoro ?",
+          "answer": "Il frappait à deux mains des deux côtés",
+          "wrong": [
+            "Il changeait de main à chaque point",
+            "Il servait toujours par en dessous",
+            "Il jouait avec deux raquettes"
+          ],
+          "hint": "Pete Sampras l'appelait « le Magicien ».",
+          "explanation": "Coup droit et revers à deux mains, presque toujours coupés : Santoro rendait fous des joueurs bien plus puissants."
+        },
+        {
+          "type": "classic",
+          "question": "Quel exploit réunit Nicolas Mahut et Pierre-Hugues Herbert ?",
+          "answer": "Gagner les quatre Grands Chelems en double",
+          "wrong": [
+            "Jouer le plus long match de l'histoire",
+            "Gagner la Coupe Davis à deux, sans équipe",
+            "Battre les frères Bryan vingt fois de suite"
+          ],
+          "hint": "New York, Londres, Paris, puis Melbourne.",
+          "explanation": "Entre 2015 et 2019, ils gagnent chacun des quatre grands tournois. Très peu d'équipes l'ont fait."
+        },
+        {
+          "type": "classic",
+          "question": "À quelle place mondiale Arthur Fils termine-t-il l'année 2026 ?",
+          "answer": "6e",
+          "wrong": [
+            "1er",
+            "25e",
+            "60e"
+          ],
+          "hint": "Seul Yannick Noah a fini une année plus haut, chez les Français.",
+          "explanation": "À 22 ans, il gagne à Barcelone, puis à Cincinnati : le premier Masters 1000 d'un Français depuis douze ans."
+        }
+      ]
+    },
+    {
+      "name": "Tennis · Les Françaises",
+      "description": "De Marguerite Broquedis à Loïs Boisson.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quel surnom donnait-on à Suzanne Lenglen ?",
+          "answer": "La Divine",
+          "wrong": [
+            "La Fusée",
+            "La Baronne",
+            "Le Petit Tigre"
+          ],
+          "hint": "On la regardait comme une danseuse étoile.",
+          "explanation": "Dans les années 1920, elle gagne six fois Wimbledon en simple. Le tournoi a dû déménager dans un stade plus grand, en partie pour elle."
+        },
+        {
+          "type": "classic",
+          "question": "Entre 1919 et 1926, combien de matchs de simple Suzanne Lenglen a-t-elle perdus ?",
+          "answer": "Un seul, sur abandon",
+          "wrong": [
+            "Une dizaine, surtout sur gazon",
+            "Environ un par saison",
+            "La moitié, à peu près"
+          ],
+          "hint": "C'était en 1921, aux États-Unis, et elle était malade.",
+          "explanation": "Pendant sept ans, elle gagne tout, sauf un match commencé en toussant, contre l'Américaine Molla Mallory."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi la tenue de Suzanne Lenglen a-t-elle choqué, en 1919 ?",
+          "answer": "Bras nus, mollets visibles, sans corset",
+          "wrong": [
+            "Un pantalon d'homme et des bretelles",
+            "Une robe noire, en signe de deuil",
+            "Un maillot aux couleurs de la France"
+          ],
+          "hint": "Aujourd'hui, elle paraîtrait très habillée.",
+          "explanation": "Pour bouger librement, elle porte une robe légère sous le genou, et un bandeau coloré dans les cheveux. Les femmes l'ont copiée partout."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle Française gagne l'or olympique en simple à Stockholm, en 1912 ?",
+          "answer": "Marguerite Broquedis",
+          "wrong": [
+            "Suzanne Lenglen",
+            "Simonne Mathieu",
+            "Françoise Dürr"
+          ],
+          "hint": "On la surnommait « la Déesse ».",
+          "explanation": "À 19 ans, elle devient la première Française championne olympique. En 1914, elle bat aussi une débutante de 14 ans en finale à Paris : Suzanne Lenglen."
+        },
+        {
+          "type": "classic",
+          "question": "Que fait la championne Simonne Mathieu pendant la guerre ?",
+          "answer": "Elle rejoint de Gaulle à Londres",
+          "wrong": [
+            "Elle continue de jouer à Paris",
+            "Elle ouvre une école aux États-Unis",
+            "Elle vend ses coupes au marché"
+          ],
+          "hint": "Elle avait gagné Roland-Garros en 1938 et 1939.",
+          "explanation": "Elle crée à Londres le corps féminin des volontaires françaises, et devient capitaine de la France libre."
+        },
+        {
+          "type": "classic",
+          "question": "Qui est la dernière Française à avoir gagné Roland-Garros en simple ?",
+          "answer": "Mary Pierce",
+          "wrong": [
+            "Amélie Mauresmo",
+            "Marion Bartoli",
+            "Françoise Dürr"
+          ],
+          "hint": "C'était en l'an 2000.",
+          "explanation": "Mary Pierce bat l'Espagnole Conchita Martínez en finale. Avant elle, il fallait remonter à Françoise Dürr, en 1967."
+        },
+        {
+          "type": "classic",
+          "question": "Que devient Amélie Mauresmo en septembre 2004 ?",
+          "answer": "La première Française numéro 1 mondiale",
+          "wrong": [
+            "La première femme à diriger Wimbledon",
+            "La plus jeune gagnante de Roland-Garros",
+            "La première joueuse à battre un homme"
+          ],
+          "hint": "Le classement informatique existait depuis 1975.",
+          "explanation": "Elle atteint la première place avant d'avoir gagné un Grand Chelem. On le lui a beaucoup reproché, et elle a répondu en 2006."
+        },
+        {
+          "type": "classic",
+          "question": "Comment Marion Bartoli gagne-t-elle Wimbledon, en 2013 ?",
+          "answer": "Sans perdre un seul set",
+          "wrong": [
+            "En sauvant huit balles de match",
+            "Avec une invitation du tournoi",
+            "En jouant sur une jambe"
+          ],
+          "hint": "Elle tenait sa raquette à deux mains des deux côtés.",
+          "explanation": "Seule contre les modes, avec ses gestes bien à elle, elle gagne ses sept matchs en deux sets. Elle arrête sa carrière quelques semaines après."
+        },
+        {
+          "type": "classic",
+          "question": "Quel grand tournoi Caroline Garcia gagne-t-elle à la fin de 2022 ?",
+          "answer": "Les Finals, entre les huit meilleures",
+          "wrong": [
+            "La Coupe Davis, avec les hommes",
+            "Roland-Garros, sur la terre battue",
+            "Les Jeux olympiques, en simple"
+          ],
+          "hint": "C'est le tournoi des maîtres, chez les femmes.",
+          "explanation": "Elle imite Amélie Mauresmo, gagnante en 2005. Pour fêter ses points, elle écartait les bras comme un avion."
+        },
+        {
+          "type": "classic",
+          "question": "Jusqu'où va Loïs Boisson, 361e mondiale, à Roland-Garros en 2025 ?",
+          "answer": "En demi-finale",
+          "wrong": [
+            "Au deuxième tour",
+            "En huitième de finale",
+            "En finale"
+          ],
+          "hint": "Aucune joueuse invitée n'avait fait aussi bien à Paris.",
+          "explanation": "Elle bat la 3e mondiale, Jessica Pegula, puis la 6e, Mirra Andreeva. Coco Gauff l'arrête aux portes de la finale."
+        }
+      ]
+    },
+    {
+      "name": "Tennis · Parler comme un commentateur",
+      "description": "Bulle, bois, jeu blanc : les mots qui font connaisseur.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Que veut dire « prendre une bulle » ?",
+          "answer": "Perdre un set 6-0",
+          "wrong": [
+            "Boire entre deux jeux",
+            "Rater son service",
+            "Demander une pause"
+          ],
+          "hint": "La forme du zéro.",
+          "explanation": "Une bulle, c'est un set perdu sans gagner un seul jeu. Deux de suite font une double bulle, et une très longue douche."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un « jeu blanc » ?",
+          "answer": "Un jeu gagné sans perdre un point",
+          "wrong": [
+            "Un jeu joué en tenue blanche",
+            "Un jeu annulé par l'arbitre",
+            "Un jeu joué sans aucun service"
+          ],
+          "hint": "L'autre reste à zéro.",
+          "explanation": "Le serveur gagne les quatre points de suite : 15-0, 30-0, 40-0, jeu. L'autre n'a rien pu faire."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « boiser » une balle ?",
+          "answer": "La frapper avec le cadre",
+          "wrong": [
+            "La lancer dans les arbres",
+            "La perdre dans les tribunes",
+            "La faire rebondir sur le banc"
+          ],
+          "hint": "Le mot date des raquettes d'autrefois.",
+          "explanation": "La balle touche le bord de la raquette au lieu des cordes. Elle part n'importe où, parfois au bon endroit."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « débreaker » ?",
+          "answer": "Reprendre le jeu qu'on venait de perdre",
+          "wrong": [
+            "Réparer sa raquette au bord du court",
+            "Reprendre le match après la pluie",
+            "Annuler une décision de l'arbitre"
+          ],
+          "hint": "On t'a pris ton service. Et si tu prenais le sien ?",
+          "explanation": "Après avoir perdu son service, on gagne celui de l'autre. Les deux joueurs sont de nouveau à égalité de breaks."
+        },
+        {
+          "type": "classic",
+          "question": "Comment appelle-t-on un coup frappé entre les jambes ?",
+          "answer": "Un tweener",
+          "wrong": [
+            "Un slammer",
+            "Un breaker",
+            "Un looper"
+          ],
+          "hint": "Le mot vient de l'anglais « between », entre.",
+          "explanation": "On court après un lob, dos au filet, et on frappe entre ses jambes. C'est souvent inutile, et toujours applaudi."
+        },
+        {
+          "type": "classic",
+          "question": "Que fait un joueur qui « arrose » ?",
+          "answer": "Il envoie ses balles dehors",
+          "wrong": [
+            "Il transpire énormément",
+            "Il sert toujours au même endroit",
+            "Il boit à chaque jeu"
+          ],
+          "hint": "Le jardin derrière le court en profite.",
+          "explanation": "Il frappe fort et sans contrôle : les balles sortent dans tous les sens. On dit aussi qu'il « distribue »."
+        },
+        {
+          "type": "classic",
+          "question": "Un joueur a « le bras qui se crispe ». Que lui arrive-t-il ?",
+          "answer": "Il a peur de gagner",
+          "wrong": [
+            "Il a une crampe au coude",
+            "Il a trop tendu ses cordes",
+            "Il a changé de main"
+          ],
+          "hint": "Ça arrive tout près de l'arrivée.",
+          "explanation": "Au moment de finir, la tension monte, le geste se raccourcit, la balle ne part plus. Tous les champions connaissent ça."
+        },
+        {
+          "type": "classic",
+          "question": "Le septième jeu d'un set est-il vraiment le plus important ?",
+          "answer": "Non, c'est une vieille croyance",
+          "wrong": [
+            "Oui, le règlement le compte double",
+            "Oui, on y change toujours de balles",
+            "Non, c'est toujours le premier"
+          ],
+          "hint": "On l'entend pourtant à chaque tournoi.",
+          "explanation": "Des chercheurs ont étudié des centaines de matchs de Wimbledon : gagner le septième jeu ne pèse pas plus que les autres."
+        }
+      ]
+    },
+    {
+      "name": "Tennis · Les histoires à raconter",
+      "description": "Le match de trois jours, la buse et le Titanic.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Combien de temps a duré le plus long match de l'histoire ?",
+          "answer": "11 heures et 5 minutes",
+          "wrong": [
+            "5 heures et 53 minutes",
+            "7 heures et 30 minutes",
+            "24 heures et 10 minutes"
+          ],
+          "hint": "Il s'est joué sur trois jours, à Wimbledon, en 2010.",
+          "explanation": "John Isner bat Nicolas Mahut, 70 jeux à 68 au cinquième set. C'était un premier tour."
+        },
+        {
+          "type": "classic",
+          "question": "Pendant ce match, que s'est-il passé à 47 partout ?",
+          "answer": "Le tableau d'affichage s'est bloqué",
+          "wrong": [
+            "Un écureuil a volé la balle",
+            "L'arbitre s'est endormi",
+            "Les deux joueurs ont échangé leurs raquettes"
+          ],
+          "hint": "Personne n'avait prévu qu'on irait si loin.",
+          "explanation": "Le programme du tableau n'allait pas plus haut. Il est resté figé, puis s'est éteint. Eux ont continué."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi Richard Norris Williams a-t-il survécu, avant d'être champion des États-Unis ?",
+          "answer": "Au naufrage du Titanic",
+          "wrong": [
+            "À un accident de montgolfière",
+            "À une attaque de requin",
+            "À l'incendie de Londres"
+          ],
+          "hint": "C'était en avril 1912, dans l'eau glacée.",
+          "explanation": "Resté des heures les jambes dans l'eau, il refuse qu'on l'ampute et se force à marcher. Il gagne les Internationaux des États-Unis en 1914 et 1916."
+        },
+        {
+          "type": "classic",
+          "question": "Qui est Rufus, employé au tournoi de Wimbledon ?",
+          "answer": "Une buse qui chasse les pigeons",
+          "wrong": [
+            "Un chien qui ramasse les balles",
+            "Un cheval qui tire le rouleau",
+            "Un perroquet qui annonce les scores"
+          ],
+          "hint": "Il a son propre badge d'accès, avec sa photo.",
+          "explanation": "Cette buse de Harris survole les courts avant les matchs. Les pigeons, qui aiment les graines du gazon, vont voir ailleurs."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'a réussi Yaroslava Shvedova dans un set, à Wimbledon, en 2012 ?",
+          "answer": "Gagner tous les points",
+          "wrong": [
+            "Servir les yeux fermés",
+            "Jouer deux balles à la fois",
+            "Gagner en moins de cinq minutes"
+          ],
+          "hint": "24 points à zéro.",
+          "explanation": "Contre Sara Errani, finaliste de Roland-Garros quelques semaines plus tôt, elle gagne le premier set sans perdre un seul point. On appelle ça un « set en or »."
+        },
+        {
+          "type": "classic",
+          "question": "Quel fruit se trouve tout en haut de la coupe des hommes, à Wimbledon ?",
+          "answer": "Un ananas",
+          "wrong": [
+            "Une fraise",
+            "Une pomme",
+            "Une poire"
+          ],
+          "hint": "Au 19e siècle, c'était un luxe incroyable.",
+          "explanation": "La coupe dorée porte un petit ananas sur son couvercle. Personne ne sait exactement pourquoi."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la vitesse du service le plus rapide jamais mesuré ?",
+          "answer": "263 km/h",
+          "wrong": [
+            "163 km/h",
+            "203 km/h",
+            "363 km/h"
+          ],
+          "hint": "C'est plus rapide qu'une voiture sur l'autoroute, et de loin.",
+          "explanation": "L'Australien Sam Groth l'a frappé en 2012, en Corée. Le circuit ne le reconnaît pas officiellement, car c'était un tournoi secondaire."
+        }
+      ]
+    },
+    {
+      "name": "Tennis · L'arbitre et les bonnes manières",
+      "description": "Silence, merci : tout ce qu'il faut savoir pour aller au stade.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Au stade, quand a-t-on le droit d'applaudir ?",
+          "answer": "Quand le point est fini",
+          "wrong": [
+            "Dès que la balle est belle",
+            "Seulement à la fin du set",
+            "Jamais, c'est interdit"
+          ],
+          "hint": "Attends que la balle soit morte.",
+          "explanation": "On applaudit après le point. Pendant l'échange, on se tait, même si la balle est folle."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi demande-t-on le silence pendant l'échange ?",
+          "answer": "Pour laisser entendre la frappe",
+          "wrong": [
+            "Pour ne pas réveiller l'arbitre",
+            "Pour ne pas effrayer les oiseaux",
+            "Pour enregistrer la télévision"
+          ],
+          "hint": "Les joueurs n'utilisent pas que leurs yeux.",
+          "explanation": "Le bruit de la balle renseigne sur sa force et son effet. Et le calme aide à se concentrer."
+        },
+        {
+          "type": "classic",
+          "question": "Quand peut-on se lever pour sortir ou rejoindre sa place ?",
+          "answer": "Au changement de côté",
+          "wrong": [
+            "Pendant un long échange",
+            "Juste avant le service",
+            "Dès qu'on a soif"
+          ],
+          "hint": "Les joueurs sont assis à ce moment-là.",
+          "explanation": "On attend la pause. Bouger derrière un joueur qui reçoit le gêne : la balle se perd dans le décor."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi le serveur demande-t-il trois balles pour en rendre une ?",
+          "answer": "Il garde les plus lisses",
+          "wrong": [
+            "Il garde les plus lourdes",
+            "Il en offre une au public",
+            "Il fait perdre du temps"
+          ],
+          "hint": "Souviens-toi du feutre.",
+          "explanation": "Une balle au poil ras fend mieux l'air, et part plus vite. La plus poilue sera pour la deuxième balle, ou pour le ramasseur."
+        },
+        {
+          "type": "classic",
+          "question": "Un joueur casse sa raquette de rage. Que risque-t-il d'abord ?",
+          "answer": "Un avertissement",
+          "wrong": [
+            "Une exclusion immédiate",
+            "Un tour de stade en courant",
+            "La perte du set en cours"
+          ],
+          "hint": "Les ennuis arrivent par étapes.",
+          "explanation": "D'abord un avertissement, puis un point de pénalité, puis un jeu, et enfin l'exclusion. L'amende, elle, tombe à la fin."
+        },
+        {
+          "type": "classic",
+          "question": "Comment la machine sait-elle si la balle est bonne ?",
+          "answer": "Des caméras calculent sa course",
+          "wrong": [
+            "Des fils cachés dans les lignes",
+            "Une puce placée dans la balle",
+            "Un arbitre caché sous le court"
+          ],
+          "hint": "Son nom le plus connu veut dire « œil de faucon ».",
+          "explanation": "Une dizaine de caméras suivent la balle. Un ordinateur calcule sa trajectoire et l'endroit du rebond, à quelques millimètres près."
+        },
+        {
+          "type": "classic",
+          "question": "En 2026, quel Grand Chelem a encore des juges de ligne humains ?",
+          "answer": "Roland-Garros",
+          "wrong": [
+            "Wimbledon",
+            "L'US Open",
+            "L'Open d'Australie"
+          ],
+          "hint": "Là où la balle laisse une trace.",
+          "explanation": "Les trois autres annoncent les fautes avec une voix enregistrée. Paris garde ses juges, et la trace dans la terre."
+        },
+        {
+          "type": "classic",
+          "question": "Un entraîneur peut-il conseiller son joueur pendant un match pro ?",
+          "answer": "Oui, depuis peu, et brièvement",
+          "wrong": [
+            "Non, il doit porter un casque",
+            "Oui, en entrant sur le court",
+            "Non, sauf en langue des signes"
+          ],
+          "hint": "Longtemps, on l'a puni pour ça.",
+          "explanation": "Depuis 2025, les règles autorisent les conseils depuis les tribunes, courts et discrets, si le tournoi l'accepte."
+        },
+        {
+          "type": "classic",
+          "question": "Que fait-on toujours à la fin d'un match, qu'on ait gagné ou perdu ?",
+          "answer": "On se serre la main au filet",
+          "wrong": [
+            "On échange ses raquettes",
+            "On salue le public à genoux",
+            "On refait le dernier point"
+          ],
+          "hint": "Puis on remercie l'arbitre, s'il y en a un.",
+          "explanation": "On va au filet, on se regarde, on se serre la main. C'est la règle d'or, du jardin public à Wimbledon."
+        }
+      ]
+    }
+  ]
+}
