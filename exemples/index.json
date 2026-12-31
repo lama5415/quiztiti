@@ -48,6 +48,12 @@
     "badge": "8 paquets · 105 fiches"
   },
   {
+    "file": "philo.json",
+    "name": "Philosophie — Les grandes idées",
+    "description": "Avec quiz : des premiers Grecs à nos jours, Socrate, Descartes, Kant, Beauvoir, et les pièges du raisonnement. Ce sont les paquets du parcours Philosophie.",
+    "badge": "22 paquets · 210 fiches"
+  },
+  {
     "file": "linux-avance.json",
     "name": "Linux — Avancé",
     "description": "Avec quiz : processus, permissions, réseau, redirections.",

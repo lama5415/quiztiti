@@ -1,0 +1,2680 @@
+{
+  "format": "quiztiti-deck",
+  "version": 1,
+  "decks": [
+    {
+      "name": "Philo · Les grandes questions",
+      "description": "Ce qu'est la philosophie, et les outils pour poser une bonne question.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Que veut dire le mot « philosophie », en grec ancien ?",
+          "answer": "L'amour de la sagesse",
+          "wrong": [
+            "La science des étoiles",
+            "L'art de bien parler",
+            "L'étude du passé"
+          ],
+          "hint": "« Philo » se retrouve dans « bibliophile », celui qui aime les livres.",
+          "explanation": "Philo, c'est aimer ; sophia, c'est la sagesse. Le philosophe n'est pas celui qui possède la sagesse, c'est celui qui la cherche."
+        },
+        {
+          "type": "classic",
+          "question": "Par quoi commence la philosophie, selon Platon et Aristote ?",
+          "answer": "Par l'étonnement",
+          "wrong": [
+            "Par la lecture",
+            "Par la tristesse",
+            "Par le silence"
+          ],
+          "hint": "C'est ce que ressent un enfant qui voit la neige pour la première fois.",
+          "explanation": "S'étonner, c'est trouver étrange ce que tout le monde trouve normal. De là viennent les questions."
+        },
+        {
+          "type": "classic",
+          "question": "Laquelle de ces questions est philosophique ?",
+          "answer": "Qu'est-ce qu'une vie réussie ?",
+          "wrong": [
+            "Combien de gens vivent à Lyon ?",
+            "À quelle heure part le train ?",
+            "Qui a gagné la finale ?"
+          ],
+          "hint": "Laquelle ne peut pas se régler en cherchant sur Internet ?",
+          "explanation": "Une question philosophique ne se règle ni en comptant, ni en vérifiant. Il faut réfléchir au sens des mots et donner ses raisons."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un mythe ?",
+          "answer": "Un récit qui explique le monde par des dieux et des héros",
+          "wrong": [
+            "Un calcul très ancien, qui prédit les éclipses et les saisons",
+            "Une loi que toute la cité doit respecter",
+            "Un discours prononcé devant un tribunal"
+          ],
+          "hint": "Zeus lance la foudre, Poséidon secoue la terre.",
+          "explanation": "Avant la philosophie, on expliquait l'orage par la colère de Zeus. Les premiers philosophes ont cherché d'autres causes."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qui distingue un argument d'une simple opinion ?",
+          "answer": "Il s'appuie sur des raisons",
+          "wrong": [
+            "Il est dit plus fort",
+            "Il plaît à tout le monde ici",
+            "Il vient d'un expert"
+          ],
+          "hint": "Cherche le mot « parce que ».",
+          "explanation": "Une opinion dit ce que tu penses. Un argument dit pourquoi tu le penses : on peut alors en discuter."
+        },
+        {
+          "type": "classic",
+          "question": "De quoi s'occupe la partie de la philosophie qu'on appelle l'éthique ?",
+          "answer": "De ce qu'il est bien de faire",
+          "wrong": [
+            "De ce qui est beau",
+            "De ce qui existe",
+            "De ce qu'on peut vraiment savoir"
+          ],
+          "hint": "On l'appelle aussi la morale.",
+          "explanation": "L'éthique se demande comment agir. D'autres branches s'occupent du beau, du savoir ou de ce qui existe."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une expérience de pensée ?",
+          "answer": "Une situation imaginaire pour tester une idée",
+          "wrong": [
+            "Un test pratiqué dans un laboratoire",
+            "Un exercice pour se détendre l'esprit",
+            "Un grand sondage sur ce que pensent les gens"
+          ],
+          "hint": "On n'a besoin d'aucun matériel, seulement d'un « et si… ».",
+          "explanation": "On invente un cas, souvent bizarre, et on regarde ce que devient l'idée. C'est le laboratoire du philosophe."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi sert un contre-exemple ?",
+          "answer": "À montrer qu'une règle générale est fausse",
+          "wrong": [
+            "À rendre une explication plus amusante",
+            "À prouver qu'une règle est toujours vraie",
+            "À changer de sujet dans une discussion"
+          ],
+          "hint": "Si je dis « tous les oiseaux volent », tu me réponds « l'autruche ».",
+          "explanation": "Pour démolir une phrase qui commence par « tous » ou « toujours », un seul cas contraire suffit."
+        },
+        {
+          "type": "classic",
+          "question": "« Toutes les phrases sont fausses. » Quel est le problème de cette phrase ?",
+          "answer": "Si elle est vraie, alors elle est fausse",
+          "wrong": [
+            "Elle est trop courte pour vouloir dire quelque chose",
+            "Elle est vraie, mais personne n'ose le dire",
+            "Elle vexe tous ceux qui aiment parler"
+          ],
+          "hint": "Applique-la à elle-même.",
+          "explanation": "Elle se contredit toute seule. Avant de chercher si une idée est vraie, on vérifie qu'elle ne se détruit pas elle-même."
+        },
+        {
+          "type": "classic",
+          "question": "En philosophie, est-ce que toutes les réponses se valent ?",
+          "answer": "Non, certaines sont mieux défendues",
+          "wrong": [
+            "Oui, à chacun sa vérité",
+            "Oui, puisqu'on ne prouve jamais rien",
+            "Non, il n'y en a qu'une, dans les livres"
+          ],
+          "hint": "Compare une réponse avec de bonnes raisons et une réponse sans raison.",
+          "explanation": "Il y a rarement une seule bonne réponse, mais il y en a de bien meilleures que d'autres : claires, cohérentes, et qui résistent aux objections."
+        }
+      ]
+    },
+    {
+      "name": "Philo · Les premiers philosophes",
+      "description": "Il y a 2 600 ans, au bord de la mer Égée : de quoi le monde est-il fait ?",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qu'y avait-il de nouveau chez les premiers philosophes grecs ?",
+          "answer": "Ils expliquaient la nature par la nature, sans les dieux",
+          "wrong": [
+            "Ils refusaient de regarder la nature, trop trompeuse",
+            "Ils écrivaient les premières histoires de dieux",
+            "Ils faisaient des expériences, avec des instruments précis"
+          ],
+          "hint": "La foudre ? Peut-être du vent dans les nuages, et pas la colère de Zeus.",
+          "explanation": "Vers 600 avant J.-C., à Milet, dans l'actuelle Turquie, on se met à chercher les causes dans la nature elle-même."
+        },
+        {
+          "type": "classic",
+          "question": "Pour Thalès, d'où vient toute chose ?",
+          "answer": "De l'eau",
+          "wrong": [
+            "Du feu",
+            "Des atomes",
+            "Des nombres"
+          ],
+          "hint": "Sa ville, Milet, était un port.",
+          "explanation": "Thalès pensait que tout vient de l'eau. Il se trompait, mais sa question était la bonne : y a-t-il une seule matière derrière toutes les autres ?"
+        },
+        {
+          "type": "classic",
+          "question": "Comment Thalès aurait-il montré qu'un philosophe peut devenir riche ?",
+          "answer": "En louant tous les pressoirs à olives avant la récolte",
+          "wrong": [
+            "En vendant très cher ses leçons de géométrie aux princes",
+            "En trouvant un trésor grâce aux étoiles",
+            "En pariant sur les courses de chars"
+          ],
+          "hint": "Il avait prévu que les arbres donneraient beaucoup.",
+          "explanation": "On se moquait de sa pauvreté. Il loua les pressoirs pour presque rien, puis les sous-loua au prix fort. Aristote raconte l'histoire."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi, selon Héraclite, ne se baigne-t-on pas deux fois dans le même fleuve ?",
+          "answer": "L'eau a coulé, et nous aussi avons changé",
+          "wrong": [
+            "Les dieux du fleuve l'interdisent",
+            "Le fleuve finit toujours par s'assécher un jour",
+            "On se lasse très vite d'un même endroit"
+          ],
+          "hint": "L'eau où tu as trempé tes pieds hier est déjà à la mer.",
+          "explanation": "Pour Héraclite, tout change sans arrêt. Ce qui paraît stable est comme une flamme : toujours là, jamais la même."
+        },
+        {
+          "type": "classic",
+          "question": "Qui soutient, à l'inverse, que le changement n'est qu'une illusion ?",
+          "answer": "Parménide",
+          "wrong": [
+            "Héraclite",
+            "Démocrite",
+            "Thalès"
+          ],
+          "hint": "Son nom commence comme « parmesan ».",
+          "explanation": "Pour Parménide, ce qui est ne peut pas naître de rien ni disparaître. Donc rien ne change vraiment : nos sens nous trompent."
+        },
+        {
+          "type": "classic",
+          "question": "Dans le paradoxe de Zénon, pourquoi Achille ne rattrape-t-il jamais la tortue ?",
+          "answer": "Quand il arrive où elle était, elle a déjà avancé un peu",
+          "wrong": [
+            "Il s'arrête en route pour dormir, trop sûr de gagner la course",
+            "La tortue connaît un raccourci qu'il ignore",
+            "Il est blessé au talon et ne peut plus courir"
+          ],
+          "hint": "La tortue est partie avec de l'avance.",
+          "explanation": "Il doit d'abord atteindre l'endroit où elle était, puis le suivant, et ainsi de suite, sans fin. En vrai, il la dépasse, bien sûr. Mais où est l'erreur ?"
+        },
+        {
+          "type": "classic",
+          "question": "De quoi le monde est-il fait, pour Démocrite ?",
+          "answer": "D'atomes et de vide",
+          "wrong": [
+            "De terre et d'eau",
+            "D'idées et d'ombres",
+            "De feu et de vent"
+          ],
+          "hint": "En grec, le mot veut dire « qu'on ne peut pas couper ».",
+          "explanation": "Si on coupe une chose encore et encore, on finit par tomber sur des grains impossibles à couper. Démocrite y a pensé sans aucun microscope."
+        },
+        {
+          "type": "classic",
+          "question": "Pour Pythagore et ses disciples, quelle est la clé du monde ?",
+          "answer": "Les nombres",
+          "wrong": [
+            "Les rêves",
+            "L'amitié",
+            "Le hasard"
+          ],
+          "hint": "Pense à son théorème.",
+          "explanation": "Ils avaient remarqué qu'une corde deux fois plus courte sonne une octave plus haut. La musique cache des nombres : pourquoi pas le reste ?"
+        },
+        {
+          "type": "classic",
+          "question": "Quels sont les quatre éléments d'Empédocle ?",
+          "answer": "La terre, l'eau, l'air et le feu",
+          "wrong": [
+            "Le sel, le fer, l'or et l'argent",
+            "Le chaud, le froid, le doux et l'amer",
+            "La mer, la lune, le ciel et le vent"
+          ],
+          "hint": "Ils ont eu un succès fou, jusque dans les dessins animés.",
+          "explanation": "Pour lui, tout est un mélange de ces quatre éléments. L'amour les rassemble, la haine les sépare."
+        }
+      ]
+    },
+    {
+      "name": "Philo · Socrate",
+      "description": "L'homme qui posait des questions, et qui en est mort.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Pourquoi ne trouve-t-on aucun livre de Socrate ?",
+          "answer": "Il n'a rien écrit",
+          "wrong": [
+            "Ils ont tous brûlé",
+            "Ils sont interdits",
+            "Il ne parlait pas grec"
+          ],
+          "hint": "On le connaît grâce à ses élèves.",
+          "explanation": "Socrate parlait, et n'écrivait pas. On le connaît surtout par Platon, qui en a fait le héros de ses livres."
+        },
+        {
+          "type": "classic",
+          "question": "Comment Socrate faisait-il de la philosophie ?",
+          "answer": "En posant des questions aux gens, dans la rue",
+          "wrong": [
+            "En donnant des cours payants aux plus riches",
+            "En écrivant des lettres à toutes les cités",
+            "En vivant seul, loin d'Athènes et du bruit"
+          ],
+          "hint": "Il traînait sur l'agora, la grande place d'Athènes.",
+          "explanation": "À un général, il demandait ce qu'est le courage. À un prêtre, ce qu'est la piété. Puis il montrait, question après question, qu'ils n'en savaient rien."
+        },
+        {
+          "type": "classic",
+          "question": "Socrate comparait son travail à celui de sa mère. Quel métier faisait-elle ?",
+          "answer": "Sage-femme",
+          "wrong": [
+            "Tisserande",
+            "Prêtresse",
+            "Marchande"
+          ],
+          "hint": "Elle aidait des petits à venir au monde.",
+          "explanation": "Il disait accoucher les esprits : il n'apportait pas les idées, il aidait les autres à mettre au monde les leurs. C'est la maïeutique."
+        },
+        {
+          "type": "classic",
+          "question": "Selon l'oracle de Delphes, nul n'était plus sage que Socrate. Comment l'a-t-il compris ?",
+          "answer": "Au moins, il savait qu'il ne savait pas",
+          "wrong": [
+            "Il avait lu plus de livres que les autres",
+            "Les dieux lui avaient tout appris en rêve",
+            "Il ne se trompait jamais dans ses calculs"
+          ],
+          "hint": "Les autres croyaient savoir.",
+          "explanation": "Il interrogea les gens réputés savants, et découvrit qu'ils croyaient savoir. Lui, au moins, connaissait son ignorance."
+        },
+        {
+          "type": "classic",
+          "question": "Où était gravée la phrase « Connais-toi toi-même » ?",
+          "answer": "Sur le temple d'Apollon, à Delphes",
+          "wrong": [
+            "Sur la tombe de Socrate, à Athènes",
+            "Sur la porte de l'école de Platon",
+            "Sur les pièces de monnaie d'Athènes"
+          ],
+          "hint": "C'est là qu'on venait consulter l'oracle.",
+          "explanation": "La phrase est plus vieille que Socrate. Il en a fait son programme : avant de vouloir tout savoir, examine-toi."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'appelle-t-on l'ironie de Socrate ?",
+          "answer": "Faire l'ignorant pour mieux questionner l'autre",
+          "wrong": [
+            "Se moquer des gens dans leur dos",
+            "Raconter des blagues pour détendre toute la foule",
+            "Dire toujours l'inverse de ce qu'on pense"
+          ],
+          "hint": "« Toi qui es si savant, explique-moi donc, je n'y comprends rien. »",
+          "explanation": "Il se présentait comme un élève un peu lent. L'autre expliquait, s'embrouillait, et finissait par voir lui-même le problème."
+        },
+        {
+          "type": "classic",
+          "question": "Que vendaient les sophistes, ces professeurs que Socrate critiquait ?",
+          "answer": "L'art de convaincre",
+          "wrong": [
+            "Des remèdes",
+            "Des livres rares",
+            "L'art de la guerre"
+          ],
+          "hint": "Très utile quand on se défend soi-même au tribunal, sans avocat.",
+          "explanation": "À Athènes, on votait et on plaidait en personne. Savoir convaincre valait de l'or. Socrate demandait : et la vérité, dans tout ça ?"
+        },
+        {
+          "type": "classic",
+          "question": "De quoi Socrate fut-il accusé en 399 avant J.-C. ?",
+          "answer": "De ne pas croire aux dieux de la cité et de corrompre les jeunes",
+          "wrong": [
+            "D'avoir volé l'argent du temple et trahi Athènes en pleine guerre",
+            "D'avoir refusé de se battre et de payer ses impôts",
+            "D'avoir écrit un livre contre la démocratie et ses chefs"
+          ],
+          "hint": "Les fils de bonne famille adoraient le voir ridiculiser les puissants.",
+          "explanation": "Environ 500 citoyens tirés au sort le jugèrent, et le déclarèrent coupable à une courte majorité. Il fut condamné à boire la ciguë, un poison."
+        },
+        {
+          "type": "classic",
+          "question": "Ses amis avaient préparé son évasion. Pourquoi Socrate a-t-il refusé ?",
+          "answer": "On ne répond pas à une injustice par une autre",
+          "wrong": [
+            "Il ne faisait pas confiance à ses gardiens",
+            "Il pensait que ses juges allaient changer d'avis",
+            "Il avait trop peur de vivre loin d'Athènes"
+          ],
+          "hint": "Il avait toujours vécu sous les lois de sa ville.",
+          "explanation": "S'enfuir, disait-il, serait faire du tort aux lois d'Athènes, qui l'avaient élevé et protégé toute sa vie."
+        }
+      ]
+    },
+    {
+      "name": "Philo · Platon",
+      "description": "Une caverne, un anneau magique et un monde d'idées parfaites.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Dans la caverne de Platon, que regardent les prisonniers ?",
+          "answer": "Des ombres, qu'ils prennent pour la réalité",
+          "wrong": [
+            "Des étoiles, par un petit trou dans le plafond",
+            "Des peintures, faites par les anciens",
+            "Leur reflet, dans l'eau d'un lac"
+          ],
+          "hint": "Ils sont attachés face au mur, et un feu brûle derrière eux.",
+          "explanation": "Ils n'ont jamais rien vu d'autre. Pour eux, les ombres sont le monde. Platon dit que ces prisonniers nous ressemblent."
+        },
+        {
+          "type": "classic",
+          "question": "Que se passe-t-il quand le prisonnier libéré redescend raconter ce qu'il a vu ?",
+          "answer": "On se moque de lui et on refuse de le croire",
+          "wrong": [
+            "On le nomme aussitôt roi de la caverne",
+            "Tous les autres se lèvent et le suivent dehors",
+            "Il a tout oublié et se rassoit"
+          ],
+          "hint": "Pense à ce qui est arrivé à Socrate.",
+          "explanation": "Ébloui par le soleil, il voit mal dans le noir. Les autres rient : le voyage lui a abîmé les yeux. S'il insistait, ils pourraient le tuer."
+        },
+        {
+          "type": "classic",
+          "question": "Chez Platon, qu'est-ce qu'une Idée ?",
+          "answer": "Un modèle parfait, dont les choses sont des copies",
+          "wrong": [
+            "Une pensée qui te passe par la tête",
+            "Une opinion, que beaucoup de gens finissent par partager",
+            "Un souvenir d'enfance, un peu déformé"
+          ],
+          "hint": "Aucun cercle dessiné n'est parfaitement rond. Et pourtant, tu sais ce qu'est un cercle.",
+          "explanation": "Tous les chevaux sont différents, et pourtant tu dis « cheval ». Pour Platon, c'est qu'il existe un modèle, éternel et parfait : l'Idée."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle question pose l'histoire de l'anneau de Gygès, qui rend invisible ?",
+          "answer": "Resterait-on juste si personne ne nous voyait ?",
+          "wrong": [
+            "La magie est-elle vraiment plus forte que la raison ?",
+            "Faut-il partager un trésor qu'on a trouvé ?",
+            "Peut-on être heureux en vivant tout seul ?"
+          ],
+          "hint": "Le berger de l'histoire en profite pour prendre le trône.",
+          "explanation": "Un berger trouve l'anneau et devient aussitôt un criminel. Sommes-nous honnêtes par choix, ou par peur d'être pris ?"
+        },
+        {
+          "type": "classic",
+          "question": "Qui devrait gouverner la cité, selon Platon ?",
+          "answer": "Les philosophes",
+          "wrong": [
+            "Les plus riches",
+            "Les plus forts",
+            "Les plus âgés"
+          ],
+          "hint": "On ne tire pas au sort le pilote d'un navire.",
+          "explanation": "Diriger demande un savoir, dit-il. Il faut donc des chefs longuement formés, qui n'ont pas envie du pouvoir."
+        },
+        {
+          "type": "classic",
+          "question": "Sous quelle forme Platon a-t-il écrit presque toute son œuvre ?",
+          "answer": "Des dialogues",
+          "wrong": [
+            "Des poèmes",
+            "Des lettres",
+            "Des lois"
+          ],
+          "hint": "On s'y croirait au théâtre, et Socrate a le premier rôle.",
+          "explanation": "Ses personnages discutent, se coupent la parole, se fâchent. Le lecteur est obligé de prendre parti."
+        },
+        {
+          "type": "classic",
+          "question": "Comment s'appelait l'école fondée par Platon, à Athènes ?",
+          "answer": "L'Académie",
+          "wrong": [
+            "Le Lycée",
+            "Le Jardin",
+            "Le Portique"
+          ],
+          "hint": "Le mot désigne aujourd'hui, entre autres, les gens qui font le dictionnaire.",
+          "explanation": "Elle portait le nom d'un héros local, Académos. C'est l'ancêtre lointaine de nos universités."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi Platon compare-t-il notre âme ?",
+          "answer": "À un cocher qui conduit deux chevaux",
+          "wrong": [
+            "À un oiseau enfermé dans une cage dorée",
+            "À un navire sans gouvernail",
+            "À un miroir couvert de poussière"
+          ],
+          "hint": "L'un obéit, l'autre tire de travers.",
+          "explanation": "Le cocher est la raison. Un cheval est l'élan courageux, l'autre l'envie têtue. Tout l'art est de les faire avancer ensemble."
+        },
+        {
+          "type": "classic",
+          "question": "Dans Le Banquet, que raconte le mythe d'Aristophane sur l'amour ?",
+          "answer": "Chacun cherche sa moitié perdue",
+          "wrong": [
+            "L'amour est une flèche empoisonnée",
+            "L'amour est réservé aux dieux",
+            "Chacun n'aime qu'une fois par vie"
+          ],
+          "hint": "On dit encore « ma moitié ».",
+          "explanation": "Au début, les humains étaient doubles et ronds. Zeus, inquiet de leur force, les coupa en deux. Depuis, chaque moitié cherche l'autre."
+        }
+      ]
+    },
+    {
+      "name": "Philo · Aristote",
+      "description": "L'élève qui osa contredire Platon, et qui voulut tout classer.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quel futur conquérant eut Aristote pour professeur ?",
+          "answer": "Alexandre le Grand",
+          "wrong": [
+            "Hannibal de Carthage",
+            "Périclès l'Athénien",
+            "Jules César"
+          ],
+          "hint": "Un jeune prince de Macédoine.",
+          "explanation": "Aristote fut l'élève de Platon pendant vingt ans, puis le précepteur d'Alexandre. Ensuite, il ouvrit sa propre école, le Lycée."
+        },
+        {
+          "type": "classic",
+          "question": "Sur quoi Aristote est-il en désaccord avec Platon ?",
+          "answer": "Pour lui, la forme est dans les choses, pas dans un autre monde",
+          "wrong": [
+            "Pour lui, les choses n'existent pas, tout est dans nos rêves",
+            "Pour lui, on ne peut rien connaître du monde qu'on voit",
+            "Pour lui, seuls les dieux peuvent connaître la vérité"
+          ],
+          "hint": "Lui, il étudie les poissons, les plantes et les poulets.",
+          "explanation": "Inutile d'inventer un cheval parfait dans le ciel. Pour savoir ce qu'est un cheval, il faut regarder des chevaux."
+        },
+        {
+          "type": "classic",
+          "question": "Sur la fresque L'École d'Athènes, de Raphaël, que fait Platon ?",
+          "answer": "Il montre le ciel du doigt",
+          "wrong": [
+            "Il montre le sol de la main",
+            "Il écrit sur ses genoux",
+            "Il dort sur les marches"
+          ],
+          "hint": "Son monde préféré n'est pas en bas.",
+          "explanation": "Au centre, Platon pointe le ciel, le monde des Idées. À côté, Aristote tend la main vers la terre, le monde qu'on observe."
+        },
+        {
+          "type": "classic",
+          "question": "Tous les hommes sont mortels, Socrate est un homme : que peut-on en conclure ?",
+          "answer": "Socrate est mortel",
+          "wrong": [
+            "Tous les hommes sont Socrate",
+            "Socrate est mort jeune",
+            "Tous les mortels sont des hommes"
+          ],
+          "hint": "Aristote appelle ce raisonnement un syllogisme.",
+          "explanation": "Si les deux premières phrases sont vraies, la conclusion l'est forcément. Aristote a fait de ce mécanisme une science : la logique."
+        },
+        {
+          "type": "classic",
+          "question": "Pour Aristote, le courage se trouve entre deux défauts. Lesquels ?",
+          "answer": "La lâcheté et la témérité",
+          "wrong": [
+            "La paresse et la colère",
+            "La faiblesse et la bonté",
+            "La peur et la tristesse"
+          ],
+          "hint": "Trop peu, ou beaucoup trop.",
+          "explanation": "Le lâche fuit tout, le téméraire fonce sans réfléchir. Le courageux a peur, mais juste ce qu'il faut. C'est le juste milieu."
+        },
+        {
+          "type": "classic",
+          "question": "Comment devient-on courageux, ou généreux, d'après Aristote ?",
+          "answer": "En s'y exerçant, jusqu'à en avoir l'habitude",
+          "wrong": [
+            "En naissant avec ce caractère, ou alors jamais",
+            "En lisant de bons livres de morale",
+            "En attendant d'avoir un certain âge"
+          ],
+          "hint": "Comme on apprend à jouer de la guitare.",
+          "explanation": "On devient juste en faisant des actions justes. La vertu n'est pas un don : c'est une habitude qui s'entraîne."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est, pour Aristote, le but de toute vie humaine ?",
+          "answer": "Le bonheur",
+          "wrong": [
+            "La gloire",
+            "La richesse",
+            "L'obéissance"
+          ],
+          "hint": "On cherche tout le reste pour l'obtenir, et lui pour lui-même.",
+          "explanation": "On veut de l'argent pour acheter, acheter pour être bien… et être bien pour rien d'autre. Au bout de la chaîne, il y a le bonheur."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire Aristote quand il appelle l'homme un « animal politique » ?",
+          "answer": "Il est fait pour vivre avec d'autres, dans une cité",
+          "wrong": [
+            "Il veut toujours commander, et être le chef des autres",
+            "Il ment et triche dès qu'il y gagne",
+            "Il vaut moins que les autres animaux"
+          ],
+          "hint": "Politique vient de polis, la cité.",
+          "explanation": "Sans les autres, pas de langage, pas de justice, pas d'amitié. Celui qui vit sans cité, dit-il, est une bête ou un dieu."
+        },
+        {
+          "type": "classic",
+          "question": "Aristote distingue plusieurs causes. Quelle est la « cause finale » d'un couteau ?",
+          "answer": "Couper",
+          "wrong": [
+            "Le métal",
+            "Le forgeron",
+            "Sa forme pointue"
+          ],
+          "hint": "Demande-toi : c'est fait pour quoi ?",
+          "explanation": "La cause finale, c'est le but. Les autres causes disent en quoi c'est fait, par qui, et sous quelle forme."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est l'amitié la plus solide, selon Aristote ?",
+          "answer": "Celle où l'on aime l'autre pour ce qu'il est",
+          "wrong": [
+            "Celle où chacun rend service à l'autre",
+            "Celle où l'on s'amuse le plus ensemble",
+            "Celle où l'on se connaît depuis la petite enfance"
+          ],
+          "hint": "Les deux autres sortes s'arrêtent quand l'intérêt ou le plaisir s'arrête.",
+          "explanation": "Il distingue l'amitié utile, l'amitié agréable, et la vraie. Seule la vraie résiste, parce qu'elle ne dépend pas de ce qu'on en tire."
+        }
+      ]
+    },
+    {
+      "name": "Philo · Diogène et Épicure",
+      "description": "Vivre avec presque rien, ou goûter les plaisirs simples ?",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Où dormait Diogène, le plus célèbre des cyniques ?",
+          "answer": "Dans une grande jarre",
+          "wrong": [
+            "Dans un temple",
+            "Dans un arbre",
+            "Dans une vieille barque"
+          ],
+          "hint": "On dit souvent « un tonneau », mais les Grecs n'en avaient pas.",
+          "explanation": "Il vivait dehors, avec un manteau et un bâton, pour prouver qu'on a besoin de presque rien pour être libre."
+        },
+        {
+          "type": "classic",
+          "question": "Alexandre le Grand offre à Diogène tout ce qu'il désire. Que répond Diogène ?",
+          "answer": "« Ôte-toi de mon soleil »",
+          "wrong": [
+            "« Donne-moi un royaume »",
+            "« Je voudrais ton cheval »",
+            "« Offre-moi un repas »"
+          ],
+          "hint": "Il prenait un bain de lumière, et l'homme le plus puissant du monde lui faisait de l'ombre.",
+          "explanation": "L'homme qui a tout ne peut rien donner à celui qui ne veut rien. Alexandre aurait dit : « Si je n'étais Alexandre, je voudrais être Diogène. »"
+        },
+        {
+          "type": "classic",
+          "question": "Que cherchait Diogène, en plein jour, une lanterne allumée à la main ?",
+          "answer": "Un homme",
+          "wrong": [
+            "La sortie",
+            "Son bol",
+            "De l'argent"
+          ],
+          "hint": "La place était pourtant pleine de monde.",
+          "explanation": "« Je cherche un homme », disait-il en éclairant les passants. Autrement dit : un être humain digne de ce nom, il n'en voyait pas."
+        },
+        {
+          "type": "classic",
+          "question": "D'où vient le mot « cynique », qui désigne les amis de Diogène ?",
+          "answer": "Du mot grec qui veut dire « chien »",
+          "wrong": [
+            "Du nom de leur premier maître",
+            "Du nom d'une île grecque",
+            "Du mot grec qui veut dire « colère »"
+          ],
+          "hint": "On retrouve la même racine dans « cynophile ».",
+          "explanation": "On les traitait de chiens, parce qu'ils vivaient dehors et sans gêne. Ils ont gardé l'insulte et en ont fait leur drapeau."
+        },
+        {
+          "type": "classic",
+          "question": "Que recherche Épicure ?",
+          "answer": "Un plaisir calme : ne pas souffrir et ne pas s'inquiéter",
+          "wrong": [
+            "Le plus de plaisirs possible, tout de suite et sans compter",
+            "La souffrance, parce qu'elle rend plus fort",
+            "La gloire, parce qu'elle dure après la mort"
+          ],
+          "hint": "Du pain, de l'eau et des amis lui suffisaient.",
+          "explanation": "On l'imagine en train de festoyer. En réalité, il conseille des plaisirs simples, qui ne coûtent rien et ne se paient pas le lendemain."
+        },
+        {
+          "type": "classic",
+          "question": "Lequel de ces désirs Épicure juge-t-il naturel et nécessaire ?",
+          "answer": "Boire quand on a soif",
+          "wrong": [
+            "Devenir célèbre",
+            "Vivre dans un palais",
+            "Manger du homard"
+          ],
+          "hint": "Sans lui, on ne vit pas.",
+          "explanation": "Il trie les désirs en trois tas : nécessaires, naturels mais pas nécessaires, et vides. Les derniers n'ont pas de fond."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi, d'après Épicure, ne faut-il pas craindre la mort ?",
+          "answer": "Quand elle est là, nous n'y sommes plus",
+          "wrong": [
+            "Les dieux nous en protègent, si on les prie",
+            "On revit ensuite dans un autre corps",
+            "Elle n'arrive qu'aux gens imprudents"
+          ],
+          "hint": "Tant que nous sommes là, elle n'y est pas.",
+          "explanation": "Pour souffrir, il faut sentir. Or la mort est la fin de toute sensation. On ne la rencontre donc jamais, dit-il."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'avait de surprenant l'école d'Épicure, le Jardin ?",
+          "answer": "Elle accueillait aussi des femmes et des esclaves",
+          "wrong": [
+            "On devait y garder le silence cinq ans",
+            "On n'y entrait que si l'on était très bon géomètre",
+            "Elle se trouvait sur un bateau, en mer"
+          ],
+          "hint": "À l'époque, presque toutes les portes leur étaient fermées.",
+          "explanation": "Dans un vrai jardin, aux portes d'Athènes, on cultivait des légumes, on discutait et on vivait entre amis."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « ataraxie », le but de plusieurs écoles grecques ?",
+          "answer": "L'absence de trouble",
+          "wrong": [
+            "L'absence d'argent",
+            "L'amour des dieux",
+            "L'envie de tout apprendre"
+          ],
+          "hint": "Imagine la mer, un jour sans vent.",
+          "explanation": "C'est la tranquillité de l'âme. Épicuriens, stoïciens et sceptiques la cherchent tous, chacun par son chemin."
+        }
+      ]
+    },
+    {
+      "name": "Philo · Stoïciens et sceptiques",
+      "description": "Un esclave, un empereur et des gens qui doutent de tout.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "D'où vient le nom des stoïciens ?",
+          "answer": "Du portique où ils enseignaient",
+          "wrong": [
+            "Du mot grec qui veut dire « pierre »",
+            "Du nom de leur fondateur",
+            "D'une montagne de Grèce"
+          ],
+          "hint": "En grec, stoa.",
+          "explanation": "Zénon de Kition donnait ses leçons sous une galerie couverte d'Athènes, la Stoa. Le nom est resté."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la première chose à trier, pour un stoïcien ?",
+          "answer": "Ce qui dépend de moi et ce qui n'en dépend pas",
+          "wrong": [
+            "Ce qui me plaît beaucoup et ce qui ne me plaît pas",
+            "Ce qui est cher et ce qui est gratuit",
+            "Ce qui est ancien et ce qui est nouveau"
+          ],
+          "hint": "La pluie, non. Prendre ton parapluie, oui.",
+          "explanation": "Mes choix et mes jugements dépendent de moi. Le temps qu'il fait, l'avis des autres et le passé, non. Mets ta force là où elle sert."
+        },
+        {
+          "type": "classic",
+          "question": "D'après Épictète, qu'est-ce qui nous trouble vraiment ?",
+          "answer": "Nos jugements sur les choses",
+          "wrong": [
+            "Les choses elles-mêmes",
+            "Le destin et la colère des dieux",
+            "Le manque de sommeil"
+          ],
+          "hint": "Le même orage réjouit le jardinier et désole les mariés.",
+          "explanation": "« Ce qui trouble les hommes, ce ne sont pas les choses, mais les jugements qu'ils portent sur les choses. » On peut travailler sur un jugement."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'ont de surprenant les deux grands stoïciens Épictète et Marc Aurèle ?",
+          "answer": "L'un fut esclave, l'autre empereur",
+          "wrong": [
+            "Ils étaient frères jumeaux",
+            "Ils se détestaient et se combattirent",
+            "Ils avaient tous deux moins de vingt ans"
+          ],
+          "hint": "Tout en bas et tout en haut de la société romaine.",
+          "explanation": "La même philosophie servait à tenir le coup dans les chaînes et sur le trône. Marc Aurèle avait lu Épictète et l'admirait."
+        },
+        {
+          "type": "classic",
+          "question": "Pour qui l'empereur Marc Aurèle écrivait-il ses Pensées ?",
+          "answer": "Pour lui-même",
+          "wrong": [
+            "Pour le Sénat",
+            "Pour ses soldats",
+            "Pour son fils"
+          ],
+          "hint": "C'est une sorte de carnet, tenu en partie pendant ses campagnes militaires.",
+          "explanation": "Il s'y donne des conseils et se fait des reproches. Le livre n'était sans doute pas fait pour être publié."
+        },
+        {
+          "type": "classic",
+          "question": "Sénèque dit que nous n'avons pas trop peu de temps. Quel est le problème, alors ?",
+          "answer": "Nous en gaspillons beaucoup",
+          "wrong": [
+            "Nous travaillons trop peu",
+            "Nous dormons beaucoup trop",
+            "Nous le comptons trop bien"
+          ],
+          "hint": "Il écrivait ça sans avoir jamais vu un téléphone.",
+          "explanation": "« Ce n'est pas que nous ayons peu de temps, c'est que nous en perdons beaucoup. » La vie est assez longue, si on sait l'employer."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi les premiers stoïciens comparaient-ils l'homme face au destin ?",
+          "answer": "À un chien attaché à une charrette",
+          "wrong": [
+            "À un roi assis devant son armée",
+            "À un poisson pris dans un filet",
+            "À un acteur qui a oublié son texte"
+          ],
+          "hint": "Soit il trotte avec elle, soit il est traîné.",
+          "explanation": "La charrette avance de toute façon. Le chien peut suivre de bon cœur ou se faire tirer : c'est sa seule liberté."
+        },
+        {
+          "type": "classic",
+          "question": "Que conseillent les sceptiques, comme Pyrrhon ?",
+          "answer": "De suspendre son jugement",
+          "wrong": [
+            "De croire les plus savants",
+            "De voter à main levée",
+            "De se fier à son instinct"
+          ],
+          "hint": "Pour chaque argument, ils en trouvent un autre qui dit le contraire.",
+          "explanation": "Puisqu'on peut défendre le pour et le contre, n'affirmons rien. Et voilà qu'en cessant de trancher, on se sent plus calme."
+        },
+        {
+          "type": "classic",
+          "question": "Qui était Hypatie, tuée par une foule à Alexandrie en 415 ?",
+          "answer": "Une philosophe et mathématicienne réputée",
+          "wrong": [
+            "Une reine d'Égypte, sœur de Cléopâtre",
+            "Une prêtresse qui rendait des oracles au temple",
+            "Une poétesse, amie de Socrate"
+          ],
+          "hint": "On venait de loin pour suivre ses leçons.",
+          "explanation": "Elle enseignait Platon, les maths et l'astronomie. Elle fut prise dans une lutte de pouvoir entre le préfet et l'évêque de la ville."
+        }
+      ]
+    },
+    {
+      "name": "Philo · Les sages d'Asie",
+      "description": "Pendant ce temps, en Inde et en Chine : Bouddha, Confucius et Lao-tseu.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "D'après la tradition, qui était le Bouddha avant de chercher la sagesse ?",
+          "answer": "Un prince, protégé dans son palais",
+          "wrong": [
+            "Un mendiant, né au bord du Gange",
+            "Un guerrier, fatigué des batailles",
+            "Un marchand, ruiné par un naufrage"
+          ],
+          "hint": "Son père voulait lui cacher la souffrance du monde.",
+          "explanation": "Siddhartha sort un jour et croise un vieillard, un malade et un mort. Il quitte tout pour comprendre la souffrance."
+        },
+        {
+          "type": "classic",
+          "question": "D'où vient la souffrance, selon le Bouddha ?",
+          "answer": "De notre soif de garder et de posséder",
+          "wrong": [
+            "De la méchanceté naturelle des autres hommes",
+            "De la colère des dieux oubliés",
+            "Du manque d'argent et de confort"
+          ],
+          "hint": "On s'accroche à ce qui passe.",
+          "explanation": "Tout change et tout finit. Si je m'accroche, je souffre. Apprendre à lâcher prise, c'est le chemin vers la paix."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que la « voie du milieu » du Bouddha ?",
+          "answer": "Ni le luxe, ni les privations extrêmes",
+          "wrong": [
+            "Une route entre l'Inde et la Chine",
+            "Ne jamais donner son avis à personne",
+            "Partager tous ses biens en deux"
+          ],
+          "hint": "Il avait essayé le palais, puis le jeûne à en mourir.",
+          "explanation": "Une corde de luth trop tendue casse, trop lâche elle ne sonne pas. La sagesse est entre les deux."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle règle Confucius donne-t-il pour toute la vie ?",
+          "answer": "Ne fais pas aux autres ce que tu ne voudrais pas subir",
+          "wrong": [
+            "Fais aux autres ce qu'ils t'ont fait en premier",
+            "Ne compte jamais que sur toi-même et sur ta propre famille",
+            "Obéis au plus fort, quoi qu'il te demande"
+          ],
+          "hint": "On l'appelle souvent la règle d'or.",
+          "explanation": "Un disciple demandait un seul mot à suivre toute sa vie. Confucius répondit : la réciprocité. Se mettre à la place de l'autre."
+        },
+        {
+          "type": "classic",
+          "question": "Pour Confucius, qu'est-ce qui rend une société harmonieuse ?",
+          "answer": "Que chacun tienne bien son rôle envers les autres",
+          "wrong": [
+            "Que chacun vive seul, sans dépendre de personne",
+            "Que les lois soient très dures et les peines lourdes",
+            "Que tout le monde possède exactement la même chose"
+          ],
+          "hint": "Un père agit en père, un souverain en souverain.",
+          "explanation": "Respect, politesse, étude : tout commence par nos relations proches. Un bon chef gouverne d'abord par l'exemple."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « Tao », ou « Dao », en chinois ?",
+          "answer": "La voie",
+          "wrong": [
+            "La force",
+            "Le vide",
+            "Le dragon"
+          ],
+          "hint": "On le trouve aussi dans judo, où « do » a le même sens.",
+          "explanation": "Le Tao est le cours naturel des choses, qu'on ne peut pas enfermer dans des mots. Le sage s'y accorde, comme un nageur avec le courant."
+        },
+        {
+          "type": "classic",
+          "question": "Que conseille le « non-agir » des taoïstes ?",
+          "answer": "Agir sans forcer, comme l'eau",
+          "wrong": [
+            "Rester au lit toute la journée",
+            "Laisser les autres tout décider",
+            "Ne jamais parler à personne"
+          ],
+          "hint": "Elle est souple, et pourtant elle use la pierre.",
+          "explanation": "Il ne s'agit pas de ne rien faire, mais de suivre le mouvement des choses au lieu de se battre contre."
+        },
+        {
+          "type": "classic",
+          "question": "Tchouang-tseu rêve qu'il est un papillon. Que se demande-t-il au réveil ?",
+          "answer": "Suis-je un papillon qui rêve d'être un homme ?",
+          "wrong": [
+            "Pourquoi les papillons vivent-ils si peu ?",
+            "Quel dieu a bien pu m'envoyer un si beau rêve ?",
+            "Comment pourrais-je apprendre à voler ?"
+          ],
+          "hint": "Et si on retournait la question ?",
+          "explanation": "Pendant le rêve, il était tout à fait papillon. Alors comment savoir quel côté est le vrai ?"
+        },
+        {
+          "type": "classic",
+          "question": "« Un voyage de mille lieues commence par un pas » : d'où vient cette phrase ?",
+          "answer": "Du livre attribué à Lao-tseu",
+          "wrong": [
+            "Des lettres de Sénèque",
+            "De la bouche d'Alexandre le Grand",
+            "Des fables de La Fontaine"
+          ],
+          "hint": "D'un « vieux maître », en Chine.",
+          "explanation": "Elle est dans le Tao te king. Les grandes choses commencent petites : un arbre énorme est né d'une pousse fine comme un cheveu."
+        },
+        {
+          "type": "classic",
+          "question": "Que montre la fable indienne des aveugles et de l'éléphant ?",
+          "answer": "Chacun ne touche qu'une partie de la vérité",
+          "wrong": [
+            "Il ne faut jamais approcher un animal sauvage",
+            "Les plus âgés ont toujours raison",
+            "La force compte plus que l'intelligence"
+          ],
+          "hint": "L'un tient la trompe et dit : « C'est un serpent ! »",
+          "explanation": "Celui qui touche la patte parle d'un arbre, celui qui touche l'oreille, d'un éventail. Ils se disputent, et tous ont un peu raison."
+        }
+      ]
+    },
+    {
+      "name": "Philo · Le Moyen Âge",
+      "description": "Croire et raisonner à la fois : mille ans de penseurs juifs, chrétiens et musulmans.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quelle grande question occupe les philosophes du Moyen Âge ?",
+          "answer": "Comment accorder la foi et la raison",
+          "wrong": [
+            "Comment faire tourner les machines",
+            "Comment voter dans une grande cité",
+            "Comment voyager un jour jusqu'aux étoiles"
+          ],
+          "hint": "Ils ont un livre sacré d'un côté, et Aristote de l'autre.",
+          "explanation": "Juifs, chrétiens et musulmans partagent la même question : ce que dit ma religion et ce que dit ma raison peuvent-ils se contredire ?"
+        },
+        {
+          "type": "classic",
+          "question": "« Si personne ne me le demande, je le sais ; si je veux l'expliquer, je ne le sais plus. » De quoi parle Augustin ?",
+          "answer": "Du temps",
+          "wrong": [
+            "De l'amour",
+            "Du bonheur",
+            "De Dieu"
+          ],
+          "hint": "Il passe pendant que tu lis cette question.",
+          "explanation": "Le passé n'est plus, le futur n'est pas encore, et le présent file aussitôt. Alors, qu'est-ce que le temps ?"
+        },
+        {
+          "type": "classic",
+          "question": "Par qui l'Europe latine a-t-elle redécouvert une grande partie d'Aristote ?",
+          "answer": "Par les savants de langue arabe",
+          "wrong": [
+            "Par les marins vikings, sur leurs drakkars",
+            "Par les moines venus de Chine",
+            "Par les soldats romains"
+          ],
+          "hint": "On le lisait à Bagdad et à Cordoue.",
+          "explanation": "Traduits en arabe et commentés pendant des siècles, ses livres passent en latin aux douzième et treizième siècles, surtout en Espagne et en Sicile."
+        },
+        {
+          "type": "classic",
+          "question": "Avicenne imagine un homme flottant dans le vide, sans rien sentir. Que veut-il montrer ?",
+          "answer": "Il saurait quand même qu'il existe",
+          "wrong": [
+            "Il finirait par avoir vraiment très peur",
+            "Il ne pourrait plus respirer",
+            "Il oublierait qui il est"
+          ],
+          "hint": "Pas de vue, pas de toucher, pas de bruit. Que reste-t-il ?",
+          "explanation": "Sans corps à sentir, il aurait encore conscience de lui-même. L'âme n'est donc pas la même chose que le corps, conclut-il."
+        },
+        {
+          "type": "classic",
+          "question": "Quel point commun ont Averroès, le musulman, et Maïmonide, le juif ?",
+          "answer": "Ils sont nés à Cordoue, et admiraient Aristote",
+          "wrong": [
+            "Ils sont devenus rois, et ont brûlé Aristote",
+            "Ils ont vécu à Paris, et ne lisaient que la Bible",
+            "Ils étaient jumeaux, et se partageaient les livres"
+          ],
+          "hint": "Une ville d'Andalousie, brillante au douzième siècle.",
+          "explanation": "Averroès, juge et médecin, commente Aristote. Maïmonide, médecin lui aussi, écrit le Guide des égarés, pour ceux qui hésitent entre foi et raison."
+        },
+        {
+          "type": "classic",
+          "question": "Que cherche à faire Thomas d'Aquin avec ses « cinq voies » ?",
+          "answer": "Montrer par la raison que Dieu existe",
+          "wrong": [
+            "Relier Paris à Rome par cinq routes",
+            "Classer les cinq sens par importance",
+            "Résumer la Bible en cinq phrases"
+          ],
+          "hint": "Il part du monde qu'on observe, à la manière d'Aristote.",
+          "explanation": "Tout ce qui bouge a été mis en mouvement. Il faut bien, dit-il, un premier moteur. C'est la première des cinq voies."
+        },
+        {
+          "type": "classic",
+          "question": "Comment Anselme veut-il prouver l'existence de Dieu ?",
+          "answer": "En partant de la seule idée de Dieu",
+          "wrong": [
+            "En comptant les miracles",
+            "En observant le mouvement des étoiles",
+            "En interrogeant les saints"
+          ],
+          "hint": "Il n'a même pas besoin de regarder par la fenêtre.",
+          "explanation": "Dieu est ce dont on ne peut rien penser de plus grand. Or exister, dit-il, est plus grand que n'exister que dans l'esprit. Donc il existe."
+        },
+        {
+          "type": "classic",
+          "question": "Que conseille le « rasoir d'Ockham » ?",
+          "answer": "De préférer l'explication la plus simple",
+          "wrong": [
+            "De couper les discussions trop longues",
+            "De se méfier des savants trop bien rasés",
+            "De ne garder que les livres sacrés"
+          ],
+          "hint": "Il coupe tout ce qui ne sert à rien.",
+          "explanation": "Si deux explications marchent aussi bien, garde celle qui suppose le moins de choses."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'arrive-t-il à l'âne de Buridan, placé entre deux tas de foin identiques ?",
+          "answer": "Il meurt de faim, faute de pouvoir choisir",
+          "wrong": [
+            "Il mange les deux, et tombe malade",
+            "Il les partage avec un autre âne",
+            "Il s'enfuit au galop, effrayé par ce choix"
+          ],
+          "hint": "Aucune raison d'aller à gauche plutôt qu'à droite.",
+          "explanation": "Si l'on n'agit que pour une bonne raison, et que les deux côtés se valent, plus moyen de bouger. L'histoire interroge notre liberté."
+        },
+        {
+          "type": "classic",
+          "question": "Que défend Christine de Pizan dans La Cité des dames, en 1405 ?",
+          "answer": "Les femmes valent les hommes, exemples à l'appui",
+          "wrong": [
+            "Les villes devraient être plus propres et plus sûres",
+            "Les dames ne devraient jamais quitter la cour",
+            "Les reines devraient se marier plus jeunes"
+          ],
+          "hint": "Elle en avait assez de lire partout que son sexe était inférieur.",
+          "explanation": "Elle bâtit une ville imaginaire, peuplée de femmes savantes, courageuses ou justes. Chaque exemple est une pierre du mur."
+        }
+      ]
+    },
+    {
+      "name": "Philo · La Renaissance",
+      "description": "Montaigne, Machiavel et les autres : l'être humain au centre.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Que veut dire « humanisme », à la Renaissance ?",
+          "answer": "Remettre l'être humain et les textes antiques au centre",
+          "wrong": [
+            "Aider les pauvres et soigner les malades dans la rue",
+            "Refuser toute religion et fermer les églises du pays",
+            "Remplacer les livres par des portraits et des statues"
+          ],
+          "hint": "On relit Platon en grec, et on croit très fort à l'éducation.",
+          "explanation": "Les humanistes retrouvent les textes grecs et latins, et pensent que l'homme peut se construire lui-même par l'étude."
+        },
+        {
+          "type": "classic",
+          "question": "Dans l'Éloge de la folie, d'Érasme, qui prend la parole ?",
+          "answer": "La Folie elle-même",
+          "wrong": [
+            "Un roi devenu fou",
+            "Un médecin",
+            "Le diable en personne"
+          ],
+          "hint": "Elle se vante de rendre les gens heureux.",
+          "explanation": "Déguisée en Folie, la critique peut tout dire : elle se moque des savants, des princes et des hommes d'Église."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « utopie », le mot inventé par Thomas More en 1516 ?",
+          "answer": "Un lieu qui n'existe nulle part",
+          "wrong": [
+            "Une ville très ancienne",
+            "Un trésor bien caché",
+            "Un rêve qu'on fait tout éveillé"
+          ],
+          "hint": "En grec : « u » pour la négation, « topos » pour le lieu.",
+          "explanation": "C'est le nom d'une île imaginaire, sans argent ni propriété privée. En la décrivant, More critique l'Angleterre de son temps."
+        },
+        {
+          "type": "classic",
+          "question": "Pour un prince qui doit choisir, que vaut-il mieux, selon Machiavel ?",
+          "answer": "Être craint plutôt qu'aimé, mais sans être haï",
+          "wrong": [
+            "Être aimé plutôt que craint, à n'importe quel prix",
+            "N'être ni craint ni aimé, et rester inconnu",
+            "Être haï de tous, pour décourager les ennemis"
+          ],
+          "hint": "L'idéal serait les deux, mais c'est difficile.",
+          "explanation": "Les gens trahissent plus vite celui qu'ils aiment que celui qu'ils craignent, dit-il. Mais la haine, elle, fait tomber les princes."
+        },
+        {
+          "type": "classic",
+          "question": "« La fin justifie les moyens » : Machiavel a-t-il écrit cette phrase ?",
+          "answer": "Non, elle résume sa pensée, en la simplifiant",
+          "wrong": [
+            "Oui, c'est la toute première phrase du Prince",
+            "Oui, dans une lettre envoyée au pape",
+            "Non, elle est de Napoléon, en exil"
+          ],
+          "hint": "Dans Le Prince, il dit plutôt qu'on juge les actions sur leur résultat.",
+          "explanation": "La formule n'est pas dans son livre. Il y écrit que, chez les princes, on regarde le résultat. C'est une observation, plus qu'une permission."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le sujet principal des Essais de Montaigne ?",
+          "answer": "Lui-même",
+          "wrong": [
+            "Les rois de France",
+            "Les plantes de son jardin",
+            "Les batailles antiques"
+          ],
+          "hint": "Il annonce au lecteur : « Je suis moi-même la matière de mon livre. »",
+          "explanation": "Il parle de ses goûts, de ses peurs et de ses maladies. En se regardant honnêtement, il décrit tout le monde."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la devise de Montaigne ?",
+          "answer": "« Que sais-je ? »",
+          "wrong": [
+            "« Je sais tout »",
+            "« À quoi bon ? »",
+            "« Moi d'abord »"
+          ],
+          "hint": "Une célèbre collection de petits livres porte ce nom.",
+          "explanation": "C'est le doute des sceptiques, mis sous forme de question. Même « je ne sais pas » aurait été trop affirmatif."
+        },
+        {
+          "type": "classic",
+          "question": "Que pense Montaigne de ceux qu'on appelle « barbares » ?",
+          "answer": "Chacun appelle ainsi ce qui n'est pas de chez lui",
+          "wrong": [
+            "Il faut les instruire, au besoin par la force",
+            "Ils n'ont ni loi, ni morale, ni langage",
+            "Ils n'existent que dans les vieux récits de voyage"
+          ],
+          "hint": "Il en parle dans un chapitre intitulé « Des cannibales ».",
+          "explanation": "Il compare les peuples du Brésil et les Européens, qui torturent au nom de Dieu. Qui est le plus cruel ?"
+        },
+        {
+          "type": "classic",
+          "question": "D'où vient la force d'un tyran, selon Étienne de La Boétie ?",
+          "answer": "Du peuple qui accepte de lui obéir",
+          "wrong": [
+            "Du nombre de ses soldats et de ses canons",
+            "De sa naissance dans une famille noble",
+            "De la protection que lui donne le ciel"
+          ],
+          "hint": "Il est seul, et eux sont des millions.",
+          "explanation": "« Soyez résolus de ne servir plus, et vous voilà libres. » Il ne s'agit même pas de l'attaquer : il suffit de ne plus le porter."
+        },
+        {
+          "type": "classic",
+          "question": "« Parce que c'était lui, parce que c'était moi. » De quoi parle Montaigne ?",
+          "answer": "De son amitié avec La Boétie",
+          "wrong": [
+            "De son mariage",
+            "De sa dispute avec le roi",
+            "De la naissance de sa première fille"
+          ],
+          "hint": "Son ami est mort jeune, et il ne s'en est jamais remis.",
+          "explanation": "On lui demandait pourquoi il l'aimait tant. Il ne trouve aucune raison précise : c'était lui, voilà tout."
+        }
+      ]
+    },
+    {
+      "name": "Philo · Descartes",
+      "description": "Douter de tout, une bonne fois, pour trouver enfin quelque chose de sûr.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Pourquoi Descartes décide-t-il de douter de tout ?",
+          "answer": "Pour trouver une certitude vraiment solide",
+          "wrong": [
+            "Pour embêter tous ses anciens professeurs",
+            "Pour prouver que rien n'existe",
+            "Parce qu'il était triste et découragé"
+          ],
+          "hint": "On vide le panier pour enlever les pommes pourries.",
+          "explanation": "Il a appris beaucoup de choses fausses. Il renverse donc tout, et ne remettra que ce qui résiste au doute."
+        },
+        {
+          "type": "classic",
+          "question": "Quel argument Descartes tire-t-il des rêves ?",
+          "answer": "Rien ne prouve que je ne rêve pas en ce moment",
+          "wrong": [
+            "Les rêves annoncent souvent ce qui va arriver",
+            "On réfléchit bien mieux la nuit que le jour",
+            "Seuls les enfants croient encore à leurs rêves"
+          ],
+          "hint": "Souviens-toi du papillon de Tchouang-tseu.",
+          "explanation": "En rêve, il s'est cru assis près du feu alors qu'il était au lit. Les sens peuvent donc tromper complètement."
+        },
+        {
+          "type": "classic",
+          "question": "Qui est le « malin génie » de Descartes ?",
+          "answer": "Un trompeur imaginaire, qui fausserait toutes ses pensées",
+          "wrong": [
+            "Un rival jaloux, qui lui aurait volé ses manuscrits",
+            "Un petit robot parlant, qu'il aurait construit en Hollande",
+            "Un élève trop doué, qui le contredisait sans cesse"
+          ],
+          "hint": "Il l'invente exprès, pour pousser le doute à fond.",
+          "explanation": "Et si un être très puissant s'amusait à me tromper, même quand je compte ? Si une idée résiste à ça, elle est sûre."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la première certitude qui résiste au doute ?",
+          "answer": "Tant que je pense, j'existe",
+          "wrong": [
+            "Deux et deux font quatre",
+            "Le monde qui m'entoure est réel",
+            "Mon corps est bien à moi"
+          ],
+          "hint": "Pour être trompé, il faut bien être quelque chose.",
+          "explanation": "Je peux douter de tout, sauf du fait que je suis en train de douter. Douter, c'est penser. « Je pense, donc je suis. »"
+        },
+        {
+          "type": "classic",
+          "question": "Que montre à Descartes un morceau de cire qui fond près du feu ?",
+          "answer": "C'est l'esprit, et non les sens, qui reconnaît la cire",
+          "wrong": [
+            "La chaleur fait disparaître toute chose pour de bon",
+            "Les abeilles raisonnent mieux que les hommes",
+            "Rien ne peut changer sans perdre son nom"
+          ],
+          "hint": "Odeur, couleur, forme, dureté : tout a changé. Et pourtant…",
+          "explanation": "Tous les renseignements des sens ont changé, et nous disons quand même que c'est la même cire. C'est donc l'esprit qui juge."
+        },
+        {
+          "type": "classic",
+          "question": "Comment Descartes voit-il l'âme et le corps ?",
+          "answer": "Comme deux choses de nature différente",
+          "wrong": [
+            "Comme une seule et même chose, sans partie",
+            "Comme deux illusions",
+            "Comme deux animaux ennemis"
+          ],
+          "hint": "L'un pense, l'autre occupe de la place.",
+          "explanation": "L'âme pense et n'a ni taille ni poids. Le corps a une taille et un poids, et ne pense pas. C'est ce qu'on appelle le dualisme."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle question gênante Élisabeth de Bohême pose-t-elle à Descartes en 1643 ?",
+          "answer": "Comment une âme sans matière peut-elle bouger un corps ?",
+          "wrong": [
+            "Pourquoi écrit-il ses livres dans une langue si vulgaire ?",
+            "Comment peut-on être heureux sans posséder de royaume ?",
+            "Pourquoi refuse-t-il de croire aux miracles de l'Église ?"
+          ],
+          "hint": "Pour pousser une chaise, il faut bien la toucher.",
+          "explanation": "La princesse a 24 ans et met le doigt sur le point faible. Descartes répond plusieurs fois, sans vraiment la convaincre."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi Descartes écrit-il le Discours de la méthode en français, et non en latin ?",
+          "answer": "Pour que tout le monde puisse le lire",
+          "wrong": [
+            "Parce qu'il ne savait pas le latin",
+            "Parce que le roi de France l'y avait obligé",
+            "Pour échapper à la censure du pape"
+          ],
+          "hint": "« Le bon sens est la chose du monde la mieux partagée. »",
+          "explanation": "Le latin était la langue des savants. En français, même ceux qui n'avaient pas fait d'études, et notamment les femmes, pouvaient suivre."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi Descartes compare-t-il les animaux ?",
+          "answer": "À des machines, comme des horloges",
+          "wrong": [
+            "À des enfants, qui grandiront un jour",
+            "À des anges, tombés sur terre",
+            "À des plantes, qui marchent"
+          ],
+          "hint": "Des rouages, des ressorts, et personne à l'intérieur.",
+          "explanation": "Pour lui, un animal n'a pas de pensée : il réagit, comme un automate. L'idée a été très critiquée."
+        },
+        {
+          "type": "classic",
+          "question": "Où Descartes est-il mort, en 1650 ?",
+          "answer": "À Stockholm, chez la reine Christine",
+          "wrong": [
+            "À Paris, dans un duel d'escrime",
+            "À Rome, dans une des prisons du pape",
+            "À Amsterdam, en tombant d'un pont"
+          ],
+          "hint": "Il y faisait très froid, et la reine se levait très tôt.",
+          "explanation": "La reine de Suède voulait ses leçons à cinq heures du matin. Lui, qui aimait rester au lit, prit froid et mourut d'une pneumonie."
+        }
+      ]
+    },
+    {
+      "name": "Philo · Spinoza, Pascal et Leibniz",
+      "description": "Une pierre qui se croit libre, un roseau qui pense, et le meilleur des mondes.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "De quel travail manuel vivait Spinoza ?",
+          "answer": "Il polissait des lentilles de verre",
+          "wrong": [
+            "Il réparait des horloges de clocher",
+            "Il peignait des portraits de marchands",
+            "Il fabriquait des tonneaux de bière"
+          ],
+          "hint": "Elles servaient aux lunettes et aux microscopes.",
+          "explanation": "Exclu de la communauté juive d'Amsterdam à 23 ans pour ses idées, il vécut simplement et refusa un poste de professeur, pour rester libre."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire Spinoza par « Dieu, c'est-à-dire la Nature » ?",
+          "answer": "Dieu n'est pas au-dessus du monde, il est tout ce qui existe",
+          "wrong": [
+            "Dieu a créé la Nature en six jours, puis s'est reposé",
+            "Dieu n'aime que les plantes, les bêtes sauvages et les rivières",
+            "Dieu a quitté le monde et n'y reviendra plus jamais"
+          ],
+          "hint": "Pas de roi assis sur un nuage.",
+          "explanation": "Il n'y a qu'une seule réalité. Nous en sommes des morceaux, comme les vagues sont des morceaux de la mer."
+        },
+        {
+          "type": "classic",
+          "question": "Une pierre lancée, si elle pensait, se croirait libre. Que veut dire Spinoza ?",
+          "answer": "Nous nous croyons libres, car nous ignorons ce qui nous pousse",
+          "wrong": [
+            "Les pierres ont une âme, mais elles ne peuvent pas le dire",
+            "Il est inutile d'agir, puisque tout finit par retomber",
+            "On est toujours libre, à condition de le vouloir vraiment très fort"
+          ],
+          "hint": "Elle sent qu'elle avance, mais elle a oublié la main qui l'a jetée.",
+          "explanation": "On connaît ses envies, mais pas leurs causes. La vraie liberté commence quand on comprend ce qui nous fait agir."
+        },
+        {
+          "type": "classic",
+          "question": "D'après Spinoza, pourquoi trouvons-nous une chose bonne ?",
+          "answer": "Parce que nous la désirons",
+          "wrong": [
+            "Parce qu'elle est rare",
+            "Parce que Dieu l'ordonne",
+            "Parce qu'elle coûte cher"
+          ],
+          "hint": "Il retourne la phrase habituelle.",
+          "explanation": "On croit désirer une chose parce qu'elle est bonne. C'est l'inverse, dit-il : on la juge bonne parce qu'on la désire."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi Pascal dit-il que l'homme est un « roseau pensant » ?",
+          "answer": "Il est fragile, mais il a conscience de l'être",
+          "wrong": [
+            "Il plie toujours devant les plus forts",
+            "Il pousse mieux quand il est bien arrosé",
+            "Il est tout creux, et ne contient que du vent"
+          ],
+          "hint": "Une goutte d'eau suffit pour le tuer, et pourtant.",
+          "explanation": "L'univers peut nous écraser, mais il n'en sait rien. Nous, nous savons que nous mourons. Toute notre dignité est là."
+        },
+        {
+          "type": "classic",
+          "question": "D'où vient tout le malheur des hommes, selon Pascal ?",
+          "answer": "De ne pas savoir rester en repos dans une chambre",
+          "wrong": [
+            "De ne pas avoir assez à manger tous les jours",
+            "De ne pas croire ce que leurs parents leur disent",
+            "De ne pas oser quitter la maison où ils sont nés"
+          ],
+          "hint": "Que fais-tu quand tu attends le bus sans téléphone ?",
+          "explanation": "Dès qu'on s'arrête, on pense à sa condition. Alors on s'agite : la chasse, le jeu, la guerre. Pascal appelle ça le divertissement."
+        },
+        {
+          "type": "classic",
+          "question": "En quoi consiste le pari de Pascal ?",
+          "answer": "Miser sur Dieu : on a tout à gagner, presque rien à perdre",
+          "wrong": [
+            "Jouer aux dés pour savoir si Dieu existe vraiment ou non",
+            "Parier de l'argent sur la date exacte de la fin du monde",
+            "Promettre une fortune à qui prouvera que Dieu existe"
+          ],
+          "hint": "Il était aussi l'un des inventeurs du calcul des probabilités.",
+          "explanation": "Puisque la raison ne peut pas trancher, regardons les gains. Si Dieu existe, le croyant gagne l'infini. Sinon, il perd peu."
+        },
+        {
+          "type": "classic",
+          "question": "« Le cœur a ses raisons que la raison ne connaît point. » Que veut dire Pascal ?",
+          "answer": "On connaît certaines choses autrement que par le raisonnement",
+          "wrong": [
+            "Les amoureux ont toujours raison contre tout le monde",
+            "Il ne faut jamais réfléchir avant de prendre une grande décision",
+            "La raison est inutile, car le cœur calcule plus vite"
+          ],
+          "hint": "Comment sais-tu que tu ne rêves pas ? Tu ne l'as pas démontré.",
+          "explanation": "Le cœur, chez Pascal, est ce qui saisit d'un coup, sans démonstration : les premiers principes, l'espace, et surtout Dieu."
+        },
+        {
+          "type": "classic",
+          "question": "Quel personnage de Voltaire se moque du « meilleur des mondes possibles » de Leibniz ?",
+          "answer": "Pangloss, dans Candide",
+          "wrong": [
+            "Harpagon, dans L'Avare",
+            "Zadig, à Babylone",
+            "Micromégas, le géant"
+          ],
+          "hint": "Il trouve que tout va très bien, même au milieu des catastrophes.",
+          "explanation": "Leibniz pense que Dieu, parfait, a forcément choisi le meilleur monde possible. Après le tremblement de terre de Lisbonne, Voltaire en rit jaune."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle question vertigineuse pose Leibniz ?",
+          "answer": "Pourquoi y a-t-il quelque chose plutôt que rien ?",
+          "wrong": [
+            "Combien d'anges tiennent sur une tête d'épingle ?",
+            "Qui est arrivé en premier, l'œuf ou la poule ?",
+            "Combien de temps faut-il pour compter jusqu'à l'infini ?"
+          ],
+          "hint": "Car le néant, ajoute-t-il, serait plus simple.",
+          "explanation": "Rien n'arrive sans raison, pense-t-il. Il doit donc y avoir une raison au fait que le monde existe."
+        }
+      ]
+    },
+    {
+      "name": "Philo · Locke, Berkeley et Hume",
+      "description": "Tout ce que nous savons vient-il de l'expérience ?",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Que pense un empiriste ?",
+          "answer": "Toute connaissance vient de l'expérience",
+          "wrong": [
+            "Toute connaissance vient des livres",
+            "La raison suffit pour tout savoir",
+            "On naît en sachant déjà tout l'essentiel"
+          ],
+          "hint": "Voir, toucher, goûter, entendre.",
+          "explanation": "Rien dans l'esprit qui ne soit d'abord passé par les sens. Les rationalistes, comme Descartes, pensent au contraire que certaines idées sont en nous dès le départ."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi Locke compare-t-il l'esprit d'un nouveau-né ?",
+          "answer": "À une feuille blanche",
+          "wrong": [
+            "À un livre déjà écrit",
+            "À une chambre en désordre",
+            "À une graine de chêne"
+          ],
+          "hint": "L'expérience viendra écrire dessus.",
+          "explanation": "Pour Locke, il n'y a pas d'idées innées. Tout s'écrit peu à peu, par les sens, puis par la réflexion."
+        },
+        {
+          "type": "classic",
+          "question": "Un aveugle de naissance se met à voir. Que demande le problème de Molyneux ?",
+          "answer": "Reconnaîtrait-il à l'œil un cube et une boule, sans toucher ?",
+          "wrong": [
+            "Trouverait-il le monde plus beau ou plus laid qu'avant ?",
+            "Se souviendrait-il des couleurs vues dans ses rêves ?",
+            "Pourrait-il apprendre à lire aussi vite qu'un enfant ?"
+          ],
+          "hint": "Il connaissait déjà très bien les deux, avec ses mains.",
+          "explanation": "Locke répondait non : il faut apprendre à relier ce qu'on voit et ce qu'on touche."
+        },
+        {
+          "type": "classic",
+          "question": "Pour Locke, qu'est-ce qui fait que tu es la même personne qu'à cinq ans ?",
+          "answer": "La mémoire que tu en as",
+          "wrong": [
+            "Ton corps et ton visage",
+            "Ton prénom",
+            "Ta famille et tes amis"
+          ],
+          "hint": "Presque toutes tes cellules ont changé, depuis.",
+          "explanation": "Il imagine l'esprit d'un prince passant dans le corps d'un savetier. Où est le prince ? Là où sont ses souvenirs."
+        },
+        {
+          "type": "classic",
+          "question": "« Être, c'est être perçu. » Que veut dire Berkeley ?",
+          "answer": "Une chose n'existe que pour un esprit qui la perçoit",
+          "wrong": [
+            "Il faut être vu et connu de tous pour réussir sa vie",
+            "Ce qui est caché est toujours dangereux",
+            "On ne se connaît que dans un miroir"
+          ],
+          "hint": "As-tu déjà vu une pomme que personne ne voit ?",
+          "explanation": "Une pomme, c'est une couleur, un goût, un toucher. Enlève tout ça : que reste-t-il ? Rien, répond Berkeley."
+        },
+        {
+          "type": "classic",
+          "question": "Une bille en frappe une autre, qui part. Que voit-on vraiment, selon Hume ?",
+          "answer": "Un mouvement, puis un autre, mais jamais le lien",
+          "wrong": [
+            "Une force invisible qui passe de l'une à l'autre",
+            "La preuve que tout a été réglé d'avance par Dieu",
+            "Une illusion, car les billes ne bougent pas"
+          ],
+          "hint": "Tu vois « avant » et « après ». Vois-tu « à cause de » ?",
+          "explanation": "La cause n'est pas visible. On a vu cent fois la seconde suivre la première, et l'esprit s'est habitué à l'attendre."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi croyons-nous que le soleil se lèvera demain, d'après Hume ?",
+          "answer": "Par habitude",
+          "wrong": [
+            "Par calcul",
+            "Par politesse",
+            "Par instinct de survie"
+          ],
+          "hint": "Une dinde est nourrie chaque matin. Que croit-elle, la veille de Noël ?",
+          "explanation": "Il s'est toujours levé, donc on l'attend. Mais « jusqu'ici » ne prouve jamais « toujours »."
+        },
+        {
+          "type": "classic",
+          "question": "Que trouve Hume quand il cherche son « moi » ?",
+          "answer": "Un défilé de perceptions, et personne derrière",
+          "wrong": [
+            "Une petite flamme intérieure, qui ne s'éteint jamais",
+            "Un prince caché dans une tour de verre",
+            "La même âme immortelle que Descartes"
+          ],
+          "hint": "Chaud, froid, joie, un souvenir, une démangeaison…",
+          "explanation": "Il tombe toujours sur une sensation ou une idée, jamais sur un « moi » tout nu. Le moi serait un paquet de perceptions."
+        },
+        {
+          "type": "classic",
+          "question": "« Ça s'est toujours fait, donc c'est bien. » Quelle faute Hume aide-t-il à voir ?",
+          "answer": "Passer de ce qui est à ce qui doit être",
+          "wrong": [
+            "Confondre ce qu'on rêve et ce qu'on voit",
+            "Croire une personne trop célèbre",
+            "Utiliser des mots trop compliqués"
+          ],
+          "hint": "Un fait d'un côté, une valeur de l'autre.",
+          "explanation": "D'une description, on ne peut pas tirer un devoir sans ajouter quelque chose. Il faut dire quoi, et le défendre."
+        }
+      ]
+    },
+    {
+      "name": "Philo · Les Lumières",
+      "description": "Le dix-huitième siècle rallume la lumière : raison, liberté, tolérance.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Pourquoi parle-t-on du siècle des « Lumières » ?",
+          "answer": "La raison devait éclairer les esprits",
+          "wrong": [
+            "On venait d'inventer l'ampoule",
+            "Louis XIV se faisait appeler Soleil",
+            "Les villes furent illuminées la nuit"
+          ],
+          "hint": "En face, l'ombre de l'ignorance et des préjugés.",
+          "explanation": "Au dix-huitième siècle, des penseurs de toute l'Europe veulent que chacun puisse juger par lui-même, sans se soumettre par habitude."
+        },
+        {
+          "type": "classic",
+          "question": "Quel énorme livre Diderot et d'Alembert ont-ils dirigé ?",
+          "answer": "L'Encyclopédie",
+          "wrong": [
+            "Le Code civil",
+            "La Bible de Paris",
+            "Le Tour du monde"
+          ],
+          "hint": "Tous les savoirs et tous les métiers, par ordre alphabétique.",
+          "explanation": "Dix-sept volumes de textes et onze de planches, plusieurs fois interdits. Le but : changer la façon commune de penser."
+        },
+        {
+          "type": "classic",
+          "question": "Pour Hobbes, comment vivraient les hommes sans État ?",
+          "answer": "Dans la guerre de chacun contre chacun",
+          "wrong": [
+            "Dans la paix, et le partage de toute chose",
+            "Seuls, comme des ours heureux",
+            "En petites familles sans conflit"
+          ],
+          "hint": "Pour lui, la peur est notre première conseillère.",
+          "explanation": "Sans personne pour faire respecter les règles, chacun craint tous les autres. On échange donc un peu de liberté contre la sécurité."
+        },
+        {
+          "type": "classic",
+          "question": "Pour Rousseau, qu'est-ce qui a rendu les hommes mauvais ?",
+          "answer": "La société et la propriété",
+          "wrong": [
+            "Leur nature profonde",
+            "Le péché d'Adam",
+            "Le climat, la faim et la peur"
+          ],
+          "hint": "Au départ, l'homme n'est pas méchant.",
+          "explanation": "« L'homme est né libre, et partout il est dans les fers. » La comparaison, la richesse et l'orgueil nous ont abîmés."
+        },
+        {
+          "type": "classic",
+          "question": "Dans le contrat social de Rousseau, comment peut-on obéir et rester libre ?",
+          "answer": "En obéissant à la loi qu'on s'est donnée ensemble",
+          "wrong": [
+            "En choisissant un roi sage et très bien conseillé",
+            "En vivant à l'écart des villes et des tribunaux",
+            "En désobéissant discrètement chaque fois qu'on peut"
+          ],
+          "hint": "Le peuple écrit lui-même la règle du jeu.",
+          "explanation": "Si chacun participe à la loi, personne n'obéit à un maître. On obéit à la volonté générale, donc aussi à soi-même."
+        },
+        {
+          "type": "classic",
+          "question": "Que faut-il faire, selon Montesquieu, pour éviter les abus de pouvoir ?",
+          "answer": "Séparer les pouvoirs, pour qu'ils s'arrêtent l'un l'autre",
+          "wrong": [
+            "Donner tous les pouvoirs au plus sage du royaume",
+            "Supprimer toutes les lois, et compter sur la bonté des gens",
+            "Changer de roi tous les ans, par tirage au sort"
+          ],
+          "hint": "Faire la loi, l'appliquer, juger.",
+          "explanation": "« Tout homme qui a du pouvoir est porté à en abuser. » Il faut donc que celui qui fait les lois ne soit pas celui qui juge."
+        },
+        {
+          "type": "classic",
+          "question": "« Je ne suis pas d'accord avec vous, mais je me battrai pour que vous puissiez le dire. » Est-ce de Voltaire ?",
+          "answer": "Non, d'une biographe anglaise, en 1906",
+          "wrong": [
+            "Oui, dans son roman Candide, en 1759",
+            "Oui, dans une lettre au roi de Prusse",
+            "Non, c'est de Victor Hugo, en exil"
+          ],
+          "hint": "Evelyn Beatrice Hall résumait son attitude.",
+          "explanation": "La phrase apparaît dans un livre sur les amis de Voltaire. Elle dit bien son esprit, mais il ne l'a jamais écrite."
+        },
+        {
+          "type": "classic",
+          "question": "Pour quelle cause Voltaire se bat-il dans l'affaire Calas ?",
+          "answer": "La tolérance religieuse",
+          "wrong": [
+            "La fin des impôts injustes",
+            "Le droit de vote",
+            "La gratuité de l'école"
+          ],
+          "hint": "Jean Calas était protestant, dans une France catholique.",
+          "explanation": "Accusé sans preuve d'avoir tué son fils, Calas est exécuté à Toulouse en 1762. Voltaire remue l'Europe et obtient qu'on reconnaisse son innocence."
+        },
+        {
+          "type": "classic",
+          "question": "Que réclame Olympe de Gouges en 1791 ?",
+          "answer": "Les mêmes droits pour les femmes",
+          "wrong": [
+            "Le retour du roi et de la cour à Versailles",
+            "Une armée formée de femmes",
+            "Le mariage dès quinze ans"
+          ],
+          "hint": "Elle réécrit, au féminin, un texte célèbre de 1789.",
+          "explanation": "« La femme a le droit de monter sur l'échafaud ; elle doit avoir également celui de monter à la tribune. »"
+        },
+        {
+          "type": "classic",
+          "question": "Qu'a fait Émilie du Châtelet pour la science ?",
+          "answer": "Elle a traduit et commenté Newton en français",
+          "wrong": [
+            "Elle a découvert la planète Uranus au télescope",
+            "Elle a construit la première machine à vapeur",
+            "Elle a inventé le mètre et le kilogramme"
+          ],
+          "hint": "Il fallait savoir le latin, et beaucoup de maths.",
+          "explanation": "Sa traduction, publiée en 1759, dix ans après sa mort, reste aujourd'hui la traduction française de référence."
+        }
+      ]
+    },
+    {
+      "name": "Philo · Kant",
+      "description": "Un professeur très ponctuel, qui a changé notre idée du monde et du devoir.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Kant dit que notre esprit porte comme des lunettes. Quelle est son idée ?",
+          "answer": "Nous voyons le monde tel que notre esprit le met en forme",
+          "wrong": [
+            "Nous voyons le monde tel qu'il est, si nos yeux sont bons",
+            "Nous devrions tous porter les mêmes idées sur le nez",
+            "Nous ne voyons rien du tout, car le monde n'existe pas"
+          ],
+          "hint": "Avec des verres bleus qu'on ne peut pas enlever, tout paraît bleu.",
+          "explanation": "Le temps, l'espace et la causalité sont dans nos lunettes. Le monde sans elles, la « chose en soi », nous échappe."
+        },
+        {
+          "type": "classic",
+          "question": "Comment Kant met-il d'accord rationalistes et empiristes ?",
+          "answer": "Il faut à la fois les sens et l'esprit pour connaître",
+          "wrong": [
+            "Il faut oublier les deux, et se fier à son cœur",
+            "Les rationalistes ont raison le matin seulement",
+            "Il faut voter, et suivre toujours l'avis de la majorité"
+          ],
+          "hint": "Les ingrédients d'un côté, la recette de l'autre.",
+          "explanation": "Sans les sens, la pensée est vide. Sans la pensée, les sens sont aveugles. Hume, dit-il, l'a réveillé de son « sommeil dogmatique »."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle question se poser avant d'agir, selon Kant ?",
+          "answer": "Et si tout le monde faisait pareil ?",
+          "wrong": [
+            "Et si quelqu'un me voyait ?",
+            "Et si ça me rapportait plus tard ?",
+            "Et si mes amis étaient d'accord ?"
+          ],
+          "hint": "Agis comme si ta règle devenait une loi pour tous.",
+          "explanation": "Si ta règle s'écroule dès que tous la suivent, elle est mauvaise. Kant appelle ce test l'impératif catégorique."
+        },
+        {
+          "type": "classic",
+          "question": "Que ne doit-on jamais faire d'une personne, pour Kant ?",
+          "answer": "La traiter seulement comme un moyen",
+          "wrong": [
+            "Lui donner un conseil",
+            "La contredire en public",
+            "Lui demander de l'aide sans la payer"
+          ],
+          "hint": "Une chose a un prix. Une personne a une dignité.",
+          "explanation": "On se rend tous des services. Mais l'autre a aussi ses propres buts : on ne peut pas s'en servir comme d'un outil."
+        },
+        {
+          "type": "classic",
+          "question": "Un marchand rend la bonne monnaie, uniquement pour garder ses clients. Qu'en dit Kant ?",
+          "answer": "C'est honnête, mais sans valeur morale",
+          "wrong": [
+            "C'est du vol, malgré les apparences",
+            "C'est le plus haut degré de toute vertu",
+            "C'est mal, car il gagne de l'argent"
+          ],
+          "hint": "Regarde pourquoi il le fait, pas seulement ce qu'il fait.",
+          "explanation": "Son geste est conforme au devoir, mais il est fait par intérêt. Une action morale, c'est celle qu'on fait parce qu'elle est juste."
+        },
+        {
+          "type": "classic",
+          "question": "Un assassin te demande où se cache ton ami. Pour Kant, peux-tu mentir ?",
+          "answer": "Non, jamais",
+          "wrong": [
+            "Oui, sans hésiter",
+            "Oui, mais une seule fois",
+            "Seulement s'il est armé"
+          ],
+          "hint": "Même là ? Même là. C'est l'une de ses positions les plus discutées.",
+          "explanation": "Si on s'autorise une exception, dit-il, la parole ne vaut plus rien. L'écrivain Benjamin Constant lui répondit que c'était intenable."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est, selon Kant, la devise des Lumières ?",
+          "answer": "« Aie le courage de penser par toi-même ! »",
+          "wrong": [
+            "« Obéis d'abord, tu comprendras ensuite ! »",
+            "« Travaille beaucoup, et parle peu ! »",
+            "« Rends à chacun ce qui lui est dû ! »"
+          ],
+          "hint": "En latin : sapere aude.",
+          "explanation": "Beaucoup restent mineurs toute leur vie : ils laissent un livre, un prêtre ou un médecin penser à leur place. C'est confortable."
+        },
+        {
+          "type": "classic",
+          "question": "Quelles deux choses remplissent Kant d'admiration ?",
+          "answer": "Le ciel étoilé au-dessus de lui et la loi morale en lui",
+          "wrong": [
+            "La mer du Nord en hiver et le chant des baleines",
+            "Les machines à vapeur et les ponts de sa ville",
+            "Les victoires du roi Frédéric II et la musique de Jean-Sébastien Bach"
+          ],
+          "hint": "L'une le rend minuscule, l'autre le grandit.",
+          "explanation": "Sous les étoiles, je ne suis qu'un grain de poussière. Mais je suis capable de choisir le bien, et cela me donne une valeur infinie."
+        },
+        {
+          "type": "classic",
+          "question": "On raconte que les voisins de Kant réglaient leur montre sur sa promenade. Est-ce vrai ?",
+          "answer": "Sans doute une légende, mais il était très ponctuel",
+          "wrong": [
+            "Oui, et la mairie lui a offert une horloge en or",
+            "Oui, c'est écrit dans son testament, chez le notaire",
+            "Non, Kant détestait marcher et ne sortait jamais"
+          ],
+          "hint": "L'histoire vient surtout d'un poète qui ne l'a jamais connu.",
+          "explanation": "Heinrich Heine l'a rendue célèbre. On dit aussi qu'il n'oublia sa promenade que pour lire l'Émile, de Rousseau. Là encore, prudence."
+        }
+      ]
+    },
+    {
+      "name": "Philo · Hegel et Marx",
+      "description": "Une chouette, un maître, un serviteur, et l'histoire qui avance.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "« La chouette de Minerve ne prend son envol qu'au crépuscule. » Que veut dire Hegel ?",
+          "answer": "La philosophie comprend une époque quand elle s'achève",
+          "wrong": [
+            "Les philosophes travaillent mieux une fois la nuit tombée",
+            "La sagesse est réservée aux gens qui vivent très vieux",
+            "La nuit fait peur à ceux qui n'ont pas la conscience nette"
+          ],
+          "hint": "Minerve est la déesse de la sagesse, et l'oiseau est son compagnon.",
+          "explanation": "On ne voit le sens d'une journée que le soir. Pour Hegel, la philosophie arrive toujours après, pour comprendre ce qui s'est passé."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que la dialectique, chez Hegel ?",
+          "answer": "Un progrès qui naît d'une opposition dépassée",
+          "wrong": [
+            "Un débat où le plus bruyant finit par l'emporter",
+            "Une liste de toutes les idées fausses",
+            "Un retour sans fin au point de départ"
+          ],
+          "hint": "Le bouton disparaît quand la fleur éclôt, et la fleur quand vient le fruit.",
+          "explanation": "Une idée rencontre son contraire. De leur conflit sort quelque chose de nouveau, qui garde une part de chacun."
+        },
+        {
+          "type": "classic",
+          "question": "Dans le récit du maître et du serviteur, qui finit par progresser, selon Hegel ?",
+          "answer": "Le serviteur, parce qu'il travaille",
+          "wrong": [
+            "Le maître, parce qu'il commande",
+            "Aucun des deux, ils s'entretuent",
+            "Le maître, parce qu'il a du temps"
+          ],
+          "hint": "L'un consomme, l'autre apprend à transformer le monde.",
+          "explanation": "Le maître dépend du serviteur pour tout. Le serviteur, en travaillant, apprend, transforme les choses et prend conscience de sa valeur."
+        },
+        {
+          "type": "classic",
+          "question": "Vers quoi l'histoire humaine avance-t-elle, d'après Hegel ?",
+          "answer": "Vers plus de liberté",
+          "wrong": [
+            "Vers un grand vide",
+            "Vers l'âge de pierre",
+            "Vers un seul grand roi"
+          ],
+          "hint": "D'abord un seul l'était, puis quelques-uns, puis tous.",
+          "explanation": "Dans les vieux empires, un seul homme est libre. En Grèce, quelques-uns. Aujourd'hui, on sait que tous doivent l'être."
+        },
+        {
+          "type": "classic",
+          "question": "Pour Marx, qu'est-ce qui fait avancer l'histoire ?",
+          "answer": "La lutte entre les classes sociales",
+          "wrong": [
+            "Les idées de quelques génies",
+            "La volonté des dieux et des rois",
+            "Les découvertes des grands explorateurs"
+          ],
+          "hint": "Maîtres et esclaves, seigneurs et paysans, patrons et ouvriers.",
+          "explanation": "Ce ne sont pas d'abord les idées qui mènent le monde, dit-il, mais la façon dont on produit et dont on partage les richesses."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que l'aliénation d'un ouvrier, selon Marx ?",
+          "answer": "Il devient étranger à ce qu'il fabrique",
+          "wrong": [
+            "Il devient fou à cause du bruit",
+            "Il refuse de travailler avec les autres",
+            "Il préfère les machines aux humains"
+          ],
+          "hint": "Il fait mille fois le même geste, pour un objet qui n'est pas à lui.",
+          "explanation": "L'artisan se reconnaît dans son œuvre. L'ouvrier à la chaîne ne décide de rien, et ce qu'il produit lui échappe."
+        },
+        {
+          "type": "classic",
+          "question": "« L'opium du peuple » : que dit Marx de la religion ?",
+          "answer": "Elle apaise une souffrance, sans en guérir la cause",
+          "wrong": [
+            "Elle est vendue très cher par des marchands malhonnêtes",
+            "Elle endort les enfants pendant la messe",
+            "Elle rend les gens violents et dangereux"
+          ],
+          "hint": "À son époque, ce produit était un antidouleur courant.",
+          "explanation": "Il l'appelle aussi « le soupir de la créature opprimée ». Pour lui, il faut supprimer la misère, et ce besoin de consolation disparaîtra."
+        },
+        {
+          "type": "classic",
+          "question": "Que reproche Marx aux philosophes d'avant lui ?",
+          "answer": "D'avoir interprété le monde, au lieu de le transformer",
+          "wrong": [
+            "D'avoir écrit dans des langues que personne ne lit",
+            "D'avoir oublié de parler des dieux, des héros et des rois",
+            "D'avoir trop voyagé, et pas assez réfléchi"
+          ],
+          "hint": "La phrase est gravée sur sa tombe, à Londres.",
+          "explanation": "« Les philosophes n'ont fait qu'interpréter le monde de diverses manières ; ce qui importe, c'est de le transformer. »"
+        }
+      ]
+    },
+    {
+      "name": "Philo · Schopenhauer, Kierkegaard et Nietzsche",
+      "description": "Trois solitaires qui parlent de la vie, pas des systèmes.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Entre quoi la vie oscille-t-elle comme un pendule, d'après Schopenhauer ?",
+          "answer": "La souffrance et l'ennui",
+          "wrong": [
+            "La joie et la fête",
+            "Le jour et la nuit",
+            "Le grand amour et la haine"
+          ],
+          "hint": "Il n'était pas connu pour son optimisme.",
+          "explanation": "Tant qu'on désire, on souffre du manque. Dès qu'on obtient, on s'ennuie. Et le désir suivant arrive."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi les porcs-épics de Schopenhauer cherchent-ils la bonne distance ?",
+          "answer": "Trop loin ils ont froid, trop près ils se piquent",
+          "wrong": [
+            "Ils se cachent d'un renard qui les suit partout",
+            "Ils se disputent un morceau de pain gelé",
+            "Ils jouent à cache-cache dans la neige"
+          ],
+          "hint": "C'est l'hiver, et ils aimeraient bien se réchauffer.",
+          "explanation": "C'est nous : nous avons besoin des autres, et les autres nous agacent. La politesse, dit-il, est cette distance juste."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le problème de la vie, selon Kierkegaard ?",
+          "answer": "On la comprend en regardant en arrière, mais on la vit en avant",
+          "wrong": [
+            "On la vit en arrière, mais on la raconte toujours en avant",
+            "On la comprend trop tôt, et elle n'a plus rien de surprenant",
+            "On la partage avec les autres, alors qu'elle n'est qu'à nous"
+          ],
+          "hint": "Il l'écrit dans son journal, en 1843.",
+          "explanation": "Impossible d'attendre d'avoir compris pour vivre. Il faut choisir sans savoir, et le sens ne vient qu'ensuite."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi Kierkegaard compare-t-il l'angoisse ?",
+          "answer": "Au vertige de la liberté",
+          "wrong": [
+            "À une maladie contagieuse",
+            "Au froid de l'hiver danois",
+            "À une dette jamais payée"
+          ],
+          "hint": "Tu l'as peut-être ressenti tout en haut d'un plongeoir.",
+          "explanation": "La peur a un objet : un chien, un orage. L'angoisse n'en a pas. Elle vient de tout ce que je pourrais faire."
+        },
+        {
+          "type": "classic",
+          "question": "Pour Kierkegaard, que demande la foi ?",
+          "answer": "Un saut, que la raison ne peut pas faire à notre place",
+          "wrong": [
+            "Une preuve, que les savants finiront par trouver",
+            "Une habitude, qu'on prend enfant en allant à l'église",
+            "Un héritage, que nos parents nous laissent"
+          ],
+          "hint": "Au bord, il n'y a pas de pont.",
+          "explanation": "On ne croit pas parce qu'on a démontré. On s'engage, seul, avec un risque. Sinon, dit-il, ce n'est pas de la foi, c'est du savoir."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « Dieu est mort », chez Nietzsche ?",
+          "answer": "Les vieilles valeurs ne tiennent plus toutes seules",
+          "wrong": [
+            "Il a assisté à l'enterrement d'un dieu grec",
+            "Il a prouvé, par un calcul, que Dieu n'a jamais existé",
+            "Il fête la victoire d'une autre religion"
+          ],
+          "hint": "Un fou le crie sur la place du marché, une lanterne à la main.",
+          "explanation": "En Europe, Dieu ne soutient plus la morale comme avant. Nietzsche n'est pas seulement joyeux : que va-t-on mettre à la place ?"
+        },
+        {
+          "type": "classic",
+          "question": "Quelle question pose « l'éternel retour » de Nietzsche ?",
+          "answer": "Voudrais-tu revivre cette même vie, à l'infini ?",
+          "wrong": [
+            "Voudrais-tu revenir dans le corps d'un animal ?",
+            "Voudrais-tu retourner vivre dans l'Antiquité ?",
+            "Voudrais-tu connaître la date de ta mort ?"
+          ],
+          "hint": "Un démon te la pose, une nuit, dans ta plus grande solitude.",
+          "explanation": "Chaque joie, chaque peine, dans le même ordre, sans fin. Cette idée t'écrase, ou te réjouit ? C'est un test pour ta vie."
+        },
+        {
+          "type": "classic",
+          "question": "Qui a écrit : « Ce qui ne me tue pas me rend plus fort » ?",
+          "answer": "Nietzsche",
+          "wrong": [
+            "Napoléon",
+            "Sénèque",
+            "Spinoza"
+          ],
+          "hint": "On l'entend dans des chansons et dans des salles de sport.",
+          "explanation": "Elle vient du Crépuscule des idoles. Nietzsche, malade presque toute sa vie, savait de quoi il parlait."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi Nietzsche a-t-il été associé aux nazis, bien après sa mort ?",
+          "answer": "Sa sœur a arrangé ses textes et servi leur cause",
+          "wrong": [
+            "Il avait écrit lui-même le programme de leur parti",
+            "Il était un ami de jeunesse de leur chef",
+            "Il avait dirigé leur première armée"
+          ],
+          "hint": "Elle gérait ses archives, et il n'était plus en état de protester.",
+          "explanation": "Elisabeth, nationaliste et antisémite, publia des textes découpés à sa façon. Lui méprisait l'antisémitisme et le nationalisme."
+        }
+      ]
+    },
+    {
+      "name": "Philo · Darwin et Freud",
+      "description": "Et si nous n'étions pas ce que nous croyions être ?",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Comment fonctionne la sélection naturelle, selon Darwin ?",
+          "answer": "Les mieux adaptés à leur milieu ont plus de descendants",
+          "wrong": [
+            "Chaque animal choisit la forme qu'il voudrait avoir",
+            "Les plus gros et les plus forts mangent tous les autres",
+            "La nature suit un plan dessiné pour arriver à l'homme"
+          ],
+          "hint": "Un papillon couleur d'écorce se fait moins manger.",
+          "explanation": "De petites différences apparaissent au hasard. Celles qui aident à vivre et à se reproduire sont transmises. Avec du temps, l'espèce change."
+        },
+        {
+          "type": "classic",
+          "question": "L'homme descend-il du chimpanzé ?",
+          "answer": "Non, mais ils ont un ancêtre commun",
+          "wrong": [
+            "Non, il n'y a aucun lien entre eux",
+            "Oui, en ligne directe, depuis l'Afrique",
+            "Oui, mais depuis mille ans seulement"
+          ],
+          "hint": "Pense à des cousins, et non à un grand-père.",
+          "explanation": "Le chimpanzé est un cousin : nos lignées se sont séparées il y a environ six ou sept millions d'années."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi l'idée de Darwin bouscule-t-elle les philosophes ?",
+          "answer": "Des êtres très bien faits peuvent naître sans aucun plan",
+          "wrong": [
+            "Les animaux seraient en réalité plus vieux que la Terre",
+            "Les philosophes devraient tous devenir biologistes",
+            "Toutes les espèces auraient été créées le même jour"
+          ],
+          "hint": "Aristote voyait des buts partout.",
+          "explanation": "Un œil semble dessiné pour voir. Darwin montre comment il a pu se former peu à peu, sans dessinateur ni but fixé d'avance."
+        },
+        {
+          "type": "classic",
+          "question": "Peut-on conclure de Darwin que les forts ont le droit d'écraser les faibles ?",
+          "answer": "Non, décrire la nature ne dit pas ce qui est bien",
+          "wrong": [
+            "Oui, puisque c'est une loi démontrée par la science",
+            "Oui, mais seulement entre des espèces différentes",
+            "Non, car Darwin a finalement renié sa théorie"
+          ],
+          "hint": "Souviens-toi de Hume et de sa faute.",
+          "explanation": "Passer de « c'est ainsi » à « c'est bien » est une erreur. Et Darwin, lui, pensait que l'entraide avait compté dans notre réussite."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que l'inconscient, pour Freud ?",
+          "answer": "Une part de l'esprit qui agit sans qu'on le sache",
+          "wrong": [
+            "Un moment où l'on perd connaissance, après un choc",
+            "Une personne qui agit toujours sans réfléchir",
+            "Un organe caché sous le cerveau"
+          ],
+          "hint": "Des désirs et des souvenirs écartés, qui reviennent par la fenêtre.",
+          "explanation": "Des pensées gênantes sont repoussées hors de la conscience. Elles ne disparaissent pas : elles reviennent, déguisées."
+        },
+        {
+          "type": "classic",
+          "question": "« Le moi n'est pas maître dans sa propre maison. » Que veut dire Freud ?",
+          "answer": "Nous ne savons pas tout ce qui nous fait agir",
+          "wrong": [
+            "Nos invités finissent toujours par prendre trop de place",
+            "Nos parents décident de tout à notre place",
+            "Nous devrions déménager plus souvent"
+          ],
+          "hint": "Il y a du monde à la cave.",
+          "explanation": "On se croit aux commandes, mais des désirs inconnus de nous tiennent souvent le volant."
+        },
+        {
+          "type": "classic",
+          "question": "Entre le ça, qui veut tout, et le surmoi, qui interdit, quel est le rôle du moi ?",
+          "answer": "Il cherche un arrangement",
+          "wrong": [
+            "Il donne raison au ça",
+            "Il dort toute la journée",
+            "Il punit les deux autres"
+          ],
+          "hint": "Un peu comme un parent entre deux enfants qui hurlent.",
+          "explanation": "Le ça réclame, le surmoi gronde, et la réalité impose ses limites. Le moi négocie avec les trois."
+        },
+        {
+          "type": "classic",
+          "question": "Pour Freud, qu'est-ce qu'un lapsus ?",
+          "answer": "Un mot échappé, qui trahit une pensée cachée",
+          "wrong": [
+            "Un mot rare, qu'il faut chercher au dictionnaire",
+            "Un mensonge, préparé longtemps à l'avance",
+            "Un silence, quand on ne sait plus quoi dire"
+          ],
+          "hint": "Un président ouvre une réunion en déclarant : « La séance est levée. »",
+          "explanation": "L'exemple est chez Freud : cet homme n'avait aucune envie d'être là. La langue a fourché, et elle a dit la vérité."
+        },
+        {
+          "type": "classic",
+          "question": "Quel grand reproche fait-on à la théorie de Freud ?",
+          "answer": "On peut difficilement la mettre à l'épreuve",
+          "wrong": [
+            "Elle ne parle que des enfants",
+            "Elle est trop courte et trop simple",
+            "Elle a été écrite en secret par sa propre fille"
+          ],
+          "hint": "Que tu dises oui ou que tu dises non, elle a toujours raison.",
+          "explanation": "Tu es d'accord ? Freud a raison. Tu protestes ? C'est que tu refoules, donc il a raison. Aucune réponse ne peut la contredire."
+        }
+      ]
+    },
+    {
+      "name": "Philo · Sartre, Beauvoir et Camus",
+      "description": "La liberté, le regard des autres et une pierre à remonter.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "« L'existence précède l'essence. » Que veut dire Sartre ?",
+          "answer": "On existe d'abord, on se définit ensuite par ses actes",
+          "wrong": [
+            "On a une nature fixée dès la naissance, et on la suit",
+            "On existait déjà avant de naître, dans un autre monde",
+            "On ne devient quelqu'un que si les autres le décident"
+          ],
+          "hint": "Un coupe-papier, lui, a été pensé avant d'être fabriqué.",
+          "explanation": "L'objet a une fonction prévue d'avance. L'être humain, non : il arrive au monde, puis il se fait lui-même."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi sommes-nous « condamnés à être libres », selon Sartre ?",
+          "answer": "Même ne pas choisir est encore un choix",
+          "wrong": [
+            "Même en prison, on a toujours une fenêtre",
+            "Même les juges finissent par pardonner",
+            "Même les rois obéissent à quelqu'un"
+          ],
+          "hint": "Tu restes au lit ? Tu as choisi de rester au lit.",
+          "explanation": "On n'a pas demandé à naître. Mais une fois là, on est responsable de tout ce qu'on fait, sans excuse."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que la « mauvaise foi », chez Sartre ?",
+          "answer": "Se mentir à soi-même pour fuir sa liberté",
+          "wrong": [
+            "Tricher aux cartes contre ses amis",
+            "Croire à une religion sans jamais y réfléchir",
+            "Dire du mal des gens dans leur dos"
+          ],
+          "hint": "Son exemple : un garçon de café un peu trop garçon de café.",
+          "explanation": "Il joue si bien son rôle qu'il fait comme s'il n'était que ça. « Je n'ai pas le choix, c'est mon métier » : voilà le mensonge."
+        },
+        {
+          "type": "classic",
+          "question": "« L'enfer, c'est les autres. » Que voulait vraiment dire Sartre ?",
+          "answer": "Si nos rapports sont faussés, le regard des autres devient un enfer",
+          "wrong": [
+            "Il vaut mieux vivre seul, car les autres nous veulent toujours du mal",
+            "Les gens méchants iront en enfer, et les gens gentils au paradis",
+            "On est toujours puni par ceux que l'on a aimés dans sa jeunesse"
+          ],
+          "hint": "La phrase est dite par un personnage, enfermé avec deux autres.",
+          "explanation": "Elle vient de la pièce Huis clos. Sartre s'est plaint qu'on la comprenne de travers : il ne disait pas que toute relation est infernale."
+        },
+        {
+          "type": "classic",
+          "question": "Que fait Sartre quand on lui décerne le prix Nobel, en 1964 ?",
+          "answer": "Il le refuse",
+          "wrong": [
+            "Il le partage avec Camus",
+            "Il le revend aux enchères",
+            "Il le donne à Beauvoir"
+          ],
+          "hint": "Il ne voulait pas devenir une statue.",
+          "explanation": "Un écrivain, dit-il, doit refuser de se laisser transformer en institution. Il avait prévenu, mais sa lettre arriva trop tard."
+        },
+        {
+          "type": "classic",
+          "question": "« On ne naît pas femme : on le devient. » Que veut dire Beauvoir ?",
+          "answer": "C'est la société qui fabrique le rôle des femmes",
+          "wrong": [
+            "Les filles grandissent plus vite que les garçons",
+            "Il faut avoir des enfants pour être une femme",
+            "Toutes les petites filles rêvent d'être grandes"
+          ],
+          "hint": "On offre une poupée à l'une, un camion à l'autre.",
+          "explanation": "Dans Le Deuxième Sexe, en 1949, elle montre que la « nature féminine » est surtout une éducation, donc qu'on peut la changer."
+        },
+        {
+          "type": "classic",
+          "question": "D'où vient l'absurde, selon Camus ?",
+          "answer": "Nous cherchons un sens, et le monde se tait",
+          "wrong": [
+            "Nous rions trop, et le monde nous punit",
+            "Nous vieillissons, et le monde rajeunit",
+            "Nous parlons des langues beaucoup trop différentes"
+          ],
+          "hint": "Il faut être deux : une question, et un silence.",
+          "explanation": "Le monde n'est pas absurde tout seul, ni l'homme non plus. L'absurde naît de leur rencontre."
+        },
+        {
+          "type": "classic",
+          "question": "« Il faut imaginer Sisyphe heureux. » Pourquoi, d'après Camus ?",
+          "answer": "Il sait que c'est sans fin, et il fait de cet effort le sien",
+          "wrong": [
+            "Il a trouvé une ruse pour que la pierre reste enfin là-haut",
+            "Il sera libéré par les dieux après mille montées",
+            "Il a perdu la mémoire et croit que c'est un jeu"
+          ],
+          "hint": "Sa pierre redescend chaque fois. Lui aussi, mais les yeux ouverts.",
+          "explanation": "« La lutte elle-même vers les sommets suffit à remplir un cœur d'homme. » Son destin lui appartient."
+        },
+        {
+          "type": "classic",
+          "question": "À qui Camus écrit-il, peu après avoir reçu le prix Nobel, en 1957 ?",
+          "answer": "À son instituteur",
+          "wrong": [
+            "Au président",
+            "À son éditeur, à Paris",
+            "À Sartre"
+          ],
+          "hint": "Un certain monsieur Germain, à Alger.",
+          "explanation": "Son père était mort à la guerre, et sa mère faisait des ménages. Son maître d'école l'avait préparé gratuitement au concours des bourses."
+        }
+      ]
+    },
+    {
+      "name": "Philo · Arendt, Weil et leur siècle",
+      "description": "Penser après deux guerres : le mal, l'attention, la science et la justice.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qu'appelle Hannah Arendt « la banalité du mal » ?",
+          "answer": "Un mal immense peut venir de gens ordinaires qui ne pensent plus",
+          "wrong": [
+            "Le mal est si fréquent qu'il ne faut plus y faire attention",
+            "Le mal n'existe pas, il n'y a que des erreurs de jugement",
+            "Les criminels sont toujours des monstres, faciles à reconnaître"
+          ],
+          "hint": "Elle assistait au procès d'Eichmann, à Jérusalem, en 1961.",
+          "explanation": "Elle s'attendait à voir un monstre. Elle vit un fonctionnaire, qui parlait par clichés et disait avoir obéi aux ordres."
+        },
+        {
+          "type": "classic",
+          "question": "Où la philosophe Simone Weil est-elle allée travailler en 1934, pour comprendre ?",
+          "answer": "À l'usine",
+          "wrong": [
+            "À la mine d'or",
+            "Au Parlement",
+            "Dans un cirque"
+          ],
+          "hint": "Elle était pourtant professeure, et de santé fragile.",
+          "explanation": "Elle voulait connaître la condition ouvrière autrement que par les livres. Elle en sortit épuisée, et marquée pour toujours."
+        },
+        {
+          "type": "classic",
+          "question": "Pour Simone Weil, quelle est la forme la plus rare et la plus pure de la générosité ?",
+          "answer": "L'attention",
+          "wrong": [
+            "L'argent",
+            "Le pardon",
+            "Le silence"
+          ],
+          "hint": "Tu peux la donner sans dépenser un centime.",
+          "explanation": "Elle l'écrit en 1942 au poète Joë Bousquet, paralysé depuis la guerre. Écouter vraiment quelqu'un est un cadeau immense."
+        },
+        {
+          "type": "classic",
+          "question": "« Les limites de mon langage signifient les limites de mon monde. » Que veut dire Wittgenstein ?",
+          "answer": "Je ne peux penser clairement que ce que je peux dire",
+          "wrong": [
+            "Je devrais apprendre au moins trois langues étrangères",
+            "Je ne peux voyager que dans les pays dont je parle la langue",
+            "Je dois parler moins fort, pour ne déranger personne"
+          ],
+          "hint": "Sans le mot, la chose reste dans le brouillard.",
+          "explanation": "Pour lui, beaucoup de problèmes de philosophie viennent de mots mal employés. Et sur ce dont on ne peut parler, il faut se taire."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'ont en commun tous les jeux, selon Wittgenstein ?",
+          "answer": "Rien d'unique, juste un air de famille",
+          "wrong": [
+            "Des règles écrites par quelqu'un",
+            "Un gagnant, et toujours au moins un perdant",
+            "Des joueurs qui ont le même âge"
+          ],
+          "hint": "Les échecs, la marelle, le ballon contre un mur…",
+          "explanation": "Cherche une définition qui marche pour tous : tu n'y arriveras pas. Ils se ressemblent comme les cousins d'une même famille."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi reconnaît-on une théorie scientifique, selon Karl Popper ?",
+          "answer": "On peut imaginer un test qui la réfuterait",
+          "wrong": [
+            "Tous les savants du monde l'approuvent",
+            "Elle explique absolument tout, sans exception",
+            "Elle utilise beaucoup de mathématiques"
+          ],
+          "hint": "« Tous les cygnes sont blancs » : un seul cygne noir suffit.",
+          "explanation": "Mille cygnes blancs ne prouvent pas la règle, un seul noir la détruit. Une bonne théorie prend le risque d'avoir tort."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le paradoxe de la tolérance, d'après Popper ?",
+          "answer": "Tout tolérer, même l'intolérance, finit par tuer la tolérance",
+          "wrong": [
+            "Plus on est tolérant, et plus on se fait d'amis intolérants",
+            "Personne n'est tolérant, car chacun aime ses propres idées",
+            "Il faut interdire toutes les opinions pour avoir enfin la paix"
+          ],
+          "hint": "Que faire de celui qui veut faire taire tous les autres ?",
+          "explanation": "Une société ouverte doit pouvoir se défendre contre ceux qui veulent la détruire. D'abord par des arguments, dit-il, et par la force en dernier recours."
+        },
+        {
+          "type": "classic",
+          "question": "Dans le panoptique étudié par Michel Foucault, pourquoi les prisonniers se tiennent-ils bien ?",
+          "answer": "Ils peuvent être vus à tout moment, sans savoir quand",
+          "wrong": [
+            "Ils ont peur du noir, et la lumière reste allumée",
+            "Ils sont payés pour surveiller leurs voisins de cellule",
+            "Ils regardent des films qui leur font la morale"
+          ],
+          "hint": "Une tour au centre, des cellules tout autour.",
+          "explanation": "Dans le doute, chacun se surveille lui-même. Le pouvoir n'a même plus besoin d'un gardien dans la tour."
+        },
+        {
+          "type": "classic",
+          "question": "Que faut-il ignorer, selon John Rawls, pour choisir des règles justes ?",
+          "answer": "La place qu'on aura dans la société",
+          "wrong": [
+            "Les lois des pays voisins",
+            "L'avis de tous les philosophes anciens",
+            "Le nombre de citoyens"
+          ],
+          "hint": "Il appelle ça le « voile d'ignorance ».",
+          "explanation": "Imagine que tu écrives les règles avant de naître, sans savoir si tu seras riche ou pauvre, malade ou en forme. Tu serais très prudent."
+        },
+        {
+          "type": "classic",
+          "question": "Quel nouveau devoir propose Hans Jonas, en 1979 ?",
+          "answer": "Penser à ceux qui ne sont pas encore nés",
+          "wrong": [
+            "Partir vivre sur une autre planète",
+            "Arrêter toutes les machines du monde entier",
+            "Apprendre le latin à tous les enfants"
+          ],
+          "hint": "Nos actes portent maintenant très loin, dans l'espace et dans le temps.",
+          "explanation": "La technique nous donne un pouvoir jamais vu. Agis, dit-il, de façon qu'une vie vraiment humaine reste possible sur Terre."
+        }
+      ]
+    },
+    {
+      "name": "Philo · Expériences de pensée",
+      "description": "Un bateau, un tramway, un cerveau dans un bocal : le laboratoire du philosophe.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "On a changé, une à une, toutes les planches du bateau de Thésée. Quelle est la question ?",
+          "answer": "Est-ce encore le même bateau ?",
+          "wrong": [
+            "Combien de planches a-t-il fallu ?",
+            "Qui va payer la réparation ?",
+            "Thésée est-il arrivé à bon port ?"
+          ],
+          "hint": "Et si quelqu'un avait gardé les vieilles planches pour les remonter ailleurs ?",
+          "explanation": "Ce problème antique demande ce qui fait qu'une chose reste la même : sa matière, sa forme, ou son histoire ?"
+        },
+        {
+          "type": "classic",
+          "question": "Un tramway va tuer cinq personnes. Tu peux le dévier, il en tuera une. Que font la plupart des gens ?",
+          "answer": "Ils le dévient",
+          "wrong": [
+            "Ils ne touchent à rien",
+            "Ils ferment les yeux",
+            "Ils refusent le jeu"
+          ],
+          "hint": "Le problème a été posé par la philosophe Philippa Foot, en 1967.",
+          "explanation": "Dans une étude menée dans 42 pays, environ huit personnes sur dix choisissent de le dévier. Un mort leur paraît moins grave que cinq."
+        },
+        {
+          "type": "classic",
+          "question": "Même tramway, mais il faut pousser un homme du haut d'un pont pour l'arrêter. Qu'est-ce qui change ?",
+          "answer": "Beaucoup moins de gens l'acceptent",
+          "wrong": [
+            "Tout le monde l'accepte sans hésiter",
+            "Le nombre de morts devient plus élevé",
+            "Le tramway s'arrête cette fois tout seul"
+          ],
+          "hint": "Le calcul est le même : un pour cinq. Et pourtant.",
+          "explanation": "On se servirait de cet homme comme d'un frein. Dans la même étude, environ la moitié des gens acceptent, contre huit sur dix avant."
+        },
+        {
+          "type": "classic",
+          "question": "Que dit l'utilitarisme, la morale de Bentham et de Mill ?",
+          "answer": "Il faut chercher le plus grand bonheur du plus grand nombre",
+          "wrong": [
+            "Il ne faut garder que les objets et les gens utiles",
+            "Il faut obéir à son devoir, quelles que soient les suites",
+            "Il faut s'occuper de son propre bonheur avant tout"
+          ],
+          "hint": "On compte les conséquences, pour tout le monde.",
+          "explanation": "Une action est bonne si elle rend les gens plus heureux, tous comptés de la même façon. L'intention passe au second plan."
+        },
+        {
+          "type": "classic",
+          "question": "Pour Bentham, quelle question faut-il poser à propos des animaux ?",
+          "answer": "Peuvent-ils souffrir ?",
+          "wrong": [
+            "Peuvent-ils parler ?",
+            "Peuvent-ils raisonner ?",
+            "Peuvent-ils nous servir ?"
+          ],
+          "hint": "Ni la parole, ni l'intelligence ne sont le vrai sujet.",
+          "explanation": "Si un être souffre, sa souffrance compte, quelle que soit son espèce. L'idée a deux siècles et inspire encore la défense des animaux."
+        },
+        {
+          "type": "classic",
+          "question": "Une machine peut te faire vivre une vie de rêve, entièrement fausse. Que montre l'hésitation des gens ?",
+          "answer": "On ne veut pas seulement du plaisir, mais aussi du vrai",
+          "wrong": [
+            "On a surtout peur des machines et des pannes électriques",
+            "On ne sait jamais reconnaître une belle vie d'une vie ratée",
+            "On préfère toujours souffrir plutôt que d'être heureux"
+          ],
+          "hint": "Robert Nozick l'a imaginée en 1974. On ne saurait même pas qu'on est branché.",
+          "explanation": "Si seul le plaisir comptait, tout le monde s'y brancherait. Beaucoup refusent : ils veulent faire des choses, pas croire les faire."
+        },
+        {
+          "type": "classic",
+          "question": "Et si tu n'étais qu'un cerveau dans une cuve, relié à un ordinateur ? Quel vieux doute revient ?",
+          "answer": "Celui de Descartes et de son malin génie",
+          "wrong": [
+            "Celui d'Épicure devant la mort",
+            "Celui de Rousseau devant la société des hommes",
+            "Celui de Pascal devant l'infini"
+          ],
+          "hint": "Un trompeur très puissant, mais avec des câbles.",
+          "explanation": "Tout te paraîtrait pareil. Hilary Putnam a rendu le cas célèbre en 1981, pour montrer que l'hypothèse se détruit peut-être elle-même."
+        },
+        {
+          "type": "classic",
+          "question": "Un homme répond en chinois grâce à un manuel, sans rien comprendre. Que veut montrer John Searle ?",
+          "answer": "Manipuler des signes n'est pas comprendre",
+          "wrong": [
+            "Le chinois est la langue la plus difficile",
+            "Un bon manuel remplace un bon professeur",
+            "Tous les traducteurs sont des menteurs"
+          ],
+          "hint": "Dehors, tout le monde croit qu'il parle couramment.",
+          "explanation": "C'est la « chambre chinoise », de 1980. Un ordinateur suit des règles, comme cet homme. Cela suffit-il pour penser ?"
+        },
+        {
+          "type": "classic",
+          "question": "Mary sait tout sur les couleurs, mais vit dans une pièce en noir et blanc. Que demande-t-on ?",
+          "answer": "Apprend-elle quelque chose en voyant du rouge ?",
+          "wrong": [
+            "Pourra-t-elle un jour peindre comme Raphaël ?",
+            "Va-t-elle préférer le noir et blanc, finalement ?",
+            "Comment a-t-elle fait pour lire tous ces livres ?"
+          ],
+          "hint": "Un jour, la porte s'ouvre sur une tomate.",
+          "explanation": "Si oui, tout savoir sur le cerveau ne suffit pas pour savoir ce que ça fait de voir. L'histoire est de Frank Jackson, en 1982."
+        },
+        {
+          "type": "classic",
+          "question": "Tu sauverais un enfant qui se noie devant toi, même en abîmant tes chaussures. Que demande Peter Singer ?",
+          "answer": "Pourquoi la distance changerait-elle ton devoir ?",
+          "wrong": [
+            "Pourquoi portes-tu des chaussures aussi chères ?",
+            "Pourquoi l'enfant n'a-t-il pas appris à nager ?",
+            "Pourquoi serait-ce toujours à toi de te mouiller ?"
+          ],
+          "hint": "Un enfant à l'autre bout du monde est aussi un enfant.",
+          "explanation": "Si un petit don peut sauver une vie lointaine, dit-il, refuser ressemble beaucoup à passer son chemin devant l'étang."
+        },
+        {
+          "type": "classic",
+          "question": "Tu enlèves un tas de sable, grain par grain. Quel problème apparaît ?",
+          "answer": "On ne sait pas dire quand ce n'est plus un tas",
+          "wrong": [
+            "On finit toujours par perdre le dernier grain",
+            "On découvre que le sable n'existait pas",
+            "On met plus de temps à l'enlever qu'à le faire"
+          ],
+          "hint": "Un seul grain ne fait jamais la différence. Et pourtant…",
+          "explanation": "Nos mots ont des bords flous : tas, chauve, riche, adulte. Le paradoxe est grec, et porte le joli nom de « sorite »."
+        }
+      ]
+    },
+    {
+      "name": "Philo · Penser juste",
+      "description": "Les pièges du raisonnement, et comment en sortir sans se fâcher.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "« Ne l'écoute pas parler d'écologie, il a une vieille voiture ! » Quel est ce piège ?",
+          "answer": "Attaquer la personne au lieu de son idée",
+          "wrong": [
+            "Donner trop d'exemples à la fois",
+            "Confondre une cause et une conséquence",
+            "Croire quelqu'un parce qu'il est célèbre"
+          ],
+          "hint": "En latin : ad hominem.",
+          "explanation": "Il est peut-être incohérent. Mais ce qu'il dit peut être vrai quand même : c'est l'idée qu'il faut examiner."
+        },
+        {
+          "type": "classic",
+          "question": "« Tu veux moins de devoirs ? Donc tu veux que les élèves n'apprennent rien ! » Quel est ce piège ?",
+          "answer": "L'homme de paille",
+          "wrong": [
+            "Le cercle vicieux",
+            "L'appel à la foule",
+            "Le faux dilemme"
+          ],
+          "hint": "Il est plus facile de renverser un mannequin qu'un vrai adversaire.",
+          "explanation": "On déforme l'idée de l'autre pour la rendre ridicule, puis on attaque la caricature."
+        },
+        {
+          "type": "classic",
+          "question": "« Soit tu es avec nous, soit tu es contre nous. » Quel est ce piège ?",
+          "answer": "Un faux dilemme",
+          "wrong": [
+            "Une généralisation",
+            "Une fausse citation",
+            "Un homme de paille"
+          ],
+          "hint": "Cherche la troisième porte.",
+          "explanation": "On fait croire qu'il n'y a que deux choix, alors qu'il en existe d'autres : être d'accord en partie, par exemple, ou ne pas savoir."
+        },
+        {
+          "type": "classic",
+          "question": "« Si on t'autorise à rentrer à 22 heures, demain ce sera minuit, et tu finiras à la rue ! » Quel est ce piège ?",
+          "answer": "La pente glissante",
+          "wrong": [
+            "L'attaque personnelle",
+            "L'argument d'autorité",
+            "Le raisonnement en rond"
+          ],
+          "hint": "On te montre un petit pas, et déjà le fond du ravin.",
+          "explanation": "On suppose qu'un premier pas mène forcément à la catastrophe, sans expliquer pourquoi on ne pourrait pas s'arrêter en route."
+        },
+        {
+          "type": "classic",
+          "question": "Quand on vend plus de glaces, il y a plus de noyades. Que faut-il en conclure ?",
+          "answer": "Une troisième cause explique les deux : la chaleur",
+          "wrong": [
+            "Les glaces donnent des crampes aux nageurs",
+            "Les noyades donnent envie de manger une glace",
+            "Les marchands de glaces surveillent mal la plage"
+          ],
+          "hint": "En quelle saison sommes-nous ?",
+          "explanation": "Deux choses peuvent varier ensemble sans que l'une cause l'autre. Quand il fait chaud, on mange des glaces, et on se baigne."
+        },
+        {
+          "type": "classic",
+          "question": "« Ce livre dit la vérité, puisque c'est écrit dedans. » Quel est ce piège ?",
+          "answer": "Un raisonnement qui tourne en rond",
+          "wrong": [
+            "Une pente qui glisse vers le pire",
+            "Une attaque contre l'auteur du livre",
+            "Un exemple trop particulier"
+          ],
+          "hint": "La conclusion est déjà cachée dans le point de départ.",
+          "explanation": "Pour croire l'argument, il faut déjà croire ce qu'il veut prouver. Il n'avance pas d'un pas."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que le biais de confirmation ?",
+          "answer": "Ne remarquer que ce qui nous donne raison",
+          "wrong": [
+            "Vouloir toujours avoir le tout dernier mot",
+            "Vérifier deux fois avant de croire",
+            "Changer d'avis à chaque conversation"
+          ],
+          "hint": "On cherche des preuves pour, et jamais des preuves contre.",
+          "explanation": "Notre esprit collectionne ce qui confirme ses idées et oublie le reste. Tout le monde le fait, les gens intelligents aussi."
+        },
+        {
+          "type": "classic",
+          "question": "« Des millions de gens y croient, ça ne peut pas être faux. » Que répondre ?",
+          "answer": "Le nombre ne fait pas la vérité",
+          "wrong": [
+            "Il faut d'abord compter ces gens",
+            "Des millions, c'est encore trop peu",
+            "Il a raison, la majorité décide"
+          ],
+          "hint": "Pendant des siècles, presque tout le monde a cru que le Soleil tournait autour de nous.",
+          "explanation": "Une idée très répandue mérite qu'on l'examine. Mais elle n'est pas vraie parce qu'elle est répandue."
+        },
+        {
+          "type": "classic",
+          "question": "Quand est-il raisonnable de faire confiance à un expert ?",
+          "answer": "Quand il parle de son domaine, et que les autres experts confirment",
+          "wrong": [
+            "Quand il passe souvent à la télévision, et qu'il parle avec assurance",
+            "Quand il a reçu un prix, quel que soit le sujet de la conversation",
+            "Jamais, car il faut toujours tout vérifier soi-même, sans exception"
+          ],
+          "hint": "Un grand physicien n'en sait pas plus que toi sur la cuisine.",
+          "explanation": "On ne peut pas tout vérifier soi-même. Mais on peut vérifier que l'expert est bien compétent là-dessus, et qu'il n'est pas seul de son avis."
+        },
+        {
+          "type": "classic",
+          "question": "« Sois le changement que tu veux voir dans le monde. » Gandhi l'a-t-il dit ?",
+          "answer": "On n'en a trouvé aucune preuve",
+          "wrong": [
+            "Oui, le jour de sa libération",
+            "Oui, dans son autobiographie",
+            "Non, c'est de Victor Hugo"
+          ],
+          "hint": "Ce qu'il a écrit de plus proche est plus long, et moins facile à mettre sur une tasse.",
+          "explanation": "Il a écrit que si nous changions nous-mêmes, le monde changerait aussi. La formule courte est apparue plus tard, aux États-Unis."
+        },
+        {
+          "type": "classic",
+          "question": "Avant de critiquer une idée, que conseille le « principe de charité » ?",
+          "answer": "De la comprendre dans sa meilleure version",
+          "wrong": [
+            "De donner un peu d'argent à son auteur",
+            "De l'accepter, pour ne vexer personne",
+            "De la critiquer en public, mais avec humour"
+          ],
+          "hint": "C'est tout le contraire de l'homme de paille.",
+          "explanation": "Si une idée te paraît idiote, c'est peut-être que tu l'as mal comprise. Cherche la version la plus solide, et réponds à celle-là."
+        }
+      ]
+    }
+  ]
+}

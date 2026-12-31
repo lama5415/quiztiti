@@ -4,7 +4,8 @@
    of : la fin du nom du parcours quand le thème en donne le début (voir themes.js).
    ordered : les chapitres s'ouvrent un par un, dans l'ordre ; sinon, on suit la tournée.
    adult : réservé aux adultes, on le demande avant de l'ajouter.
-   mission : parent (conseils au parent) pour un enfant, notes (les réponses) pour un adulte.
+   mission : parent (conseils au parent) pour un enfant, notes (les réponses) sinon.
+   tips : le bouton qui montre les notes, si « Voir les réponses » ne convient pas.
    intro : comment l'élève se présente à une IA (voir aiPrompt dans app.js). */
 
 window.PATHS = {
@@ -235,6 +236,223 @@ window.PATHS = {
       }
     ]
   },
+  philo: {
+    name: "La philosophie",
+    ordered: true,
+    intro: "Je débute en philosophie et je découvre son histoire pas à pas.",
+    title: "L'allée des Philosophes",
+    of: "des Philosophes",
+    summary: "Des lettres anonymes, de grandes questions et 2 600 ans d'idées, des premiers Grecs à nos jours. Et un mystère : qui écrit ? À partir de 13 ans.",
+    exam: { name: "Défi", when: "Quand tu te sens prêt" },
+    tips: "Voir des pistes",
+    subjects: [
+      {
+        id: "etonnement", name: "S'étonner",
+        chapters: [
+          { file: "philo.json", deck: "Philo · Les grandes questions", name: "Les grandes questions" },
+          { file: "philo.json", deck: "Philo · Les premiers philosophes", name: "Les premiers philosophes" }
+        ],
+        mission: {
+          name: "Le carnet d'étonnement",
+          time: "une journée, dix minutes en tout",
+          need: "Un carnet ou une feuille, et un crayon",
+          goal: "Retrouver le regard neuf : voir ce que tout le monde a cessé de remarquer.",
+          steps: [
+            { text: "Choisis une journée ordinaire, et garde le carnet sur toi." },
+            { text: "Note cinq choses que tout le monde trouve normales. Par exemple : on se serre la main, on a peur du noir, un bout de papier vaut dix euros." },
+            { text: "Le soir, choisis la plus étrange des cinq, et écris dessous : « Pourquoi ? »" },
+            { text: "Réponds en une phrase. Puis redemande « pourquoi ? » à ta réponse. Fais-le cinq fois de suite." },
+            { text: "Entoure l'endroit où tu n'as plus su répondre." },
+            { text: "Transforme cet endroit en une seule question, la plus courte possible. Garde-la : elle te servira à la fin du chemin." }
+          ],
+          notes: [
+            "Si tu bloques dès le deuxième « pourquoi ? », c'est bon signe : tu as trouvé une vraie question.",
+            "Le billet de dix euros, par exemple. Il vaut dix euros parce que tout le monde y croit. Et pourquoi y croit-on ? Parce que les autres y croient. Étrange, non ?",
+            "Une question philosophique ne se règle pas en cherchant sur Internet. Si la tienne a une réponse toute faite, creuse encore d'un cran.",
+            "Les questions courtes sont les meilleures. « Qu'est-ce qui est normal ? » vaut mieux qu'une phrase de trois lignes."
+          ]
+        }
+      },
+      {
+        id: "athenes", name: "Athènes",
+        chapters: [
+          { file: "philo.json", deck: "Philo · Socrate", name: "Socrate" },
+          { file: "philo.json", deck: "Philo · Platon", name: "Platon" },
+          { file: "philo.json", deck: "Philo · Aristote", name: "Aristote" }
+        ],
+        mission: {
+          name: "Dans la peau de Socrate",
+          time: "une demi-heure",
+          need: "Une personne volontaire et de bonne humeur",
+          goal: "Chercher une définition à deux, seulement avec des questions.",
+          steps: [
+            { text: "Choisis un mot que tout le monde emploie : le courage, l'amitié, la justice ou le bonheur." },
+            { text: "Demande à l'autre : « Pour toi, qu'est-ce que c'est ? » Écoute jusqu'au bout." },
+            { text: "Cherche un contre-exemple, et pose-le comme une question. « Et quelqu'un qui… c'est du courage aussi ? »" },
+            { text: "Laisse l'autre corriger sa définition. Recommence trois ou quatre fois." },
+            { text: "Interdiction de donner ton avis. Si on te le demande, réponds : « Je ne sais pas, je cherche avec toi. »" },
+            { text: "Échangez les rôles, avec un autre mot." },
+            { text: "Pour finir, écrivez ensemble la meilleure définition trouvée, et ce qui cloche encore." }
+          ],
+          notes: [
+            "Pour le courage : « ne pas avoir peur ». Et celui qui a très peur, mais qui y va quand même ?",
+            "Pour l'amitié : « quelqu'un sur qui on peut compter ». Et ton dentiste ?",
+            "Pour la justice : « donner la même chose à tous ». La même paire de chaussures à tout le monde ?",
+            "Si l'autre s'agace, arrête-toi en riant. Socrate, lui, n'a pas su s'arrêter.",
+            "Finir sans réponse est normal. Beaucoup de dialogues de Platon se terminent ainsi."
+          ]
+        }
+      },
+      {
+        id: "vivre", name: "L'art de vivre",
+        chapters: [
+          { file: "philo.json", deck: "Philo · Diogène et Épicure", name: "Diogène et Épicure" },
+          { file: "philo.json", deck: "Philo · Stoïciens et sceptiques", name: "Stoïciens et sceptiques" },
+          { file: "philo.json", deck: "Philo · Les sages d'Asie", name: "Les sages d'Asie" }
+        ],
+        mission: {
+          name: "Une journée de stoïcien",
+          time: "une journée, quinze minutes en tout",
+          need: "Une feuille, un crayon, et une journée ni trop facile ni trop dure",
+          goal: "Essayer une philosophie pour de vrai, au lieu de seulement la lire.",
+          steps: [
+            { text: "Le matin, note deux choses qui pourraient mal se passer aujourd'hui." },
+            { text: "Trace deux colonnes : « dépend de moi » et « ne dépend pas de moi ». Range dedans tout ce qui concerne ces deux choses." },
+            { text: "Dans la journée, quand quelque chose t'énerve, demande-toi : « Quelle colonne ? » Puis agis, ou laisse filer." },
+            { text: "À un repas, fais comme Épicure : mange lentement un aliment tout simple, sans écran. Qu'est-ce qui te suffit ?" },
+            { text: "Assieds-toi cinq minutes en silence, et regarde tes pensées passer." },
+            { text: "Le soir, réponds à trois questions : qu'ai-je bien fait ? qu'ai-je mal fait ? que ferai-je autrement demain ?" }
+          ],
+          notes: [
+            "Un examen : tes révisions dépendent de toi, le sujet non. Un ami fâché : tes excuses dépendent de toi, son pardon non.",
+            "Beaucoup de choses vont un peu dans les deux colonnes. Coupe-les en morceaux jusqu'à ce que ça se range.",
+            "Sénèque faisait cet examen chaque soir, et disait qu'il en dormait mieux. Le but n'est pas de te gronder.",
+            "Si tu as râlé toute la journée, tu as quand même réussi : tu l'as remarqué."
+          ]
+        }
+      },
+      {
+        id: "douter", name: "Croire et douter",
+        chapters: [
+          { file: "philo.json", deck: "Philo · Le Moyen Âge", name: "Le Moyen Âge" },
+          { file: "philo.json", deck: "Philo · La Renaissance", name: "La Renaissance" },
+          { file: "philo.json", deck: "Philo · Descartes", name: "Descartes" }
+        ],
+        mission: {
+          name: "Le grand ménage",
+          time: "une demi-heure",
+          need: "Dix petits papiers et un crayon",
+          goal: "Refaire l'expérience de Descartes, et trouver ce qui tient debout.",
+          steps: [
+            { text: "Écris une certitude par papier. Mélange : un souvenir, un fait appris à l'école, quelque chose que tu vois, un calcul, une chose que tu sais sur quelqu'un." },
+            { text: "Pour chaque papier, demande-toi : d'où je le tiens ? De mes yeux, de ma mémoire, de quelqu'un d'autre, d'un raisonnement ?" },
+            { text: "Premier tour : retire tout ce que tu crois seulement parce qu'on te l'a dit." },
+            { text: "Deuxième tour : retire tout ce qui pourrait être un rêve ou un mauvais souvenir." },
+            { text: "Troisième tour : le malin génie arrive. Que reste-t-il ?" },
+            { text: "Reprends les papiers retirés, et classe-les : « presque sûr », « probable », « à vérifier »." }
+          ],
+          notes: [
+            "Au premier tour, presque tout s'en va : ta date de naissance, la forme de la Terre, la capitale de l'Australie. On te les a dites.",
+            "Au deuxième tour, il ne reste guère que les calculs.",
+            "Au troisième, une seule chose résiste : quelqu'un est en train de douter. C'est toi.",
+            "Le dernier classement est le plus utile. On ne peut pas vivre en doutant de tout, mais on peut savoir de quoi on est plus ou moins sûr.",
+            "Croire quelqu'un n'est pas une faute. On a de bonnes raisons de faire confiance, à condition de savoir à qui, et pourquoi."
+          ]
+        }
+      },
+      {
+        id: "raison", name: "Le règne de la raison",
+        chapters: [
+          { file: "philo.json", deck: "Philo · Spinoza, Pascal et Leibniz", name: "Spinoza, Pascal et Leibniz" },
+          { file: "philo.json", deck: "Philo · Locke, Berkeley et Hume", name: "Locke, Berkeley et Hume" },
+          { file: "philo.json", deck: "Philo · Les Lumières", name: "Les Lumières" },
+          { file: "philo.json", deck: "Philo · Kant", name: "Kant" }
+        ],
+        mission: {
+          name: "Le tribunal de Kant",
+          time: "trois quarts d'heure",
+          need: "Deux ou trois personnes, ou deux chaises et toi tout seul",
+          goal: "Juger les mêmes affaires avec deux morales, et voir où elles se séparent.",
+          steps: [
+            { text: "Désignez Kant, qui juge la règle, et Bentham, qui juge le résultat. Bentham est un Anglais que tu retrouveras plus loin : il veut le plus de bonheur possible, pour le plus de monde possible." },
+            { text: "Affaire numéro un : tu trouves un billet de 50 euros dans une rue vide." },
+            { text: "Affaire numéro deux : ton ami te demande si sa coupe de cheveux est réussie. Elle est ratée." },
+            { text: "Affaire numéro trois : un médecin peut taire une mauvaise nouvelle à un malade qui n'a rien demandé." },
+            { text: "Pour chaque affaire, Kant demande : « Et si tout le monde faisait pareil ? » Bentham demande : « Qui sera plus heureux, et de combien ? »" },
+            { text: "Échangez les rôles, et rejugez une affaire." },
+            { text: "Décidez ensemble : dans laquelle des trois Kant t'a-t-il convaincu ? Et Bentham ?" }
+          ],
+          notes: [
+            "Le billet : pour Kant, si chacun gardait ce qu'il trouve, la propriété ne voudrait plus rien dire. Bentham compare ta joie et la peine de celui qui l'a perdu.",
+            "La coupe : Kant interdit le mensonge, mais pas la délicatesse. « Je préférais avant » est vrai. Bentham pourrait accepter un petit mensonge.",
+            "Le malade : Kant dirait qu'une personne a le droit de savoir ce qui la concerne. Bentham pèserait la douleur et l'utilité.",
+            "Si tu changes de juge selon l'affaire, c'est normal. Presque tout le monde le fait. La question intéressante est : pourquoi là, et pas ailleurs ?"
+          ]
+        }
+      },
+      {
+        id: "soupcon", name: "Le grand soupçon",
+        chapters: [
+          { file: "philo.json", deck: "Philo · Hegel et Marx", name: "Hegel et Marx" },
+          { file: "philo.json", deck: "Philo · Schopenhauer, Kierkegaard et Nietzsche", name: "Schopenhauer, Kierkegaard et Nietzsche" },
+          { file: "philo.json", deck: "Philo · Darwin et Freud", name: "Darwin et Freud" }
+        ],
+        mission: {
+          name: "L'interrogatoire d'une opinion",
+          time: "une demi-heure",
+          need: "Une feuille, un crayon, et une opinion à laquelle tu tiens beaucoup",
+          goal: "Découvrir d'où viennent tes idées, avant de décider si tu les gardes.",
+          steps: [
+            { text: "Écris en haut de la feuille une opinion que tu défends souvent. Par exemple : « Quand on veut, on peut. »" },
+            { text: "Marx demande : « Qui a intérêt à ce qu'on pense ça ? »" },
+            { text: "Nietzsche demande : « Et celui qui le dit, que veut-il montrer de lui ? »" },
+            { text: "Freud demande : « Quel souvenir, quelle envie, quelle peur y a-t-il là-dessous ? »" },
+            { text: "Hegel demande : « Qu'y a-t-il de vrai dans l'opinion contraire ? »" },
+            { text: "Réécris ton opinion en une phrase, en tenant compte de ce que tu viens de trouver." }
+          ],
+          notes: [
+            "« Quand on veut, on peut. » Marx : cela arrange bien ceux qui ont déjà réussi.",
+            "Nietzsche : celui qui le répète a peut-être envie qu'on admire sa volonté.",
+            "Freud : qui te le disait, quand tu étais petit ou petite ?",
+            "Hegel : le contraire a sa part de vérité, car on ne part pas tous du même endroit. Version corrigée : « Vouloir compte beaucoup, mais ne suffit pas. »",
+            "Attention au piège : savoir d'où vient une idée ne prouve pas qu'elle est fausse. Une opinion née d'une peur peut être vraie."
+          ]
+        }
+      },
+      {
+        id: "toi", name: "Et toi ?",
+        chapters: [
+          { file: "philo.json", deck: "Philo · Sartre, Beauvoir et Camus", name: "Sartre, Beauvoir et Camus" },
+          { file: "philo.json", deck: "Philo · Arendt, Weil et leur siècle", name: "Arendt, Weil et leur siècle" },
+          { file: "philo.json", deck: "Philo · Expériences de pensée", name: "Expériences de pensée" },
+          { file: "philo.json", deck: "Philo · Penser juste", name: "Penser juste" }
+        ],
+        mission: {
+          name: "La vingt-quatrième lettre",
+          time: "une heure, à la tombée du jour",
+          need: "Du papier, une enveloppe, et ta question du carnet d'étonnement",
+          goal: "Écrire la lettre suivante. Quelqu'un l'attend, et ne le sait pas encore.",
+          steps: [
+            { text: "Lis la dernière lettre de Chouquette, si ce n'est pas fait." },
+            { text: "Reprends la question trouvée dans ta première mission. Est-ce toujours la bonne ? Sinon, choisis-en une autre." },
+            { text: "Choisis à qui écrire : un ami, une grand-mère, un voisin, ou toi dans dix ans." },
+            { text: "Commence par « À toi qui lis », et pose ta question dès les premières lignes." },
+            { text: "Raconte une petite chose vraie, qui t'est arrivée et qui a fait naître cette question." },
+            { text: "Invite à ta table un philosophe rencontré en chemin. Dis ce qu'il répondrait, puis ce qui te gêne dans sa réponse." },
+            { text: "Ne conclus pas. Termine par une autre question." },
+            { text: "Relis, ferme l'enveloppe, et va la déposer." }
+          ],
+          notes: [
+            "Une demi-page suffit. Les lettres de Chouquette sont courtes exprès.",
+            "Tu ne sais pas qui inviter ? Pour le bonheur : Épicure ou Aristote. Pour la justice : Rawls ou Platon. Pour la liberté : Sartre ou Spinoza. Pour l'amitié : Montaigne.",
+            "La lettre à toi dans dix ans marche très bien. Écris la date sur l'enveloppe, et cache-la dans un livre que tu ne jetteras jamais.",
+            "Si tu veux un indice pour ton lecteur, dessine une petite plume dans un coin."
+          ]
+        }
+      }
+    ]
+  },
+
   vin: {
     name: "Le vin",
     ordered: true,

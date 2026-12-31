@@ -1,5 +1,5 @@
 /* QuizTiti — fiches question/réponse, quiz (QCM) et énigmes à indices progressifs,
-   avec une séance du jour, une série à ne pas casser et des parcours (brevet, 5e, informatique, vin).
+   avec une séance du jour, une série à ne pas casser et des parcours (brevet, 5e, informatique, philosophie, vin).
    Application 100 % statique : les données vivent dans le localStorage. */
 
 (function () {
@@ -2274,6 +2274,7 @@
       tours: {}, // tournée en cours, par parcours (voir « La tournée »)
       themes: {}, // thème choisi, par parcours (voir themes.js)
       missions: {}, // missions réussies, par "parcours:étape" : la date
+      letters: {}, // lettres ouvertes, par "parcours:paquet" : la date (voir lettres.js)
       custom: {}, // parcours créés dans l'appli, par identifiant (voir buildPath)
       bananas: 0, // tournées finies et missions réussies
       ais: [] // IA allumées pour ce profil (voir AIS)
@@ -2318,7 +2319,9 @@
     Object.keys(raw.themes || {}).forEach(function (id) {
       if (known(id) && window.THEMES.hasOwnProperty(raw.themes[id])) p.themes[id] = raw.themes[id];
     });
-    Object.keys(raw.missions || {}).forEach(function (k) { if (isDay(raw.missions[k])) p.missions[k] = raw.missions[k]; });
+    ["missions", "letters"].forEach(function (map) {
+      Object.keys(raw[map] || {}).forEach(function (k) { if (isDay(raw[map][k])) p[map][k] = raw[map][k]; });
+    });
     p.bananas = Math.max(Math.round(Number(raw.bananas)) || 0, 0);
     // La première version ne gardait qu'une IA, dans « ai ».
     var ais = Array.isArray(raw.ais) ? raw.ais : [raw.ai];
@@ -2645,6 +2648,41 @@
     return currentPath().subjects.filter(function (s) { return s.mission && isStageDone(s) && !progress.missions[missionKey(s)]; })[0] || null;
   }
 
+  /* Les lettres : le récit d'un parcours (voir lettres.js). */
+
+  var LAST_LETTER = "fin";
+
+  // Les lettres arrivées, dans l'ordre : celles des chapitres ouverts, puis la dernière quand tout est vu.
+  // chapter : null pour la dernière, rangée avec la dernière étape.
+  function letters() {
+    var all = window.LETTERS[progress.path], list = [];
+    if (!all) return list;
+    currentPath().subjects.forEach(function (s) {
+      s.chapters.forEach(function (c, i) { list.push({ id: c.deck, subject: s, index: i, chapter: c }); });
+    });
+    list.push({ id: LAST_LETTER, subject: list[list.length - 1].subject, chapter: null });
+    list.forEach(function (l, i) {
+      l.n = i + 1;
+      l.letter = all[l.id];
+      l.read = !!progress.letters[letterKey(l.id)];
+    });
+    return list.filter(function (l) { return l.letter && (l.chapter ? !isLocked(l.chapter) : !currentStage()); });
+  }
+
+  function letterKey(id) {
+    return progress.path + ":" + id;
+  }
+
+  // Tant que sa lettre n'est pas ouverte, un chapitre ne donne aucune fiche.
+  function isSealed(chapter) {
+    var all = window.LETTERS[progress.path];
+    return !!all && !!all[chapter.deck] && !progress.letters[letterKey(chapter.deck)];
+  }
+
+  function unreadLetter() {
+    return letters().filter(function (l) { return !l.read; })[0] || null;
+  }
+
   function stepsLeft() {
     var done = tour().done;
     return currentPath().subjects.filter(function (s) { return activeChapters(s).length; })
@@ -2889,6 +2927,9 @@
     if (progress.path === "informatique") {
       lines.push(who === "titi" ? "J'ai tapé rm banane. Je le regrette déjà." : "Titi a tapé rm banane. Il le regrette déjà.", "Dans un terminal, un ouistiti se déplace de branche en branche. Avec cd.");
     }
+    if (progress.path === "philo") {
+      lines.push(who === "titi" ? "Je pense, donc je mange. Descartes a dû oublier la fin." : "Titi dit : « Je pense, donc je mange. » Descartes n'avait pas prévu ça.", "Socrate savait qu'il ne savait rien. Il manquait juste dix questions.");
+    }
     if (progress.path === "vin") {
       lines.push(who === "titi" ? "On m'a confié une grappe pour la démonstration. J'ai mangé la démonstration." : "J'ai confié une grappe à Titi pour la démonstration. Il a mangé la démonstration.", "« Long en bouche » : ça marche aussi pour la banane.");
     }
@@ -2929,7 +2970,7 @@
   // Où en est un parcours par étapes, sur l'accueil : l'étape en cours, puis la mission qui attend.
   function stageHtml() {
     var subjects = currentPath().subjects, at = currentStage(), subject = at ? at.subject : subjects[subjects.length - 1], todo = pendingMission();
-    return '<section class="card"><div class="row spread"><h2>' + (subjects.length > 1 ? "Étape " + (subjects.indexOf(subject) + 1) + " sur " + subjects.length + (subject.label === "" ? "" : " : " + esc(subject.name)) : esc(subject.name)) + '</h2>' + bananasHtml() + '</div><ul class="tour">' +
+    return letterCardHtml() + '<section class="card"><div class="row spread"><h2>' + (subjects.length > 1 ? "Étape " + (subjects.indexOf(subject) + 1) + " sur " + subjects.length + (subject.label === "" ? "" : " : " + esc(subject.name)) : esc(subject.name)) + '</h2>' + bananasHtml() + '</div><ul class="tour">' +
       subject.chapters.map(function (c) {
         var ok = isDiscovered(c);
         return '<li' + (ok ? ' class="done"' : isLocked(c) ? ' class="later"' : '') + '>' + (ok ? '<span aria-hidden="true">✓</span> ' : '') + esc(c.name) +
@@ -2937,6 +2978,19 @@
       }).join("") + '</ul><p class="hint">Les chapitres s\'ouvrent un par un : chacun prépare le suivant. ' + (subject.mission ? "À la fin de l\'étape, une mission à faire en vrai." : "") + '</p></section>' +
       (todo ? '<section class="card milestone"><div><h2>Mission : ' + esc(todo.mission.name) + '</h2><p>' + esc(todo.name) + ", c'est découvert. " + (todo.mission.parent ? "À faire avec un parent" : "À faire en vrai") + ", " + esc(todo.mission.time) + '.</p></div>' +
         '<button class="btn primary" onclick="App.openMission(\'' + todo.id + '\')">Voir la mission</button></section>' : '');
+  }
+
+  function envelopeSvg(read) {
+    return '<svg class="envelope" viewBox="0 0 48 36" aria-hidden="true">' + (read
+      ? '<path d="M3 14L24 2L45 14V33H3Z" fill="#a7a0ea"/><path d="M9 8H39V26H9Z" fill="#fffaf0"/><path d="M14 13H34M14 18H28" stroke="#a7a0ea" stroke-width="2" stroke-linecap="round"/><path d="M3 14L24 27L45 14V33H3Z" fill="#dcd8fb"/>'
+      : '<path d="M3 3H45V33H3Z" fill="#fffaf0"/><path d="M3 33L19 17M45 33L29 17" stroke="#dcc9a6" stroke-width="2"/><path d="M3 3L24 21L45 3" fill="#fbe6c6" stroke="#dcc9a6" stroke-width="2" stroke-linejoin="round"/><circle cx="24" cy="20" r="6" fill="#dc2626"/>') + '</svg>';
+  }
+
+  // Une lettre attend, sur l'accueil.
+  function letterCardHtml() {
+    var mail = unreadLetter();
+    return mail ? '<section class="card milestone mail">' + envelopeSvg(false) + '<div><h2>Une lettre est arrivée</h2><p>' + escFr(mail.letter.envelope) + '</p></div>' +
+      '<button class="btn primary" onclick="App.openLetter(' + mail.n + ')">Ouvrir</button></section>' : '';
   }
 
   // Une pause arrive au bout : Titi demande si le chapitre a été vu en classe.
@@ -3182,7 +3236,7 @@
   function dailySubjects() {
     var path = currentPath();
     var groups = path
-      ? path.subjects.map(function (s) { return activeChapters(s).map(chapterDeck); })
+      ? path.subjects.map(function (s) { return activeChapters(s).filter(function (c) { return !isSealed(c); }).map(chapterDeck); })
       : decks.map(function (d) { return [d]; });
     return groups.map(function (list) { return flatten(list.map(deckItems)); });
   }
@@ -3249,7 +3303,7 @@
 
   // Parcours par étapes : les fiches jamais vues du chapitre qui suit.
   function followingFresh(deck) {
-    var all = pathChapters().map(chapterDeck), after = all[all.indexOf(deck) + 1];
+    var all = pathChapters(), next = all[all.map(chapterDeck).indexOf(deck) + 1], after = next && !isSealed(next) && chapterDeck(next);
     return after ? sortItems(deckItems(after)).fresh : [];
   }
 
@@ -3267,6 +3321,9 @@
     var subject = findSubject(id), chapter = subject.chapters[index], deck = chapterDeck(chapter);
     if (!deck) { joinPath(progress.path); return; } // paquet supprimé : on le remet
     if (test) delete progress.skipped[chapter.deck]; // contrôle prévu : il a été vu en classe
+    // La lettre d'abord : son bouton ramène ici.
+    var mail = letters().filter(function (l) { return l.chapter === chapter && !l.read; })[0];
+    if (mail) { renderLetter(mail.n); return; }
     beginSession(pickTheme(subject, deck, DAILY_GOAL), { id: id, chapter: chapter, kind: stepKind(id, chapter, test) });
   }
 
@@ -3414,7 +3471,7 @@
       : left.length ? stepName(s.step.id) + ", c'est fait. Il reste : " + left.map(stepName).join(", ") + "."
       : s.stage ? stageLine(s.stage)
       : !lit && !aside ? "C'était du bonus : " + words.today + " attend toujours sa séance." : "";
-    var mission = path && path.ordered ? pendingMission() : null;
+    var mission = path && path.ordered ? pendingMission() : null, mail = path ? unreadLetter() : null;
     var lampLine = lit ? "" : aside ? waitingLine() : s.stage ? esc("C'était du bonus : " + words.today + " attend le chapitre en cours.") : "";
     var nextHat = window.HATS.filter(function (h) { return h.days > progress.best; })[0];
     var hatLine = won && won.hat ? won.hat.name + " : gagné !"
@@ -3428,6 +3485,7 @@
       growthHtml() +
       (tourLine ? '<p class="tour-line">' + (s.tourDone ? bananaSvg() : "") + '<span>' + esc(tourLine) + '</span></p>' : '') +
       (lampLine ? '<p>' + lampLine + '</p>' : '') +
+      (mail ? '<div class="hats-panel"><strong>Une lettre est arrivée</strong><p>' + escFr(mail.letter.envelope) + '</p><div class="row"><button class="btn" onclick="App.openLetter(' + mail.n + ')">Ouvrir</button></div></div>' : '') +
       (mission ? '<div class="hats-panel"><strong>Mission : ' + esc(mission.mission.name) + '</strong><div class="row"><button class="btn" onclick="App.openMission(\'' + mission.id + '\')">Voir la mission</button></div></div>' : '') +
       '<div class="hats-panel"><strong>' + esc(hatLine) + '</strong>' + hatsHtml(3) + '</div>' +
       (remindersSupported() && !remindersOn() && Notification.permission !== "denied"
@@ -3525,6 +3583,7 @@
         '<span class="chapter-count">' + (!deck ? "à ajouter" : skipped ? "en pause" : locked ? "à venir" : st.known + " sur " + st.total) + '</span></button>';
     });
     html += '</div>';
+    html += lettersHtml(subject);
     if (subject.mission) html += missionCardHtml(subject);
     var last = progress.exams[examKey(subject)];
     if (!path.ordered || (isStageDone(subject) && pickExam(subject).length >= EXAM_MIN)) html += '<div class="exam-card"><div><h2>' + esc(path.exam.name) + " : " + esc(subject.name) + '</h2><p>' +
@@ -3538,6 +3597,36 @@
     // Sur un téléphone, les onglets débordent : on amène l'étape affichée à l'écran.
     var tab = document.querySelector('.subject-tabs [aria-pressed="true"]');
     if (tab) tab.scrollIntoView({ inline: "center", block: "nearest" });
+    window.scrollTo(0, 0);
+  }
+
+  /* ---------------- Lettres : le récit d'un parcours ---------------- */
+
+  function lettersHtml(subject) {
+    var mine = letters().filter(function (l) { return l.subject === subject; });
+    return mine.length ? '<div class="letters"><h2>Les lettres</h2>' + mine.map(function (l) {
+      return '<button onclick="App.openLetter(' + l.n + ')">' + envelopeSvg(l.read) + '<span><strong>Lettre ' + l.n + '</strong>' + (l.read ? escFr(l.letter.title) : "À ouvrir") + '</span></button>';
+    }).join("") + '</div>' : '';
+  }
+
+  function renderLetter(n) {
+    var path = currentPath(), l = path && letters().filter(function (l) { return l.n === n; })[0];
+    if (!l) { renderPath(); return; }
+    session = null;
+    view = "letter";
+    if (!l.read) {
+      progress.letters[letterKey(l.id)] = todayStr();
+      saveProgress();
+    }
+    var last = l.subject.mission;
+    appEl.innerHTML = '<button class="btn ghost small" onclick="App.openPath(\'' + l.subject.id + '\')">← ' + esc(pathTitle(path)) + '</button>' +
+      '<article class="card letter mt"><p class="session-label">Lettre ' + l.n + '</p><h1>' + escFr(l.letter.title) + '</h1>' +
+      l.letter.text.map(function (t) { return '<p>' + escFr(t) + '</p>'; }).join("") +
+      (l.letter.sign ? '<div class="letter-sign"><strong>' + esc(l.letter.sign) + '</strong>' + drawTalker("chouquette", "happy") + '</div>' : '') +
+      '<p class="letter-ps"><strong>P.-S.</strong> ' + escFr(l.letter.ps) + '</p></article>' +
+      '<div class="row mt">' + (l.chapter
+        ? '<button class="big-btn blue" onclick="App.startStep(\'' + l.subject.id + '\',' + l.index + ')">Dix questions : ' + esc(l.chapter.name) + '</button>'
+        : last ? '<button class="big-btn blue" onclick="App.openMission(\'' + l.subject.id + '\')">Voir la mission</button>' : '') + '</div>';
     window.scrollTo(0, 0);
   }
 
@@ -3563,7 +3652,7 @@
       '<ol>' + m.steps.map(function (step) {
         return '<li><p>' + escFr(step.text) + '</p>' + (step.code ? '<pre>' + step.code.split("\n").map(function (line) { return '<code>' + esc(line) + '</code>'; }).join("\n") + '</pre>' : '') + '</li>';
       }).join("") + '</ol>' +
-      '<details class="more"><summary>' + (m.parent ? "Pour le parent" : "Voir les réponses") + '</summary><div class="more-body"><ul>' + (m.parent || m.notes).map(function (t) { return '<li>' + escFr(t) + '</li>'; }).join("") + '</ul></div></details>' +
+      '<details class="more"><summary>' + (m.parent ? "Pour le parent" : esc(path.tips || "Voir les réponses")) + '</summary><div class="more-body"><ul>' + (m.parent || m.notes).map(function (t) { return '<li>' + escFr(t) + '</li>'; }).join("") + '</ul></div></details>' +
       '<div class="row mt">' + (date ? '<strong>Mission réussie le ' + dayMonth(date) + '.</strong>'
         : '<button class="big-btn blue" onclick="App.finishMission(\'' + subject.id + '\')">Mission réussie</button>') + '</div></section>';
     window.scrollTo(0, 0);
@@ -4222,6 +4311,7 @@
     decks.forEach(function (d) { if (work.cards.some(function (c) { return d.cards.indexOf(c) !== -1; })) delete d.grown; });
     work.exams.forEach(function (k) { delete progress.exams[k]; });
     work.missions.forEach(function (k) { delete progress.missions[k]; });
+    Object.keys(progress.letters).forEach(function (k) { if (k.indexOf(id + ":") === 0) delete progress.letters[k]; });
     work.pauses.forEach(function (k) { delete progress.skipped[k]; });
     delete progress.tours[id];
     save();
@@ -4300,7 +4390,7 @@
 
   // Onglet allumé pour chaque vue ; une vue absente est une partie en cours (plein écran sur mobile).
   var TAB_OF = {
-    today: "today", welcome: "today", themes: "path", "add-path": "today", choice: "today", path: "path", chapter: "path", mission: "path", "exam-intro": "path", "exam-end": "path",
+    today: "today", welcome: "today", themes: "path", "add-path": "today", choice: "today", path: "path", chapter: "path", mission: "path", letter: "path", "exam-intro": "path", "exam-end": "path",
     "path-form": "me", "path-pick": "me",
     home: "decks", deck: "decks", "deck-form": "decks", "card-form": "decks", me: "me"
   };
@@ -4380,6 +4470,7 @@
     lightUp: function () { startOnLightingPath(); continueWith(progress.path); },
     openMission: renderMission,
     finishMission: finishMission,
+    openLetter: renderLetter,
     openChapter: renderChapter,
     toggleChapter: toggleChapter,
     answerPause: function (subjectId, index, seen) { answerPause(subjectId, index, seen); renderToday(); },
