@@ -1,5 +1,5 @@
 /* QuizTiti — fiches question/réponse, quiz (QCM) et énigmes à indices progressifs,
-   avec une séance du jour, une série à ne pas casser et des parcours (brevet, 5e).
+   avec une séance du jour, une série à ne pas casser et des parcours (brevet, 5e, informatique, vin).
    Application 100 % statique : les données vivent dans le localStorage. */
 
 (function () {
@@ -492,9 +492,14 @@
       'QuizTiti transmet la classe, la question et les réponses, jamais le prénom ni les résultats.</p></section>';
   }
 
+  // Pour une IA ou un parcours réservé aux adultes.
+  function confirmAdult(name) {
+    return confirm(name + " est réservé aux personnes de 18 ans et plus. Ce profil est-il celui d'un adulte ?");
+  }
+
   function toggleAi(id) {
     var on = progress.ais.indexOf(id) !== -1, y = window.scrollY;
-    if (!on && AIS[id].adult && !confirm(AIS[id].name + " est réservé aux personnes de 18 ans et plus. Ce profil est-il celui d'un adulte ?")) return;
+    if (!on && AIS[id].adult && !confirmAdult(AIS[id].name)) return;
     progress.ais = Object.keys(AIS).filter(function (k) { return k === id ? !on : progress.ais.indexOf(k) !== -1; });
     saveProgress();
     renderMe();
@@ -2884,6 +2889,9 @@
     if (progress.path === "informatique") {
       lines.push(who === "titi" ? "J'ai tapé rm banane. Je le regrette déjà." : "Titi a tapé rm banane. Il le regrette déjà.", "Dans un terminal, un ouistiti se déplace de branche en branche. Avec cd.");
     }
+    if (progress.path === "vin") {
+      lines.push(who === "titi" ? "On m'a confié une grappe pour la démonstration. J'ai mangé la démonstration." : "J'ai confié une grappe à Titi pour la démonstration. Il a mangé la démonstration.", "« Long en bouche » : ça marche aussi pour la banane.");
+    }
     return { who: who, mood: "happy", text: say(pickLine(lines)) };
   }
 
@@ -2927,7 +2935,7 @@
         return '<li' + (ok ? ' class="done"' : isLocked(c) ? ' class="later"' : '') + '>' + (ok ? '<span aria-hidden="true">✓</span> ' : '') + esc(c.name) +
           '<span class="sr-only"> : ' + (ok ? "découvert" : isLocked(c) ? "à venir" : "en cours") + '</span></li>';
       }).join("") + '</ul><p class="hint">Les chapitres s\'ouvrent un par un : chacun prépare le suivant. ' + (subject.mission ? "À la fin de l\'étape, une mission à faire en vrai." : "") + '</p></section>' +
-      (todo ? '<section class="card milestone"><div><h2>Mission : ' + esc(todo.mission.name) + '</h2><p>' + esc(todo.name) + ", c'est découvert. À faire avec un parent, " + esc(todo.mission.time) + '.</p></div>' +
+      (todo ? '<section class="card milestone"><div><h2>Mission : ' + esc(todo.mission.name) + '</h2><p>' + esc(todo.name) + ", c'est découvert. " + (todo.mission.parent ? "À faire avec un parent" : "À faire en vrai") + ", " + esc(todo.mission.time) + '.</p></div>' +
         '<button class="btn primary" onclick="App.openMission(\'' + todo.id + '\')">Voir la mission</button></section>' : '');
   }
 
@@ -3146,7 +3154,7 @@
   // back : où revenir ensuite, "path" (l'onglet Parcours) ou l'accueil.
   function renderThemes(id, back) {
     var path = pathById(id), followed = progress.paths.indexOf(id) !== -1, current = themeId(id);
-    if (!path) return;
+    if (!path || (path.adult && !followed && !confirmAdult(path.name))) return;
     session = null;
     view = "themes";
     var html = '<section class="street"><h1>' + (back === "path" ? "Changer de thème" : "Choisis ton thème") + '</h1><p>' + esc(path.name) +
@@ -3527,6 +3535,9 @@
     if (path.custom) html += '<div class="row mt"><button class="btn" onclick="App.editPath(\'' + progress.path + '\')">Modifier ce parcours</button></div>';
     if (path.next) html += '<div class="street-end"><strong>Bientôt</strong><span>' + esc(path.next) + '</span></div>';
     appEl.innerHTML = html + '</section>' + pausesHtml();
+    // Sur un téléphone, les onglets débordent : on amène l'étape affichée à l'écran.
+    var tab = document.querySelector('.subject-tabs [aria-pressed="true"]');
+    if (tab) tab.scrollIntoView({ inline: "center", block: "nearest" });
     window.scrollTo(0, 0);
   }
 
@@ -3552,15 +3563,15 @@
       '<ol>' + m.steps.map(function (step) {
         return '<li><p>' + escFr(step.text) + '</p>' + (step.code ? '<pre>' + step.code.split("\n").map(function (line) { return '<code>' + esc(line) + '</code>'; }).join("\n") + '</pre>' : '') + '</li>';
       }).join("") + '</ol>' +
-      '<details class="more"><summary>Pour le parent</summary><div class="more-body"><ul>' + m.parent.map(function (t) { return '<li>' + escFr(t) + '</li>'; }).join("") + '</ul></div></details>' +
+      '<details class="more"><summary>' + (m.parent ? "Pour le parent" : "Voir les réponses") + '</summary><div class="more-body"><ul>' + (m.parent || m.notes).map(function (t) { return '<li>' + escFr(t) + '</li>'; }).join("") + '</ul></div></details>' +
       '<div class="row mt">' + (date ? '<strong>Mission réussie le ' + dayMonth(date) + '.</strong>'
         : '<button class="big-btn blue" onclick="App.finishMission(\'' + subject.id + '\')">Mission réussie</button>') + '</div></section>';
     window.scrollTo(0, 0);
   }
 
   function finishMission(subjectId) {
-    var key = missionKey(findSubject(subjectId));
-    if (progress.missions[key] || !confirm("Tout est fait, et un parent est d'accord ?")) return;
+    var subject = findSubject(subjectId), key = missionKey(subject);
+    if (progress.missions[key] || !confirm(subject.mission.parent ? "Tout est fait, et un parent est d'accord ?" : "Tout est fait ?")) return;
     progress.missions[key] = todayStr();
     progress.bananas++;
     saveProgress();

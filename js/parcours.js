@@ -3,6 +3,8 @@
    school : parcours scolaire. Tant qu'un profil en suit un, lui seul valide la journée.
    of : la fin du nom du parcours quand le thème en donne le début (voir themes.js).
    ordered : les chapitres s'ouvrent un par un, dans l'ordre ; sinon, on suit la tournée.
+   adult : réservé aux adultes, on le demande avant de l'ajouter.
+   mission : parent (conseils au parent) pour un enfant, notes (les réponses) pour un adulte.
    intro : comment l'élève se présente à une IA (voir aiPrompt dans app.js). */
 
 window.PATHS = {
@@ -228,6 +230,162 @@ window.PATHS = {
             "La page n'existe pas : le terminal affiche 404. Serveur arrêté : le téléphone ne trouve plus personne au port 8000, et ce n'est pas une 404.",
             "Lance bien le serveur depuis le dossier monsite : il montre à toute la maison ce que contient le dossier d'où il part.",
             "La page n'est visible que chez toi, car la box bloque ce qui vient d'Internet. N'ouvre pas de port dans la box pour cet essai."
+          ]
+        }
+      }
+    ]
+  },
+  vin: {
+    name: "Le vin",
+    ordered: true,
+    adult: true,
+    intro: "Je suis adulte, je débute et je découvre le vin.",
+    title: "La route des Vins",
+    of: "des Vins",
+    summary: "De zéro à héros : fabrication, cépages, régions de France, vins du monde, et de quoi briller à table. Réservé aux adultes.",
+    exam: { name: "Défi", when: "Quand tu te sens prêt" },
+    subjects: [
+      {
+        id: "fabrication", name: "Du raisin au verre",
+        chapters: [
+          { file: "vin.json", deck: "Vin · Le raisin et la vigne", name: "Le raisin et la vigne" },
+          { file: "vin.json", deck: "Vin · Rouge, blanc, rosé", name: "Rouge, blanc, rosé" },
+          { file: "vin.json", deck: "Vin · Bulles, sucre et tonneaux", name: "Bulles, sucre et tonneaux" }
+        ],
+        mission: {
+          name: "Entraîner son palais, sans une goutte de vin",
+          time: "20 minutes",
+          need: "Deux sachets de thé noir, un citron, du sucre, de l'eau et un morceau de fromage",
+          goal: "Reconnaître les tanins, l'acidité et le sucre : les trois sensations qui servent à parler de n'importe quel vin.",
+          steps: [
+            { text: "Fais infuser un sachet de thé noir deux minutes, et l'autre dix minutes. Ne sucre pas, et laisse tiédir." },
+            { text: "Goûte le premier, puis le second. Passe la langue sur tes gencives : qu'est-ce qui a changé ?" },
+            { text: "Presse un peu de citron dans un verre d'eau. Goûte, avale, et attends quelques secondes. Que fait ta bouche ?" },
+            { text: "Ajoute deux cuillères de sucre dans cette eau citronnée et goûte de nouveau. L'acidité a-t-elle disparu ?" },
+            { text: "Mange un morceau de fromage, puis reprends une gorgée du thé très infusé. Est-il aussi rude qu'avant ?" },
+            { text: "Ferme les yeux et fais-toi présenter trois odeurs de la cuisine : une épice, un fruit, une herbe. Essaie de les nommer." },
+            { text: "Pour finir, décris le thé fort en une phrase, avec les mots du vin." }
+          ],
+          notes: [
+            "Le thé très infusé assèche et accroche : ce sont ses tanins, les mêmes que dans un vin rouge jeune.",
+            "Le citron fait saliver : c'est l'acidité. Dans un vin, on dira qu'il est frais ou vif.",
+            "Avec le sucre, l'acidité est toujours là, mais elle se fait oublier. C'est tout le secret d'un bon vin doux.",
+            "Le fromage adoucit le thé : ses protéines et son gras occupent les tanins. C'est pour ça qu'un rouge puissant aime la viande.",
+            "Nommer une odeur les yeux fermés est très difficile, même pour du thym. C'est normal : le nez s'entraîne."
+          ]
+        }
+      },
+      {
+        id: "cepages", name: "Les cépages",
+        chapters: [
+          { file: "vin.json", deck: "Vin · Les cépages rouges", name: "Les rouges" },
+          { file: "vin.json", deck: "Vin · Les cépages blancs", name: "Les blancs" }
+        ],
+        mission: {
+          name: "Le duel des blancs",
+          time: "45 minutes",
+          need: "Un sauvignon (touraine ou sancerre), un chardonnay sans bois (mâcon ou petit chablis), deux verres chacun, et un bol pour recracher",
+          goal: "Sentir par toi-même la différence entre deux cépages, puis les reconnaître à l'aveugle.",
+          steps: [
+            { text: "Mets les deux bouteilles au frais deux heures avant. Sors-les un quart d'heure avant de goûter." },
+            { text: "Sers un fond de chaque vin, trois ou quatre gorgées pas plus, dans deux verres différents. Garde les étiquettes sous les yeux." },
+            { text: "Sens les deux sans faire tourner, puis en faisant tourner. Lequel parle le plus fort ?" },
+            { text: "Goûte le sauvignon, puis le chardonnay. Note un fruit et une sensation pour chacun." },
+            { text: "Demande à quelqu'un de mélanger les verres pendant que tu fermes les yeux. Sens-les et désigne le sauvignon." },
+            { text: "Goûte pour vérifier, puis regarde. Échangez les rôles." }
+          ],
+          notes: [
+            "Le sauvignon sent en général le plus fort : pamplemousse, buis, herbe coupée.",
+            "Le chardonnay sans bois est plus discret : pomme, citron, fleur blanche. Il paraît souvent plus rond.",
+            "Pas sûr de toi ? Cherche d'abord lequel sent le végétal. C'est presque toujours le sauvignon.",
+            "Tu peux recracher dans le bol : on goûte mieux, et personne ne se moque. Les bouteilles rebouchées se gardent quelques jours au frais."
+          ]
+        }
+      },
+      {
+        id: "france", name: "La France des vins",
+        chapters: [
+          { file: "vin.json", deck: "Vin · La carte et l'étiquette", name: "La carte et l'étiquette" },
+          { file: "vin.json", deck: "Vin · Bordeaux", name: "Bordeaux" },
+          { file: "vin.json", deck: "Vin · Bourgogne et Beaujolais", name: "Bourgogne et Beaujolais" },
+          { file: "vin.json", deck: "Vin · Champagne, Alsace et Loire", name: "Champagne, Alsace et Loire" },
+          { file: "vin.json", deck: "Vin · Rhône, Provence et Sud", name: "Rhône, Provence et Sud" }
+        ],
+        mission: {
+          name: "Chez le caviste",
+          time: "une demi-heure",
+          need: "Un caviste près de chez toi, et un budget que tu fixes avant d'entrer",
+          goal: "Lire les étiquettes tout seul, puis demander conseil comme un habitué.",
+          steps: [
+            { text: "Avant de parler à qui que ce soit, fais le tour. Repère les régions à la seule forme des bouteilles." },
+            { text: "Choisis cinq étiquettes de régions différentes. Pour chacune, dis dans ta tête la région et le cépage probable." },
+            { text: "Cherche une AOC, une IGP et un Vin de France." },
+            { text: "Va voir le caviste avec trois informations : ton budget, ce que tu vas manger, et ce que tu aimes. Par exemple : « Je cherche un rouge souple à moins de 15 euros, pour un poulet rôti. »" },
+            { text: "Pose une question en plus : « Quel cépage est-ce ? » ou « Qui est le producteur ? »" },
+            { text: "À la maison, lis l'étiquette à voix haute et explique chaque mot à quelqu'un." }
+          ],
+          notes: [
+            "Épaules carrées : style bordelais. Épaules tombantes : Bourgogne, mais aussi Rhône, Loire et Beaujolais. Flûte : Alsace.",
+            "Les grands couples : chablis et chardonnay, sancerre et sauvignon, chinon et cabernet franc, morgon et gamay, cornas et syrah, bandol et mourvèdre.",
+            "Donner son budget n'a rien de gênant : c'est ce qui aide le plus le caviste.",
+            "Pour un poulet rôti, il te proposera sans doute un beaujolais, un chinon ou un pinot noir. S'il explique pourquoi, tu as trouvé ton caviste."
+          ]
+        }
+      },
+      {
+        id: "monde", name: "Les vins du monde",
+        chapters: [
+          { file: "vin.json", deck: "Vin · Italie et Espagne", name: "Italie et Espagne" },
+          { file: "vin.json", deck: "Vin · Le reste de l'Europe", name: "Le reste de l'Europe" },
+          { file: "vin.json", deck: "Vin · Le Nouveau Monde", name: "Le Nouveau Monde" }
+        ],
+        mission: {
+          name: "Un raisin, deux pays",
+          time: "une heure, avec un repas",
+          need: "Deux bouteilles du même cépage, deux ou trois amis, et un plat qui va avec",
+          goal: "Goûter ce que le climat change, quand le raisin reste le même.",
+          steps: [
+            { text: "Choisis ton match : malbec (Cahors contre Argentine), syrah (Crozes-Hermitage contre Australie) ou sauvignon (Sancerre contre Nouvelle-Zélande)." },
+            { text: "Avant d'ouvrir, fais tes pronostics : lequel sera le plus fort en alcool ? Le plus frais ? Vérifie le degré sur les étiquettes." },
+            { text: "Compare les couleurs au-dessus d'une feuille blanche." },
+            { text: "Goûte d'abord le français, puis l'autre. Lequel a le fruit le plus mûr ? Lequel fait le plus saliver ?" },
+            { text: "Recommence avec le plat. Ton préféré a-t-il changé ?" },
+            { text: "Chacun vote, puis explique son choix en une phrase, sans dire « il est bon »." }
+          ],
+          notes: [
+            "En général, le vin du pays le plus chaud est plus fort en alcool, plus rond, et son fruit fait penser à la confiture.",
+            "Celui du climat le plus frais paraît plus tendu, moins fruité, et gagne souvent à table.",
+            "Le résultat peut te contredire : le millésime et le producteur comptent autant que le pays.",
+            "Un verre de chaque suffit pour comparer. Et personne ne reprend le volant."
+          ]
+        }
+      },
+      {
+        id: "table", name: "Briller à table",
+        chapters: [
+          { file: "vin.json", deck: "Vin · Goûter et en parler", name: "Goûter et en parler" },
+          { file: "vin.json", deck: "Vin · Servir et accorder", name: "Servir et accorder" },
+          { file: "vin.json", deck: "Vin · Les histoires à raconter", name: "Les histoires à raconter" }
+        ],
+        mission: {
+          name: "La soirée à l'aveugle",
+          time: "une soirée",
+          need: "Trois bouteilles de régions différentes, trois grandes chaussettes propres, quatre à six amis, et de l'eau",
+          goal: "Animer ta propre dégustation. C'est toi l'expert, ce soir.",
+          steps: [
+            { text: "Choisis trois vins bien différents : par exemple un sauvignon de Loire, un beaujolais et un madiran." },
+            { text: "Glisse chaque bouteille dans une chaussette, numérote-les, et retire les capsules : elles trahissent tout." },
+            { text: "Mets les vins à la bonne température. Dans quel ordre vas-tu les servir ?" },
+            { text: "Sers de petites quantités. Pour chaque vin, guide tes amis : l'œil, le nez, la bouche. Une phrase par personne." },
+            { text: "Propose trois réponses possibles pour chaque chaussette, et fais voter." },
+            { text: "Pendant qu'on hésite, raconte une histoire : le Jugement de Paris, la Veuve Clicquot ou les soucoupes volantes de Châteauneuf." },
+            { text: "Retire les chaussettes une par une. Celui qui a le plus de bonnes réponses choisit la bouteille de la prochaine fois." }
+          ],
+          notes: [
+            "L'ordre : le sauvignon (8 à 10 °C), le beaujolais (12 à 14 °C), puis le madiran (16 à 18 °C). Du plus léger au plus puissant.",
+            "Trois bouteilles pour six personnes, c'est bien assez : il doit en rester. Prévois de l'eau, du pain, et un vrai repas.",
+            "Prévois aussi quelque chose de bon pour ceux qui ne boivent pas, et de quoi rentrer sans conduire.",
+            "Si tu te trompes devant tout le monde, souris : les plus grands sommeliers se trompent à l'aveugle. C'est même ce qui rend le jeu amusant."
           ]
         }
       }

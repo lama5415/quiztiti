@@ -1,0 +1,2482 @@
+{
+  "format": "quiztiti-deck",
+  "version": 1,
+  "decks": [
+    {
+      "name": "Vin · Le raisin et la vigne",
+      "description": "Ce qu'il y a dans un grain de raisin, et ce que veulent dire cépage et terroir.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un cépage ?",
+          "answer": "Une variété de raisin",
+          "wrong": [
+            "Une région où l'on fait du vin",
+            "Une façon de tailler la vigne",
+            "Un mélange de plusieurs vins"
+          ],
+          "hint": "Le chardonnay et le merlot en sont deux.",
+          "explanation": "Chardonnay, merlot, syrah : ce sont des variétés de raisin, comme la golden et la gala pour les pommes."
+        },
+        {
+          "type": "classic",
+          "question": "De quelle couleur est le jus de presque tous les raisins noirs ?",
+          "answer": "Clair, presque sans couleur",
+          "wrong": [
+            "Rouge foncé",
+            "Violet, comme la peau",
+            "Rosé vif"
+          ],
+          "hint": "Pense à la pulpe d'un raisin noir quand tu croques dedans.",
+          "explanation": "La couleur est dans la peau, pas dans la pulpe. On peut donc faire du vin blanc avec du raisin noir."
+        },
+        {
+          "type": "classic",
+          "question": "Où se trouvent surtout la couleur et les tanins d'un raisin noir ?",
+          "answer": "Dans la peau",
+          "wrong": [
+            "Dans la pulpe",
+            "Dans le jus",
+            "Dans les feuilles"
+          ],
+          "hint": "C'est ce que tu enlèves si tu épluches le grain.",
+          "explanation": "La peau donne la couleur et l'essentiel des tanins. Les pépins et la rafle, la tige de la grappe, donnent aussi des tanins."
+        },
+        {
+          "type": "classic",
+          "question": "Que ressent-on en bouche avec un vin très tannique ?",
+          "answer": "La bouche s'assèche, comme avec un thé trop infusé",
+          "wrong": [
+            "La bouche salive, comme avec un citron",
+            "La langue pique et mousse, comme avec un soda bien frais",
+            "La gorge chauffe, comme avec un piment"
+          ],
+          "hint": "Passe la langue sur tes gencives : ça accroche.",
+          "explanation": "Les tanins viennent de la peau et des pépins. Ils donnent cette sensation râpeuse, surtout dans les rouges jeunes."
+        },
+        {
+          "type": "classic",
+          "question": "Que devient un raisin quand il mûrit ?",
+          "answer": "Il gagne du sucre et perd de l'acidité",
+          "wrong": [
+            "Il gagne de l'acidité et perd du sucre",
+            "Il gagne de l'alcool",
+            "Il perd ses tanins et ses pépins"
+          ],
+          "hint": "Compare une fraise verte et une fraise bien rouge.",
+          "explanation": "Le vigneron choisit le jour de la récolte en cherchant le bon équilibre entre le sucre et l'acidité."
+        },
+        {
+          "type": "classic",
+          "question": "Un raisin mûri sous un climat chaud donne plutôt quel genre de vin ?",
+          "answer": "Plus riche en alcool et moins acide",
+          "wrong": [
+            "Moins alcoolisé et plus acide",
+            "Toujours sucré",
+            "Plus clair et plus léger"
+          ],
+          "hint": "Beaucoup de soleil, donc beaucoup de sucre dans le raisin.",
+          "explanation": "Chaleur : raisin plus sucré, donc vin plus fort et plus rond. Fraîcheur : vin plus léger et plus vif."
+        },
+        {
+          "type": "classic",
+          "question": "Que désigne le mot « terroir » ?",
+          "answer": "Le sol, le climat et le savoir-faire d'un lieu",
+          "wrong": [
+            "La terre où pousse la vigne, et seulement elle",
+            "Un vin fait à l'ancienne, à la ferme",
+            "Le dépôt au fond de la bouteille"
+          ],
+          "hint": "C'est plus large que la terre.",
+          "explanation": "C'est tout ce qui fait qu'un vin d'ici n'a pas le goût d'un vin d'à côté : sol, pente, soleil, pluie, et gestes des vignerons."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire le millésime écrit sur une bouteille ?",
+          "answer": "L'année où le raisin a été récolté",
+          "wrong": [
+            "L'année où le vin a été mis en bouteille",
+            "L'année où il faut le boire",
+            "L'année de création du domaine"
+          ],
+          "hint": "C'est la météo de cette année-là qui compte.",
+          "explanation": "Un millésime 2022 vient de raisins vendangés en 2022, même s'il est sorti de la cave deux ans plus tard."
+        },
+        {
+          "type": "classic",
+          "question": "Quand fait-on les vendanges en France ?",
+          "answer": "À la fin de l'été et au début de l'automne",
+          "wrong": [
+            "Au printemps",
+            "Au cœur de l'hiver",
+            "En juin, avant les grosses chaleurs"
+          ],
+          "hint": "Les étudiants y gagnent un peu d'argent à la rentrée.",
+          "explanation": "Surtout en septembre. Avec le réchauffement du climat, elles commencent de plus en plus souvent en août."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi taille-t-on la vigne chaque hiver ?",
+          "answer": "Pour avoir moins de grappes, mais de meilleure qualité",
+          "wrong": [
+            "Pour que les racines restent petites et près du sol",
+            "Pour que le raisin prenne une couleur plus foncée",
+            "Pour que la vigne ne fleurisse pas"
+          ],
+          "hint": "Mieux vaut quelques grappes bien nourries.",
+          "explanation": "La vigne est une liane : sans taille, elle fait beaucoup de bois et trop de petites grappes fades."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi plante-t-on si souvent la vigne sur des pentes ?",
+          "answer": "L'eau s'y écoule et le soleil y donne mieux",
+          "wrong": [
+            "Le raisin y est toujours à l'abri de la pluie",
+            "La terre y est plus riche et plus humide",
+            "La loi interdit la vigne en plaine"
+          ],
+          "hint": "La vigne n'aime pas avoir les pieds mouillés.",
+          "explanation": "Le coteau évacue la pluie et reçoit bien le soleil. En plus, son sol pauvre oblige la vigne à plonger ses racines."
+        },
+        {
+          "type": "classic",
+          "question": "Qui est le spécialiste de la fabrication du vin ?",
+          "answer": "L'œnologue",
+          "wrong": [
+            "Le sommelier",
+            "Le caviste",
+            "Le tonnelier"
+          ],
+          "hint": "Le mot vient du grec « oinos », vin.",
+          "explanation": "L'œnologue suit le vin à la cave. Le sommelier le choisit et le sert au restaurant. Le caviste le vend."
+        }
+      ]
+    },
+    {
+      "name": "Vin · Rouge, blanc, rosé",
+      "description": "Comment un jus de raisin devient du vin, et d'où vient sa couleur.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qui transforme le jus de raisin en vin ?",
+          "answer": "Des levures, qui changent le sucre en alcool",
+          "wrong": [
+            "Le froid, qui concentre l'alcool du raisin",
+            "De l'alcool pur, ajouté au jus",
+            "Le bois du tonneau, qui fait tourner le jus"
+          ],
+          "hint": "Les mêmes petites bêtes font lever le pain.",
+          "explanation": "C'est la fermentation. Elle dégage aussi du gaz carbonique et de la chaleur."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la grande différence entre faire un rouge et faire un blanc ?",
+          "answer": "Le rouge fermente avec les peaux, le blanc sans",
+          "wrong": [
+            "Le rouge fermente, le blanc non",
+            "Le rouge fermente au chaud, le blanc en bouteille",
+            "Le rouge vient du nord, le blanc du sud"
+          ],
+          "hint": "Où est la couleur, déjà ?",
+          "explanation": "Pour un rouge, le jus et les peaux restent ensemble. Pour un blanc, on presse d'abord et seul le jus fermente."
+        },
+        {
+          "type": "classic",
+          "question": "Que se passe-t-il pendant la macération ?",
+          "answer": "Les peaux trempent et donnent couleur et tanins",
+          "wrong": [
+            "On ajoute des fruits pour parfumer le vin",
+            "On filtre le vin pour le rendre clair et brillant",
+            "Le vin se repose en bouteille"
+          ],
+          "hint": "Pense à un sachet de thé dans l'eau chaude.",
+          "explanation": "Plus elle dure, plus le vin est foncé et tannique. Pour un rouge, elle prend de quelques jours à quelques semaines."
+        },
+        {
+          "type": "classic",
+          "question": "Dans quel ordre fait-on un vin rouge ?",
+          "answer": "Vendange, fermentation avec les peaux, pressoir, élevage",
+          "wrong": [
+            "Vendange, pressoir, fermentation du jus seul, élevage",
+            "Vendange, élevage, pressoir, fermentation avec les peaux",
+            "Pressoir, vendange, fermentation avec les peaux, élevage"
+          ],
+          "hint": "Pour un rouge, on presse après.",
+          "explanation": "Le vin coule de la cuve, puis on presse les peaux qui restent. Ensuite, il mûrit en cuve ou en tonneau."
+        },
+        {
+          "type": "classic",
+          "question": "Comment fait-on presque tous les rosés français ?",
+          "answer": "Avec du raisin noir, dont la peau touche très peu le jus",
+          "wrong": [
+            "En mélangeant une cuve de vin rouge et une cuve de blanc",
+            "Avec un raisin rose cultivé exprès",
+            "En ajoutant un colorant naturel à un blanc"
+          ],
+          "hint": "C'est un vin rouge très pressé.",
+          "explanation": "Quelques heures de contact, parfois moins, suffisent pour prendre cette couleur."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un « blanc de noirs » ?",
+          "answer": "Un vin blanc fait avec du raisin noir",
+          "wrong": [
+            "Un vin blanc vieilli dans l'obscurité",
+            "Un mélange de vin blanc et de vin rouge",
+            "Un vin blanc devenu foncé avec l'âge"
+          ],
+          "hint": "« Noirs », ce sont les raisins.",
+          "explanation": "On presse vite, sans laisser tremper les peaux. On le voit surtout en Champagne, avec le pinot noir et le meunier."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « sec » pour un vin ?",
+          "answer": "Il ne reste presque plus de sucre",
+          "wrong": [
+            "Il assèche la bouche",
+            "Il est très fort en alcool",
+            "Il n'a pas de bulles"
+          ],
+          "hint": "Le contraire de doux.",
+          "explanation": "Les levures ont mangé presque tout le sucre. La grande majorité des rouges et des blancs sont secs."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un assemblage ?",
+          "answer": "Un mélange voulu de plusieurs cépages ou parcelles",
+          "wrong": [
+            "Un mélange de vin et d'eau",
+            "Une caisse de bouteilles différentes",
+            "Une erreur de cave, vendue moins cher que le reste"
+          ],
+          "hint": "Le vigneron goûte et dose, comme un cuisinier.",
+          "explanation": "Chaque cuve apporte quelque chose : du fruit, de la fraîcheur, de la structure. Bordeaux et la Champagne en sont les champions."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi sert la fermentation malolactique ?",
+          "answer": "À rendre le vin moins acide et plus rond",
+          "wrong": [
+            "À faire monter le degré d'alcool du vin",
+            "À créer les bulles",
+            "À rendre le vin plus sucré"
+          ],
+          "hint": "« Malo » comme la pomme, « lactique » comme le lait.",
+          "explanation": "Des bactéries changent l'acide malique, vif comme une pomme verte, en acide lactique, doux comme un yaourt."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi met-on des sulfites dans le vin ?",
+          "answer": "Pour le protéger de l'oxygène et des microbes",
+          "wrong": [
+            "Pour lui donner une belle couleur rouge",
+            "Pour le rendre plus sucré",
+            "Pour faire monter le degré d'alcool plus vite"
+          ],
+          "hint": "On en met aussi sur les abricots secs.",
+          "explanation": "C'est du soufre, utilisé à petite dose. Sans lui, un vin tourne plus facilement."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un vin orange ?",
+          "answer": "Un vin de raisin blanc qui a macéré avec ses peaux",
+          "wrong": [
+            "Un vin blanc parfumé avec des écorces d'orange",
+            "Un rosé qui a pris cette couleur en vieillissant",
+            "Un mélange de blanc et de rosé"
+          ],
+          "hint": "Un blanc fait comme un rouge.",
+          "explanation": "Les peaux donnent une couleur ambrée et de légers tanins. La méthode est très ancienne, et vient de Géorgie."
+        }
+      ]
+    },
+    {
+      "name": "Vin · Bulles, sucre et tonneaux",
+      "description": "Champagne, vins doux, élevage en fût et vin nature.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "D'où viennent les bulles du champagne ?",
+          "answer": "D'une deuxième fermentation, dans la bouteille",
+          "wrong": [
+            "De gaz ajouté juste avant de poser le bouchon",
+            "D'une eau gazeuse mêlée au vin",
+            "Du froid des caves en craie"
+          ],
+          "hint": "Les levures font de l'alcool, et aussi autre chose.",
+          "explanation": "On ajoute un peu de sucre et de levures, puis on ferme. Le gaz ne peut pas sortir : il se dissout dans le vin."
+        },
+        {
+          "type": "classic",
+          "question": "Quel nom portent les vins à bulles d'Alsace ou de Loire faits comme le champagne ?",
+          "answer": "Crémant",
+          "wrong": [
+            "Prosecco",
+            "Cava",
+            "Clairette"
+          ],
+          "hint": "Le mot fait penser à la crème.",
+          "explanation": "Crémant d'Alsace, de Loire, de Bourgogne, de Limoux… même méthode, autre région, prix plus doux."
+        },
+        {
+          "type": "classic",
+          "question": "Peut-on appeler « champagne » un vin à bulles fait en Loire ?",
+          "answer": "Non, le nom est réservé à la région de Champagne",
+          "wrong": [
+            "Oui, si la méthode est la même",
+            "Oui, si le raisin vient de Champagne",
+            "Non, sauf s'il est fait par une maison célèbre"
+          ],
+          "hint": "C'est une question de lieu, pas de recette.",
+          "explanation": "Champagne est une appellation : le raisin doit pousser et le vin doit être fait là-bas."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « brut » sur un champagne ?",
+          "answer": "Peu sucré",
+          "wrong": [
+            "Très sucré",
+            "Non filtré",
+            "Très fort en alcool"
+          ],
+          "hint": "C'est le style le plus vendu.",
+          "explanation": "Moins de 12 grammes de sucre par litre. « Brut nature » en a encore moins : on n'en a pas ajouté."
+        },
+        {
+          "type": "classic",
+          "question": "D'où vient le sucre d'un vin liquoreux comme le sauternes ?",
+          "answer": "Du raisin : une partie du sucre n'a pas fermenté",
+          "wrong": [
+            "De sucre en poudre, ajouté dans chaque bouteille",
+            "Du bois neuf des tonneaux",
+            "D'un sirop de miel ajouté à la fin"
+          ],
+          "hint": "Les levures ont eu trop à manger.",
+          "explanation": "Le raisin est si riche que les levures s'arrêtent avant d'avoir tout transformé."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que la « pourriture noble » ?",
+          "answer": "Un champignon qui concentre le sucre du raisin",
+          "wrong": [
+            "Une maladie qui ruine la récolte",
+            "Un vin tourné, gardé pour la cuisine",
+            "Un engrais fait avec les vieilles grappes"
+          ],
+          "hint": "Pas joli à voir, mais délicieux dans un sauternes.",
+          "explanation": "Son nom savant est Botrytis cinerea. Il perce la peau, l'eau s'évapore, le sucre reste."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'ajoute-t-on à un vin muté, comme le porto ou le banyuls ?",
+          "answer": "De l'eau-de-vie",
+          "wrong": [
+            "Du gaz carbonique",
+            "Du jus de fruits rouges",
+            "Du caramel"
+          ],
+          "hint": "Ça arrête net les levures.",
+          "explanation": "L'alcool ajouté tue les levures. La fermentation s'arrête et une partie du sucre du raisin reste dans le vin."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que l'élevage d'un vin ?",
+          "answer": "Le temps où il mûrit avant la mise en bouteille",
+          "wrong": [
+            "La culture de la vigne au printemps",
+            "Le moment où l'on ajoute l'alcool dans la cuve",
+            "Le tri des grappes après la récolte"
+          ],
+          "hint": "Comme un enfant : on le laisse grandir.",
+          "explanation": "En cuve ou en tonneau, de quelques mois à plusieurs années. Le vin s'assouplit et gagne en arômes."
+        },
+        {
+          "type": "classic",
+          "question": "Que donne un tonneau neuf au vin ?",
+          "answer": "Des notes de vanille, de grillé et d'épices",
+          "wrong": [
+            "Des bulles très fines",
+            "Des notes de citron et de pomme verte",
+            "Une couleur plus rose"
+          ],
+          "hint": "L'intérieur du tonneau est chauffé à la flamme.",
+          "explanation": "Le chêne chauffé donne ces arômes. Il laisse aussi passer un tout petit peu d'air, qui assouplit le vin."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi élève-t-on des vins en cuve inox ?",
+          "answer": "Pour garder leur fraîcheur et leur fruit",
+          "wrong": [
+            "Pour leur donner un goût de fer",
+            "Pour qu'ils vieillissent plus vite",
+            "Pour les rendre plus tanniques"
+          ],
+          "hint": "L'inox n'a aucun goût.",
+          "explanation": "L'inox ne parfume pas le vin et se refroidit facilement. Idéal pour les blancs vifs et les rosés."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qui distingue un vin nature d'un vin bio ?",
+          "answer": "Le nature va plus loin : presque rien n'est ajouté à la cave",
+          "wrong": [
+            "Rien, les deux mots veulent dire la même chose",
+            "Le nature est fait avec du raisin sauvage, cueilli en forêt",
+            "Le nature n'a pas d'alcool"
+          ],
+          "hint": "Le bio parle surtout de la vigne.",
+          "explanation": "Le bio suit un règlement officiel, surtout à la vigne. Le nature cherche en plus à intervenir le moins possible à la cave."
+        },
+        {
+          "type": "classic",
+          "question": "Un vin devient-il toujours meilleur en vieillissant ?",
+          "answer": "Non, la plupart sont faits pour être bus jeunes",
+          "wrong": [
+            "Oui, à condition de le garder couché dans le noir",
+            "Oui, mais seulement les blancs",
+            "Non, aucun vin ne gagne à vieillir"
+          ],
+          "hint": "La bouteille à 6 euros oubliée dix ans…",
+          "explanation": "Pour vieillir, il faut de la matière : tanins, acidité ou sucre. La grande majorité des vins se boit dans les cinq ans."
+        }
+      ]
+    },
+    {
+      "name": "Vin · Les cépages rouges",
+      "description": "Les grands raisins noirs, et comment les reconnaître dans le verre.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quel est le cépage des grands rouges de Bourgogne ?",
+          "answer": "Le pinot noir",
+          "wrong": [
+            "Le merlot",
+            "Le cabernet sauvignon",
+            "Le grenache"
+          ],
+          "hint": "Il donne aussi beaucoup de champagnes.",
+          "explanation": "Romanée-Conti, Chambertin, Pommard : tous viennent du pinot noir."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi reconnaît-on souvent un pinot noir ?",
+          "answer": "Une robe claire, des tanins fins, un goût de cerise",
+          "wrong": [
+            "Une robe presque noire et des tanins puissants",
+            "Un goût de poivre et d'olive noire",
+            "Un goût de cassis et de poivron vert"
+          ],
+          "hint": "On voit parfois ses doigts à travers le verre.",
+          "explanation": "Sa peau est fine : peu de couleur, peu de tanins, mais beaucoup de parfum. Cerise, framboise, et sous-bois en vieillissant."
+        },
+        {
+          "type": "classic",
+          "question": "Quel cépage au goût de cassis domine dans le Médoc ?",
+          "answer": "Le cabernet sauvignon",
+          "wrong": [
+            "Le gamay",
+            "La syrah",
+            "Le grenache"
+          ],
+          "hint": "C'est le cépage le plus planté au monde pour le vin.",
+          "explanation": "Petits grains, peau épaisse : il donne des vins foncés, tanniques, faits pour vieillir."
+        },
+        {
+          "type": "classic",
+          "question": "Quel cépage rond et souple domine à Saint-Émilion et à Pomerol ?",
+          "answer": "Le merlot",
+          "wrong": [
+            "Le cabernet sauvignon",
+            "Le pinot noir",
+            "Le tannat"
+          ],
+          "hint": "Son nom viendrait du merle, qui en raffole.",
+          "explanation": "Il donne des vins charnus, au goût de prune et de fruits noirs, plus vite prêts à boire."
+        },
+        {
+          "type": "classic",
+          "question": "Quel cépage rouge a souvent un goût de poivre noir ?",
+          "answer": "La syrah",
+          "wrong": [
+            "Le gamay",
+            "Le merlot",
+            "Le pinot noir"
+          ],
+          "hint": "Côte-Rôtie, Hermitage, Cornas.",
+          "explanation": "C'est la reine du nord de la vallée du Rhône : robe sombre, fruits noirs, violette et poivre."
+        },
+        {
+          "type": "classic",
+          "question": "Comment appelle-t-on la syrah en Australie ?",
+          "answer": "Shiraz",
+          "wrong": [
+            "Zinfandel",
+            "Pinotage",
+            "Primitivo"
+          ],
+          "hint": "Le nom fait penser à une ville d'Iran.",
+          "explanation": "Même raisin, autre style : souvent plus mûr, plus puissant, au goût de confiture de mûres."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le cépage du beaujolais ?",
+          "answer": "Le gamay",
+          "wrong": [
+            "Le pinot noir",
+            "Le cabernet franc",
+            "Le cinsault"
+          ],
+          "hint": "Un duc de Bourgogne l'a traité de « déloyal ».",
+          "explanation": "Il donne des vins légers, juteux, au goût de fraise et de framboise, avec peu de tanins."
+        },
+        {
+          "type": "classic",
+          "question": "Quel cépage chaleureux est la base de la plupart des châteauneuf-du-pape ?",
+          "answer": "Le grenache",
+          "wrong": [
+            "Le pinot noir",
+            "Le cabernet franc",
+            "Le gamay"
+          ],
+          "hint": "Il adore le soleil, et on l'appelle garnacha en Espagne.",
+          "explanation": "Il donne des vins ronds, généreux en alcool, au goût de fruits rouges mûrs et d'épices."
+        },
+        {
+          "type": "classic",
+          "question": "Quel cépage fait les rouges de Chinon et de Bourgueil ?",
+          "answer": "Le cabernet franc",
+          "wrong": [
+            "Le malbec",
+            "La syrah",
+            "Le grenache"
+          ],
+          "hint": "C'est un des parents du cabernet sauvignon.",
+          "explanation": "Plus léger que son enfant célèbre, il sent la framboise, la violette et parfois le poivron ou la mine de crayon."
+        },
+        {
+          "type": "classic",
+          "question": "De quelle région de France vient le malbec, star de l'Argentine ?",
+          "answer": "Du Sud-Ouest, autour de Cahors",
+          "wrong": [
+            "De Bourgogne, autour de Beaune",
+            "D'Alsace, autour de Colmar",
+            "De Provence, autour de Bandol"
+          ],
+          "hint": "On appelait son vin « le vin noir ».",
+          "explanation": "À Cahors, il donne un vin sombre et ferme. En Argentine, il devient plus rond et plus fruité."
+        },
+        {
+          "type": "classic",
+          "question": "Quel cépage très tannique fait le madiran, et a fait fortune en Uruguay ?",
+          "answer": "Le tannat",
+          "wrong": [
+            "Le gamay",
+            "Le cinsault",
+            "Le pinot noir"
+          ],
+          "hint": "Son nom contient la réponse.",
+          "explanation": "C'est l'un des raisins les plus chargés en tanins. Il demande du temps, ou un bon confit de canard."
+        },
+        {
+          "type": "classic",
+          "question": "Qui sont les parents du cabernet sauvignon ?",
+          "answer": "Le cabernet franc et le sauvignon blanc",
+          "wrong": [
+            "Le cabernet franc et le merlot",
+            "Le merlot et le sauvignon blanc",
+            "Le pinot noir et le chardonnay"
+          ],
+          "hint": "Relis son nom, tout est dedans.",
+          "explanation": "Un croisement naturel, sans doute dans un vignoble du Sud-Ouest. L'ADN l'a confirmé dans les années 1990."
+        }
+      ]
+    },
+    {
+      "name": "Vin · Les cépages blancs",
+      "description": "Du chardonnay au muscat, les raisins blancs qui comptent.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quel est le cépage des grands blancs de Bourgogne ?",
+          "answer": "Le chardonnay",
+          "wrong": [
+            "Le sauvignon blanc",
+            "Le riesling",
+            "Le chenin"
+          ],
+          "hint": "C'est aussi le raisin des champagnes « blanc de blancs ».",
+          "explanation": "Chablis, meursault, montrachet : tous sont des chardonnays."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi dit-on que le chardonnay est un caméléon ?",
+          "answer": "Il prend le goût du lieu et de l'élevage",
+          "wrong": [
+            "Sa peau change de couleur avec l'âge",
+            "Il pousse au milieu d'autres cépages",
+            "Il devient rouge s'il macère longtemps"
+          ],
+          "hint": "Compare un chablis tout droit et un chardonnay californien au goût de beurre.",
+          "explanation": "Il a peu d'arômes très marqués. Climat frais : pomme et citron. Climat chaud : ananas. En fût : beurre et vanille."
+        },
+        {
+          "type": "classic",
+          "question": "Quel cépage blanc sent souvent le pamplemousse, le buis et le bourgeon de cassis ?",
+          "answer": "Le sauvignon blanc",
+          "wrong": [
+            "Le chardonnay",
+            "Le viognier",
+            "Le sémillon"
+          ],
+          "hint": "Certains disent même « pipi de chat », et ce n'est pas une insulte.",
+          "explanation": "C'est un des plus faciles à reconnaître au nez : vif, végétal, plein d'agrumes."
+        },
+        {
+          "type": "classic",
+          "question": "Avec quel cépage fait-on le sancerre blanc ?",
+          "answer": "Le sauvignon blanc",
+          "wrong": [
+            "Le chardonnay",
+            "Le chenin",
+            "Le melon de Bourgogne"
+          ],
+          "hint": "Pense agrumes et fraîcheur.",
+          "explanation": "Sancerre et son voisin pouilly-fumé sont les sauvignons les plus célèbres de France."
+        },
+        {
+          "type": "classic",
+          "question": "Quel cépage d'Alsace sent le litchi et la rose ?",
+          "answer": "Le gewurztraminer",
+          "wrong": [
+            "Le riesling",
+            "Le sylvaner",
+            "Le pinot blanc"
+          ],
+          "hint": "« Gewürz » veut dire épice en allemand.",
+          "explanation": "Très parfumé, souvent un peu doux. On le reconnaît les yeux fermés."
+        },
+        {
+          "type": "classic",
+          "question": "Quel cépage peut prendre, avec l'âge, une odeur qui rappelle le pétrole ?",
+          "answer": "Le riesling",
+          "wrong": [
+            "Le muscat",
+            "Le viognier",
+            "Le melon de Bourgogne"
+          ],
+          "hint": "Il est chez lui en Alsace et en Allemagne.",
+          "explanation": "On dit qu'il est « pétrolé ». Pour les amateurs, c'est un compliment."
+        },
+        {
+          "type": "classic",
+          "question": "Quel cépage de Loire donne des vins secs, doux ou à bulles ?",
+          "answer": "Le chenin",
+          "wrong": [
+            "Le melon de Bourgogne",
+            "Le viognier",
+            "L'aligoté"
+          ],
+          "hint": "Vouvray, montlouis, savennières.",
+          "explanation": "Pomme, coing, miel, et une belle acidité : il sait tout faire."
+        },
+        {
+          "type": "classic",
+          "question": "Quel cépage donne le condrieu, au goût d'abricot et de pêche ?",
+          "answer": "Le viognier",
+          "wrong": [
+            "Le chardonnay",
+            "Le sauvignon blanc",
+            "Le riesling"
+          ],
+          "hint": "Il vient de la vallée du Rhône.",
+          "explanation": "Riche, parfumé, peu acide. Il a failli disparaître dans les années 1960."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le cépage du muscadet ?",
+          "answer": "Le melon de Bourgogne",
+          "wrong": [
+            "Le muscat",
+            "Le sauvignon blanc",
+            "Le chardonnay"
+          ],
+          "hint": "Son nom vient d'une autre région, et d'un autre fruit.",
+          "explanation": "Venu de Bourgogne, il s'est imposé près de Nantes après le terrible hiver de 1709, car il résiste au froid."
+        },
+        {
+          "type": "classic",
+          "question": "Quel cépage s'associe au sauvignon pour faire le sauternes ?",
+          "answer": "Le sémillon",
+          "wrong": [
+            "Le riesling",
+            "Le viognier",
+            "Le chenin"
+          ],
+          "hint": "Sa peau fine plaît beaucoup à la pourriture noble.",
+          "explanation": "Il apporte le gras, le miel et l'abricot. Le sauvignon apporte la fraîcheur."
+        },
+        {
+          "type": "classic",
+          "question": "Quel cépage blanc accompagne la crème de cassis dans un vrai kir ?",
+          "answer": "L'aligoté",
+          "wrong": [
+            "Le chardonnay",
+            "Le muscat",
+            "Le sylvaner"
+          ],
+          "hint": "C'est le deuxième blanc de Bourgogne.",
+          "explanation": "Un blanc vif et simple. Le kir porte le nom de Félix Kir, chanoine et maire de Dijon après la guerre."
+        },
+        {
+          "type": "classic",
+          "question": "Quel cépage a, une fois en vin, le goût du raisin frais ?",
+          "answer": "Le muscat",
+          "wrong": [
+            "Le chardonnay",
+            "Le sémillon",
+            "Le melon de Bourgogne"
+          ],
+          "hint": "On le mange aussi à table.",
+          "explanation": "C'est l'exception : presque tous les autres vins sentent tout sauf le raisin."
+        }
+      ]
+    },
+    {
+      "name": "Vin · La carte et l'étiquette",
+      "description": "Placer les grands noms sur la carte, et lire une bouteille sans se faire avoir.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "En France, que met-on le plus souvent en avant sur l'étiquette ?",
+          "answer": "Le lieu, plutôt que le cépage",
+          "wrong": [
+            "Le cépage, plutôt que le lieu",
+            "Le nom de l'œnologue",
+            "Le degré d'alcool, en grand"
+          ],
+          "hint": "Chablis, Margaux, Sancerre…",
+          "explanation": "Les Français pensent que le lieu fait le vin. Ailleurs dans le monde, on écrit plutôt le nom du raisin."
+        },
+        {
+          "type": "classic",
+          "question": "Que garantit une AOC (ou AOP) ?",
+          "answer": "Un lieu précis et des règles de production",
+          "wrong": [
+            "Que le vin a gagné une médaille",
+            "Que le vin est bio",
+            "Que c'est le meilleur vin de sa région"
+          ],
+          "hint": "Le O veut dire origine.",
+          "explanation": "Appellation d'origine contrôlée : zone, cépages, rendement, méthode, tout est fixé. AOP est la version européenne."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire IGP sur une bouteille ?",
+          "answer": "Une origine plus large et des règles plus souples",
+          "wrong": [
+            "Un raisin cueilli à la main, par le producteur lui-même",
+            "Un vin meilleur qu'une AOC",
+            "Un mélange de vins de plusieurs pays"
+          ],
+          "hint": "Le G veut dire géographique.",
+          "explanation": "Indication géographique protégée : on disait avant « vin de pays ». IGP Pays d'Oc, par exemple."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « Vin de France » sur l'étiquette ?",
+          "answer": "Le raisin peut venir de tout le pays",
+          "wrong": [
+            "C'est un vin choisi par l'État",
+            "C'est un grand cru",
+            "C'est un vin réservé à l'exportation"
+          ],
+          "hint": "Aucune région n'est indiquée.",
+          "explanation": "C'est la catégorie la plus libre : on peut mélanger des régions et des cépages."
+        },
+        {
+          "type": "classic",
+          "question": "Dans quelle région sont Pauillac, Margaux et Saint-Émilion ?",
+          "answer": "Bordeaux",
+          "wrong": [
+            "La Bourgogne",
+            "La vallée du Rhône",
+            "Le Languedoc"
+          ],
+          "hint": "Le mot « château » est partout sur les étiquettes.",
+          "explanation": "C'est la région des châteaux et des assemblages, au bord de la Garonne et de la Dordogne."
+        },
+        {
+          "type": "classic",
+          "question": "Dans quelle région sont Meursault, Pommard et Chablis ?",
+          "answer": "La Bourgogne",
+          "wrong": [
+            "Bordeaux",
+            "L'Alsace",
+            "La Loire"
+          ],
+          "hint": "On y parle de domaines et de climats, pas de châteaux.",
+          "explanation": "Deux raisins, pinot noir et chardonnay, et des centaines de lieux aux noms célèbres."
+        },
+        {
+          "type": "classic",
+          "question": "Dans quelle région sont Sancerre, Chinon et Vouvray ?",
+          "answer": "La Loire",
+          "wrong": [
+            "L'Alsace",
+            "La Bourgogne",
+            "La Savoie"
+          ],
+          "hint": "Celle des châteaux de la Renaissance.",
+          "explanation": "Le vignoble suit le fleuve sur des centaines de kilomètres, de Nantes jusqu'au centre de la France."
+        },
+        {
+          "type": "classic",
+          "question": "Dans quelle région sont Hermitage, Gigondas et Châteauneuf-du-Pape ?",
+          "answer": "La vallée du Rhône",
+          "wrong": [
+            "La Provence",
+            "Bordeaux",
+            "La Bourgogne"
+          ],
+          "hint": "Entre Lyon et Avignon.",
+          "explanation": "Des rouges chaleureux, à base de syrah au nord et de grenache au sud."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle forme a une bouteille de bourgogne ?",
+          "answer": "Des épaules tombantes",
+          "wrong": [
+            "Des épaules bien carrées",
+            "Une forme haute et fine, comme une flûte",
+            "Un ventre plat, comme une gourde"
+          ],
+          "hint": "Son col s'élargit en pente douce.",
+          "explanation": "Bordeaux : épaules carrées. Alsace : flûte. Tu peux deviner la région de loin."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « mis en bouteille au château » ou « au domaine » ?",
+          "answer": "Celui qui a fait le vin l'a aussi embouteillé, sur place",
+          "wrong": [
+            "Le domaine possède un vrai château ancien",
+            "Le vin a passé au moins dix ans dans la cave du château",
+            "La bouteille en verre a été fabriquée sur place"
+          ],
+          "hint": "Personne d'autre n'y a touché.",
+          "explanation": "C'est plutôt bon signe : le producteur a suivi son vin jusqu'au bouchon."
+        },
+        {
+          "type": "classic",
+          "question": "« Grand vin de Bordeaux » sur une étiquette : que faut-il en penser ?",
+          "answer": "Ce n'est pas un classement",
+          "wrong": [
+            "C'est le plus haut classement de Bordeaux",
+            "Le vin a plus de dix ans",
+            "Le vin a été noté par un jury"
+          ],
+          "hint": "Ça impressionne surtout dans un rayon de supermarché.",
+          "explanation": "La formule figure sur des bouteilles de tous les niveaux. Le vrai classement s'écrit « grand cru classé »."
+        },
+        {
+          "type": "classic",
+          "question": "Que désigne un « cru » ?",
+          "answer": "Un lieu reconnu pour son vin",
+          "wrong": [
+            "Un vin qui n'a pas été chauffé",
+            "Un vin encore trop jeune",
+            "Un raisin mangé frais"
+          ],
+          "hint": "Rien à voir avec la cuisson.",
+          "explanation": "Le mot vient de « croître » : ce qui a poussé à cet endroit. Selon la région, il désigne un village, une parcelle ou un château."
+        }
+      ]
+    },
+    {
+      "name": "Vin · Bordeaux",
+      "description": "Rive gauche, rive droite, châteaux et classements.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quels sont les deux grands cépages rouges de Bordeaux ?",
+          "answer": "Le merlot et le cabernet sauvignon",
+          "wrong": [
+            "Le pinot noir et le gamay",
+            "La syrah et le grenache",
+            "Le malbec et le tannat"
+          ],
+          "hint": "Un rond et un costaud.",
+          "explanation": "Le cabernet franc les aide souvent, avec une pointe de petit verdot ou de malbec."
+        },
+        {
+          "type": "classic",
+          "question": "Rive gauche, rive droite : quelle est la règle simple ?",
+          "answer": "À gauche plutôt cabernet, à droite plutôt merlot",
+          "wrong": [
+            "À gauche plutôt merlot, à droite plutôt cabernet",
+            "À gauche les blancs, à droite les rouges",
+            "À gauche Saint-Émilion, à droite Margaux"
+          ],
+          "hint": "Les graviers de gauche gardent la chaleur dont le cabernet a besoin.",
+          "explanation": "Rive gauche : vins fermes, faits pour attendre. Rive droite : vins plus ronds, plus vite aimables."
+        },
+        {
+          "type": "classic",
+          "question": "Où se trouvent Margaux, Pauillac et Saint-Julien ?",
+          "answer": "Dans le Médoc, rive gauche",
+          "wrong": [
+            "Près de Saint-Émilion, rive droite",
+            "Dans l'Entre-deux-Mers",
+            "À Sauternes, au sud"
+          ],
+          "hint": "Une langue de terre entre l'estuaire et l'océan.",
+          "explanation": "Avec Saint-Estèphe, ces villages alignent les châteaux les plus célèbres du monde le long d'une seule route."
+        },
+        {
+          "type": "classic",
+          "question": "De quand date le célèbre classement des vins du Médoc ?",
+          "answer": "1855",
+          "wrong": [
+            "1789",
+            "1936",
+            "1976"
+          ],
+          "hint": "Napoléon III voulait briller à l'Exposition universelle.",
+          "explanation": "Des courtiers ont classé une soixantaine de châteaux en cinq niveaux, d'après les prix de l'époque."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'ont en commun Lafite, Latour, Margaux, Mouton et Haut-Brion ?",
+          "answer": "Ce sont les cinq premiers crus classés",
+          "wrong": [
+            "Ils sont tous à Saint-Émilion",
+            "Ils ne font que du vin blanc",
+            "Ils appartiennent à la même famille"
+          ],
+          "hint": "Le sommet de la pyramide de 1855.",
+          "explanation": "Quatre sont dans le Médoc. Haut-Brion, lui, est à Pessac, aux portes de Bordeaux."
+        },
+        {
+          "type": "classic",
+          "question": "Quel cru très célèbre de Pomerol n'a aucun classement officiel ?",
+          "answer": "Petrus",
+          "wrong": [
+            "Château Latour",
+            "Château d'Yquem",
+            "Château Haut-Brion"
+          ],
+          "hint": "Il ne dit même pas « château ».",
+          "explanation": "Pomerol n'a jamais été classé. Cela n'empêche pas Petrus d'être l'un des vins les plus chers du monde."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle particularité a le classement de Saint-Émilion ?",
+          "answer": "Il est révisé environ tous les dix ans",
+          "wrong": [
+            "Il n'a jamais changé depuis 1855",
+            "Il est voté par les clients",
+            "Il ne concerne que les vins blancs"
+          ],
+          "hint": "Contrairement à celui du Médoc, on peut y monter et en descendre.",
+          "explanation": "Il date de 1955. La dernière révision, en 2022, a fait beaucoup de bruit."
+        },
+        {
+          "type": "classic",
+          "question": "Quel type de vin fait-on à Sauternes ?",
+          "answer": "Un blanc liquoreux",
+          "wrong": [
+            "Un rouge léger",
+            "Un blanc très sec",
+            "Un rosé pâle"
+          ],
+          "hint": "Merci la pourriture noble.",
+          "explanation": "Doré, au goût d'abricot, de miel et d'orange confite. Le brouillard d'une petite rivière, le Ciron, aide le champignon."
+        },
+        {
+          "type": "classic",
+          "question": "Quel château est seul au sommet de Sauternes depuis 1855 ?",
+          "answer": "Château d'Yquem",
+          "wrong": [
+            "Château Cheval Blanc",
+            "Château Haut-Brion",
+            "Château Lafite"
+          ],
+          "hint": "Son nom commence par une lettre rare.",
+          "explanation": "En 1855, il reçoit un titre créé rien que pour lui : premier cru supérieur."
+        },
+        {
+          "type": "classic",
+          "question": "Entre quelles « mers » se trouve l'Entre-deux-Mers ?",
+          "answer": "Entre la Garonne et la Dordogne",
+          "wrong": [
+            "Entre l'Atlantique et la Méditerranée",
+            "Entre la Manche et l'Atlantique",
+            "Entre la Gironde et la Loire"
+          ],
+          "hint": "Ce ne sont pas des mers, mais la marée y remonte.",
+          "explanation": "Ce sont deux cours d'eau qui sentent la marée de l'océan, loin dans les terres."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi mélange-t-on plusieurs cépages à Bordeaux ?",
+          "answer": "Pour l'équilibre, et pour limiter les risques",
+          "wrong": [
+            "Parce qu'un seul cépage est interdit par la loi",
+            "Pour faire baisser le degré d'alcool",
+            "Pour obtenir un vin plus clair"
+          ],
+          "hint": "Ne pas mettre tous ses œufs dans le même panier.",
+          "explanation": "Le merlot mûrit tôt, le cabernet tard. Si la pluie ou le gel touche l'un, l'autre peut sauver l'année."
+        },
+        {
+          "type": "classic",
+          "question": "Que désigne le « second vin » d'un château ?",
+          "answer": "Un autre vin du domaine, moins cher et plus vite prêt",
+          "wrong": [
+            "Un vin de deuxième année",
+            "Un vin classé deuxième cru en 1855, juste sous le premier",
+            "La deuxième bouteille ouverte à table"
+          ],
+          "hint": "Le petit frère du grand vin.",
+          "explanation": "On y met souvent les vignes jeunes et les cuves non retenues pour le premier."
+        }
+      ]
+    },
+    {
+      "name": "Vin · Bourgogne et Beaujolais",
+      "description": "Climats, grands crus, Hospices de Beaune et crus du Beaujolais.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quels sont les deux grands cépages de Bourgogne ?",
+          "answer": "Le pinot noir et le chardonnay",
+          "wrong": [
+            "Le merlot et le sauvignon",
+            "Le gamay et le chenin",
+            "La syrah et le viognier"
+          ],
+          "hint": "Un rouge et un blanc.",
+          "explanation": "Pinot noir pour les rouges, chardonnay pour les blancs, et on ne les mélange pas, sauf dans les vins à bulles."
+        },
+        {
+          "type": "classic",
+          "question": "Du plus simple au plus prestigieux, comment se rangent les bourgognes ?",
+          "answer": "Régionale, village, premier cru, grand cru",
+          "wrong": [
+            "Village, régionale, grand cru, premier cru",
+            "Premier cru, grand cru, village, régionale",
+            "Régionale, premier cru, village, grand cru"
+          ],
+          "hint": "On part de toute la région pour finir sur une seule parcelle.",
+          "explanation": "Plus le nom est précis, plus le vin est prestigieux. Les grands crus font environ 1 % de la production."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un « climat » en Bourgogne ?",
+          "answer": "Une parcelle précise, avec son nom et son caractère",
+          "wrong": [
+            "La météo de l'année, notée sur l'étiquette du vin",
+            "La température idéale de la cave pendant l'élevage",
+            "Le mois où l'on vendange"
+          ],
+          "hint": "Ça n'a rien à voir avec le temps qu'il fait.",
+          "explanation": "Il y en a plus de mille, dessinés depuis le Moyen Âge. L'Unesco les a inscrits au patrimoine mondial en 2015."
+        },
+        {
+          "type": "classic",
+          "question": "Quelles sont les deux moitiés de la Côte d'Or ?",
+          "answer": "La Côte de Nuits et la Côte de Beaune",
+          "wrong": [
+            "La Côte-Rôtie et la Côte Chalonnaise",
+            "La Côte de Brouilly et la Côte de Beaune",
+            "La Côte des Blancs et la Côte de Nuits"
+          ],
+          "hint": "Une ville pour chacune : Nuits-Saint-Georges et Beaune.",
+          "explanation": "Une fine bande de coteaux d'une cinquantaine de kilomètres, au sud de Dijon."
+        },
+        {
+          "type": "classic",
+          "question": "Pour quels vins la Côte de Nuits est-elle célèbre ?",
+          "answer": "Ses grands rouges de pinot noir",
+          "wrong": [
+            "Ses grands blancs de chardonnay",
+            "Ses rosés de gamay",
+            "Ses vins doux"
+          ],
+          "hint": "Gevrey-Chambertin, Vosne-Romanée, Chambolle-Musigny.",
+          "explanation": "Elle réunit presque tous les grands crus rouges de Bourgogne."
+        },
+        {
+          "type": "classic",
+          "question": "Quels villages sont célèbres pour leurs grands blancs ?",
+          "answer": "Meursault et Puligny-Montrachet",
+          "wrong": [
+            "Pommard et Volnay",
+            "Gevrey-Chambertin et Vosne-Romanée",
+            "Morgon et Fleurie"
+          ],
+          "hint": "Dans la Côte de Beaune.",
+          "explanation": "Avec Chassagne-Montrachet, c'est le cœur du grand chardonnay mondial."
+        },
+        {
+          "type": "classic",
+          "question": "Quel domaine de Vosne-Romanée fait l'un des vins les plus chers du monde ?",
+          "answer": "Le domaine de la Romanée-Conti",
+          "wrong": [
+            "Le château du Clos de Vougeot",
+            "Les Hospices de Beaune",
+            "Le château de Pommard"
+          ],
+          "hint": "Les amateurs disent juste « la DRC ».",
+          "explanation": "Sa vigne star fait moins de deux hectares et donne quelques milliers de bouteilles par an."
+        },
+        {
+          "type": "classic",
+          "question": "Environ combien de propriétaires se partagent les 50 hectares du Clos de Vougeot ?",
+          "answer": "80",
+          "wrong": [
+            "1",
+            "8",
+            "1 000"
+          ],
+          "hint": "Bien plus qu'à Bordeaux, où un château possède tout.",
+          "explanation": "Après la Révolution puis au fil des héritages, les vignes ont été divisées. Chacun a ses quelques rangs."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle vente aux enchères de charité a lieu à Beaune chaque mois de novembre ?",
+          "answer": "Celle des Hospices de Beaune",
+          "wrong": [
+            "Celle de la Romanée-Conti",
+            "Celle du Clos de Vougeot",
+            "Celle du beaujolais nouveau"
+          ],
+          "hint": "Un hôpital au toit de tuiles colorées.",
+          "explanation": "Depuis 1859, l'ancien hôpital vend le vin de ses vignes, léguées par des bienfaiteurs. L'argent va à la santé."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi le chablis est-il si vif et si frais ?",
+          "answer": "Il pousse dans le nord, sous un climat frais",
+          "wrong": [
+            "Il est servi avec des glaçons",
+            "Il est mélangé à du sauvignon",
+            "Il vieillit toujours longtemps en tonneau neuf"
+          ],
+          "hint": "Le village est plus près de la Champagne que de Beaune.",
+          "explanation": "Le raisin y garde son acidité. Le gel de printemps y est la grande peur des vignerons."
+        },
+        {
+          "type": "classic",
+          "question": "Quand sort le beaujolais nouveau ?",
+          "answer": "Le troisième jeudi de novembre",
+          "wrong": [
+            "Le premier jour des vendanges",
+            "Le 1er janvier",
+            "Le dernier dimanche de septembre"
+          ],
+          "hint": "En plein automne, dans tous les bistrots.",
+          "explanation": "C'est un vin de l'année, fait en quelques semaines, pour la fête plus que pour la cave."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qui distingue Morgon, Fleurie ou Moulin-à-Vent du beaujolais nouveau ?",
+          "answer": "Ce sont des crus, plus profonds, qu'on peut garder",
+          "wrong": [
+            "Ce sont des vins blancs",
+            "Ils sont faits avec du pinot noir",
+            "Ils viennent de la Côte de Nuits, près de Dijon"
+          ],
+          "hint": "Il y en a dix, dans le nord du Beaujolais.",
+          "explanation": "Toujours du gamay, mais de coteaux de granit et avec un vrai élevage. Quelques années de cave leur vont bien."
+        }
+      ]
+    },
+    {
+      "name": "Vin · Champagne, Alsace et Loire",
+      "description": "Les bulles, les flûtes et le grand fleuve.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quels sont les trois grands cépages du champagne ?",
+          "answer": "Chardonnay, pinot noir et meunier",
+          "wrong": [
+            "Chardonnay, merlot et syrah",
+            "Riesling, pinot noir et gamay",
+            "Sauvignon, chenin et cabernet franc"
+          ],
+          "hint": "Un blanc et deux noirs.",
+          "explanation": "Le chardonnay apporte la finesse, le pinot noir la structure, le meunier le fruit."
+        },
+        {
+          "type": "classic",
+          "question": "Quelles villes sont les capitales du champagne ?",
+          "answer": "Reims et Épernay",
+          "wrong": [
+            "Dijon et Beaune",
+            "Strasbourg et Colmar",
+            "Tours et Angers"
+          ],
+          "hint": "L'une a une cathédrale où l'on sacrait les rois.",
+          "explanation": "Sous leurs rues dorment des millions de bouteilles, dans des kilomètres de caves creusées dans la craie."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un champagne « blanc de blancs » ?",
+          "answer": "Un champagne fait uniquement de raisins blancs",
+          "wrong": [
+            "Le champagne le plus clair de la cave",
+            "Un champagne où l'on n'a pas ajouté de sucre",
+            "Un mélange de deux années"
+          ],
+          "hint": "Le contraire du blanc de noirs.",
+          "explanation": "C'est presque toujours du chardonnay pur : fin, vif, citronné."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi la plupart des champagnes n'affichent-ils pas d'année ?",
+          "answer": "Ils mélangent des vins de plusieurs années",
+          "wrong": [
+            "L'année est un secret que la maison garde",
+            "Ils se gardent pour toujours",
+            "Ils ont toujours moins d'un an"
+          ],
+          "hint": "La maison veut le même goût chaque fois.",
+          "explanation": "On ajoute des « vins de réserve », gardés des années précédentes, pour rester régulier."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi sert le dégorgement d'un champagne ?",
+          "answer": "À expulser le dépôt de levures",
+          "wrong": [
+            "À faire entrer le gaz dans la bouteille",
+            "À ouvrir la bouteille au sabre",
+            "À vider les bouteilles ratées"
+          ],
+          "hint": "On gèle le goulot, et un petit glaçon s'envole.",
+          "explanation": "Les levures mortes ont fait un dépôt. On le glisse vers le goulot, on le gèle, on ouvre : la pression le chasse."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'a de particulier l'étiquette d'un vin d'Alsace ?",
+          "answer": "Elle met le cépage en avant",
+          "wrong": [
+            "Elle est toujours écrite en allemand",
+            "Elle ne donne jamais le producteur",
+            "Elle interdit le mot « grand cru »"
+          ],
+          "hint": "Riesling, sylvaner, pinot gris…",
+          "explanation": "C'est l'exception française : on choisit d'abord son raisin, comme en Allemagne."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « vendanges tardives » en Alsace ?",
+          "answer": "Un vin de raisins très mûrs, souvent doux",
+          "wrong": [
+            "Un vin vendu un an plus tard que les autres",
+            "Un vin récolté pendant la nuit",
+            "Un vin très acide et très léger"
+          ],
+          "hint": "On laisse les grappes sur la vigne plus longtemps.",
+          "explanation": "Le raisin se gorge de sucre. Le vin est riche, parfumé, et presque toujours doux."
+        },
+        {
+          "type": "classic",
+          "question": "Près de quelle ville fait-on le muscadet ?",
+          "answer": "Nantes",
+          "wrong": [
+            "Tours",
+            "Orléans",
+            "Reims"
+          ],
+          "hint": "Là où la Loire rejoint l'océan.",
+          "explanation": "L'océan est tout près : pas étonnant que ce vin aime autant les huîtres."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « sur lie » sur un muscadet ?",
+          "answer": "Le vin est resté sur ses levures jusqu'à la mise en bouteille",
+          "wrong": [
+            "Le vin a été filtré deux fois avant d'être vendu",
+            "La bouteille doit rester couchée",
+            "Le raisin vient de vignes plantées tout au bord de la Loire"
+          ],
+          "hint": "La lie, c'est le dépôt au fond de la cuve.",
+          "explanation": "Ces levures mortes nourrissent le vin : plus de rondeur, et parfois un léger pétillant."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la différence entre un pouilly-fumé et un pouilly-fuissé ?",
+          "answer": "Le fumé est un sauvignon de Loire, le fuissé un chardonnay de Bourgogne",
+          "wrong": [
+            "Le fumé vieillit dans des tonneaux brûlés, le fuissé dans des cuves en inox",
+            "Le fumé est rouge, le fuissé est blanc",
+            "Aucune, ce sont deux orthographes du même vin"
+          ],
+          "hint": "Deux régions, deux raisins, un piège.",
+          "explanation": "Pouilly-sur-Loire, en face de Sancerre, et le village de Fuissé, près de Mâcon."
+        },
+        {
+          "type": "classic",
+          "question": "Avec quel fromage de son village boit-on un sancerre blanc ?",
+          "answer": "Le crottin de Chavignol",
+          "wrong": [
+            "Le roquefort",
+            "Le camembert",
+            "Le comté"
+          ],
+          "hint": "Un petit fromage de chèvre.",
+          "explanation": "Chavignol est un hameau de Sancerre. Chèvre et sauvignon : l'un des accords les plus sûrs qui soient."
+        }
+      ]
+    },
+    {
+      "name": "Vin · Rhône, Provence et Sud",
+      "description": "Du soleil, des épices, du rosé, et deux détours par le Jura et la Savoie.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quelle est la règle simple pour les rouges du Rhône ?",
+          "answer": "Au nord la syrah, au sud des mélanges à base de grenache",
+          "wrong": [
+            "Au nord le grenache, au sud la syrah seule",
+            "Au nord le merlot, au sud des mélanges à base de pinot noir",
+            "Partout du cabernet sauvignon"
+          ],
+          "hint": "Le grenache est celui qui aime le plus la chaleur.",
+          "explanation": "Nord : coteaux raides, vins poivrés et droits. Sud : grands galets, vins ronds et solaires."
+        },
+        {
+          "type": "classic",
+          "question": "Où se trouvent Côte-Rôtie, Hermitage et Cornas ?",
+          "answer": "Dans le nord de la vallée du Rhône",
+          "wrong": [
+            "Dans le sud de la vallée du Rhône",
+            "En Provence",
+            "Dans le Languedoc"
+          ],
+          "hint": "Au sud de Lyon, sur des pentes vertigineuses.",
+          "explanation": "Des terrasses si raides qu'on y travaille à la main ou au treuil. Pour les rouges, un seul cépage noir : la syrah."
+        },
+        {
+          "type": "classic",
+          "question": "D'où vient le nom Châteauneuf-du-Pape ?",
+          "answer": "Des papes d'Avignon, qui y avaient un château",
+          "wrong": [
+            "D'un riche vigneron que l'on surnommait « le Pape »",
+            "D'une visite de Jean-Paul II",
+            "D'un vin réservé à la messe"
+          ],
+          "hint": "Au 14e siècle, le pape n'habitait pas à Rome.",
+          "explanation": "Jean XXII y fait bâtir sa résidence d'été. Il en reste un pan de mur, au-dessus des vignes."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de cépages sont autorisés à Châteauneuf-du-Pape ?",
+          "answer": "13",
+          "wrong": [
+            "1",
+            "3",
+            "50"
+          ],
+          "hint": "Un nombre qui fait peur aux superstitieux.",
+          "explanation": "Le grenache domine, mais une douzaine d'autres peuvent l'accompagner, y compris des blancs."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la grande spécialité de la Provence ?",
+          "answer": "Le rosé",
+          "wrong": [
+            "Le blanc liquoreux",
+            "Le vin à bulles",
+            "Le rouge de pinot noir"
+          ],
+          "hint": "Pâle, frais, au bord d'une piscine.",
+          "explanation": "Près de neuf bouteilles sur dix y sont des rosés."
+        },
+        {
+          "type": "classic",
+          "question": "Quel cépage fait les rouges puissants de Bandol ?",
+          "answer": "Le mourvèdre",
+          "wrong": [
+            "Le gamay",
+            "Le pinot noir",
+            "Le merlot"
+          ],
+          "hint": "On dit qu'il aime « la tête au soleil et les pieds dans l'eau ».",
+          "explanation": "Un raisin tardif, foncé, aux goûts de mûre, de cuir et de garrigue. Il lui faut le soleil et la mer."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle appellation du Rhône ne fait que du rosé ?",
+          "answer": "Tavel",
+          "wrong": [
+            "Cornas",
+            "Condrieu",
+            "Gigondas"
+          ],
+          "hint": "Près d'Avignon, de l'autre côté du fleuve.",
+          "explanation": "Un rosé foncé et charpenté, qu'on sert à table plutôt qu'à la piscine."
+        },
+        {
+          "type": "classic",
+          "question": "Où se trouvent Corbières, Minervois et Pic Saint-Loup ?",
+          "answer": "Dans le Languedoc",
+          "wrong": [
+            "En Provence",
+            "En Corse",
+            "Dans le Beaujolais"
+          ],
+          "hint": "Entre Montpellier et Carcassonne.",
+          "explanation": "L'un des plus grands vignobles du monde. Longtemps du vin en quantité, aujourd'hui beaucoup de très bonnes affaires."
+        },
+        {
+          "type": "classic",
+          "question": "Quel vin doux du Roussillon adore le chocolat ?",
+          "answer": "Le banyuls",
+          "wrong": [
+            "Le muscadet",
+            "Le tavel",
+            "Le sauternes"
+          ],
+          "hint": "Il pousse sur des terrasses face à la mer, près de l'Espagne.",
+          "explanation": "Un rouge muté, à base de grenache, au goût de cacao, de figue et de pruneau."
+        },
+        {
+          "type": "classic",
+          "question": "Dans quelle région sont Cahors, Madiran et Jurançon ?",
+          "answer": "Le Sud-Ouest",
+          "wrong": [
+            "La Savoie",
+            "La Provence",
+            "La Loire"
+          ],
+          "hint": "Le pays du canard et du rugby.",
+          "explanation": "Une mosaïque de petits vignobles, avec des cépages qu'on ne trouve presque nulle part ailleurs."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que le vin jaune ?",
+          "answer": "Un vin du Jura élevé des années sous un voile de levures",
+          "wrong": [
+            "Un vin blanc d'Alsace parfumé avec un peu de safran",
+            "Un muscat doux de Corse",
+            "Un vin blanc resté trop longtemps à la lumière du jour"
+          ],
+          "hint": "Il sent la noix et le curry.",
+          "explanation": "Il reste plus de six ans en tonneau, sans qu'on remplisse le vide. Une fine peau de levures le protège."
+        },
+        {
+          "type": "classic",
+          "question": "D'où vient l'apremont, compagnon de la fondue ?",
+          "answer": "De Savoie",
+          "wrong": [
+            "D'Alsace",
+            "D'Auvergne",
+            "De Corse"
+          ],
+          "hint": "On le boit au pied des pistes.",
+          "explanation": "Un blanc léger, vif et sec, fait avec un cépage local, la jacquère."
+        },
+        {
+          "type": "classic",
+          "question": "Quels cépages font le caractère des rouges corses ?",
+          "answer": "Le niellucciu et le sciaccarellu",
+          "wrong": [
+            "Le gamay et le pinot noir",
+            "Le tannat et le malbec",
+            "Le merlot et le cabernet"
+          ],
+          "hint": "Des noms qui sentent le maquis.",
+          "explanation": "Le premier est corsé, le second léger et poivré. En blanc, c'est le vermentinu."
+        }
+      ]
+    },
+    {
+      "name": "Vin · Italie et Espagne",
+      "description": "Chianti, barolo, prosecco, rioja et cava.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quels sont les trois plus gros producteurs de vin du monde ?",
+          "answer": "L'Italie, la France et l'Espagne",
+          "wrong": [
+            "La France, les États-Unis et l'Australie",
+            "La France, l'Argentine et le Portugal",
+            "L'Italie, la Chine et l'Allemagne"
+          ],
+          "hint": "Trois voisins de la Méditerranée.",
+          "explanation": "À eux trois, ils font environ la moitié du vin de la planète. Ces dernières années, l'Italie est devant."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le cépage du chianti ?",
+          "answer": "Le sangiovese",
+          "wrong": [
+            "Le nebbiolo",
+            "Le tempranillo",
+            "Le primitivo"
+          ],
+          "hint": "Son nom viendrait du « sang de Jupiter ».",
+          "explanation": "Le grand rouge de Toscane : cerise, herbes, belle acidité. Il adore la tomate."
+        },
+        {
+          "type": "classic",
+          "question": "Quel cépage fait le barolo et le barbaresco ?",
+          "answer": "Le nebbiolo",
+          "wrong": [
+            "Le sangiovese",
+            "Le barbera",
+            "Le merlot"
+          ],
+          "hint": "« Nebbia », c'est le brouillard en italien.",
+          "explanation": "Robe claire, parfum de rose et de goudron, et des tanins redoutables."
+        },
+        {
+          "type": "classic",
+          "question": "Dans quelle région d'Italie se trouve Barolo ?",
+          "answer": "Le Piémont",
+          "wrong": [
+            "La Toscane",
+            "La Sicile",
+            "La Vénétie"
+          ],
+          "hint": "Au pied des Alpes, la région de Turin et des truffes blanches.",
+          "explanation": "Le Piémont fait aussi le barbera, plus facile, et l'asti, doux et pétillant."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est l'originalité de l'amarone ?",
+          "answer": "Ses raisins sèchent des semaines avant la fermentation",
+          "wrong": [
+            "Il vieillit pendant un an dans des amphores sous la mer",
+            "Il est parfumé aux amandes amères",
+            "Il est fait sans aucune fermentation"
+          ],
+          "hint": "Des grappes étalées sur des claies, comme des raisins secs.",
+          "explanation": "L'eau s'évapore, le sucre se concentre. Résultat : un rouge puissant, à 15 degrés ou plus."
+        },
+        {
+          "type": "classic",
+          "question": "Comment le prosecco prend-il ses bulles, le plus souvent ?",
+          "answer": "En grande cuve fermée, pas en bouteille",
+          "wrong": [
+            "En bouteille, comme le champagne",
+            "Par du gaz ajouté à la fin, comme un soda",
+            "Dans un tonneau neuf"
+          ],
+          "hint": "C'est plus rapide et moins cher.",
+          "explanation": "La cuve garde le fruit : pomme, poire, fleurs. La bouteille, elle, donne des goûts de brioche."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un « super-toscan » ?",
+          "answer": "Un grand vin toscan né hors des règles du chianti",
+          "wrong": [
+            "Un chianti vieilli plus de dix ans",
+            "Un vin toscan qui titre toujours plus de 15 degrés",
+            "Le vainqueur d'un concours en Toscane"
+          ],
+          "hint": "Une histoire de rebelles.",
+          "explanation": "À partir des années 1970, des vignerons utilisent du cabernet et des petits tonneaux français. Le règlement dit non, le monde dit oui."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire DOCG sur une bouteille italienne ?",
+          "answer": "Le plus haut niveau d'appellation",
+          "wrong": [
+            "Un vin doux et pétillant",
+            "Un vin élevé plus d'un an en tonneau",
+            "Un vin sans appellation"
+          ],
+          "hint": "Une bande de papier officielle entoure souvent le goulot.",
+          "explanation": "Le G veut dire « garantie ». En dessous viennent DOC, puis IGT, l'équivalent de nos IGP."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le grand cépage rouge d'Espagne ?",
+          "answer": "Le tempranillo",
+          "wrong": [
+            "Le sangiovese",
+            "Le malbec",
+            "Le nebbiolo"
+          ],
+          "hint": "« Temprano » veut dire tôt : il mûrit de bonne heure.",
+          "explanation": "Il fait les rouges de Rioja et de Ribera del Duero : cerise, cuir, tabac, vanille."
+        },
+        {
+          "type": "classic",
+          "question": "Du moins au plus longtemps vieilli, comment se rangent les riojas ?",
+          "answer": "Crianza, reserva, gran reserva",
+          "wrong": [
+            "Reserva, crianza, gran reserva",
+            "Gran reserva, reserva, crianza",
+            "Crianza, gran reserva, reserva"
+          ],
+          "hint": "« Gran » est au sommet.",
+          "explanation": "Au moins deux ans, trois ans, cinq ans avant la vente. Le producteur attend à ta place."
+        },
+        {
+          "type": "classic",
+          "question": "Quel vin à bulles d'Espagne est fait comme le champagne ?",
+          "answer": "Le cava",
+          "wrong": [
+            "Le prosecco",
+            "Le xérès",
+            "L'albariño"
+          ],
+          "hint": "Son nom veut dire « cave ».",
+          "explanation": "Deuxième fermentation en bouteille, surtout en Catalogne, avec des raisins locaux."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que le xérès, ou sherry ?",
+          "answer": "Un vin muté d'Andalousie",
+          "wrong": [
+            "Une eau-de-vie de Catalogne",
+            "Un rouge léger de Galice",
+            "Une liqueur d'orange de Valence"
+          ],
+          "hint": "Autour de la ville de Jerez, tout au sud.",
+          "explanation": "Le fino vieillit sous un voile de levures, comme le vin jaune. Il est très sec, salin, au goût d'amande."
+        },
+        {
+          "type": "classic",
+          "question": "Quel cépage blanc de Galice va si bien avec les fruits de mer ?",
+          "answer": "L'albariño",
+          "wrong": [
+            "Le tempranillo",
+            "Le garnacha",
+            "Le glera"
+          ],
+          "hint": "Il pousse face à l'Atlantique, dans les Rías Baixas.",
+          "explanation": "Sec, salin, au goût de pêche et de citron. L'Espagne n'est pas que du rouge."
+        }
+      ]
+    },
+    {
+      "name": "Vin · Le reste de l'Europe",
+      "description": "Porto, riesling allemand, tokaj et le berceau géorgien.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Dans quelle vallée pousse le raisin du porto ?",
+          "answer": "Celle du Douro",
+          "wrong": [
+            "Celle du Tage",
+            "Celle du Rhin",
+            "Celle de l'Èbre"
+          ],
+          "hint": "Un fleuve portugais bordé de terrasses.",
+          "explanation": "Le vin descendait le fleuve en bateau jusqu'à Porto, où des maisons, souvent anglaises, le faisaient vieillir."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle différence entre un porto ruby et un porto tawny ?",
+          "answer": "Le ruby reste rouge et fruité, le tawny devient ambré en fût",
+          "wrong": [
+            "Le ruby est sec, le tawny est sucré",
+            "Le ruby est rouge, le tawny est blanc",
+            "Le ruby vient des caves de Porto, le tawny de l'île de Madère"
+          ],
+          "hint": "« Tawny » veut dire fauve en anglais.",
+          "explanation": "Le ruby vieillit peu et loin de l'air. Le tawny passe des années en petit tonneau : noix, caramel, fruits secs."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que le vinho verde ?",
+          "answer": "Un vin portugais jeune et vif, souvent blanc",
+          "wrong": [
+            "Un vin teinté de vert par des herbes",
+            "Une liqueur de menthe",
+            "Un vin de raisins cueillis avant l'été"
+          ],
+          "hint": "Le nom veut dire « vin vert ».",
+          "explanation": "Léger, frais, parfois un peu pétillant, autour de 10 ou 11 degrés."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'a de spécial le vin de Madère ?",
+          "answer": "Il a été chauffé, ce qui le rend presque inusable",
+          "wrong": [
+            "Il est parfumé à la banane de l'île",
+            "Il doit être bu dans le mois qui suit la récolte",
+            "Il pétille naturellement"
+          ],
+          "hint": "Une découverte faite dans la cale des bateaux.",
+          "explanation": "Les tonneaux traversaient les tropiques et revenaient meilleurs. Aujourd'hui, on reproduit cette chaleur à terre."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le grand cépage blanc d'Allemagne ?",
+          "answer": "Le riesling",
+          "wrong": [
+            "Le grüner veltliner",
+            "Le furmint",
+            "Le chasselas"
+          ],
+          "hint": "On l'a déjà croisé en Alsace.",
+          "explanation": "Sur les pentes d'ardoise de la Moselle, il donne des blancs légers, parfois un peu doux, d'une fraîcheur incroyable."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « trocken » sur une bouteille allemande ?",
+          "answer": "Sec",
+          "wrong": [
+            "Doux",
+            "Rouge",
+            "Pétillant"
+          ],
+          "hint": "Le mot à connaître pour éviter une surprise.",
+          "explanation": "« Halbtrocken » veut dire demi-sec, « süss » doux."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le cépage blanc fétiche de l'Autriche ?",
+          "answer": "Le grüner veltliner",
+          "wrong": [
+            "Le riesling",
+            "Le furmint",
+            "Le gewurztraminer"
+          ],
+          "hint": "Les sommeliers l'abrègent en « grüner ».",
+          "explanation": "Sec, frais, avec une petite touche de poivre blanc."
+        },
+        {
+          "type": "classic",
+          "question": "Quel vin doux de Hongrie est surnommé « roi des vins, vin des rois » ?",
+          "answer": "Le tokaj",
+          "wrong": [
+            "Le xérès",
+            "Le retsina",
+            "Le marsala"
+          ],
+          "hint": "On l'écrivait autrefois « tokay ».",
+          "explanation": "Fait avec du raisin botrytisé, comme le sauternes, mais sans doute bien avant lui. On prête le surnom à Louis XIV."
+        },
+        {
+          "type": "classic",
+          "question": "Quel pays se présente comme le berceau du vin, avec 8 000 ans d'histoire ?",
+          "answer": "La Géorgie",
+          "wrong": [
+            "La Grèce",
+            "L'Italie",
+            "L'Égypte"
+          ],
+          "hint": "Entre la mer Noire et le Caucase.",
+          "explanation": "On y a trouvé des jarres vieilles de 8 000 ans avec des traces de vin de raisin, les plus anciennes connues."
+        },
+        {
+          "type": "classic",
+          "question": "Que sont les qvevri de Géorgie ?",
+          "answer": "De grandes jarres en terre, enterrées dans le sol",
+          "wrong": [
+            "Des cornes sculptées pour boire aux grandes fêtes",
+            "Des raisins séchés au soleil",
+            "Des tonneaux en bois de cerisier"
+          ],
+          "hint": "Une cave sans cave.",
+          "explanation": "Le vin y fermente et y vieillit, souvent avec les peaux. Pour les blancs, cela donne du vin orange."
+        },
+        {
+          "type": "classic",
+          "question": "Quel cépage blanc pousse sur l'île volcanique de Santorin ?",
+          "answer": "L'assyrtiko",
+          "wrong": [
+            "Le furmint",
+            "L'albariño",
+            "Le vermentinu"
+          ],
+          "hint": "Un vin de carte postale, en Grèce.",
+          "explanation": "Sec, salin, tendu, étonnamment frais pour un pays si chaud."
+        },
+        {
+          "type": "classic",
+          "question": "Quel vin grec est parfumé à la résine de pin ?",
+          "answer": "Le retsina",
+          "wrong": [
+            "Le samos",
+            "L'assyrtiko",
+            "Le tokaj"
+          ],
+          "hint": "Son nom ressemble à « résine ».",
+          "explanation": "Dans l'Antiquité, la résine servait à fermer les jarres. Le goût est resté."
+        },
+        {
+          "type": "classic",
+          "question": "Quel pays du nord fait des bulles comparées au champagne ?",
+          "answer": "L'Angleterre",
+          "wrong": [
+            "La Norvège",
+            "L'Irlande",
+            "L'Islande"
+          ],
+          "hint": "Il partage la craie de la Champagne, de l'autre côté de la Manche.",
+          "explanation": "Le climat se réchauffe et le sol s'y prête : le sud du pays s'est couvert de vignes."
+        }
+      ]
+    },
+    {
+      "name": "Vin · Le Nouveau Monde",
+      "description": "Argentine, Chili, Californie, Océanie et Afrique du Sud.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qu'appelle-t-on les vins du « Nouveau Monde » ?",
+          "answer": "Ceux d'Amérique, d'Océanie et d'Afrique du Sud",
+          "wrong": [
+            "Ceux des domaines créés depuis l'an 2000",
+            "Ceux d'Europe de l'Est, redécouverts après 1989",
+            "Ceux faits sans aucun additif"
+          ],
+          "hint": "Le contraire du Vieux Continent.",
+          "explanation": "La vigne y est arrivée avec les colons européens. L'étiquette y donne presque toujours le cépage."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le cépage emblématique de l'Argentine ?",
+          "answer": "Le malbec",
+          "wrong": [
+            "Le carménère",
+            "Le pinotage",
+            "Le zinfandel"
+          ],
+          "hint": "Il est né du côté de Cahors.",
+          "explanation": "Fruits noirs, violette, tanins doux : le compagnon évident de la viande grillée."
+        },
+        {
+          "type": "classic",
+          "question": "Au pied de quelle montagne se trouve Mendoza, capitale du vin argentin ?",
+          "answer": "Les Andes",
+          "wrong": [
+            "Les Rocheuses",
+            "L'Himalaya",
+            "Le Caucase"
+          ],
+          "hint": "La plus longue chaîne du monde.",
+          "explanation": "Il pleut très peu : c'est la neige fondue des sommets qui arrose les vignes."
+        },
+        {
+          "type": "classic",
+          "question": "Quel cépage bordelais, qu'on croyait presque disparu, a été retrouvé au Chili ?",
+          "answer": "Le carménère",
+          "wrong": [
+            "Le malbec",
+            "Le petit verdot",
+            "Le tannat"
+          ],
+          "hint": "Son nom évoque le carmin, un rouge vif.",
+          "explanation": "En 1994, un spécialiste français a reconnu des vignes que les Chiliens prenaient pour du merlot."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la région viticole la plus célèbre de Californie ?",
+          "answer": "La Napa Valley",
+          "wrong": [
+            "La Barossa Valley",
+            "La vallée de Maipo",
+            "La région de Marlborough"
+          ],
+          "hint": "Au nord de San Francisco.",
+          "explanation": "Elle doit sa gloire au cabernet sauvignon, puissant et mûr. Ses vins les plus connus valent de grands bordeaux."
+        },
+        {
+          "type": "classic",
+          "question": "Sous quel nom connaît-on en Italie le zinfandel de Californie ?",
+          "answer": "Primitivo",
+          "wrong": [
+            "Sangiovese",
+            "Nebbiolo",
+            "Barbera"
+          ],
+          "hint": "On le trouve dans les Pouilles, le talon de la botte.",
+          "explanation": "Les tests ADN l'ont prouvé : c'est le même raisin. Il vient en fait de Croatie."
+        },
+        {
+          "type": "classic",
+          "question": "Quel État américain est réputé pour son pinot noir à la bourguignonne ?",
+          "answer": "L'Oregon",
+          "wrong": [
+            "Le Texas",
+            "La Floride",
+            "Le Nevada"
+          ],
+          "hint": "Au nord de la Californie, frais et pluvieux.",
+          "explanation": "Des Bourguignons comme la maison Drouhin s'y sont installés dès les années 1980."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle région d'Australie est célèbre pour son shiraz puissant ?",
+          "answer": "La Barossa Valley",
+          "wrong": [
+            "La Napa Valley",
+            "La région de Marlborough",
+            "Stellenbosch"
+          ],
+          "hint": "Près d'Adélaïde, au sud.",
+          "explanation": "Des vins presque noirs, au goût de mûre, de chocolat et de réglisse."
+        },
+        {
+          "type": "classic",
+          "question": "Quel cépage a rendu célèbre la région de Marlborough, en Nouvelle-Zélande ?",
+          "answer": "Le sauvignon blanc",
+          "wrong": [
+            "Le chardonnay",
+            "Le riesling",
+            "Le chenin"
+          ],
+          "hint": "Pamplemousse, fruit de la passion et herbe coupée.",
+          "explanation": "Un style explosif, reconnaissable entre mille, qui a conquis le monde depuis les années 1980."
+        },
+        {
+          "type": "classic",
+          "question": "Quel cépage est né en Afrique du Sud ?",
+          "answer": "Le pinotage",
+          "wrong": [
+            "Le chenin",
+            "Le shiraz",
+            "Le pinot gris"
+          ],
+          "hint": "Un mot-valise, à moitié pinot.",
+          "explanation": "Un croisement de pinot noir et de cinsault, créé en 1925 par un professeur, Abraham Perold."
+        },
+        {
+          "type": "classic",
+          "question": "Quel cépage blanc de Loire est le plus planté en Afrique du Sud ?",
+          "answer": "Le chenin",
+          "wrong": [
+            "Le sauvignon blanc",
+            "Le melon de Bourgogne",
+            "Le chardonnay"
+          ],
+          "hint": "Celui du vouvray.",
+          "explanation": "On l'y appelait autrefois « steen ». Le pays en cultive plus que la France."
+        },
+        {
+          "type": "classic",
+          "question": "Dans l'hémisphère Sud, quand vendange-t-on ?",
+          "answer": "Entre février et avril",
+          "wrong": [
+            "En septembre et octobre",
+            "En juillet et août",
+            "En novembre et décembre"
+          ],
+          "hint": "Là-bas, Noël tombe en été.",
+          "explanation": "Les saisons sont inversées. Un vin argentin de 2024 a donc six mois de plus qu'un vin français de 2024."
+        },
+        {
+          "type": "classic",
+          "question": "Quel pays est champion du vin de glace ?",
+          "answer": "Le Canada",
+          "wrong": [
+            "Le Chili",
+            "L'Australie",
+            "L'Afrique du Sud"
+          ],
+          "hint": "Il faut des hivers sérieux.",
+          "explanation": "On cueille le raisin gelé sur la vigne, à −8 °C ou moins. L'eau reste en glaçons, seul coule un jus très sucré."
+        }
+      ]
+    },
+    {
+      "name": "Vin · Goûter et en parler",
+      "description": "Les gestes, les mots justes et les pièges de la dégustation.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Dans quel ordre déguste-t-on un vin ?",
+          "answer": "L'œil, le nez, la bouche",
+          "wrong": [
+            "Le nez, la bouche, l'œil",
+            "La bouche, le nez, l'œil",
+            "L'œil, la bouche, le nez"
+          ],
+          "hint": "Du plus loin au plus près.",
+          "explanation": "On regarde, on sent, on goûte. Trente secondes suffisent pour avoir l'air de savoir ce qu'on fait."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi fait-on tourner le vin dans le verre ?",
+          "answer": "Pour libérer ses arômes",
+          "wrong": [
+            "Pour le refroidir",
+            "Pour faire partir l'alcool",
+            "Pour mélanger le dépôt"
+          ],
+          "hint": "Compare l'odeur avant et après.",
+          "explanation": "Le vin touche plus d'air et mouille la paroi. Les arômes s'en échappent."
+        },
+        {
+          "type": "classic",
+          "question": "Comment tient-on un verre à vin ?",
+          "answer": "Par le pied",
+          "wrong": [
+            "À pleine main, par le haut",
+            "Par le bord, avec deux doigts",
+            "À deux mains, comme un bol"
+          ],
+          "hint": "La main chauffe.",
+          "explanation": "On ne réchauffe pas le vin, on ne salit pas le verre, et on voit la couleur."
+        },
+        {
+          "type": "classic",
+          "question": "Que montrent les « larmes » qui coulent sur la paroi du verre ?",
+          "answer": "Surtout la richesse en alcool",
+          "wrong": [
+            "La qualité du vin",
+            "L'âge exact du vin",
+            "Que le verre est mal lavé"
+          ],
+          "hint": "On dit aussi les « jambes ».",
+          "explanation": "Plus il y a d'alcool, et parfois de sucre, plus elles sont nombreuses et lentes. C'est de la physique, pas une médaille."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire qu'un vin est « long en bouche » ?",
+          "answer": "Son goût reste après la gorgée",
+          "wrong": [
+            "Il est épais comme un sirop",
+            "Il a vieilli longtemps en cave",
+            "Il faut le mâcher longtemps"
+          ],
+          "hint": "Compte les secondes une fois que tu l'as avalé.",
+          "explanation": "C'est un vrai signe de qualité, plus fiable que la couleur ou le prix."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une caudalie ?",
+          "answer": "Une seconde de goût en bouche après la gorgée",
+          "wrong": [
+            "Une petite grappe oubliée sur la vigne",
+            "Un verre réservé aux dégustations officielles",
+            "Un défaut dû au bouchon"
+          ],
+          "hint": "Du latin « cauda », la queue.",
+          "explanation": "Un vin de dix caudalies reste dix secondes en bouche. C'est l'unité de la longueur."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi reconnaît-on un vin bouchonné ?",
+          "answer": "Il sent le carton mouillé ou la cave humide",
+          "wrong": [
+            "Des miettes de liège flottent à la surface du vin",
+            "Le bouchon est dur à retirer",
+            "Il pétille un peu sur la langue"
+          ],
+          "hint": "C'est une odeur, pas une chose qu'on voit.",
+          "explanation": "Une molécule du liège, le TCA, étouffe le fruit. Aérer n'y change rien : on change de bouteille."
+        },
+        {
+          "type": "classic",
+          "question": "Au restaurant, pourquoi te fait-on goûter le vin avant de servir ?",
+          "answer": "Pour vérifier qu'il n'a pas de défaut",
+          "wrong": [
+            "Pour savoir si le goût te plaît",
+            "Pour te laisser négocier le prix",
+            "Pour voir si tu devines le cépage"
+          ],
+          "hint": "On contrôle la bouteille, pas ton choix.",
+          "explanation": "Tu sens, tu goûtes, et tu dis « c'est parfait ». S'il est bouchonné, on t'en apporte une autre."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « vif » ou « nerveux » pour un blanc ?",
+          "answer": "Il a une belle acidité",
+          "wrong": [
+            "Il a beaucoup d'alcool",
+            "Il a trop vieilli",
+            "Il est très sucré"
+          ],
+          "hint": "Il te fait saliver.",
+          "explanation": "C'est un compliment : le vin est frais, tendu, il réveille."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « charpenté » pour un rouge ?",
+          "answer": "Riche en tanins et en alcool, solide",
+          "wrong": [
+            "Élevé dans une cave en bois",
+            "Trop vieux pour être encore agréable à boire",
+            "Léger et facile à boire"
+          ],
+          "hint": "Comme une maison bien construite.",
+          "explanation": "Un vin qui a de la structure. Il demande un plat à sa hauteur, ou quelques années de cave."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle remarque est la plus juste pour parler d'un vin ?",
+          "answer": "« Il est frais, sur le citron, et il reste longtemps »",
+          "wrong": [
+            "« Il a de belles jambes, donc il est bon »",
+            "« Il est très foncé, donc il est forcément de qualité »",
+            "« Il est cher, donc il va vieillir »"
+          ],
+          "hint": "Celle qui décrit ce que tu sens vraiment.",
+          "explanation": "Une sensation, un arôme, une durée. C'est simple, c'est vrai, et personne ne peut te contredire."
+        },
+        {
+          "type": "classic",
+          "question": "Avec l'âge, comment change la couleur d'un vin ?",
+          "answer": "Le rouge devient tuilé, le blanc devient doré",
+          "wrong": [
+            "Le rouge devient violet, le blanc transparent",
+            "Le rouge et le blanc foncent tous les deux",
+            "Le rouge se trouble, le blanc devient vert"
+          ],
+          "hint": "Penche le verre au-dessus d'une nappe blanche et regarde le bord.",
+          "explanation": "Le rouge s'éclaircit vers la brique et l'orangé. Le blanc fonce vers l'or, puis l'ambre."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi les professionnels recrachent-ils le vin ?",
+          "answer": "Pour goûter beaucoup de vins et garder les idées claires",
+          "wrong": [
+            "Parce que ces vins ne sont pas encore bons à boire",
+            "Parce que le goût ne vient qu'après",
+            "Pour ne pas se tacher les dents avant la fin de la journée"
+          ],
+          "hint": "Imagine cinquante vins avant midi.",
+          "explanation": "Presque tout se perçoit en bouche et par le nez. Cracher est normal, et même poli, chez un vigneron."
+        }
+      ]
+    },
+    {
+      "name": "Vin · Servir et accorder",
+      "description": "Température, carafe, accords, et comment ouvrir un champagne.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "À quelle température sert-on un rouge puissant ?",
+          "answer": "Entre 16 et 18 °C",
+          "wrong": [
+            "Entre 6 et 8 °C",
+            "Entre 10 et 12 °C",
+            "Entre 22 et 24 °C"
+          ],
+          "hint": "Plus frais que ton salon.",
+          "explanation": "Trop chaud, il paraît lourd et alcoolisé. Un quart d'heure au réfrigérateur lui fait souvent du bien."
+        },
+        {
+          "type": "classic",
+          "question": "Dans quel ordre sert-on plusieurs vins à table ?",
+          "answer": "Du plus léger au plus puissant",
+          "wrong": [
+            "Du plus puissant au plus léger",
+            "Du plus sucré au plus sec",
+            "Du plus cher au moins cher"
+          ],
+          "hint": "Le suivant ne doit pas faire regretter le précédent.",
+          "explanation": "Blanc avant rouge, sec avant doux, simple avant grand : chaque vin garde sa chance."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la différence entre carafer et décanter ?",
+          "answer": "Carafer, c'est aérer ; décanter, c'est retirer le dépôt",
+          "wrong": [
+            "Carafer, c'est retirer le dépôt ; décanter, c'est aérer",
+            "Carafer, c'est refroidir ; décanter, c'est réchauffer",
+            "Aucune, ce sont deux mots pour le même geste"
+          ],
+          "hint": "L'un pour les jeunes, l'autre pour les vieux.",
+          "explanation": "Un jeune vin fermé s'ouvre avec de l'air. Un vieux vin se verse doucement, pour laisser le dépôt dans la bouteille."
+        },
+        {
+          "type": "classic",
+          "question": "Jusqu'où remplit-on un verre à vin ?",
+          "answer": "Environ un tiers",
+          "wrong": [
+            "À ras bord",
+            "Aux trois quarts",
+            "Juste le fond, une gorgée"
+          ],
+          "hint": "Il faut pouvoir le faire tourner.",
+          "explanation": "L'espace vide sert à retenir les arômes. Et tu peux toujours resservir."
+        },
+        {
+          "type": "classic",
+          "question": "Quel vin sert-on avec des huîtres ?",
+          "answer": "Un blanc sec et vif, comme un muscadet",
+          "wrong": [
+            "Un rouge tannique, comme un madiran",
+            "Un vin doux, comme un banyuls",
+            "Un rosé foncé, comme un tavel"
+          ],
+          "hint": "Il joue le rôle du citron.",
+          "explanation": "L'acidité répond à l'iode. Chablis, sancerre, picpoul de Pinet ou champagne brut marchent aussi."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi un rouge tannique va-t-il si bien avec une côte de bœuf ?",
+          "answer": "La viande adoucit les tanins",
+          "wrong": [
+            "Les tanins cuisent la viande",
+            "Le vin et la viande ont la même couleur",
+            "L'alcool rend la viande moins salée"
+          ],
+          "hint": "Les tanins cherchent des protéines.",
+          "explanation": "Ils s'accrochent aux protéines et au gras de la viande plutôt qu'à ta langue. Le vin devient velouté."
+        },
+        {
+          "type": "classic",
+          "question": "Avec un plateau de fromages, qu'est-ce qui marche souvent mieux que le rouge ?",
+          "answer": "Un vin blanc",
+          "wrong": [
+            "Un rouge encore plus tannique",
+            "Un rosé très froid",
+            "Un digestif"
+          ],
+          "hint": "L'inverse de l'habitude française.",
+          "explanation": "Le sel et le gras du fromage durcissent les tanins. L'acidité d'un blanc nettoie la bouche."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est l'accord classique avec le roquefort ?",
+          "answer": "Un vin doux, comme le sauternes",
+          "wrong": [
+            "Un rouge tannique, comme le madiran",
+            "Un blanc très sec, comme le muscadet",
+            "Un rosé pâle de Provence"
+          ],
+          "hint": "Salé et sucré, comme le melon et le jambon.",
+          "explanation": "Le sucre du vin calme le sel et le piquant du bleu."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle règle suivre pour choisir le vin d'un dessert ?",
+          "answer": "Il doit être au moins aussi sucré que le dessert",
+          "wrong": [
+            "Il doit être le plus sec possible",
+            "Il doit avoir à peu près la même couleur que le dessert",
+            "Il doit toujours pétiller"
+          ],
+          "hint": "Goûte un jus d'orange après un bonbon.",
+          "explanation": "À côté d'un gâteau, un vin sec paraît maigre et acide."
+        },
+        {
+          "type": "classic",
+          "question": "Comment ouvre-t-on un champagne avec élégance ?",
+          "answer": "On tient le bouchon et on tourne la bouteille",
+          "wrong": [
+            "On secoue, puis on pousse avec le pouce",
+            "On tire le bouchon d'un coup sec",
+            "On perce le bouchon avec un tire-bouchon"
+          ],
+          "hint": "Le bruit idéal est un soupir, pas une explosion.",
+          "explanation": "Bouteille bien froide et inclinée, main toujours sur le bouchon, et on tourne doucement par le bas."
+        },
+        {
+          "type": "classic",
+          "question": "Que faire d'une bouteille entamée ?",
+          "answer": "La reboucher et la mettre au frais quelques jours",
+          "wrong": [
+            "La laisser ouverte sur la table pour qu'elle respire",
+            "La garder un mois dans un placard",
+            "La poser près d'un radiateur"
+          ],
+          "hint": "L'air est son ennemi, le froid son ami.",
+          "explanation": "Deux à cinq jours pour la plupart des vins, rouges compris. Sors le rouge un peu avant de le servir."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi couche-t-on les bouteilles à bouchon de liège ?",
+          "answer": "Pour garder le liège humide",
+          "wrong": [
+            "Pour que les arômes se mélangent",
+            "Pour faire tomber le dépôt dans le goulot",
+            "Pour que le vin vieillisse plus vite"
+          ],
+          "hint": "Sec, il rétrécit.",
+          "explanation": "Un bouchon humide reste gonflé et ne laisse pas entrer trop d'air."
+        },
+        {
+          "type": "classic",
+          "question": "En France, quel est le repère de santé publique pour l'alcool ?",
+          "answer": "Pas plus de 10 verres par semaine, ni plus de 2 par jour",
+          "wrong": [
+            "Un verre par jour, bon pour le cœur",
+            "Pas plus de 4 verres par jour",
+            "Aucune limite pour le vin, seulement pour les alcools forts"
+          ],
+          "hint": "Deux nombres, et des jours sans.",
+          "explanation": "Et des jours sans alcool dans la semaine. Même en dessous, le risque n'est pas nul."
+        }
+      ]
+    },
+    {
+      "name": "Vin · Les histoires à raconter",
+      "description": "Les anecdotes qui font mouche à table.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Que s'est-il passé au « Jugement de Paris » de 1976 ?",
+          "answer": "Des vins de Californie ont battu de grands vins français",
+          "wrong": [
+            "Un tribunal a réservé le mot « champagne » à la Champagne",
+            "Paris a établi le classement des bordeaux",
+            "Un faux grand cru a été vendu aux enchères"
+          ],
+          "hint": "Une dégustation à l'aveugle, et des juges français très vexés.",
+          "explanation": "Un marchand anglais, Steven Spurrier, avait réuni des experts français. Ils ont mis des Californiens en tête, en blanc et en rouge."
+        },
+        {
+          "type": "classic",
+          "question": "Quel insecte a presque détruit le vignoble français au 19e siècle ?",
+          "answer": "Le phylloxéra",
+          "wrong": [
+            "Le doryphore",
+            "Le frelon asiatique",
+            "Le criquet"
+          ],
+          "hint": "Un minuscule puceron venu d'Amérique.",
+          "explanation": "Il pique les racines, et la vigne meurt en quelques années. La production française a fondu de plus de moitié."
+        },
+        {
+          "type": "classic",
+          "question": "Comment a-t-on sauvé la vigne du phylloxéra ?",
+          "answer": "En la greffant sur des racines américaines",
+          "wrong": [
+            "En lâchant des millions de coccinelles",
+            "En replantant tout au-dessus de 1 000 mètres",
+            "En changeant tous les cépages"
+          ],
+          "hint": "Le remède venait du même endroit que le mal.",
+          "explanation": "Les vignes d'Amérique résistent au puceron. On garde nos cépages, mais sur leurs pieds."
+        },
+        {
+          "type": "classic",
+          "question": "Dom Pérignon a-t-il inventé le champagne ?",
+          "answer": "Non, mais il a perfectionné l'art de l'assemblage",
+          "wrong": [
+            "Oui, par accident, en 1700, dans la cave de son abbaye",
+            "Non, c'était un marchand de bouchons anglais",
+            "Non, il n'a jamais existé"
+          ],
+          "hint": "C'était un moine, et les bulles l'embêtaient plutôt.",
+          "explanation": "À son époque, les bulles étaient un accident qui faisait exploser les bouteilles. Il cherchait surtout à faire un bon vin."
+        },
+        {
+          "type": "classic",
+          "question": "Qui était la « Veuve Clicquot » ?",
+          "answer": "Une cheffe d'entreprise qui a fait progresser le champagne",
+          "wrong": [
+            "Un personnage inventé par la publicité dans les années 1920",
+            "La nourrice de Louis XIV, qui aimait les vins de Reims",
+            "Une chanteuse d'opéra du 19e siècle"
+          ],
+          "hint": "Veuve à 27 ans, en 1805.",
+          "explanation": "Barbe-Nicole Clicquot reprend la maison de son mari. On lui doit la table de remuage, qui rend le champagne limpide."
+        },
+        {
+          "type": "classic",
+          "question": "Que raconte la devise de Mouton : « Premier je suis, second je fus » ?",
+          "answer": "Son passage au rang de premier cru, en 1973",
+          "wrong": [
+            "Sa victoire au Jugement de Paris, en 1976",
+            "Son rachat par Napoléon III",
+            "Sa fusion avec le château Lafite"
+          ],
+          "hint": "Le classement de 1855 n'a presque jamais bougé. Presque.",
+          "explanation": "Le baron Philippe de Rothschild a bataillé des dizaines d'années pour cette promotion."
+        },
+        {
+          "type": "classic",
+          "question": "Combien contient un magnum ?",
+          "answer": "1,5 litre, soit deux bouteilles",
+          "wrong": [
+            "1 litre",
+            "3 litres, soit quatre bouteilles",
+            "75 centilitres"
+          ],
+          "hint": "« Magnum » veut dire grand en latin.",
+          "explanation": "Le vin y vieillit plus lentement, car il y a moins d'air par rapport au volume. Et ça fait toujours son effet."
+        },
+        {
+          "type": "classic",
+          "question": "D'où viennent les noms jéroboam, mathusalem et nabuchodonosor ?",
+          "answer": "De personnages de la Bible",
+          "wrong": [
+            "De vignerons champenois célèbres",
+            "De généraux de Napoléon",
+            "De châteaux du Médoc"
+          ],
+          "hint": "L'un d'eux aurait vécu 969 ans.",
+          "explanation": "Des rois et des patriarches. Mathusalem est le plus vieil homme de la Bible, Nabuchodonosor un roi de Babylone."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « in vino veritas » ?",
+          "answer": "La vérité est dans le vin",
+          "wrong": [
+            "Le vin, c'est la vie",
+            "Le bon vin est rare",
+            "Buvons avant qu'il ne soit trop tard"
+          ],
+          "hint": "« Veritas » a donné « vérité ».",
+          "explanation": "Après quelques verres, on dit ce qu'on pense. L'idée remonte aux Grecs, et la formule latine est restée."
+        },
+        {
+          "type": "classic",
+          "question": "Quel savant a étudié les maladies du vin à Arbois, dans le Jura ?",
+          "answer": "Louis Pasteur",
+          "wrong": [
+            "Antoine Lavoisier",
+            "Marie Curie",
+            "Antoine Parmentier"
+          ],
+          "hint": "Son nom est aussi sur les bouteilles de lait.",
+          "explanation": "Napoléon III l'avait chargé de comprendre pourquoi les vins tournaient. Il a trouvé les microbes responsables."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'a-t-on retrouvé en 2010 au fond de la mer Baltique ?",
+          "answer": "Du champagne vieux d'environ 170 ans, encore buvable",
+          "wrong": [
+            "Un vignoble romain englouti",
+            "Les bouteilles de la cave du Titanic, toutes brisées",
+            "Des amphores grecques encore pleines"
+          ],
+          "hint": "Dans une épave, près des îles Åland.",
+          "explanation": "168 bouteilles, dont des Veuve Clicquot. Le froid, le noir et la pression les avaient protégées."
+        },
+        {
+          "type": "classic",
+          "question": "Comment Rudy Kurniawan est-il devenu tristement célèbre ?",
+          "answer": "En vendant de faux grands crus fabriqués chez lui",
+          "wrong": [
+            "En volant les plus vieilles bouteilles de l'Élysée",
+            "En coupant du champagne avec de l'eau",
+            "En inventant un vin en poudre"
+          ],
+          "hint": "Des collectionneurs milliardaires sont tombés dans le piège.",
+          "explanation": "Il mélangeait des vins et imprimait de vieilles étiquettes. En 2014, un tribunal de New York l'a condamné à dix ans de prison."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'appelle-t-on le « French paradox » ?",
+          "answer": "L'idée, très contestée, que le vin protégeait le cœur des Français",
+          "wrong": [
+            "Le fait, bien réel, que le vin français soit moins cher à l'étranger",
+            "Le goût des Français pour les vins étrangers",
+            "Le fait que les Anglais aient inventé le champagne"
+          ],
+          "hint": "Une émission de télé américaine de 1991.",
+          "explanation": "On cherchait pourquoi les Français, qui mangent gras, avaient peu d'infarctus. Le vin rouge a reçu tout le mérite, un peu vite."
+        }
+      ]
+    }
+  ]
+}
