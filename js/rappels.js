@@ -19,11 +19,15 @@
     return names.length > 1 ? names.slice(0, -1).join(", ") + " et " + names[names.length - 1] : names[0];
   }
 
+  function themeOf(p) {
+    return self.THEMES[p.theme] || self.THEMES[self.DEFAULT_THEME];
+  }
+
   // Les répliques possibles pour un joueur qui n'a pas fait sa séance.
   function linesFor(p, today, evening) {
     var gap = p.last ? dayNumber(today) - dayNumber(p.last) : 0;
     var alive = p.last && gap - 1 <= p.freezes, n = alive ? p.streak : 0;
-    var theme = (self.THEMES[p.theme] || self.THEMES[self.DEFAULT_THEME]).reminders;
+    var theme = themeOf(p).reminders;
     if (p.last && !alive) {
       return [
         theme.away,
@@ -42,7 +46,7 @@
       return night;
     }
     if (gap > 1) return ["Hier, personne. Ton joker tient la porte, mais dépêche-toi."];
-    var lines = ["Dix questions, et je te laisse filer. Parole de ouistiti.", "J'ai compté : ça prend moins de temps que de choisir une vidéo."];
+    var lines = (theme.any || ["Dix questions, et je te laisse filer. Parole de ouistiti.", "J'ai compté : ça prend moins de temps que de choisir une vidéo."]).slice();
     if (n > 1) {
       lines.push("Ta série de " + n + " jours te regarde. Elle ne dit rien, mais elle te regarde.");
       lines.push(theme.missing);
@@ -61,8 +65,10 @@
   // Le message à afficher : { title, body, who }. Change chaque jour.
   self.reminderMessage = function (players, now) {
     var today = dateStr(now), evening = now.getHours() >= 20;
-    var who = evening ? "chouquette" : "titi", name = evening ? "Chouquette" : "Titi";
     var waiting = players.filter(function (p) { return p.last !== today; });
+    // Seul à être attendu : c'est la mascotte de son thème qui le prévient.
+    var who = evening || (waiting.length === 1 && themeOf(waiting[0]).host === "chouquette") ? "chouquette" : "titi";
+    var name = who === "chouquette" ? "Chouquette" : "Titi";
     if (!players.length) return { who: who, title: name + " t'attend", body: "Dix questions, et la journée est gagnée." };
     if (!waiting.length) {
       return { who: who, title: "C'est fait pour aujourd'hui", body: "Déjà fini ? Zut, j'avais préparé une remarque cinglante." };

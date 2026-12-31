@@ -633,11 +633,9 @@ button:focus-visible { outline: 3px solid var(--lamp); outline-offset: 2px; }
 
 .themes { display: grid; gap: 18px; margin: 18px 0 12px; }
 .theme { gap: 8px; }
-.theme-days, .theme-steps { display: flex; align-items: flex-end; justify-content: center; background: var(--night-2); }
-.theme-days { gap: 26px; padding: 14px 14px 4px; border-radius: 14px 14px 0 0; }
-.theme-steps { gap: 4%; margin-top: -8px; padding: 6px 14px 14px; border-radius: 0 0 14px 14px; }
-.theme-days .mark { width: 52px; }
-.theme-steps .mark { width: 16%; max-width: 60px; }
+/* L'aperçu : un jour réussi, puis les cinq niveaux d'un chapitre. */
+.theme-steps { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; padding: 14px 12px; border-radius: 14px; background: var(--night-2); }
+.theme-steps .mark { width: 100%; }
 .theme[aria-pressed="true"] { box-shadow: 0 0 0 4px var(--lamp); }
 .theme-on { font-weight: 700; color: var(--accent); }
 

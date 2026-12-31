@@ -2515,6 +2515,16 @@
     return window.THEMES[themeId(progress.path)];
   }
 
+  // La mascotte qui parle le jour dans ce thème.
+  function host() {
+    return currentTheme().host || "titi";
+  }
+
+  // Titi porte toujours son chapeau ; il le prête à Chouquette quand c'est elle qui reçoit.
+  function drawTalker(who, mood) {
+    return window.drawMascot(who, mood, who === "titi" || who === host() ? progress.hat : "");
+  }
+
   function cap(s) {
     return s.charAt(0).toUpperCase() + s.slice(1);
   }
@@ -2665,7 +2675,7 @@
     return list.reduce(function (best, x) { return score(x) < score(best) ? x : best; });
   }
 
-  // Ce que Titi conseille : la matière la moins vue, puis le chapitre entamé le moins su.
+  // Ce que la mascotte conseille : la matière la moins vue, puis le chapitre entamé le moins su.
   function advisedStep() {
     if (currentPath().ordered) {
       var at = currentStage();
@@ -2827,47 +2837,43 @@
 
   /* ---------------- Ce que disent les mascottes ---------------- */
 
+  // Au hasard, mais jamais deux fois de suite la même réplique.
+  var lastLine = "";
   function pickLine(lines) {
-    return lines[Math.floor(Math.random() * lines.length)];
+    var others = lines.filter(function (l) { return l !== lastLine; });
+    lastLine = others.length ? others[Math.floor(Math.random() * others.length)] : lines[0];
+    return lastLine;
   }
 
   // Qui parle sur l'accueil, et pour dire quoi. Le soir, Chouquette prend le relais.
   function mascotToday() {
     var hour = new Date().getHours(), night = hour >= 20 || hour < 6;
     var n = streak(), today = todayStr(), m = nextMilestone();
-    var who = night ? "chouquette" : "titi", says = currentTheme().lines;
+    var who = night ? "chouquette" : host(), says = currentTheme().lines;
+    var say = function (line) { return line.replace("{n}", plural(n, "jour")); };
     if (progress.days[today]) {
       return night
-        ? { who: who, mood: "asleep", text: pickLine(["C'est fait pour aujourd'hui. Au lit, moi je veille.", says.asleep]) }
-        : { who: who, mood: "proud", text: pickLine(["Déjà fini ? Zut, j'avais préparé une remarque cinglante.", "C'est plié pour aujourd'hui. Va jouer, moi je mange une banane.", "Bien joué. Je n'ai plus rien à râler, c'est vexant."]) };
+        ? { who: who, mood: "asleep", text: pickLine(says.asleep) }
+        : { who: who, mood: "proud", text: pickLine(says.proud) };
     }
     if (progress.days[addDays(today, -1)] === "freeze") {
       return { who: who, mood: "happy", text: says.freeze };
     }
     if (!n && lastActiveDay()) {
-      return { who: who, mood: "sulky", text: pickLine(says.away) };
+      return { who: who, mood: who === "titi" ? "sulky" : "happy", text: pickLine(says.away) };
     }
     if (night) {
-      return { who: who, mood: "happy", text: n
-        ? pickLine(["L'oiseau de nuit, c'est moi, pas toi. Dix questions et au lit.", "Titi dort déjà. Ta série de " + plural(n, "jour") + ", elle, t'attend."])
-        : "Titi dort déjà. Je m'occupe de toi : dix questions, tout doucement." };
+      return { who: who, mood: "happy", text: n ? say(pickLine(says.night)) : says.firstNight };
     }
     if (m && !m.days) {
       return { who: who, mood: "proud", text: "C'est la semaine du " + m.name.toLowerCase() + ". Respire. Tu en sais plus que tu crois." };
     }
     var left = currentPath() && !currentPath().ordered ? stepsLeft() : [];
     if (left.length === 1) {
-      return { who: who, mood: "proud", text: left[0] === MIX
-        ? "Plus que la séance en vrac, et la banane est à moi."
-        : "Il ne te reste que ça : " + stepName(left[0]) + ". Tu le gardais pour la fin, avoue." };
+      return { who: who, mood: "proud", text: left[0] === MIX ? says.lastMix : says.lastStep.replace("{step}", stepName(left[0])) };
     }
-    if (!n) return { who: who, mood: "happy", text: "Dix questions, et je te laisse filer. Parole de ouistiti." };
-    var lines = [
-      "Dix questions, et je te laisse filer. Parole de ouistiti.",
-      "Ta série de " + plural(n, "jour") + " te regarde. Elle ne dit rien, mais elle te regarde.",
-      "J'ai compté : ça prend moins de temps que de choisir une vidéo.",
-      "Je parie une banane que tu fais 10 sur 10."
-    ].concat(says.any);
+    if (!n) return { who: who, mood: "happy", text: says.first };
+    var lines = says.any.slice();
     if (progress.path === "brevet") {
       lines.push("Thalès a appelé. Il demande si tu te souviens de lui.", "Le brevet ne sait pas encore ce qui l'attend.");
     }
@@ -2876,9 +2882,9 @@
     }
     if (currentPath() && currentPath().custom) lines.push(says.custom);
     if (progress.path === "informatique") {
-      lines.push("J'ai tapé rm banane. Je le regrette déjà.", "Dans un terminal, un ouistiti se déplace de branche en branche. Avec cd.");
+      lines.push(who === "titi" ? "J'ai tapé rm banane. Je le regrette déjà." : "Titi a tapé rm banane. Il le regrette déjà.", "Dans un terminal, un ouistiti se déplace de branche en branche. Avec cd.");
     }
-    return { who: who, mood: "happy", text: pickLine(lines) };
+    return { who: who, mood: "happy", text: say(pickLine(lines)) };
   }
 
   /* ---------------- Vue : aujourd'hui ---------------- */
@@ -2942,7 +2948,7 @@
 
   function sceneHtml(talk) {
     return '<div class="hero-scene">' + currentTheme().scene() + '<div class="talk"><p class="bubble">' + esc(talk.text) + '</p>' +
-      window.drawMascot(talk.who, talk.mood, talk.who === "titi" ? progress.hat : "") + '</div></div>';
+      drawTalker(talk.who, talk.mood) + '</div></div>';
   }
 
   function renderToday() {
@@ -3003,7 +3009,8 @@
 
   // Dans un parcours qui ne valide pas la journée : celui ou ceux qui le font.
   function waitingLine() {
-    return esc(cap(currentTheme().words.today) + ", lui, attend " + lightingNames() + ".");
+    var words = currentTheme().words;
+    return esc(cap(words.today) + (words.feminine ? ", elle" : ", lui") + ", attend " + lightingNames() + ".");
   }
 
   function examToday(path) {
@@ -3074,8 +3081,8 @@
 
   function adviceHtml() {
     var advice = advisedStep(), at = advice.chapter ? findSubject(advice.id).chapters.indexOf(advice.chapter) : 0;
-    return '<button class="path-choice advice" onclick="App.startStep(\'' + advice.id + '\',' + at + ')">' + window.drawMascot("titi", "happy", progress.hat) +
-      '<span class="advice-text"><span>Titi conseille</span><strong>' + esc(advice.chapter ? advice.chapter.name : "Tout en vrac") + '</strong><span>' +
+    return '<button class="path-choice advice" onclick="App.startStep(\'' + advice.id + '\',' + at + ')">' + drawTalker(host(), "happy") +
+      '<span class="advice-text"><span>' + cap(host()) + ' conseille</span><strong>' + esc(advice.chapter ? advice.chapter.name : "Tout en vrac") + '</strong><span>' +
       esc(advice.chapter ? stepName(advice.id) : "Dix questions de " + (currentPath().ordered ? "toutes les étapes" : "toutes les matières")) + '</span></span></button>';
   }
 
@@ -3147,7 +3154,7 @@
     Object.keys(window.THEMES).forEach(function (t) {
       var theme = window.THEMES[t], on = followed && back === "path" && t === current;
       html += '<button class="path-choice theme"' + (back === "path" ? ' aria-pressed="' + on + '"' : '') + ' onclick="App.setTheme(\'' + id + '\',\'' + t + '\',\'' + (back || "") + '\')">' +
-        '<span class="theme-days">' + theme.day("off") + theme.day("lit") + '</span><span class="theme-steps">' + [0, 1, 2, 3, 4].map(theme.chapter).join("") + '</span>' +
+        '<span class="theme-steps">' + theme.day("lit") + [0, 1, 2, 3, 4].map(theme.chapter).join("") + '</span>' +
         '<strong>' + esc(theme.name) + '</strong><span>' + esc(theme.summary) + '</span>' + (on ? '<span class="theme-on">✓ Ton thème actuel</span>' : '') + '</button>';
     });
     appEl.innerHTML = html + '</div><button class="link-btn" onclick="App.' + (back === "path" ? "openPath" : "goHome") + '()">' + (back !== "path" && followed ? "Plus tard" : "Annuler") + '</button></section>';
@@ -3319,7 +3326,7 @@
 
     if (answered) {
       html += '<div class="verdict ' + (s.good ? "good" : "bad") + '"><div class="verdict-head">' +
-        window.drawMascot(s.good ? "titi" : "chouquette", s.good ? "proud" : "happy", s.good ? progress.hat : "") +
+        (s.good ? drawTalker(host(), "proud") : drawTalker("chouquette", "happy")) +
         '<strong>' + esc(s.line) + '</strong></div>' +
         (card.explanation ? '<p>' + escFr(card.explanation) + '</p>' : '') +
         helpHtml(card, s.good ? card.answer : s.choices ? s.choices[s.picked] : null) +
@@ -3363,7 +3370,7 @@
     if (item.retry) {
       s.line = good ? pickLine(["Et voilà, rattrapée.", "Tu vois, ça rentre."]) : "Elle est coriace. On la revoit demain.";
     } else {
-      s.line = good ? pickLine(["Dans le mille.", "Pile !", "Exact.", "Ça, c'est su.", "Propre."]) : pickLine(["Pas grave, on la retente à la fin.", "Raté, mais c'est comme ça qu'on retient."]);
+      s.line = good ? pickLine(currentTheme().lines.good) : pickLine(currentTheme().lines.bad);
       var knew = isKnown(card);
       // Une fiche réussie en avance ne monte pas de boîte : il faut un vrai délai.
       if (!good || item.counts) applyLeitner(card, good);
@@ -3407,7 +3414,7 @@
       : "Tu as gagné tous les chapeaux.";
 
     appEl.innerHTML = '<section class="hero end"><div class="end-scene">' + currentTheme().scene() + daySvg(progress.days[todayStr()]) +
-      window.drawMascot("titi", "proud", progress.hat) + '</div><div class="hero-main">' +
+      drawTalker(host(), "proud") + '</div><div class="hero-main">' +
       '<h1>' + (won ? n > 1 ? n + " jours d'affilée" : words.first : "Encore une de faite") + '</h1><p>' + esc(say) + '</p>' +
       (won && won.freeze ? '<p>Sept jours de suite : tu gagnes un joker.</p>' : '') +
       growthHtml() +
@@ -3589,7 +3596,7 @@
       '<p class="subtitle">' + st.known + (st.known > 1 ? " fiches sues" : " fiche sue") + " sur " + st.total + ", " + st.started + " en cours.</p>" + masteryBar(st) +
       '<div class="row mt"><button class="big-btn blue" onclick="App.startStep(' + at + ')">Dix questions sur ce chapitre</button></div>' +
       (bonus ? '<p class="hint">En bonus : cette séance ne comptera pas pour ' + currentTheme().words.today + ', car ' +
-        (!lights() ? "il attend " + esc(lightingNames()) : path.ordered ? "ce chapitre est déjà découvert" : skipped ? "le chapitre est en pause" : tour().done.indexOf(subjectId) !== -1 ? "cette matière est déjà faite dans ta tournée" : "ce chapitre est déjà parcouru") + '.</p>' : '') +
+        (!lights() ? (currentTheme().words.feminine ? "elle" : "il") + " attend " + esc(lightingNames()) : path.ordered ? "ce chapitre est déjà découvert" : skipped ? "le chapitre est en pause" : tour().done.indexOf(subjectId) !== -1 ? "cette matière est déjà faite dans ta tournée" : "ce chapitre est déjà parcouru") + '.</p>' : '') +
       '<div class="row mt"><button class="btn" onclick="App.openDeck(\'' + deck.id + '\')">Voir les fiches et les autres jeux</button>' + (path.ordered ? '</div>' :
       '<button class="btn" onclick="App.toggleChapter(' + at + ')">' + (skipped ? "Je l'ai vu en classe, on y va" : "Pas encore vu en classe") + '</button></div>' +
       '<p class="hint">' + (skipped ? "En pause jusqu'au " + dayMonth(progress.skipped[chapter.deck].until) + " : il ne sort ni dans les séances ni dans les épreuves."
@@ -3645,7 +3652,7 @@
     view = "exam-intro";
     var n = pickExam(subject).length;
     appEl.innerHTML = '<button class="btn ghost small" onclick="App.openPath(\'' + subject.id + '\')">← ' + esc(pathTitle(path)) + '</button>' +
-      '<section class="card exam-intro mt">' + window.drawMascot("chouquette", "happy", "") + '<div><p class="session-label">' + esc(path.exam.name) + '</p><h1>' + esc(subject.name) + '</h1>' +
+      '<section class="card exam-intro mt">' + drawTalker("chouquette", "happy") + '<div><p class="session-label">' + esc(path.exam.name) + '</p><h1>' + esc(subject.name) + '</h1>' +
       (n ? '<ul><li>' + plural(n, "question") + ', ' + EXAM_MINUTES + ' minutes, une note sur 20.</li><li>Pas de correction avant la fin, mais tu peux revenir en arrière.</li>' +
         (subject.examNote ? '<li>' + esc(subject.examNote) + '</li>' : '') +
         '<li>Les questions ratées reviendront dans tes prochaines séances.</li>' +
@@ -3752,7 +3759,7 @@
       : mark >= 10 ? "La moyenne est là. Les fiches ratées vont revenir, et elles vont le regretter."
       : "Un brevet blanc, ça sert à ça : savoir quoi revoir. On s'y remet demain.";
     if (progress.path !== "brevet") say = mark >= 16 ? "Impressionnant. Même Chouquette a applaudi." : mark >= 10 ? "Bien joué. Encore quelques séances et c'est plié." : "Maintenant, on sait quoi revoir. On s'y remet demain.";
-    var html = '<section class="card exam-end">' + window.drawMascot(mark >= 10 ? "titi" : "chouquette", mark >= 10 ? "proud" : "happy", mark >= 10 ? progress.hat : "") +
+    var html = '<section class="card exam-end">' + (mark >= 10 ? drawTalker("titi", "proud") : drawTalker("chouquette", "happy")) +
       '<div><h1>' + formatMark(mark) + '</h1><p>' + esc(say) + '</p>' +
       (old ? '<p class="counter">La fois d\'avant : ' + formatMark(old.mark) + '</p>' : '') +
       (s.won ? '<p class="counter">Et ' + currentTheme().words.done + '.</p>' : '') +
