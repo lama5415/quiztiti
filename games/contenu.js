@@ -87,6 +87,41 @@
     ["🌈", "Arc-en-ciel", "Nature"], ["⛄", "Bonhomme de neige", "Nature"], ["⚡", "Orage", "Nature"], ["🌻", "Tournesol", "Nature"]
   ];
 
+  /* ---------------- Mime Titi ----------------
+     [dessin, mot]. Le dessin sert à ceux qui ne lisent pas encore. Rien ici ne doit laisser
+     entendre aux petits que le Père Noël n'existe pas, ni donner une réponse du Bluff. */
+
+  C.mime = [
+    { id: "noel", name: "Noël", words: [
+      ["🎅", "Père Noël"], ["🧝", "Lutin"], ["🦌", "Renne"], ["🛷", "Traîneau"], ["🎄", "Sapin"], ["🎁", "Ouvrir un cadeau"],
+      ["⭐", "Étoile en haut du sapin"], ["🧦", "Chaussette pendue à la cheminée"], ["⛄", "Bonhomme de neige"], ["🔔", "Cloche"], ["🕯️", "Bougie"],
+      ["🍪", "Biscuit de Noël"], ["📅", "Calendrier de l'Avent"], ["🦃", "Dinde"], ["🦪", "Huître"], ["🍰", "Bûche de Noël"], ["🌰", "Marrons chauds"],
+      ["🍊", "Clémentine"], ["😘", "Bisou de Mamie"], ["🧶", "Pull de Noël moche"], ["🧤", "Moufles"], ["❄️", "Flocon de neige"], ["⛸️", "Patin à glace"],
+      ["🎿", "Skier"], ["🔥", "Cheminée"], ["✉️", "Lettre au Père Noël"], ["🎶", "Chorale"], ["👼", "Ange"], ["💡", "Guirlande qui clignote"],
+      ["🔴", "Boule de Noël"], ["🎀", "Emballer un cadeau"], ["😴", "Dormir en attendant le Père Noël"], ["🧸", "Ours en peluche"], ["🚂", "Petit train"],
+      ["🍬", "Sucre d'orge"], ["🤾", "Bataille de boules de neige"], ["🔋", "Jouet sans piles"], ["🐟", "Saumon fumé"], ["🥜", "Casse-noisette"], ["🥶", "Grelotter"]
+    ] },
+    { id: "nouvelan", name: "Jour de l'an", words: [
+      ["🎆", "Feu d'artifice"], ["🕛", "Minuit"], ["🥂", "Trinquer"], ["🍾", "Bouchon de champagne"], ["🎉", "Confettis"], ["🕺", "Danser le disco"],
+      ["😘", "Embrasser tout le monde"], ["⏱️", "Compte à rebours"], ["🥳", "Chapeau de fête"], ["🎺", "Trompette"], ["😴", "S'endormir avant minuit"],
+      ["🏃", "Se mettre au sport"], ["🥦", "Promettre de manger des légumes"], ["🧹", "Ranger sa chambre"], ["🎤", "Karaoké"], ["📱", "Envoyer « Bonne année »"],
+      ["🤳", "Selfie"], ["👗", "Robe à paillettes"], ["🤵", "Nœud papillon"], ["👠", "Marcher avec des talons"], ["🚕", "Taxi"], ["🧊", "Glaçon"],
+      ["🎇", "Cierge magique"], ["🧨", "Pétard"], ["🐶", "Chien qui a peur du bruit"], ["🗼", "Tour Eiffel"], ["🍽️", "Faire la vaisselle"], ["🎈", "Gonfler un ballon"],
+      ["🎲", "Jeu de société"], ["😂", "Fou rire"], ["🥱", "Bâiller"], ["🌅", "Lever du soleil"], ["🛌", "Grasse matinée"], ["👑", "Galette des rois"],
+      ["🕰️", "Horloge"], ["🧑‍🍳", "Cuisinier débordé"], ["🎩", "Magicien"], ["📸", "Photo de groupe"], ["👟", "Perdre sa chaussure en dansant"], ["🤫", "Voisin qui se plaint du bruit"]
+    ] },
+    { id: "tartes", name: "Tartes et quiches", words: [
+      ["🍎", "Tarte aux pommes"], ["🍓", "Tarte aux fraises"], ["🍋", "Tarte au citron"], ["🍫", "Tarte au chocolat"], ["🍒", "Tarte aux cerises"],
+      ["🙃🍎", "Tarte Tatin"], ["🥓", "Quiche lorraine"], ["🧅", "Tarte à l'oignon"], ["🥬", "Quiche aux poireaux"], ["🍅", "Tarte à la tomate"],
+      ["🧀", "Tarte au fromage"], ["🐟", "Quiche au saumon"], ["🎃", "Tarte au potiron"], ["🍮", "Flan"], ["🤡🥧", "Tarte à la crème en pleine figure"],
+      ["🥚", "Casser un œuf"], ["🥛", "Renverser le lait"], ["🧈", "Beurrer le moule"], ["🌾", "Farine partout"], ["🧂", "Trop de sel"], ["🥄", "Lécher la cuillère"],
+      ["🔥", "Quiche brûlée"], ["⏲️", "Minuteur du four"], ["🔪", "Couper des parts égales"], ["👃", "Ça sent bon"], ["🤢", "Quiche ratée"],
+      ["🐈", "Chat qui vole la quiche"], ["👵", "Recette de Mamie"], ["🧑‍🍳", "Pâtissier"], ["🍽️", "Se battre pour la dernière part"], ["🥵", "Se brûler la langue"],
+      ["🧺", "Pique-nique"], ["🥗", "Salade verte"], ["👐", "Pétrir la pâte"], ["🍴", "Piquer la pâte à la fourchette"], ["🥖", "Rouleau à pâtisserie"],
+      ["🥧", "Démouler une tarte"], ["🐝", "Guêpe sur la tarte"], ["😱", "Tarte tombée par terre"], ["😵", "Avoir trop mangé"]
+    ] }
+  ];
+
   /* ---------------- Le Bluff de Titi ----------------
      q : la question ; r : la vraie réponse ; ex : un exemple de bluff, montré aux joueurs ;
      faux : les bluffs de Titi, mêlés aux leurs ; info : l'explication.

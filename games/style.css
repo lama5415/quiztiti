@@ -15,9 +15,11 @@
   --lamp: #ffc93c;
   --leaf: #3ecf8e;
   --coral: #ff8371;
+  --sky: #7cc7ff;
   --main: var(--lamp);
 }
 [data-game="bluff"] { --main: var(--coral); }
+[data-game="mime"] { --main: var(--sky); }
 [data-game="infiltre"] { --main: var(--leaf); }
 
 * { box-sizing: border-box; }
@@ -100,6 +102,7 @@ main:focus-visible { outline: none; }
   background: var(--lamp);
 }
 .tile.bluff { background: var(--coral); }
+.tile.mime { background: var(--sky); }
 .tile.infiltre { background: var(--leaf); }
 .tile-art { flex: 0 0 84px; display: grid; place-items: center; }
 .tile-art .mascot { width: 84px; }
@@ -107,10 +110,11 @@ main:focus-visible { outline: none; }
 .tile-text { display: flex; flex-direction: column; gap: 4px; }
 .tile-text strong { font-size: 1.35rem; font-weight: 800; line-height: 1.1; }
 .tile-text small { font-size: .85rem; font-weight: 600; margin-top: 4px; }
-@media (min-width: 880px) {
-  .tile { flex-direction: column; align-items: flex-start; padding: 24px; gap: 14px; }
+@media (min-width: 760px) {
+  .tiles { grid-template-columns: 1fr 1fr; }
+  .tile { padding: 24px; gap: 20px; }
   .tile-art, .tile-art .mascot { width: 120px; flex-basis: 120px; }
-  .banana-art { font-size: 96px; }
+  .banana-art { font-size: 92px; }
 }
 
 /* ---------- Réglages ---------- */
@@ -170,6 +174,30 @@ input::placeholder { color: #9b95d6; }
 .banana.hot { font-size: clamp(130px, 38vw, 260px); margin-top: 12px; }
 .splat { font-size: clamp(130px, 38vw, 260px); line-height: 1; }
 .boom h1 { font-size: clamp(3rem, 14vw, 7rem); color: var(--lamp); }
+
+/* ---------- Mime ---------- */
+
+.teams { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.teams .panel { align-items: center; padding: 16px 10px; text-align: center; }
+.teams .mascot { width: 84px; }
+.teams .names { width: 100%; grid-template-columns: 1fr; }
+.teams .names button { min-height: 52px; }
+.teams .total { font-size: clamp(2.6rem, 10vw, 4.5rem); font-weight: 800; line-height: 1; color: var(--main); }
+.clock { display: flex; align-items: center; gap: 14px; }
+.clock strong { font-size: 2rem; font-weight: 800; min-width: 2ch; text-align: right; font-variant-numeric: tabular-nums; }
+.clock div { flex: 1; height: 14px; border-radius: 999px; background: var(--night-3); overflow: hidden; }
+.clock i { display: block; height: 100%; width: 100%; border-radius: inherit; background: var(--main); }
+.clock.last { color: var(--coral); }
+.clock.last i { background: var(--coral); }
+.word .category { font-size: clamp(2rem, 8vw, 4.5rem); }
+.word .emoji { white-space: nowrap; }
+.duo { display: grid; grid-template-columns: 2fr 3fr; gap: 12px; margin-top: auto; }
+.duo .btn { min-height: 92px; padding: 10px; }
+.found { display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.found button { display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 8px 16px; border: 2px solid var(--night-3); border-radius: 16px; background: none; font-weight: 700; text-align: left; }
+.found button::after { content: "Raté"; margin-left: auto; color: var(--soft); font-size: .92rem; }
+.found button[aria-pressed="true"] { background: var(--leaf); border-color: var(--leaf); color: var(--ink); }
+.found button[aria-pressed="true"]::after { content: "Trouvé"; color: inherit; }
 
 /* ---------- Bluff ---------- */
 

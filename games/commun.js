@@ -1,4 +1,4 @@
-/* Jeux de soirée — ce que les trois jeux partagent : affichage, navigation, sons,
+/* Jeux de soirée — ce que les jeux partagent : affichage, navigation, sons,
    liste des joueurs et tirage sans répétition.
    Un bouton porte data-do="nom" (et data-arg) ; le jeu range la fonction dans Jeux.actions. */
 
@@ -73,7 +73,7 @@
 
   /* ---------------- Affichage ---------------- */
 
-  // game : "banane", "infiltre", "bluff" ou rien (accueil). side : texte à droite du bandeau.
+  // game : "banane", "mime", "infiltre", "bluff" ou rien (accueil). side : texte à droite du bandeau.
   var shownAt = -1000;
   G.show = function (game, html, side) {
     shownAt = performance.now();
@@ -152,6 +152,7 @@
   function home() {
     G.show("", '<div class="home"><h1>Soirée jeux<br>chez Titi</h1><div class="tiles">' +
       tile("banane", "La Banane chaude", "Dites un mot, passez la banane. Vite, elle va exploser.", '<span class="tile-art banana-art">🍌</span>', "Dès 5 ans · un seul téléphone") +
+      tile("mime", "Mime Titi", "Les mêmes mots trois fois : en parlant, en un mot, puis en mimant.", '<span class="tile-art">' + window.drawMascot("titi", "proud", "beret") + '</span>', "Dès 5 ans · deux équipes, un seul téléphone") +
       tile("bluff", "Le Bluff de Titi", "Inventez une fausse réponse et piégez les autres.", '<span class="tile-art">' + window.drawMascot("titi", "proud", "hautdeforme") + '</span>', "En équipes · plusieurs téléphones, ou un seul") +
       tile("infiltre", "Le Ouistiti infiltré", "Tout le monde connaît le mot secret. Sauf un.", '<span class="tile-art">' + window.drawMascot("titi", "sulky", "gavroche") + '</span>', "Dès 8 ans, ou en duo · un seul téléphone") +
       '</div><button class="btn ghost" data-do="open" data-arg="rejoindre">Rejoindre un Bluff avec un code</button></div>');
@@ -220,7 +221,7 @@
     lose: function () { [392, 330, 262].forEach(function (f, i) { note(f, f * .94, .3, "triangle", .35, i * .2); }); }
   };
 
-  /* ---------------- Liste des joueurs (Banane et Infiltré) ---------------- */
+  /* ---------------- Liste des joueurs (Banane, Mime et Infiltré) ---------------- */
 
   G.players = function () {
     var list = G.load("joueurs", []);

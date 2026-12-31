@@ -95,9 +95,9 @@ Pour l'installer ailleurs : créer un espace KV, reporter son identifiant dans [
 
 ## Jeux de soirée
 
-Le dossier [`games/`](games/), servi à l'adresse `/games/`, contient trois jeux à part de l'appli : la Banane chaude, le Bluff de Titi et le Ouistiti infiltré. L'appli n'y renvoie pas. Les catégories, mots, gages et questions sont dans [`games/contenu.js`](games/contenu.js).
+Le dossier [`games/`](games/), servi à l'adresse `/games/`, contient quatre jeux à part de l'appli : la Banane chaude, Mime Titi, le Bluff de Titi et le Ouistiti infiltré. L'appli n'y renvoie pas. Les catégories, mots, gages et questions sont dans [`games/contenu.js`](games/contenu.js).
 
-- **La Banane chaude** et **le Ouistiti infiltré** se jouent avec un seul téléphone, et sans réseau une fois la page ouverte.
+- **La Banane chaude**, **Mime Titi** et **le Ouistiti infiltré** se jouent avec un seul téléphone, et sans réseau une fois la page ouverte. Mime Titi a trois versions (Noël, jour de l'an, tartes et quiches) ; pour en ajouter une, ajoutez une entrée à `C.mime`.
 - **Le Bluff de Titi** se joue sur plusieurs téléphones, comme le Kahoot à plusieurs (PeerJS), ou sur un seul appareil qu'on se passe si le réseau bloque les connexions.
 
 Ces jeux n'empruntent à l'appli que les mascottes, la police, l'icône et PeerJS. Après une modification, augmentez les `?v=` dans [`games/index.html`](games/index.html) ; le numéro de version de l'appli ne change pas. Le QR code est dessiné par [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) (licence MIT).
