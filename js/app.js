@@ -1,5 +1,5 @@
 /* QuizTiti — fiches question/réponse, quiz (QCM) et énigmes à indices progressifs,
-   avec une séance du jour, une série à ne pas casser et des parcours (brevet, 5e, informatique, philosophie, tennis, foot, vin).
+   avec une séance du jour, une série à ne pas casser et des parcours (6e, 5e, 4e, brevet, informatique, philosophie, tennis, foot, vin).
    Application 100 % statique : les données vivent dans le localStorage. */
 
 (function () {
@@ -2920,8 +2920,14 @@
     if (progress.path === "brevet") {
       lines.push("Thalès a appelé. Il demande si tu te souviens de lui.", "Le brevet ne sait pas encore ce qui l'attend.");
     }
+    if (progress.path === "sixieme") {
+      lines.push("Ulysse a mis dix ans à rentrer chez lui. Toi, dix questions et tu es arrivé.", "Romulus a commencé avec trois cabanes. Commence avec dix questions.");
+    }
     if (progress.path === "cinquieme") {
       lines.push("Charlemagne t'attend. Il a dit : « Dix questions, et que ça saute. »", "Un chevalier ne saute pas son entraînement. Un ouistiti, si, mais de branche en branche.");
+    }
+    if (progress.path === "quatrieme") {
+      lines.push("Pythagore t'attend au coin. L'angle est droit, tu ne peux pas le rater.", who === "titi" ? "J'ai voulu me couronner moi-même, comme Napoléon. Le chapeau était trop grand." : "Titi a voulu se couronner lui-même, comme Napoléon. Le chapeau était trop grand.");
     }
     if (currentPath() && currentPath().custom) lines.push(says.custom);
     if (progress.path === "informatique") {
@@ -4237,7 +4243,7 @@
         '<button class="btn' + (on ? "" : " primary") + '" aria-label="' + (on ? "Arrêter " : "Ajouter ") + name + '" onclick="App.togglePath(\'' + id + '\')">' + (on ? "Arrêter" : "Ajouter") + '</button></div>';
     });
     html += '<div class="row mt"><button class="btn primary" onclick="App.editPath()">Créer un parcours</button><button class="btn" onclick="App.askImport()">Ouvrir un parcours reçu</button></div>';
-    html += '<p class="hint">Quand tu suis un parcours scolaire (brevet ou 5e), c\'est lui qui valide ta journée. Arrêter un parcours n\'efface rien : tu pourras le reprendre où tu en étais.</p></section>' +
+    html += '<p class="hint">Quand tu suis un parcours scolaire (6e, 5e, 4e ou brevet), c\'est lui qui valide ta journée. Arrêter un parcours n\'efface rien : tu pourras le reprendre où tu en étais.</p></section>' +
       '<section class="card"><h2>Qui joue sur cet appareil ?</h2><div class="row">';
     profiles.forEach(function (p) {
       html += '<button class="btn' + (p === me ? " primary" : "") + '" onclick="App.switchProfile(\'' + p.id + '\')">' + esc(profileName(p)) + '</button>';

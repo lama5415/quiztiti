@@ -9,13 +9,178 @@
    intro : comment l'élève se présente à une IA (voir aiPrompt dans app.js). */
 
 window.PATHS = {
+  sixieme: {
+    name: "Cap 6e",
+    school: true,
+    intro: "Je suis en 6e.",
+    title: "Le chemin de la 6e",
+    of: "de la 6e",
+    summary: "Français, maths, histoire-géo, sciences et anglais, avec un grand défi par matière.",
+    exam: { name: "Grand défi", when: "Quand tu te sens prêt" },
+    subjects: [
+      {
+        id: "francais", name: "Français",
+        chapters: [
+          { file: "francais-6e.json", deck: "Français 6e · Grammaire", name: "Grammaire" },
+          { file: "francais-6e.json", deck: "Français 6e · Conjugaison", name: "Conjugaison" },
+          { file: "francais-6e.json", deck: "Français 6e · Orthographe", name: "Orthographe" },
+          { file: "francais-6e.json", deck: "Français 6e · Vocabulaire", name: "Vocabulaire" }
+        ]
+      },
+      {
+        id: "maths", name: "Maths", examNote: "Sans calculatrice, avec un brouillon.",
+        chapters: [
+          { file: "maths-6e.json", deck: "Maths 6e · Nombres et calculs", name: "Nombres et calculs" },
+          { file: "maths-6e.json", deck: "Maths 6e · Fractions et proportionnalité", name: "Fractions et proportionnalité" },
+          { file: "maths-6e.json", deck: "Maths 6e · Géométrie", name: "Géométrie" },
+          { file: "maths-6e.json", deck: "Maths 6e · Grandeurs et mesures", name: "Grandeurs et mesures" }
+        ]
+      },
+      {
+        id: "histoire", name: "Histoire-géo",
+        chapters: [
+          { file: "histoire-geo-6e.json", deck: "Histoire 6e · Préhistoire et premières écritures", name: "Préhistoire et écritures" },
+          { file: "histoire-geo-6e.json", deck: "Géographie 6e · Métropoles et monde habité", name: "Métropoles et monde habité" },
+          { file: "histoire-geo-6e.json", deck: "Histoire 6e · Les Grecs, les Romains et les Hébreux", name: "Grecs, Romains et Hébreux" },
+          { file: "histoire-geo-6e.json", deck: "Géographie 6e · Littoraux et espaces peu peuplés", name: "Littoraux et grands espaces" },
+          { file: "histoire-geo-6e.json", deck: "Histoire 6e · L'Empire romain et ses voisins", name: "L'Empire romain" }
+        ]
+      },
+      {
+        id: "sciences", name: "Sciences",
+        chapters: [
+          { file: "sciences-6e.json", deck: "Sciences 6e · Le monde vivant", name: "Le monde vivant" },
+          { file: "sciences-6e.json", deck: "Sciences 6e · Matière, mouvement et énergie", name: "Matière, mouvement, énergie" },
+          { file: "sciences-6e.json", deck: "Sciences 6e · La Terre dans l'espace", name: "La Terre dans l'espace" }
+        ]
+      },
+      {
+        id: "anglais", name: "Anglais",
+        chapters: [
+          { file: "anglais-6e.json", deck: "Anglais 6e · Premières phrases", name: "Premières phrases" },
+          { file: "anglais-heure.json", deck: "Anglais · Dire l'heure", name: "Dire l'heure" }
+        ]
+      }
+    ]
+  },
+
+  cinquieme: {
+    name: "Cap 5e",
+    school: true,
+    intro: "Je suis en 5e.",
+    title: "L'avenue de la 5e",
+    of: "de la 5e",
+    summary: "Français, maths, histoire-géo, sciences et anglais, avec un grand défi par matière.",
+    exam: { name: "Grand défi", when: "Quand tu te sens prêt" },
+    subjects: [
+      {
+        id: "francais", name: "Français",
+        chapters: [
+          { file: "francais-5e.json", deck: "Français 5e · Grammaire", name: "Grammaire" },
+          { file: "francais-5e.json", deck: "Français 5e · Conjugaison", name: "Conjugaison" },
+          { file: "francais-5e.json", deck: "Français 5e · Orthographe", name: "Orthographe" },
+          { file: "francais-5e.json", deck: "Français 5e · Vocabulaire", name: "Vocabulaire" }
+        ]
+      },
+      {
+        id: "maths", name: "Maths", examNote: "Sans calculatrice, avec un brouillon.",
+        chapters: [
+          { file: "maths-5e.json", deck: "Maths 5e · Nombres relatifs et calculs", name: "Nombres relatifs et calculs" },
+          { file: "maths-5e.json", deck: "Maths 5e · Proportionnalité et pourcentages", name: "Proportionnalité" },
+          { file: "maths-5e.json", deck: "Maths 5e · Géométrie", name: "Géométrie" },
+          { file: "maths-5e.json", deck: "Maths 5e · Aires, volumes, stats et probas", name: "Aires, volumes, probas" }
+        ]
+      },
+      {
+        id: "histoire", name: "Histoire-géo",
+        chapters: [
+          { file: "histoire-geo-5e.json", deck: "Histoire 5e · Byzance, Carolingiens et islam", name: "Byzance, Carolingiens, islam" },
+          { file: "histoire-geo-5e.json", deck: "Géographie 5e · Population, ressources et environnement", name: "Population et ressources" },
+          { file: "histoire-geo-5e.json", deck: "Histoire 5e · L'Occident féodal", name: "L'Occident féodal" },
+          { file: "histoire-geo-5e.json", deck: "Histoire 5e · Renaissance et rois de France", name: "Renaissance et rois de France" }
+        ]
+      },
+      {
+        id: "sciences", name: "Sciences",
+        chapters: [
+          { file: "sciences-5e.json", deck: "SVT 5e · La Terre, le vivant et le corps humain", name: "SVT : Terre et corps humain" },
+          { file: "sciences-5e.json", deck: "Physique-chimie 5e · Matière, mélanges et circuits", name: "Physique-chimie" }
+        ]
+      },
+      {
+        id: "anglais", name: "Anglais",
+        chapters: [
+          { file: "anglais-heure.json", deck: "Anglais · Dire l'heure", name: "Dire l'heure" },
+          { file: "anglais-verbes-irreguliers.json", deck: "Anglais · Verbes irréguliers — Les essentiels", name: "Verbes irréguliers essentiels" }
+        ]
+      }
+    ]
+  },
+
+  quatrieme: {
+    name: "Cap 4e",
+    school: true,
+    intro: "Je suis en 4e.",
+    title: "Le quai de la 4e",
+    of: "de la 4e",
+    summary: "Français, maths, histoire-géo, sciences et anglais, avec un grand défi par matière.",
+    exam: { name: "Grand défi", when: "Quand tu te sens prêt" },
+    subjects: [
+      {
+        id: "francais", name: "Français",
+        chapters: [
+          { file: "francais-4e.json", deck: "Français 4e · Grammaire", name: "Grammaire" },
+          { file: "francais-4e.json", deck: "Français 4e · Conjugaison", name: "Conjugaison" },
+          { file: "francais-4e.json", deck: "Français 4e · Orthographe et accords", name: "Orthographe et accords" },
+          { file: "francais-4e.json", deck: "Français 4e · Vocabulaire et figures de style", name: "Figures de style" }
+        ]
+      },
+      {
+        id: "maths", name: "Maths", examNote: "Sans calculatrice, avec un brouillon.",
+        chapters: [
+          { file: "maths-4e.json", deck: "Maths 4e · Relatifs et puissances", name: "Relatifs et puissances" },
+          { file: "maths-4e.json", deck: "Maths 4e · Calcul littéral et équations", name: "Calcul littéral et équations" },
+          { file: "maths-4e.json", deck: "Maths 4e · Géométrie : Pythagore et transformations", name: "Pythagore et géométrie" },
+          { file: "maths-4e.json", deck: "Maths 4e · Proportionnalité, stats et probabilités", name: "Proportions, stats et probas" }
+        ]
+      },
+      {
+        id: "histoire", name: "Histoire-géo",
+        chapters: [
+          { file: "histoire-geo-4e.json", deck: "Histoire 4e · Commerce, traites et Lumières", name: "Traites et Lumières" },
+          { file: "histoire-geo-4e.json", deck: "Géographie 4e · Villes et mobilités", name: "Villes et mobilités" },
+          { file: "histoire-geo-4e.json", deck: "Histoire 4e · La Révolution et l'Empire", name: "Révolution et Empire" },
+          { file: "histoire-geo-4e.json", deck: "Géographie 4e · La mondialisation", name: "La mondialisation" },
+          { file: "histoire-geo-4e.json", deck: "Histoire 4e · Industrie et colonies au XIXe siècle", name: "Industrie et colonies" },
+          { file: "histoire-geo-4e.json", deck: "Histoire 4e · La France de 1815 à 1914", name: "La France de 1815 à 1914" }
+        ]
+      },
+      {
+        id: "sciences", name: "Sciences",
+        chapters: [
+          { file: "sciences-4e.json", deck: "SVT 4e · La Terre bouge et se réchauffe", name: "SVT : Terre et climat" },
+          { file: "sciences-4e.json", deck: "Physique-chimie 4e · Atomes, molécules et réactions", name: "Chimie : atomes et réactions" },
+          { file: "sciences-4e.json", deck: "SVT 4e · Reproduction, nerfs et santé", name: "SVT : corps humain et santé" },
+          { file: "sciences-4e.json", deck: "Physique-chimie 4e · Électricité, lumière et son", name: "Physique : électricité, son" }
+        ]
+      },
+      {
+        id: "anglais", name: "Anglais",
+        chapters: [
+          { file: "anglais-4e.json", deck: "Anglais 4e · Les temps et la grammaire", name: "Temps et grammaire" },
+          { file: "anglais-verbes-irreguliers.json", deck: "Anglais · Verbes irréguliers — Courants", name: "Verbes irréguliers courants" }
+        ]
+      }
+    ]
+  },
+
   brevet: {
     name: "Brevet 2027",
     school: true,
     intro: "Je suis en 3e et je prépare le brevet.",
     title: "La rue du Brevet",
     of: "du Brevet",
-    summary: "Français, maths, histoire-géo-EMC et sciences, avec un brevet blanc en mars.",
+    summary: "Le parcours de 3e : français, maths, histoire-géo-EMC et sciences, avec un brevet blanc en mars.",
     // Le brevet blanc : une épreuve par matière, dans la semaine du 12 mars.
     exam: {
       name: "Brevet blanc",
@@ -70,59 +235,6 @@ window.PATHS = {
           { file: "sciences-3e.json", deck: "Technologie 3e · Systèmes, réseaux et programmation", name: "Technologie" },
           { file: "sciences-3e.json", deck: "SVT 3e · Santé, corps humain et planète", name: "SVT : santé et planète" },
           { file: "sciences-3e.json", deck: "Physique-chimie 3e · Mouvement, énergie et électricité", name: "Physique : énergie, électricité" }
-        ]
-      }
-    ]
-  },
-
-  cinquieme: {
-    name: "Cap 5e",
-    school: true,
-    intro: "Je suis en 5e.",
-    title: "L'avenue de la 5e",
-    of: "de la 5e",
-    summary: "Français, maths, histoire-géo, sciences et anglais, avec un grand défi par matière.",
-    exam: { name: "Grand défi", when: "Quand tu te sens prêt" },
-    subjects: [
-      {
-        id: "francais", name: "Français",
-        chapters: [
-          { file: "francais-5e.json", deck: "Français 5e · Grammaire", name: "Grammaire" },
-          { file: "francais-5e.json", deck: "Français 5e · Conjugaison", name: "Conjugaison" },
-          { file: "francais-5e.json", deck: "Français 5e · Orthographe", name: "Orthographe" },
-          { file: "francais-5e.json", deck: "Français 5e · Vocabulaire", name: "Vocabulaire" }
-        ]
-      },
-      {
-        id: "maths", name: "Maths", examNote: "Sans calculatrice, avec un brouillon.",
-        chapters: [
-          { file: "maths-5e.json", deck: "Maths 5e · Nombres relatifs et calculs", name: "Nombres relatifs et calculs" },
-          { file: "maths-5e.json", deck: "Maths 5e · Proportionnalité et pourcentages", name: "Proportionnalité" },
-          { file: "maths-5e.json", deck: "Maths 5e · Géométrie", name: "Géométrie" },
-          { file: "maths-5e.json", deck: "Maths 5e · Aires, volumes, stats et probas", name: "Aires, volumes, probas" }
-        ]
-      },
-      {
-        id: "histoire", name: "Histoire-géo",
-        chapters: [
-          { file: "histoire-geo-5e.json", deck: "Histoire 5e · Byzance, Carolingiens et islam", name: "Byzance, Carolingiens, islam" },
-          { file: "histoire-geo-5e.json", deck: "Géographie 5e · Population, ressources et environnement", name: "Population et ressources" },
-          { file: "histoire-geo-5e.json", deck: "Histoire 5e · L'Occident féodal", name: "L'Occident féodal" },
-          { file: "histoire-geo-5e.json", deck: "Histoire 5e · Renaissance et rois de France", name: "Renaissance et rois de France" }
-        ]
-      },
-      {
-        id: "sciences", name: "Sciences",
-        chapters: [
-          { file: "sciences-5e.json", deck: "SVT 5e · La Terre, le vivant et le corps humain", name: "SVT : Terre et corps humain" },
-          { file: "sciences-5e.json", deck: "Physique-chimie 5e · Matière, mélanges et circuits", name: "Physique-chimie" }
-        ]
-      },
-      {
-        id: "anglais", name: "Anglais",
-        chapters: [
-          { file: "anglais-heure.json", deck: "Anglais · Dire l'heure", name: "Dire l'heure" },
-          { file: "anglais-verbes-irreguliers.json", deck: "Anglais · Verbes irréguliers — Les essentiels", name: "Verbes irréguliers essentiels" }
         ]
       }
     ]

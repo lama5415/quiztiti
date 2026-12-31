@@ -1,0 +1,189 @@
+{
+  "format": "quiztiti-deck",
+  "version": 1,
+  "decks": [
+    {
+      "name": "Anglais 6e · Premières phrases",
+      "description": "To be, have got, le présent, les questions et les petits mots utiles.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Complète : « I ___ eleven years old. »",
+          "answer": "am",
+          "wrong": [
+            "have",
+            "has",
+            "are"
+          ],
+          "explanation": "En anglais, on « est » son âge : I am eleven. En français, on « a » onze ans."
+        },
+        {
+          "type": "classic",
+          "question": "Complète : « They ___ my friends. »",
+          "answer": "are",
+          "wrong": [
+            "is",
+            "am",
+            "be"
+          ],
+          "explanation": "Ils sont mes amis. They va toujours avec are."
+        },
+        {
+          "type": "classic",
+          "question": "Complète : « She ___ two brothers. »",
+          "answer": "has got",
+          "wrong": [
+            "have got",
+            "is got",
+            "am got"
+          ],
+          "explanation": "Avec he, she et it, have devient has."
+        },
+        {
+          "type": "classic",
+          "question": "Complète : « He ___ football every Saturday. »",
+          "answer": "plays",
+          "wrong": [
+            "play",
+            "playing",
+            "is play"
+          ],
+          "explanation": "Au présent simple, on ajoute un s au verbe avec he, she et it."
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « Il n'aime pas le lait » en anglais ?",
+          "answer": "He doesn't like milk",
+          "wrong": [
+            "He don't like milk",
+            "He not likes milk",
+            "He doesn't likes milk"
+          ],
+          "explanation": "Avec he, she, it : doesn't, puis le verbe sans s."
+        },
+        {
+          "type": "classic",
+          "question": "Comment demande-t-on « Aimes-tu les chiens ? » en anglais ?",
+          "answer": "Do you like dogs?",
+          "wrong": [
+            "Like you dogs?",
+            "Are you like dogs?",
+            "Does you like dogs?"
+          ],
+          "explanation": "L'ordre est : do, puis le sujet, puis le verbe."
+        },
+        {
+          "type": "classic",
+          "question": "Que demande la question « Where do you live? » ?",
+          "answer": "Où tu habites",
+          "wrong": [
+            "Quand tu te lèves",
+            "Avec qui tu vis",
+            "Pourquoi tu restes ici"
+          ],
+          "explanation": "Where = où. When = quand. Who = qui. Why = pourquoi. What = quoi. How = comment."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le pluriel de « child » (un enfant) ?",
+          "answer": "Children",
+          "wrong": [
+            "Childs",
+            "Childrens",
+            "Childes"
+          ],
+          "explanation": "C'est un pluriel irrégulier, comme man, men ou foot, feet."
+        },
+        {
+          "type": "classic",
+          "question": "Complète : « I eat ___ apple every day. »",
+          "answer": "an",
+          "wrong": [
+            "a",
+            "am",
+            "any"
+          ],
+          "explanation": "An devant un son de voyelle : an apple, an egg. A devant un son de consonne : a banana."
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « un chat noir » en anglais ?",
+          "answer": "A black cat",
+          "wrong": [
+            "A cat black",
+            "A blacks cat",
+            "A cat of black"
+          ],
+          "explanation": "L'adjectif se place avant le nom."
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « le chien de Tom » en anglais ?",
+          "answer": "Tom's dog",
+          "wrong": [
+            "Toms dog",
+            "The dog's Tom",
+            "Dog's Tom"
+          ],
+          "explanation": "Le possesseur d'abord, puis 's, puis la chose possédée."
+        },
+        {
+          "type": "classic",
+          "question": "Sam a un vélo. Comment dit-on « son vélo » en anglais ?",
+          "answer": "His bike",
+          "wrong": [
+            "Her bike",
+            "Its bike",
+            "He bike"
+          ],
+          "explanation": "His pour un garçon, her pour une fille. On regarde à qui est l'objet."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la différence entre « this » et « that » ?",
+          "answer": "This : près de moi ; that : plus loin",
+          "wrong": [
+            "This : plus loin ; that : près de moi",
+            "This : au pluriel ; that : au singulier",
+            "This : une question ; that : une réponse"
+          ],
+          "explanation": "Au pluriel, this devient these et that devient those."
+        },
+        {
+          "type": "classic",
+          "question": "Complète : « I can ___ very fast. »",
+          "answer": "run",
+          "wrong": [
+            "to run",
+            "runs",
+            "running"
+          ],
+          "explanation": "Après can, le verbe reste tout nu : sans to, sans s, sans -ing."
+        },
+        {
+          "type": "classic",
+          "question": "Complète : « Look! It ___ . Take your umbrella. »",
+          "answer": "is raining",
+          "wrong": [
+            "rains",
+            "raining",
+            "is rain"
+          ],
+          "explanation": "Ça se passe maintenant : be + verbe en -ing."
+        },
+        {
+          "type": "classic",
+          "question": "Complète : « ___ are two cats in the garden. »",
+          "answer": "There",
+          "wrong": [
+            "It",
+            "This",
+            "He"
+          ],
+          "explanation": "« There is » et « there are » veulent dire « il y a »."
+        }
+      ]
+    }
+  ]
+}

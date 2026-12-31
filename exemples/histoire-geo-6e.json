@@ -1,0 +1,690 @@
+{
+  "format": "quiztiti-deck",
+  "version": 1,
+  "decks": [
+    {
+      "name": "Histoire 6e · Préhistoire et premières écritures",
+      "description": "Des premiers humains aux premiers États, en Mésopotamie et en Égypte.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Sur quel continent apparaissent les premiers humains ?",
+          "answer": "En Afrique",
+          "wrong": [
+            "En Europe",
+            "En Asie",
+            "En Amérique"
+          ],
+          "explanation": "Notre espèce, Homo sapiens, y apparaît il y a environ 300 000 ans."
+        },
+        {
+          "type": "classic",
+          "question": "Comment s'appelle l'espèce humaine actuelle ?",
+          "answer": "Homo sapiens",
+          "wrong": [
+            "Homo erectus",
+            "Homo habilis",
+            "L'australopithèque"
+          ],
+          "explanation": "« Homme sage », en latin. Tous les humains d'aujourd'hui appartiennent à cette seule espèce."
+        },
+        {
+          "type": "classic",
+          "question": "Comment Homo sapiens peuple-t-il la Terre ?",
+          "answer": "Par des migrations, à partir de l'Afrique",
+          "wrong": [
+            "En apparaissant partout au même moment",
+            "En bateau, à partir de l'Amérique",
+            "Par le nord, à partir de l'Europe"
+          ],
+          "explanation": "Il arrive en Europe il y a environ 45 000 ans, et en Amérique bien plus tard."
+        },
+        {
+          "type": "classic",
+          "question": "Comment les humains du Paléolithique se nourrissent-ils ?",
+          "answer": "Par la chasse, la pêche et la cueillette",
+          "wrong": [
+            "Par l'agriculture et l'élevage",
+            "Par le commerce entre les villes",
+            "Par la culture du riz et du maïs"
+          ],
+          "explanation": "Ils sont nomades : ils se déplacent selon les saisons et les animaux."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que la « révolution » néolithique ?",
+          "answer": "Le début de l'agriculture et de l'élevage",
+          "wrong": [
+            "La découverte du feu et de la cuisson",
+            "L'invention de l'écriture et des livres",
+            "La construction des premières pyramides"
+          ],
+          "explanation": "Elle commence vers 10 000 avant J.-C. au Proche-Orient et dure des milliers d'années."
+        },
+        {
+          "type": "classic",
+          "question": "Que change l'agriculture dans la vie des humains ?",
+          "answer": "Ils deviennent sédentaires et bâtissent des villages",
+          "wrong": [
+            "Ils deviennent nomades et quittent leurs villages",
+            "Ils arrêtent de fabriquer des outils en pierre",
+            "Ils cessent complètement de chasser et de pêcher"
+          ],
+          "explanation": "Sédentaire : qui habite toujours au même endroit. C'est le contraire de nomade."
+        },
+        {
+          "type": "classic",
+          "question": "Où apparaissent les premières cités-États, il y a plus de 5 000 ans ?",
+          "answer": "En Mésopotamie",
+          "wrong": [
+            "En Gaule",
+            "En Grèce",
+            "À Rome"
+          ],
+          "explanation": "Entre le Tigre et l'Euphrate, dans l'Irak actuel. Les plus connues sont Uruk et Ur."
+        },
+        {
+          "type": "classic",
+          "question": "Comment s'appelle l'écriture des Mésopotamiens ?",
+          "answer": "Le cunéiforme",
+          "wrong": [
+            "Les hiéroglyphes",
+            "L'alphabet grec",
+            "L'écriture latine"
+          ],
+          "explanation": "Des signes en forme de coins, tracés avec un roseau dans de l'argile."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi servent surtout les premières écritures ?",
+          "answer": "À compter et à gérer les biens",
+          "wrong": [
+            "À raconter des histoires drôles",
+            "À décorer les murs des grottes",
+            "À apprendre à lire aux enfants"
+          ],
+          "explanation": "Les plus anciennes tablettes notent des sacs de grain, des animaux ou des impôts."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle invention marque, pour les historiens, la fin de la Préhistoire ?",
+          "answer": "L'écriture",
+          "wrong": [
+            "Le feu",
+            "La roue",
+            "La poterie"
+          ],
+          "explanation": "Elle apparaît vers 3 300 avant J.-C., en Mésopotamie et en Égypte."
+        },
+        {
+          "type": "classic",
+          "question": "Comment appelle-t-on le roi de l'Égypte antique ?",
+          "answer": "Le pharaon",
+          "wrong": [
+            "Le scribe",
+            "Le consul",
+            "L'empereur"
+          ],
+          "explanation": "Il commande l'armée, rend la justice et sert d'intermédiaire entre les dieux et les hommes."
+        },
+        {
+          "type": "classic",
+          "question": "Quel fleuve fait vivre l'Égypte antique ?",
+          "answer": "Le Nil",
+          "wrong": [
+            "Le Tigre",
+            "L'Euphrate",
+            "Le Tibre"
+          ],
+          "explanation": "Chaque été, il déborde et laisse sur les champs une boue fertile, le limon."
+        }
+      ]
+    },
+    {
+      "name": "Histoire 6e · Les Grecs, les Romains et les Hébreux",
+      "description": "Cités grecques, démocratie, naissance de Rome et monothéisme.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une cité grecque ?",
+          "answer": "Un petit État indépendant",
+          "wrong": [
+            "La capitale qui commande à toute la Grèce",
+            "Un temple bâti en haut d'une colline",
+            "Une troupe de soldats citoyens"
+          ],
+          "explanation": "Une ville et ses campagnes. Athènes, Sparte ou Corinthe ont chacune leurs lois, leur armée et leur monnaie."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qui unit les Grecs, malgré leurs cités rivales ?",
+          "answer": "La langue, les dieux et les jeux",
+          "wrong": [
+            "Un même roi et une même armée",
+            "Une seule monnaie et une seule capitale",
+            "Une alliance avec les Perses"
+          ],
+          "explanation": "Ils se retrouvent dans de grands sanctuaires, comme Olympie ou Delphes."
+        },
+        {
+          "type": "classic",
+          "question": "Qui a composé l'Iliade et l'Odyssée, selon la tradition ?",
+          "answer": "Homère",
+          "wrong": [
+            "Ulysse",
+            "Périclès",
+            "Virgile"
+          ],
+          "explanation": "Au VIIIe siècle avant J.-C. On ne sait pas s'il a vraiment existé, ou s'ils étaient plusieurs."
+        },
+        {
+          "type": "classic",
+          "question": "En l'honneur de quel dieu les jeux Olympiques antiques ont-ils lieu ?",
+          "answer": "Zeus",
+          "wrong": [
+            "Poséidon",
+            "Apollon",
+            "Arès"
+          ],
+          "explanation": "Tous les quatre ans, à Olympie. Selon la tradition, les premiers ont lieu en 776 avant J.-C."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle divinité protège la cité d'Athènes ?",
+          "answer": "Athéna",
+          "wrong": [
+            "Héra",
+            "Aphrodite",
+            "Artémis"
+          ],
+          "explanation": "Déesse de la sagesse et de la guerre. Son grand temple est le Parthénon, sur l'Acropole."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « démocratie » ?",
+          "answer": "Le pouvoir du peuple",
+          "wrong": [
+            "Le pouvoir d'un seul roi",
+            "Le pouvoir des prêtres",
+            "Le pouvoir des plus riches"
+          ],
+          "explanation": "Du grec dêmos, le peuple, et kratos, le pouvoir. Elle naît à Athènes au Ve siècle avant J.-C."
+        },
+        {
+          "type": "classic",
+          "question": "Qui peut voter à l'assemblée d'Athènes au Ve siècle avant J.-C. ?",
+          "answer": "Les hommes libres, fils d'Athéniens",
+          "wrong": [
+            "Tous les habitants, sans exception",
+            "Les prêtres et les soldats seulement",
+            "Les étrangers et les riches marchands"
+          ],
+          "explanation": "Ni les femmes, ni les étrangers (les métèques), ni les esclaves ne sont citoyens."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle bataille les Athéniens gagnent-ils contre les Perses en 490 avant J.-C. ?",
+          "answer": "Marathon",
+          "wrong": [
+            "Alésia",
+            "Actium",
+            "Troie"
+          ],
+          "explanation": "Dix ans plus tard, ils gagnent aussi une bataille navale, à Salamine."
+        },
+        {
+          "type": "classic",
+          "question": "Selon la légende, qui fonde Rome en 753 avant J.-C. ?",
+          "answer": "Romulus",
+          "wrong": [
+            "Énée",
+            "Jules César",
+            "Ulysse"
+          ],
+          "explanation": "Avec son frère jumeau Rémus, il aurait été abandonné, puis nourri par une louve."
+        },
+        {
+          "type": "classic",
+          "question": "Que montrent les fouilles sur les débuts de Rome ?",
+          "answer": "Un village de cabanes sur une colline",
+          "wrong": [
+            "Une grande ville toute en marbre",
+            "Le tombeau en or de Romulus",
+            "Un port construit par les Gaulois"
+          ],
+          "explanation": "Au VIIIe siècle avant J.-C., sur le mont Palatin. Rome devient une vraie ville deux siècles plus tard."
+        },
+        {
+          "type": "classic",
+          "question": "Quel régime Rome adopte-t-elle en 509 avant J.-C. ?",
+          "answer": "La République",
+          "wrong": [
+            "L'Empire",
+            "La monarchie",
+            "La tyrannie"
+          ],
+          "explanation": "Les Romains chassent leur dernier roi. Des magistrats élus, comme les consuls, gouvernent avec le Sénat."
+        },
+        {
+          "type": "classic",
+          "question": "En quoi les Hébreux croient-ils, contrairement à leurs voisins ?",
+          "answer": "En un dieu unique",
+          "wrong": [
+            "En plusieurs dieux égaux",
+            "Aux dieux des Grecs",
+            "En leur roi, devenu dieu"
+          ],
+          "explanation": "Une religion qui n'a qu'un dieu est un monothéisme. Le judaïsme est le premier des trois grands."
+        },
+        {
+          "type": "classic",
+          "question": "Quel texte raconte l'histoire et la foi des Hébreux ?",
+          "answer": "La Bible hébraïque",
+          "wrong": [
+            "Le Coran",
+            "L'Odyssée d'Homère",
+            "L'Énéide de Virgile"
+          ],
+          "explanation": "Sa première partie est la Torah. Elle est mise par écrit peu à peu, surtout à partir du VIIIe siècle avant J.-C."
+        }
+      ]
+    },
+    {
+      "name": "Histoire 6e · L'Empire romain et ses voisins",
+      "description": "Conquêtes, paix romaine, premiers chrétiens et route de la soie.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quel général romain conquiert la Gaule entre 58 et 51 avant J.-C. ?",
+          "answer": "Jules César",
+          "wrong": [
+            "Auguste",
+            "Hannibal",
+            "Constantin"
+          ],
+          "explanation": "Il bat Vercingétorix à Alésia, en 52 avant J.-C."
+        },
+        {
+          "type": "classic",
+          "question": "Qui est le premier empereur romain ?",
+          "answer": "Auguste",
+          "wrong": [
+            "Jules César",
+            "Néron",
+            "Romulus"
+          ],
+          "explanation": "En 27 avant J.-C., Octave, le petit-neveu et fils adoptif de César, reçoit le titre d'Auguste."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que la « paix romaine » ?",
+          "answer": "Une longue période de calme dans l'Empire",
+          "wrong": [
+            "Un traité signé avec les cités grecques",
+            "Une grande fête en l'honneur du dieu Mars",
+            "Une trêve de quelques jours pendant les jeux"
+          ],
+          "explanation": "Aux Ier et IIe siècles. En latin : pax romana."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que la romanisation ?",
+          "answer": "L'adoption du mode de vie romain",
+          "wrong": [
+            "La destruction des villes conquises",
+            "Le départ des Romains vers la Grèce",
+            "L'élection de l'empereur par le peuple"
+          ],
+          "explanation": "Le latin, les villes, les thermes et les dieux romains se diffusent dans tout l'Empire."
+        },
+        {
+          "type": "classic",
+          "question": "Que décide l'empereur Caracalla en 212 ?",
+          "answer": "Tous les hommes libres de l'Empire deviennent citoyens",
+          "wrong": [
+            "Tous les esclaves de l'Empire sont libérés",
+            "Tous les chrétiens de l'Empire sont chassés",
+            "Toutes les femmes de l'Empire peuvent voter"
+          ],
+          "explanation": "Avant, la citoyenneté romaine se gagnait peu à peu : soldats, notables, cités récompensées."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi sert un aqueduc romain ?",
+          "answer": "À amener l'eau jusqu'à la ville",
+          "wrong": [
+            "À accueillir des combats de gladiateurs",
+            "À défendre la frontière de l'Empire",
+            "À honorer un dieu ou un empereur"
+          ],
+          "explanation": "Le pont du Gard, près de Nîmes, est le plus célèbre en France."
+        },
+        {
+          "type": "classic",
+          "question": "Dans quel monument les Romains regardent-ils les combats de gladiateurs ?",
+          "answer": "L'amphithéâtre",
+          "wrong": [
+            "Le théâtre",
+            "Le forum",
+            "Les thermes"
+          ],
+          "explanation": "Le plus grand est le Colisée, à Rome. Nîmes et Arles en ont un aussi, les « arènes »."
+        },
+        {
+          "type": "classic",
+          "question": "Dans quelle province de l'Empire romain le christianisme naît-il ?",
+          "answer": "La Judée",
+          "wrong": [
+            "La Gaule",
+            "La Grèce",
+            "L'Hispanie"
+          ],
+          "explanation": "Au Ier siècle, autour de Jésus, un Juif dont les disciples pensent qu'il est le Messie."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi des chrétiens sont-ils persécutés par Rome ?",
+          "answer": "Ils refusent de rendre un culte à l'empereur",
+          "wrong": [
+            "Ils refusent d'apprendre à parler latin",
+            "Ils refusent d'habiter dans les villes",
+            "Ils veulent rétablir la République"
+          ],
+          "explanation": "Comme ils ne croient qu'en un seul Dieu, ils ne peuvent pas honorer l'empereur comme un dieu."
+        },
+        {
+          "type": "classic",
+          "question": "Quel empereur autorise le christianisme en 313 ?",
+          "answer": "Constantin",
+          "wrong": [
+            "Néron",
+            "Auguste",
+            "Trajan"
+          ],
+          "explanation": "Par l'édit de Milan. À la fin du siècle, Théodose en fait la seule religion officielle."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle marchandise chinoise donne son nom à la route entre la Chine et la Méditerranée ?",
+          "answer": "La soie",
+          "wrong": [
+            "Le thé",
+            "Le papier",
+            "La porcelaine"
+          ],
+          "explanation": "Les riches Romains en raffolent. Un même marchand ne fait presque jamais tout le trajet."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle dynastie gouverne la Chine au temps de l'Empire romain ?",
+          "answer": "Les Han",
+          "wrong": [
+            "Les Ming",
+            "Les Mongols",
+            "Les Aztèques"
+          ],
+          "explanation": "De 206 avant J.-C. à 220 après J.-C. Leur capitale est d'abord Chang'an."
+        }
+      ]
+    },
+    {
+      "name": "Géographie 6e · Métropoles et monde habité",
+      "description": "Vivre dans une grande ville, et comprendre où vivent les humains.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une métropole ?",
+          "answer": "Une grande ville qui influence un vaste territoire",
+          "wrong": [
+            "Une ville qui possède un métro",
+            "La plus vieille ville d'un pays",
+            "Une ville construite au bord de la mer"
+          ],
+          "explanation": "On y trouve des habitants nombreux, mais aussi des pouvoirs, des sièges d'entreprises, des universités, des musées."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un bidonville ?",
+          "answer": "Un quartier très pauvre, bâti par ses habitants",
+          "wrong": [
+            "Un quartier de tours et de bureaux",
+            "Un quartier d'usines et d'entrepôts",
+            "Un quartier ancien, rénové pour les touristes"
+          ],
+          "explanation": "Il manque souvent l'eau courante, les égouts et l'électricité. Environ un milliard de personnes vivent ainsi."
+        },
+        {
+          "type": "classic",
+          "question": "Que trouve-t-on surtout dans un quartier des affaires ?",
+          "answer": "Des tours de bureaux",
+          "wrong": [
+            "Des usines et des entrepôts",
+            "Des maisons avec jardin",
+            "Des champs et des serres"
+          ],
+          "explanation": "Dans les pays anglophones, on l'appelle le CBD. En France, le plus grand est La Défense, près de Paris."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que l'étalement urbain ?",
+          "answer": "La ville qui s'étend sur la campagne",
+          "wrong": [
+            "La construction de tours toujours plus hautes",
+            "Le départ des habitants vers un autre pays",
+            "La fermeture des magasins du centre-ville"
+          ],
+          "explanation": "Maisons, routes et centres commerciaux remplacent peu à peu les champs."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une ville durable ?",
+          "answer": "Une ville qui pollue moins et où l'on vit mieux",
+          "wrong": [
+            "Une ville en pierre, construite pour des siècles",
+            "Une ville protégée par de grands murs",
+            "Une ville dont la population ne change jamais"
+          ],
+          "explanation": "Transports en commun, pistes cyclables, tri des déchets, immeubles économes, espaces verts."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle part de l'humanité vit en ville aujourd'hui ?",
+          "answer": "Plus de la moitié",
+          "wrong": [
+            "Environ un dixième",
+            "Environ un quart",
+            "Presque tout le monde"
+          ],
+          "explanation": "Le cap de la moitié a été franchi vers 2007, et la part continue d'augmenter."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que la densité de population ?",
+          "answer": "Le nombre d'habitants par km²",
+          "wrong": [
+            "Le nombre total d'habitants",
+            "La surface d'un pays en km²",
+            "Le nombre de villes d'un pays"
+          ],
+          "explanation": "On divise le nombre d'habitants par la surface."
+        },
+        {
+          "type": "classic",
+          "question": "Lequel de ces espaces est un grand foyer de peuplement ?",
+          "answer": "L'Asie du Sud",
+          "wrong": [
+            "Le Sahara",
+            "Le nord du Canada",
+            "L'Amazonie"
+          ],
+          "explanation": "Les trois principaux foyers sont l'Asie de l'Est, l'Asie du Sud et l'Europe."
+        },
+        {
+          "type": "classic",
+          "question": "Où les humains s'installent-ils le plus ?",
+          "answer": "Dans les plaines et près des côtes",
+          "wrong": [
+            "Au centre des grands déserts",
+            "Sur les plus hautes montagnes",
+            "Près des pôles Nord et Sud"
+          ],
+          "explanation": "Et le long des fleuves : on y trouve de l'eau, des terres fertiles, et on y circule facilement."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un désert humain ?",
+          "answer": "Un espace presque sans habitants",
+          "wrong": [
+            "Un espace où il ne pleut jamais",
+            "Un quartier sans aucun magasin",
+            "Une plage vide en hiver"
+          ],
+          "explanation": "Trop froid, trop sec, trop haut ou couvert de forêt dense : l'Antarctique, le Sahara, l'Amazonie."
+        },
+        {
+          "type": "classic",
+          "question": "Quel continent va gagner le plus d'habitants d'ici à 2050 ?",
+          "answer": "L'Afrique",
+          "wrong": [
+            "L'Europe",
+            "L'Océanie",
+            "L'Amérique du Nord"
+          ],
+          "explanation": "Elle compte environ 1,5 milliard d'habitants et pourrait en avoir près de 2,5 milliards en 2050."
+        }
+      ]
+    },
+    {
+      "name": "Géographie 6e · Littoraux et espaces peu peuplés",
+      "description": "Ports, plages, campagnes et milieux difficiles.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un littoral ?",
+          "answer": "La zone de contact entre la terre et la mer",
+          "wrong": [
+            "La partie la plus profonde de l'océan",
+            "La frontière entre deux pays voisins",
+            "La rive d'un fleuve en montagne"
+          ],
+          "explanation": "Plages, falaises, ports, stations balnéaires : beaucoup d'activités s'y serrent."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une zone industrialo-portuaire ?",
+          "answer": "Un espace qui réunit un port et des usines",
+          "wrong": [
+            "Un espace réservé aux bateaux de plaisance",
+            "Un quartier d'habitation avec vue sur la mer",
+            "Une réserve naturelle au bord de l'eau"
+          ],
+          "explanation": "On l'abrège en ZIP. Les matières premières arrivent par bateau et sont transformées sur place."
+        },
+        {
+          "type": "classic",
+          "question": "Comment s'appellent les grandes boîtes en métal empilées sur les navires de commerce ?",
+          "answer": "Des conteneurs",
+          "wrong": [
+            "Des terminaux",
+            "Des vraquiers",
+            "Des entrepôts"
+          ],
+          "explanation": "Elles ont toutes la même taille, ou presque : une grue les passe du bateau au camion ou au train."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le plus grand port d'Europe ?",
+          "answer": "Rotterdam",
+          "wrong": [
+            "Marseille",
+            "Le Havre",
+            "Barcelone"
+          ],
+          "explanation": "Il est aux Pays-Bas, là où le Rhin rejoint la mer du Nord."
+        },
+        {
+          "type": "classic",
+          "question": "Comment le tourisme transforme-t-il un littoral ?",
+          "answer": "On y bâtit des hôtels, des routes et des ports",
+          "wrong": [
+            "On y remplace les plages par des champs",
+            "On y ferme les magasins pendant l'été",
+            "On y interdit la baignade toute l'année"
+          ],
+          "explanation": "Il crée des emplois, mais consomme beaucoup d'eau et d'espace, et produit des déchets."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un conflit d'usage ?",
+          "answer": "Un désaccord sur l'utilisation d'un même espace",
+          "wrong": [
+            "Une guerre entre deux pays pour une île",
+            "Une panne qui bloque tout un port",
+            "Un concours entre deux stations balnéaires"
+          ],
+          "explanation": "Sur un littoral, pêcheurs, touristes, industriels et défenseurs de la nature veulent parfois la même place."
+        },
+        {
+          "type": "classic",
+          "question": "Quel organisme achète des terrains au bord de la mer, en France, pour les protéger ?",
+          "answer": "Le Conservatoire du littoral",
+          "wrong": [
+            "La Fédération française de voile",
+            "L'Office des ports de pêche",
+            "La Banque de France"
+          ],
+          "explanation": "Créé en 1975. Une fois achetés, ces terrains ne peuvent plus être construits."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une agriculture vivrière ?",
+          "answer": "Une agriculture pour nourrir sa famille",
+          "wrong": [
+            "Une agriculture pour vendre au monde entier",
+            "Une agriculture qui produit seulement des fleurs",
+            "Une agriculture faite uniquement par des robots"
+          ],
+          "explanation": "Le contraire est l'agriculture commerciale, qui produit surtout pour vendre."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une contrainte naturelle ?",
+          "answer": "Un élément de la nature qui rend la vie difficile",
+          "wrong": [
+            "Une loi qui protège les animaux sauvages",
+            "Une ressource que l'on trouve facilement",
+            "Un sentier interdit aux voitures"
+          ],
+          "explanation": "Le froid, la sécheresse, l'altitude, les pentes ou la forêt dense, par exemple."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une oasis ?",
+          "answer": "Un lieu du désert où l'eau permet de cultiver",
+          "wrong": [
+            "Une grande dune poussée par le vent",
+            "Une illusion provoquée par la chaleur",
+            "Une route suivie par les caravanes"
+          ],
+          "explanation": "Sous les palmiers dattiers, à l'ombre, poussent des fruits, des légumes et des céréales."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la première cause de déforestation en Amazonie ?",
+          "answer": "L'élevage de bovins",
+          "wrong": [
+            "Le tourisme",
+            "La pêche",
+            "La construction de ports"
+          ],
+          "explanation": "On coupe et on brûle la forêt pour en faire des pâturages. La culture du soja compte aussi."
+        }
+      ]
+    }
+  ]
+}

@@ -3,9 +3,9 @@
    racine qu'en sous-dossier (ex. : https://user.github.io/quiztiti/).
    C'est aussi lui qui affiche les rappels de Titi quand l'appli est fermée. */
 
-importScripts("js/themes.js?v=18", "js/rappels.js?v=18");
+importScripts("js/themes.js?v=19", "js/rappels.js?v=19");
 
-var CACHE = "quiztiti-v18";
+var CACHE = "quiztiti-v19";
 var STATE_CACHE = "quiztiti-etat"; // état des joueurs, déposé par l'appli (voir saveReminderState)
 
 // Coquille de l'application, mise en cache dès l'installation. À chaque version, changer
@@ -14,16 +14,18 @@ var STATE_CACHE = "quiztiti-etat"; // état des joueurs, déposé par l'appli (v
 var SHELL = [
   "./",
   "./index.html",
-  "./css/style.css?v=18",
+  "./css/style.css?v=19",
   "./css/fonts/bricolage-grotesque.woff2",
-  "./js/mascottes.js?v=18",
-  "./js/parcours.js?v=18",
-  "./js/lettres.js?v=18",
-  "./js/themes.js?v=18",
-  "./js/app.js?v=18",
+  "./js/mascottes.js?v=19",
+  "./js/parcours.js?v=19",
+  "./js/lettres.js?v=19",
+  "./js/themes.js?v=19",
+  "./js/app.js?v=19",
   "./js/vendor/peerjs.min.js",
-  "./explications/brevet.json",
+  "./explications/sixieme.json",
   "./explications/cinquieme.json",
+  "./explications/quatrieme.json",
+  "./explications/brevet.json",
   "./explications/informatique.json",
   "./explications/philo.json",
   "./explications/tennis.json",

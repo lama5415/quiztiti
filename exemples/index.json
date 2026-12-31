@@ -150,6 +150,18 @@
     "badge": "5 paquets · 58 fiches"
   },
   {
+    "file": "histoire-geo-6e.json",
+    "name": "Carnet Histoire-géo 6e",
+    "description": "Avec quiz : la Préhistoire, l'Antiquité, les métropoles, les littoraux et le monde habité.",
+    "badge": "5 paquets · 59 fiches"
+  },
+  {
+    "file": "sciences-6e.json",
+    "name": "Carnet Sciences 6e",
+    "description": "Avec quiz : le vivant, la matière, le mouvement, l'énergie et la Terre dans l'espace.",
+    "badge": "3 paquets · 40 fiches"
+  },
+  {
     "file": "histoire-geo-5e.json",
     "name": "Carnet Histoire-géo 5e",
     "description": "Avec quiz : le Moyen Âge, la Renaissance, population et ressources.",
@@ -160,6 +172,30 @@
     "name": "Carnet Sciences 5e",
     "description": "Avec quiz : physique-chimie et SVT.",
     "badge": "2 paquets · 24 fiches"
+  },
+  {
+    "file": "histoire-geo-4e.json",
+    "name": "Carnet Histoire-géo 4e",
+    "description": "Avec quiz : les Lumières, la Révolution, le XIXe siècle, les villes, les migrations et la mondialisation.",
+    "badge": "6 paquets · 75 fiches"
+  },
+  {
+    "file": "sciences-4e.json",
+    "name": "Carnet Sciences 4e",
+    "description": "Avec quiz : physique-chimie et SVT.",
+    "badge": "4 paquets · 53 fiches"
+  },
+  {
+    "file": "anglais-6e.json",
+    "name": "Carnet Anglais 6e — Premières phrases",
+    "description": "Avec quiz : be, have got, le présent, les questions et les petits mots utiles.",
+    "badge": "16 fiches"
+  },
+  {
+    "file": "anglais-4e.json",
+    "name": "Carnet Anglais 4e — Temps et grammaire",
+    "description": "Avec quiz : prétérit, present perfect, comparatifs, modaux, futur et passif.",
+    "badge": "22 fiches"
   },
   {
     "file": "anglais-verbes-irreguliers.json",

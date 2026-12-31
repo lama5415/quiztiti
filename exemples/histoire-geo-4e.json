@@ -1,0 +1,873 @@
+{
+  "format": "quiztiti-deck",
+  "version": 1,
+  "decks": [
+    {
+      "name": "Histoire 4e · Commerce, traites et Lumières",
+      "description": "Le XVIIIe siècle : l'Atlantique, l'esclavage et les idées nouvelles.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que le commerce triangulaire ?",
+          "answer": "Des échanges entre l'Europe, l'Afrique et l'Amérique",
+          "wrong": [
+            "Des échanges entre Paris, Nantes et Bordeaux",
+            "Des échanges entre la France, l'Italie et l'Espagne",
+            "Des échanges entre l'Asie, la Russie et l'Europe"
+          ],
+          "explanation": "Des Européens échangent des marchandises contre des captifs africains, qu'ils vendent comme esclaves en Amérique."
+        },
+        {
+          "type": "classic",
+          "question": "Combien d'Africains la traite atlantique a-t-elle déportés vers l'Amérique ?",
+          "answer": "Plus de 12 millions",
+          "wrong": [
+            "Environ 12 000",
+            "Environ 200 000",
+            "Environ 1 million"
+          ],
+          "explanation": "Du XVIe au XIXe siècle. Le XVIIIe siècle est le pire. Près de deux millions meurent pendant la traversée."
+        },
+        {
+          "type": "classic",
+          "question": "Que produisent surtout les esclaves dans les Antilles françaises ?",
+          "answer": "Du sucre et du café",
+          "wrong": [
+            "Du blé et du vin",
+            "De la soie et du thé",
+            "Du charbon et du fer"
+          ],
+          "explanation": "Ils travaillent dans des plantations, aussi appelées habitations. Saint-Domingue est la plus riche des colonies."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que le Code noir de 1685 ?",
+          "answer": "Un texte royal qui organise l'esclavage",
+          "wrong": [
+            "Un texte royal qui abolit l'esclavage",
+            "Un carnet secret des marchands de Nantes",
+            "Un traité de paix avec l'Angleterre"
+          ],
+          "explanation": "Publié sous Louis XIV, il considère l'esclave comme un bien que l'on peut vendre."
+        },
+        {
+          "type": "classic",
+          "question": "Quels ports français s'enrichissent grâce au commerce atlantique ?",
+          "answer": "Nantes et Bordeaux",
+          "wrong": [
+            "Toulon et Nice",
+            "Calais et Dunkerque",
+            "Strasbourg et Lyon"
+          ],
+          "explanation": "Nantes est le premier port négrier français. La Rochelle et Le Havre y participent aussi."
+        },
+        {
+          "type": "classic",
+          "question": "Qui sont les philosophes des Lumières ?",
+          "answer": "Des penseurs qui veulent éclairer les esprits par la raison",
+          "wrong": [
+            "Des nobles qui défendent le pouvoir absolu du roi",
+            "Des prêtres qui combattent les découvertes scientifiques",
+            "Des peintres qui étudient les effets de la lumière"
+          ],
+          "explanation": "Voltaire, Rousseau, Montesquieu, Diderot. Ils critiquent l'intolérance, les privilèges et l'absolutisme."
+        },
+        {
+          "type": "classic",
+          "question": "Quel grand ouvrage Diderot et d'Alembert dirigent-ils ?",
+          "answer": "L'Encyclopédie",
+          "wrong": [
+            "Candide",
+            "Du contrat social",
+            "Les Confessions"
+          ],
+          "explanation": "De 1751 à 1772 : 17 volumes de textes et 11 de planches dessinées."
+        },
+        {
+          "type": "classic",
+          "question": "Quel philosophe défend la séparation des pouvoirs ?",
+          "answer": "Montesquieu",
+          "wrong": [
+            "Voltaire",
+            "Rousseau",
+            "Diderot"
+          ],
+          "explanation": "Dans De l'esprit des lois, en 1748. Trois pouvoirs : faire les lois, les appliquer, juger."
+        },
+        {
+          "type": "classic",
+          "question": "Contre quoi Voltaire se bat-il dans l'affaire Calas ?",
+          "answer": "L'intolérance religieuse",
+          "wrong": [
+            "Le prix trop élevé du pain",
+            "La vente des livres interdits",
+            "La guerre contre l'Angleterre"
+          ],
+          "explanation": "Jean Calas, un protestant de Toulouse, est exécuté en 1762 pour un crime qu'il n'a pas commis."
+        },
+        {
+          "type": "classic",
+          "question": "Où les idées des Lumières sont-elles discutées ?",
+          "answer": "Dans les salons et les cafés",
+          "wrong": [
+            "Dans les monastères et les couvents",
+            "Dans les casernes et les ports",
+            "Dans les écoles de village"
+          ],
+          "explanation": "Des femmes cultivées, comme Mme Geoffrin, tiennent des salons où se croisent savants, artistes et philosophes."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un despote éclairé ?",
+          "answer": "Un souverain absolu qui reprend des idées des Lumières",
+          "wrong": [
+            "Un philosophe choisi comme roi par le peuple",
+            "Un roi qui abandonne tous ses pouvoirs",
+            "Un ministre qui conseille en secret le roi"
+          ],
+          "explanation": "Frédéric II de Prusse et Catherine II de Russie, par exemple. Ils modernisent leur pays, mais gardent tout le pouvoir."
+        },
+        {
+          "type": "classic",
+          "question": "Quel pays proclame son indépendance le 4 juillet 1776 ?",
+          "answer": "Les États-Unis",
+          "wrong": [
+            "Le Canada",
+            "Le Mexique",
+            "L'Australie"
+          ],
+          "explanation": "Treize colonies se séparent du Royaume-Uni. La France les aide, avec La Fayette."
+        }
+      ]
+    },
+    {
+      "name": "Histoire 4e · La Révolution et l'Empire",
+      "description": "De la crise de 1789 à la chute de Napoléon en 1815.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Pourquoi Louis XVI réunit-il les états généraux en mai 1789 ?",
+          "answer": "L'État n'a plus d'argent",
+          "wrong": [
+            "La guerre civile a commencé",
+            "Le peuple a pris la Bastille",
+            "Le roi veut abandonner le trône"
+          ],
+          "explanation": "Il faut leur accord pour créer un nouvel impôt. Ils n'avaient pas été réunis depuis 1614."
+        },
+        {
+          "type": "classic",
+          "question": "Que jurent les députés réunis au Jeu de paume, le 20 juin 1789 ?",
+          "answer": "De donner une Constitution à la France",
+          "wrong": [
+            "De prendre la Bastille par la force",
+            "D'obéir au roi en toutes choses",
+            "De proclamer aussitôt la République"
+          ],
+          "explanation": "Ils se sont déclarés Assemblée nationale trois jours plus tôt."
+        },
+        {
+          "type": "classic",
+          "question": "Que se passe-t-il le 14 juillet 1789 ?",
+          "answer": "Les Parisiens prennent la Bastille",
+          "wrong": [
+            "Le roi est guillotiné",
+            "La République est proclamée",
+            "Les privilèges sont abolis"
+          ],
+          "explanation": "Cette prison est le symbole du pouvoir absolu. Le peuple cherche aussi de la poudre pour ses fusils."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que l'Assemblée abolit dans la nuit du 4 août 1789 ?",
+          "answer": "Les privilèges",
+          "wrong": [
+            "La monarchie",
+            "L'esclavage",
+            "La religion catholique"
+          ],
+          "explanation": "Les nobles et le clergé perdent leurs avantages. C'est la fin de la société d'ordres."
+        },
+        {
+          "type": "classic",
+          "question": "Que proclame le premier article de la Déclaration de 1789 ?",
+          "answer": "Les hommes naissent et demeurent libres et égaux en droits",
+          "wrong": [
+            "Le roi tient son pouvoir de Dieu et de lui seul",
+            "Les hommes et les femmes votent dès l'âge de 18 ans",
+            "La propriété privée est interdite dans tout le royaume"
+          ],
+          "explanation": "La Déclaration des droits de l'homme et du citoyen est votée le 26 août 1789."
+        },
+        {
+          "type": "classic",
+          "question": "Qui écrit la Déclaration des droits de la femme et de la citoyenne en 1791 ?",
+          "answer": "Olympe de Gouges",
+          "wrong": [
+            "Marie-Antoinette",
+            "Charlotte Corday",
+            "Madame de Pompadour"
+          ],
+          "explanation": "« La femme naît libre et demeure égale à l'homme en droits. » Elle est guillotinée en 1793."
+        },
+        {
+          "type": "classic",
+          "question": "Quand la République est-elle proclamée pour la première fois en France ?",
+          "answer": "En septembre 1792",
+          "wrong": [
+            "En juillet 1789",
+            "En janvier 1793",
+            "En décembre 1804"
+          ],
+          "explanation": "Le roi est renversé le 10 août 1792, et jugé ensuite. Il est guillotiné le 21 janvier 1793."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que la Terreur ?",
+          "answer": "Un gouvernement qui élimine ses adversaires",
+          "wrong": [
+            "Une épidémie qui frappe Paris",
+            "Une révolte de paysans contre les seigneurs",
+            "Une défaite de l'armée française"
+          ],
+          "explanation": "En 1793 et 1794, avec Robespierre et le Comité de salut public."
+        },
+        {
+          "type": "classic",
+          "question": "Comment Napoléon Bonaparte arrive-t-il au pouvoir en 1799 ?",
+          "answer": "Par un coup d'État",
+          "wrong": [
+            "Par une élection",
+            "Par héritage",
+            "Par un mariage royal"
+          ],
+          "explanation": "Les 18 et 19 brumaire an VIII, soit les 9 et 10 novembre 1799. Il devient Premier consul."
+        },
+        {
+          "type": "classic",
+          "question": "Que se passe-t-il le 2 décembre 1804 ?",
+          "answer": "Napoléon devient empereur",
+          "wrong": [
+            "Napoléon gagne à Austerlitz",
+            "Napoléon part pour Sainte-Hélène",
+            "Napoléon envahit la Russie"
+          ],
+          "explanation": "Il est sacré à Notre-Dame de Paris, devant le pape, et pose lui-même la couronne sur sa tête."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que le Code civil de 1804 ?",
+          "answer": "Un recueil de lois valables pour tous les Français",
+          "wrong": [
+            "Un livre de bonnes manières pour la cour",
+            "Un langage secret utilisé par l'armée",
+            "Une liste des nobles de l'Empire"
+          ],
+          "explanation": "Il garantit l'égalité devant la loi et la propriété. Mais il place la femme sous l'autorité de son mari."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle bataille met fin au règne de Napoléon en juin 1815 ?",
+          "answer": "Waterloo",
+          "wrong": [
+            "Austerlitz",
+            "Iéna",
+            "Trafalgar"
+          ],
+          "explanation": "Dans la Belgique actuelle. Il est ensuite exilé sur l'île de Sainte-Hélène, où il meurt en 1821."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle colonie française devient indépendante en 1804, après une révolte d'esclaves ?",
+          "answer": "Haïti",
+          "wrong": [
+            "La Martinique",
+            "La Guyane",
+            "La Réunion"
+          ],
+          "explanation": "L'ancienne Saint-Domingue. Toussaint Louverture en est le héros, mais il meurt prisonnier en France en 1803."
+        }
+      ]
+    },
+    {
+      "name": "Histoire 4e · Industrie et colonies au XIXe siècle",
+      "description": "Machines, ouvriers, abolition de l'esclavage et conquêtes coloniales.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quelle machine est au cœur de la première révolution industrielle ?",
+          "answer": "La machine à vapeur",
+          "wrong": [
+            "Le moteur à essence",
+            "La machine à calculer",
+            "Le moteur électrique"
+          ],
+          "explanation": "James Watt l'améliore à partir de 1769. Elle fait tourner les usines, puis les trains et les bateaux."
+        },
+        {
+          "type": "classic",
+          "question": "Dans quel pays la révolution industrielle commence-t-elle ?",
+          "answer": "Au Royaume-Uni",
+          "wrong": [
+            "En France",
+            "En Allemagne",
+            "En Italie"
+          ],
+          "explanation": "À la fin du XVIIIe siècle. La France, la Belgique puis l'Allemagne suivent au XIXe siècle."
+        },
+        {
+          "type": "classic",
+          "question": "Quel moyen de transport change la vie des Européens à partir des années 1830 ?",
+          "answer": "Le chemin de fer",
+          "wrong": [
+            "L'automobile",
+            "L'avion",
+            "Le vélo"
+          ],
+          "explanation": "En 1870, la France compte déjà plus de 15 000 km de voies ferrées."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que l'exode rural ?",
+          "answer": "Le départ des campagnes vers les villes",
+          "wrong": [
+            "Le départ des villes vers les campagnes",
+            "Le départ des soldats vers les colonies",
+            "Le retour des paysans dans leur village"
+          ],
+          "explanation": "Les machines agricoles demandent moins de bras, et les usines embauchent."
+        },
+        {
+          "type": "classic",
+          "question": "Comment vivent la plupart des ouvriers vers 1840 ?",
+          "answer": "Ils travaillent plus de 12 heures par jour pour un petit salaire",
+          "wrong": [
+            "Ils travaillent 35 heures par semaine avec des congés payés",
+            "Ils possèdent une partie de l'usine et de ses bénéfices",
+            "Ils travaillent seulement pendant l'hiver"
+          ],
+          "explanation": "Sans protection en cas d'accident, de maladie ou de vieillesse. Les enfants travaillent aussi."
+        },
+        {
+          "type": "classic",
+          "question": "Que défend le libéralisme économique ?",
+          "answer": "La liberté d'entreprendre, sans que l'État s'en mêle",
+          "wrong": [
+            "Le partage des usines entre tous les ouvriers",
+            "L'interdiction du commerce avec l'étranger",
+            "Le retour des privilèges de la noblesse"
+          ],
+          "explanation": "Il s'appuie sur la propriété privée et la concurrence. Adam Smith en est un grand penseur."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut Karl Marx ?",
+          "answer": "Une révolution des ouvriers et une société sans classes",
+          "wrong": [
+            "Le retour d'un roi pour protéger les ouvriers",
+            "Des usines plus grandes et des patrons plus riches",
+            "La fin des machines et le retour aux champs"
+          ],
+          "explanation": "Avec Friedrich Engels, il publie le Manifeste du parti communiste en 1848."
+        },
+        {
+          "type": "classic",
+          "question": "Que décide la France le 27 avril 1848 ?",
+          "answer": "L'abolition de l'esclavage",
+          "wrong": [
+            "Le droit de vote des femmes",
+            "La conquête de l'Algérie",
+            "La création des syndicats"
+          ],
+          "explanation": "Définitive, cette fois. Le décret est préparé par Victor Schœlcher. Environ 250 000 esclaves deviennent libres et citoyens."
+        },
+        {
+          "type": "classic",
+          "question": "En quelle année la France commence-t-elle la conquête de l'Algérie ?",
+          "answer": "1830",
+          "wrong": [
+            "1789",
+            "1848",
+            "1914"
+          ],
+          "explanation": "Alger est prise en juillet. L'émir Abd el-Kader résiste jusqu'en 1847."
+        },
+        {
+          "type": "classic",
+          "question": "Que font les Européens à la conférence de Berlin, en 1884 et 1885 ?",
+          "answer": "Ils fixent des règles pour se partager l'Afrique",
+          "wrong": [
+            "Ils décident d'abolir la traite des esclaves",
+            "Ils signent la paix après une guerre mondiale",
+            "Ils accordent l'indépendance à leurs colonies"
+          ],
+          "explanation": "Aucun Africain n'est invité. En 1914, presque tout le continent est colonisé."
+        },
+        {
+          "type": "classic",
+          "question": "Comment les Européens justifient-ils la colonisation ?",
+          "answer": "Ils prétendent apporter la civilisation",
+          "wrong": [
+            "Ils répondent à une invitation des peuples",
+            "Ils appliquent une loi de l'ONU",
+            "Ils remboursent une dette ancienne"
+          ],
+          "explanation": "Cette « mission civilisatrice » s'appuie sur des idées racistes, sans aucun fondement."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que le code de l'indigénat ?",
+          "answer": "Des règles injustes réservées aux colonisés",
+          "wrong": [
+            "Une loi qui donne le droit de vote à tous",
+            "Un dictionnaire des langues d'Afrique",
+            "Un accord entre deux pays indépendants"
+          ],
+          "explanation": "Il permet de punir sans procès et d'imposer des taxes et du travail forcé. Il est aboli après 1945."
+        }
+      ]
+    },
+    {
+      "name": "Histoire 4e · La France de 1815 à 1914",
+      "description": "Voter, installer la République, et la place des femmes.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que le suffrage censitaire ?",
+          "answer": "Seuls ceux qui paient assez d'impôts votent",
+          "wrong": [
+            "Tous les hommes adultes votent",
+            "Seuls les nobles et les prêtres votent",
+            "Tous les habitants votent, femmes comprises"
+          ],
+          "explanation": "De 1815 à 1848, seule une petite minorité d'hommes riches peut voter."
+        },
+        {
+          "type": "classic",
+          "question": "Quel roi arrive au pouvoir après la révolution de juillet 1830 ?",
+          "answer": "Louis-Philippe",
+          "wrong": [
+            "Charles X",
+            "Louis XVIII",
+            "Napoléon III"
+          ],
+          "explanation": "On l'appelle le « roi des Français ». Son règne, la monarchie de Juillet, dure jusqu'en 1848."
+        },
+        {
+          "type": "classic",
+          "question": "Quel droit les Français obtiennent-ils en mars 1848 ?",
+          "answer": "Le suffrage universel masculin",
+          "wrong": [
+            "Le vote des femmes",
+            "L'école obligatoire",
+            "Le droit de créer des syndicats"
+          ],
+          "explanation": "Tous les hommes de plus de 21 ans peuvent voter. Le nombre d'électeurs passe de 250 000 à 9 millions."
+        },
+        {
+          "type": "classic",
+          "question": "Que fait Louis-Napoléon Bonaparte le 2 décembre 1851 ?",
+          "answer": "Un coup d'État",
+          "wrong": [
+            "Il quitte la France",
+            "Il abolit l'esclavage",
+            "Il déclare la guerre à la Prusse"
+          ],
+          "explanation": "Un an plus tard, il devient l'empereur Napoléon III. C'est le Second Empire."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle défaite fait tomber le Second Empire en 1870 ?",
+          "answer": "Sedan",
+          "wrong": [
+            "Waterloo",
+            "Verdun",
+            "Trafalgar"
+          ],
+          "explanation": "Napoléon III est fait prisonnier par les Prussiens. Le 4 septembre 1870, la République est proclamée à Paris."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que la Commune de Paris, en 1871 ?",
+          "answer": "Une révolte de Parisiens écrasée par l'armée",
+          "wrong": [
+            "Une loi qui divise Paris en vingt quartiers",
+            "Une fête en l'honneur de la République",
+            "Une grande exposition sur les inventions"
+          ],
+          "explanation": "De mars à mai 1871. Elle finit par la « Semaine sanglante », qui fait des milliers de morts."
+        },
+        {
+          "type": "classic",
+          "question": "Que décident les lois Ferry de 1881 et 1882 ?",
+          "answer": "L'école publique gratuite, laïque et obligatoire",
+          "wrong": [
+            "L'interdiction de l'école pour les filles",
+            "La fin des vacances d'été pour les élèves",
+            "La création des universités de médecine"
+          ],
+          "explanation": "Obligatoire de 6 à 13 ans, pour les garçons et les filles."
+        },
+        {
+          "type": "classic",
+          "question": "Quels symboles la IIIe République choisit-elle ?",
+          "answer": "La Marseillaise et le 14 Juillet",
+          "wrong": [
+            "L'aigle et les abeilles",
+            "La fleur de lys et le drapeau blanc",
+            "La couronne et le sceptre"
+          ],
+          "explanation": "La Marseillaise redevient l'hymne national en 1879, et le 14 Juillet devient fête nationale en 1880."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que l'affaire Dreyfus ?",
+          "answer": "La condamnation d'un officier juif innocent",
+          "wrong": [
+            "Le vol de tableaux dans un musée",
+            "La faillite d'une grande banque",
+            "L'assassinat d'un président"
+          ],
+          "explanation": "Accusé d'espionnage en 1894, le capitaine Alfred Dreyfus est envoyé au bagne. Il est reconnu innocent en 1906."
+        },
+        {
+          "type": "classic",
+          "question": "Qui publie « J'accuse…! » dans un journal, en janvier 1898 ?",
+          "answer": "Émile Zola",
+          "wrong": [
+            "Victor Hugo",
+            "Jean Jaurès",
+            "Jules Ferry"
+          ],
+          "explanation": "Une lettre ouverte au président de la République, dans L'Aurore, un journal où écrit aussi Clemenceau."
+        },
+        {
+          "type": "classic",
+          "question": "Que décide la loi du 9 décembre 1905 ?",
+          "answer": "La séparation des Églises et de l'État",
+          "wrong": [
+            "L'interdiction de toutes les religions",
+            "Le droit de vote des femmes",
+            "La semaine de 40 heures"
+          ],
+          "explanation": "L'État ne paie plus les prêtres et ne reconnaît aucune religion. Chacun est libre de croire ou non."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle place le Code civil de 1804 donne-t-il à la femme mariée ?",
+          "answer": "Elle doit obéir à son mari",
+          "wrong": [
+            "Elle a les mêmes droits que son mari",
+            "Elle dirige seule la famille",
+            "Elle vote à la place de son mari"
+          ],
+          "explanation": "Sans son accord, elle ne peut ni travailler, ni toucher son salaire, ni passer un contrat."
+        },
+        {
+          "type": "classic",
+          "question": "Comment appelle-t-on les femmes qui réclament le droit de vote vers 1900 ?",
+          "answer": "Les suffragettes",
+          "wrong": [
+            "Les cantinières",
+            "Les midinettes",
+            "Les tricoteuses"
+          ],
+          "explanation": "Du mot suffrage, qui veut dire vote. En France, Hubertine Auclert mène ce combat."
+        }
+      ]
+    },
+    {
+      "name": "Géographie 4e · Villes et mobilités",
+      "description": "Urbanisation du monde, migrations et tourisme.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que l'urbanisation ?",
+          "answer": "La hausse de la part des habitants vivant en ville",
+          "wrong": [
+            "La baisse du nombre d'habitants dans les villes",
+            "La construction de routes entre deux villages",
+            "La rénovation des quartiers anciens"
+          ],
+          "explanation": "Aujourd'hui, plus d'un humain sur deux est un citadin. La croissance est la plus rapide en Afrique et en Asie."
+        },
+        {
+          "type": "classic",
+          "question": "Comment appelle-t-on une ville de plus de 10 millions d'habitants ?",
+          "answer": "Une mégapole",
+          "wrong": [
+            "Une mégalopole",
+            "Une banlieue",
+            "Un village urbain"
+          ],
+          "explanation": "Il y en a plus de trente dans le monde, surtout en Asie : Tokyo, Delhi, Shanghai, Dacca."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une ville mondiale ?",
+          "answer": "Une ville dont l'influence s'étend au monde entier",
+          "wrong": [
+            "Une ville où l'on parle toutes les langues",
+            "Une ville qui a accueilli une Coupe du monde",
+            "Une ville de plus de dix millions d'habitants"
+          ],
+          "explanation": "New York, Londres, Tokyo et Paris. Elles concentrent bourses, sièges d'entreprises, universités et culture."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que la ségrégation dans une ville ?",
+          "answer": "La séparation des riches et des pauvres dans des quartiers différents",
+          "wrong": [
+            "Le mélange de toutes les populations dans un même quartier",
+            "L'agrandissement de la ville sur la campagne",
+            "L'interdiction des voitures dans le centre-ville"
+          ],
+          "explanation": "Le prix des logements trie les habitants. À l'extrême, des quartiers riches se ferment par des murs."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi Detroit, aux États-Unis, a-t-elle perdu plus de la moitié de ses habitants depuis 1950 ?",
+          "answer": "Ses usines automobiles ont fermé ou déménagé",
+          "wrong": [
+            "Un tremblement de terre a détruit la ville",
+            "La mer a recouvert ses quartiers",
+            "Le gouvernement a changé de capitale"
+          ],
+          "explanation": "Toutes les villes ne profitent pas de la mondialisation. On parle de shrinking city, une ville qui rétrécit."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de personnes vivent dans un autre pays que celui où elles sont nées ?",
+          "answer": "Environ 300 millions",
+          "wrong": [
+            "Environ 3 millions",
+            "Environ 30 millions",
+            "Environ 3 milliards"
+          ],
+          "explanation": "Cela fait moins de 4 % de l'humanité. L'immense majorité des humains reste dans son pays."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la différence entre émigrer et immigrer ?",
+          "answer": "Émigrer : quitter son pays ; immigrer : entrer dans un autre",
+          "wrong": [
+            "Émigrer : entrer dans un pays ; immigrer : quitter le sien",
+            "Émigrer : voyager en avion ; immigrer : voyager en bateau",
+            "Émigrer : partir en vacances ; immigrer : partir travailler"
+          ],
+          "explanation": "La même personne est émigrée pour son pays de départ, et immigrée pour son pays d'arrivée."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un réfugié ?",
+          "answer": "Une personne qui a fui un danger et qu'un autre pays protège",
+          "wrong": [
+            "Une personne qui voyage pour visiter le monde",
+            "Une personne envoyée à l'étranger par son entreprise",
+            "Une personne qui habite loin de son travail"
+          ],
+          "explanation": "Guerre, persécution : la convention de Genève de 1951 fixe ce droit."
+        },
+        {
+          "type": "classic",
+          "question": "Que sont les « remises » des migrants ?",
+          "answer": "L'argent qu'ils envoient à leur famille",
+          "wrong": [
+            "Les réductions sur leurs billets d'avion",
+            "Les abris où ils dorment en route",
+            "Les papiers donnés à la frontière"
+          ],
+          "explanation": "Des centaines de milliards de dollars par an, plus que l'aide des pays riches aux pays pauvres."
+        },
+        {
+          "type": "classic",
+          "question": "Quel pays reçoit le plus de touristes étrangers ?",
+          "answer": "La France",
+          "wrong": [
+            "Les États-Unis",
+            "L'Italie",
+            "La Chine"
+          ],
+          "explanation": "Environ 100 millions d'arrivées par an. L'Espagne la suit de près."
+        },
+        {
+          "type": "classic",
+          "question": "Quel risque le tourisme de masse fait-il courir à un lieu ?",
+          "answer": "Abîmer le site et rendre les logements trop chers",
+          "wrong": [
+            "Faire oublier le lieu par les voyageurs",
+            "Empêcher les avions de se poser",
+            "Faire baisser le prix des restaurants"
+          ],
+          "explanation": "Venise, Barcelone ou Dubrovnik cherchent à limiter le nombre de visiteurs."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle mer est à la fois une grande destination de vacances et une route très dangereuse pour les migrants ?",
+          "answer": "La Méditerranée",
+          "wrong": [
+            "La mer Baltique",
+            "La mer du Nord",
+            "La mer Noire"
+          ],
+          "explanation": "C'est la première région touristique du monde. Depuis 2014, plus de 30 000 migrants y sont morts ou ont disparu."
+        }
+      ]
+    },
+    {
+      "name": "Géographie 4e · La mondialisation",
+      "description": "Mers et océans, États-Unis et Afrique dans les échanges mondiaux.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que la mondialisation ?",
+          "answer": "L'augmentation des échanges entre toutes les régions du monde",
+          "wrong": [
+            "La création d'un gouvernement pour toute la planète",
+            "La disparition des frontières entre les pays",
+            "La fabrication de tous les objets dans un seul pays"
+          ],
+          "explanation": "Des marchandises, mais aussi de l'argent, des informations et des personnes."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle part des marchandises échangées dans le monde voyage par la mer ?",
+          "answer": "Plus de 80 %",
+          "wrong": [
+            "Environ 10 %",
+            "Environ 30 %",
+            "Environ 50 %"
+          ],
+          "explanation": "En volume. Le transport maritime est lent, mais très peu cher."
+        },
+        {
+          "type": "classic",
+          "question": "Quel canal relie la Méditerranée à la mer Rouge ?",
+          "answer": "Le canal de Suez",
+          "wrong": [
+            "Le canal de Panama",
+            "Le canal du Midi",
+            "La Manche"
+          ],
+          "explanation": "Ouvert en 1869, en Égypte. Il évite de faire tout le tour de l'Afrique."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une ZEE ?",
+          "answer": "Une zone de mer dont un État exploite les ressources",
+          "wrong": [
+            "Une zone de mer interdite à tous les bateaux",
+            "Une zone industrielle construite dans un port",
+            "Une zone de pêche ouverte à tous les pays"
+          ],
+          "explanation": "Zone économique exclusive. Elle s'étend jusqu'à 200 milles des côtes, environ 370 km."
+        },
+        {
+          "type": "classic",
+          "question": "Où se trouvent la plupart des plus grands ports du monde ?",
+          "answer": "En Asie de l'Est",
+          "wrong": [
+            "En Europe du Nord",
+            "En Amérique du Sud",
+            "En Afrique de l'Ouest"
+          ],
+          "explanation": "Shanghai est le premier pour les conteneurs. Parmi les dix premiers, la plupart sont en Chine."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une firme transnationale ?",
+          "answer": "Une entreprise présente dans plusieurs pays",
+          "wrong": [
+            "Une entreprise qui appartient à un État",
+            "Une entreprise qui transporte des voyageurs",
+            "Une entreprise de moins de dix salariés"
+          ],
+          "explanation": "On l'abrège en FTN. Apple, Toyota, TotalEnergies ou Nestlé en sont des exemples."
+        },
+        {
+          "type": "classic",
+          "question": "Dans quelle région des États-Unis se trouve la Silicon Valley ?",
+          "answer": "En Californie",
+          "wrong": [
+            "En Floride",
+            "Au Texas",
+            "Dans l'État de New York"
+          ],
+          "explanation": "Au sud de San Francisco. On y trouve Apple, Google et Meta, près de l'université Stanford."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que la Rust Belt, aux États-Unis ?",
+          "answer": "Une vieille région industrielle en difficulté",
+          "wrong": [
+            "Un désert de roches rouges à l'ouest",
+            "Une chaîne de plages au sud de la Floride",
+            "Un ensemble de champs de blé au centre"
+          ],
+          "explanation": "Autour des Grands Lacs, dans le Nord-Est. Rust veut dire « rouille »."
+        },
+        {
+          "type": "classic",
+          "question": "Que désigne la Megalopolis américaine ?",
+          "answer": "La chaîne de villes de Boston à Washington",
+          "wrong": [
+            "La plus haute tour de New York",
+            "Le quartier des studios à Hollywood",
+            "La route entre Los Angeles et Las Vegas"
+          ],
+          "explanation": "Environ 50 millions d'habitants, avec New York et Philadelphie. C'est le centre de décision du pays."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de pays l'Afrique compte-t-elle environ ?",
+          "answer": "54",
+          "wrong": [
+            "12",
+            "27",
+            "110"
+          ],
+          "explanation": "C'est le nombre d'États africains membres de l'ONU. On dit parfois « l'Afrique » comme si c'était un seul pays !"
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que beaucoup de pays africains exportent surtout ?",
+          "answer": "Des matières premières",
+          "wrong": [
+            "Des avions et des trains",
+            "Des téléphones et des ordinateurs",
+            "Des vêtements de luxe"
+          ],
+          "explanation": "Pétrole, cuivre, cobalt, or, cacao, café. Ils achètent ensuite des produits fabriqués, plus chers."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le handicap d'un pays enclavé, comme le Mali ou le Tchad ?",
+          "answer": "Il n'a pas d'accès à la mer",
+          "wrong": [
+            "Il n'a pas de capitale",
+            "Il n'a pas de pays voisin",
+            "Il n'a pas de soleil"
+          ],
+          "explanation": "Tout doit passer par les routes et les ports des pays voisins. Cela coûte cher et prend du temps."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la plus grande ville du Nigeria ?",
+          "answer": "Lagos",
+          "wrong": [
+            "Abuja",
+            "Nairobi",
+            "Accra"
+          ],
+          "explanation": "Une mégapole de plus de 15 millions d'habitants : un port, des banques, et Nollywood, son cinéma."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "format": "quiztiti-deck",
+  "version": 1,
+  "decks": [
+    {
+      "name": "Anglais 4e · Les temps et la grammaire",
+      "description": "Prétérit, present perfect, comparatifs, modaux, futur et passif.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Complète : « Yesterday, I ___ to the cinema. »",
+          "answer": "went",
+          "wrong": [
+            "go",
+            "gone",
+            "have gone"
+          ],
+          "explanation": "Yesterday : c'est fini et daté, donc prétérit. Go, went, gone."
+        },
+        {
+          "type": "classic",
+          "question": "Complète : « Where ___ you go last summer? »",
+          "answer": "did",
+          "wrong": [
+            "do",
+            "was",
+            "were"
+          ],
+          "explanation": "Question au prétérit : did + sujet + verbe à l'infinitif."
+        },
+        {
+          "type": "classic",
+          "question": "Complète : « She ___ a shower when the phone rang. »",
+          "answer": "was having",
+          "wrong": [
+            "is having",
+            "were having",
+            "has having"
+          ],
+          "explanation": "Une action était en cours (be au prétérit + -ing), une autre l'interrompt (prétérit simple)."
+        },
+        {
+          "type": "classic",
+          "question": "Complète : « I have ___ this film twice. »",
+          "answer": "seen",
+          "wrong": [
+            "saw",
+            "see",
+            "seeing"
+          ],
+          "explanation": "Present perfect : have ou has + participe passé. See, saw, seen."
+        },
+        {
+          "type": "classic",
+          "question": "Complète : « They have lived here ___ 2015. »",
+          "answer": "since",
+          "wrong": [
+            "for",
+            "ago",
+            "during"
+          ],
+          "explanation": "Since + un point de départ. For + une durée."
+        },
+        {
+          "type": "classic",
+          "question": "Complète : « I have known her ___ five years. »",
+          "answer": "for",
+          "wrong": [
+            "since",
+            "ago",
+            "from"
+          ],
+          "explanation": "Five years est une durée, donc for."
+        },
+        {
+          "type": "classic",
+          "question": "Complète : « I saw him two days ___ . »",
+          "answer": "ago",
+          "wrong": [
+            "since",
+            "for",
+            "last"
+          ],
+          "explanation": "Ago veut dire « il y a » pour le temps, et se place après la durée."
+        },
+        {
+          "type": "classic",
+          "question": "Complète : « My bag is ___ than yours. » (heavy)",
+          "answer": "heavier",
+          "wrong": [
+            "more heavy",
+            "heavyer",
+            "the heaviest"
+          ],
+          "explanation": "Adjectif court : on ajoute -er. Le y devient i."
+        },
+        {
+          "type": "classic",
+          "question": "Complète : « The book is ___ than the film. » (interesting)",
+          "answer": "more interesting",
+          "wrong": [
+            "interestinger",
+            "most interesting",
+            "the more interesting"
+          ],
+          "explanation": "Adjectif long : more devant, et l'adjectif ne change pas."
+        },
+        {
+          "type": "classic",
+          "question": "Complète : « Tokyo is one of the ___ cities in the world. » (big)",
+          "answer": "biggest",
+          "wrong": [
+            "bigger",
+            "most big",
+            "bigest"
+          ],
+          "explanation": "Superlatif d'un adjectif court : the + adjectif + -est. Le g est doublé."
+        },
+        {
+          "type": "classic",
+          "question": "Quels sont le comparatif et le superlatif de « good » ?",
+          "answer": "Better, the best",
+          "wrong": [
+            "Gooder, the goodest",
+            "More good, the most good",
+            "Best, the better"
+          ],
+          "explanation": "Trois irréguliers à connaître : good, better, the best ; bad, worse, the worst ; far, further, the furthest."
+        },
+        {
+          "type": "classic",
+          "question": "Complète : « You ___ wear a seat belt. It's the law. »",
+          "answer": "must",
+          "wrong": [
+            "can",
+            "might",
+            "mustn't"
+          ],
+          "explanation": "Must exprime une obligation forte. On doit mettre sa ceinture."
+        },
+        {
+          "type": "classic",
+          "question": "« You don't have to come. » Que veut dire cette phrase ?",
+          "answer": "Tu n'es pas obligé de venir",
+          "wrong": [
+            "Tu n'as pas le droit de venir",
+            "Tu ne peux pas venir",
+            "Tu devrais venir"
+          ],
+          "explanation": "Pas d'obligation : tu choisis. L'interdiction se dit « You mustn't come »."
+        },
+        {
+          "type": "classic",
+          "question": "Complète : « You look tired. You ___ go to bed. »",
+          "answer": "should",
+          "wrong": [
+            "shouldn't",
+            "mustn't",
+            "would"
+          ],
+          "explanation": "Should sert à donner un conseil : « tu devrais »."
+        },
+        {
+          "type": "classic",
+          "question": "Complète : « Look at those clouds! It ___ rain. »",
+          "answer": "is going to",
+          "wrong": [
+            "will to",
+            "goes to",
+            "going to"
+          ],
+          "explanation": "Be going to : on voit des signes, ou on a déjà décidé."
+        },
+        {
+          "type": "classic",
+          "question": "Complète : « Your bag looks heavy. I ___ help you! »",
+          "answer": "will",
+          "wrong": [
+            "am",
+            "going to",
+            "was"
+          ],
+          "explanation": "Tu décides à l'instant où tu parles : will + verbe sans to. On raccourcit : I'll help you."
+        },
+        {
+          "type": "classic",
+          "question": "Complète : « If it rains tomorrow, we ___ at home. »",
+          "answer": "will stay",
+          "wrong": [
+            "stayed",
+            "staying",
+            "will stayed"
+          ],
+          "explanation": "If + présent, puis will dans l'autre partie."
+        },
+        {
+          "type": "classic",
+          "question": "Complète : « There isn't ___ milk in the fridge. »",
+          "answer": "any",
+          "wrong": [
+            "some",
+            "many",
+            "no"
+          ],
+          "explanation": "Any dans les phrases négatives et la plupart des questions. Some dans les phrases affirmatives."
+        },
+        {
+          "type": "classic",
+          "question": "Complète : « How ___ brothers do you have? »",
+          "answer": "many",
+          "wrong": [
+            "much",
+            "any",
+            "long"
+          ],
+          "explanation": "Many avec ce qui se compte (brothers), much avec ce qui ne se compte pas (water, time, money)."
+        },
+        {
+          "type": "classic",
+          "question": "Complète : « The girl ___ lives next door is my friend. »",
+          "answer": "who",
+          "wrong": [
+            "which",
+            "whose",
+            "what"
+          ],
+          "explanation": "Who pour les personnes, which pour les choses et les animaux."
+        },
+        {
+          "type": "classic",
+          "question": "Complète : « This castle ___ in 1250. »",
+          "answer": "was built",
+          "wrong": [
+            "built",
+            "is build",
+            "has building"
+          ],
+          "explanation": "Voix passive : be au bon temps + participe passé. Le château n'a rien construit, on l'a construit."
+        },
+        {
+          "type": "classic",
+          "question": "Complète : « I enjoy ___ . »",
+          "answer": "swimming",
+          "wrong": [
+            "to swim",
+            "swim",
+            "swam"
+          ],
+          "explanation": "Après enjoy, le verbe prend -ing."
+        }
+      ]
+    }
+  ]
+}

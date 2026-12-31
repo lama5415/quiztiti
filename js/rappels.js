@@ -52,7 +52,9 @@
       lines.push(theme.missing);
     }
     if (p.path === "brevet") lines.push("Thalès a appelé. Il demande si tu te souviens de lui.");
+    if (p.path === "sixieme") lines.push("Ulysse a mis dix ans à rentrer chez lui. Toi, il te reste dix questions.");
     if (p.path === "cinquieme") lines.push("Charlemagne t'attend. Il a dit : « Dix questions, et que ça saute. »");
+    if (p.path === "quatrieme") lines.push("Pythagore t'attend au coin. L'angle est droit, tu ne peux pas le rater.");
     if (p.path === "informatique") lines.push("Le terminal clignote. Il attend ta commande.");
     if (p.path === "philo") lines.push("Une question t'attend. Elle a 2 600 ans, mais elle commence à s'impatienter.");
     if (p.path === "tennis") lines.push("Égalité ! Il te manque dix questions pour prendre l'avantage.");

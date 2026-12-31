@@ -1,0 +1,467 @@
+{
+  "format": "quiztiti-deck",
+  "version": 1,
+  "decks": [
+    {
+      "name": "Sciences 6e · Matière, mouvement et énergie",
+      "description": "Masse, volume, états de l'eau, mélanges, vitesse et sources d'énergie.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Un caillou plongé dans une éprouvette fait monter l'eau de 50 mL à 70 mL. Quel est son volume ?",
+          "answer": "20 mL",
+          "wrong": [
+            "50 mL",
+            "70 mL",
+            "120 mL"
+          ],
+          "explanation": "Le caillou prend la place de l'eau : 70 − 50 = 20 mL."
+        },
+        {
+          "type": "classic",
+          "question": "Avec quel instrument mesure-t-on une masse ?",
+          "answer": "Une balance",
+          "wrong": [
+            "Un thermomètre",
+            "Une éprouvette graduée",
+            "Une règle graduée"
+          ],
+          "explanation": "La masse s'exprime en grammes ou en kilogrammes."
+        },
+        {
+          "type": "classic",
+          "question": "Dans quel état un corps garde-t-il sa forme, même si on change de récipient ?",
+          "answer": "L'état solide",
+          "wrong": [
+            "L'état liquide",
+            "L'état gazeux",
+            "Tous les états"
+          ],
+          "explanation": "Un liquide prend la forme du récipient. Un gaz occupe toute la place disponible."
+        },
+        {
+          "type": "classic",
+          "question": "Que devient la masse d'un glaçon quand il fond complètement ?",
+          "answer": "Elle reste la même",
+          "wrong": [
+            "Elle augmente un peu",
+            "Elle diminue un peu",
+            "Elle devient nulle"
+          ],
+          "explanation": "50 g de glace donnent 50 g d'eau. Son volume, lui, diminue."
+        },
+        {
+          "type": "classic",
+          "question": "Comment s'appelle le passage de l'état liquide à l'état gazeux ?",
+          "answer": "La vaporisation",
+          "wrong": [
+            "La fusion",
+            "La solidification",
+            "La condensation"
+          ],
+          "explanation": "Elle peut être rapide, quand l'eau bout, ou lente, quand le linge sèche : c'est l'évaporation."
+        },
+        {
+          "type": "classic",
+          "question": "Le sucre « disparaît » dans l'eau. Que s'est-il passé ?",
+          "answer": "Il s'est dissous",
+          "wrong": [
+            "Il a fondu",
+            "Il s'est évaporé",
+            "Il a été détruit"
+          ],
+          "explanation": "Il est toujours là, en morceaux trop petits pour être vus. L'eau est sucrée !"
+        },
+        {
+          "type": "classic",
+          "question": "Comment récupère-t-on le sel dissous dans l'eau de mer ?",
+          "answer": "En faisant évaporer l'eau",
+          "wrong": [
+            "En filtrant l'eau",
+            "En utilisant un aimant",
+            "En laissant l'eau reposer"
+          ],
+          "explanation": "C'est ce que font les marais salants : l'eau part, le sel reste."
+        },
+        {
+          "type": "classic",
+          "question": "Lequel de ces métaux est attiré par un aimant ?",
+          "answer": "Le fer",
+          "wrong": [
+            "L'aluminium",
+            "Le cuivre",
+            "L'or"
+          ],
+          "explanation": "On s'en sert pour trier les déchets : l'aimant attrape l'acier, qui contient du fer."
+        },
+        {
+          "type": "classic",
+          "question": "Tu es assis dans un train qui roule. Es-tu en mouvement ?",
+          "answer": "Oui pour quelqu'un sur le quai, non pour ton voisin",
+          "wrong": [
+            "Oui pour tout le monde, car le train avance",
+            "Non pour tout le monde, car tu es assis",
+            "Non pour quelqu'un sur le quai, oui pour ton voisin"
+          ],
+          "explanation": "Le mouvement dépend de celui qui observe."
+        },
+        {
+          "type": "classic",
+          "question": "Une voiture va de plus en plus vite. Comment est son mouvement ?",
+          "answer": "Accéléré",
+          "wrong": [
+            "Ralenti",
+            "Uniforme",
+            "Circulaire"
+          ],
+          "explanation": "Si la vitesse reste la même, il est uniforme. Si elle baisse, il est ralenti."
+        },
+        {
+          "type": "classic",
+          "question": "Une cycliste roule à 5 mètres par seconde. Quelle distance parcourt-elle en 10 secondes ?",
+          "answer": "50 m",
+          "wrong": [
+            "2 m",
+            "15 m",
+            "500 m"
+          ],
+          "explanation": "5 mètres chaque seconde, pendant 10 secondes : 5 × 10 = 50."
+        },
+        {
+          "type": "classic",
+          "question": "Laquelle de ces sources d'énergie se renouvelle sans cesse ?",
+          "answer": "Le vent",
+          "wrong": [
+            "Le pétrole",
+            "Le charbon",
+            "L'uranium"
+          ],
+          "explanation": "Comme le Soleil, l'eau des barrages, le bois ou la chaleur de la Terre. Les trois autres s'épuisent."
+        },
+        {
+          "type": "classic",
+          "question": "Que fait une lampe avec l'énergie électrique qu'elle reçoit ?",
+          "answer": "Elle la transforme en lumière et en chaleur",
+          "wrong": [
+            "Elle la garde pour la prochaine fois",
+            "Elle la détruit complètement",
+            "Elle la transforme en électricité plus forte"
+          ],
+          "explanation": "L'énergie ne disparaît pas : elle change de forme."
+        }
+      ]
+    },
+    {
+      "name": "Sciences 6e · Le monde vivant",
+      "description": "Classer, se nourrir, se reproduire, et les microbes utiles.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "À quoi reconnaît-on un être vivant ?",
+          "answer": "Il naît, se nourrit, grandit et se reproduit",
+          "wrong": [
+            "Il se déplace tout seul et fait du bruit",
+            "Il a des yeux, une bouche et des pattes",
+            "Il a une forme régulière et change de couleur"
+          ],
+          "explanation": "Et un jour, il meurt. Une plante et un champignon sont donc vivants aussi."
+        },
+        {
+          "type": "classic",
+          "question": "La chauve-souris vole, a des poils et allaite ses petits. Dans quel groupe la classe-t-on ?",
+          "answer": "Les mammifères",
+          "wrong": [
+            "Les oiseaux",
+            "Les insectes",
+            "Les reptiles"
+          ],
+          "explanation": "Les poils et les mamelles sont les attributs des mammifères. Les oiseaux ont des plumes."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de pattes un insecte a-t-il ?",
+          "answer": "Six",
+          "wrong": [
+            "Quatre",
+            "Huit",
+            "Dix"
+          ],
+          "explanation": "L'araignée en a huit : ce n'est pas un insecte, mais un arachnide."
+        },
+        {
+          "type": "classic",
+          "question": "Par quel être vivant une chaîne alimentaire commence-t-elle presque toujours ?",
+          "answer": "Un végétal",
+          "wrong": [
+            "Un herbivore",
+            "Un carnivore",
+            "Un grand prédateur"
+          ],
+          "explanation": "Les plantes fabriquent leur matière avec de la lumière, de l'eau et de l'air. On les appelle des producteurs."
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire la flèche dans « herbe → lapin → renard » ?",
+          "answer": "« est mangé par »",
+          "wrong": [
+            "« mange »",
+            "« chasse »",
+            "« ressemble à »"
+          ],
+          "explanation": "L'herbe est mangée par le lapin, qui est mangé par le renard."
+        },
+        {
+          "type": "classic",
+          "question": "De quoi une graine a-t-elle besoin pour germer ?",
+          "answer": "D'eau, d'air et d'une température douce",
+          "wrong": [
+            "De lumière, d'engrais et de vent",
+            "De terre, de sel et de froid",
+            "D'ombre, de sucre et d'insectes"
+          ],
+          "explanation": "La plupart des graines n'ont pas besoin de lumière : elles germent sous la terre."
+        },
+        {
+          "type": "classic",
+          "question": "Comment le pollen passe-t-il d'une fleur à une autre ?",
+          "answer": "Grâce au vent et aux insectes",
+          "wrong": [
+            "Par les racines, sous la terre",
+            "Par la sève, d'une tige à l'autre",
+            "Grâce à la lumière du Soleil"
+          ],
+          "explanation": "C'est la pollinisation. Sans elle, beaucoup de plantes ne donneraient ni fruits ni graines."
+        },
+        {
+          "type": "classic",
+          "question": "Que devient une fleur après la fécondation ?",
+          "answer": "Un fruit qui contient des graines",
+          "wrong": [
+            "Une feuille plus grande que les autres",
+            "Une racine qui descend dans le sol",
+            "Une nouvelle fleur de la même couleur"
+          ],
+          "explanation": "Le pistil devient le fruit, et les ovules deviennent les graines."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que la métamorphose d'un animal ?",
+          "answer": "Un grand changement de forme entre la larve et l'adulte",
+          "wrong": [
+            "La perte des poils à l'arrivée de l'été",
+            "Le voyage vers les pays chauds en automne",
+            "Un long sommeil pendant tout l'hiver"
+          ],
+          "explanation": "La chenille devient papillon, le têtard devient grenouille."
+        },
+        {
+          "type": "classic",
+          "question": "Que deviennent les feuilles mortes tombées dans la forêt ?",
+          "answer": "De petits êtres vivants les décomposent",
+          "wrong": [
+            "Elles s'évaporent avec la chaleur",
+            "Elles se changent en pierres",
+            "Elles repoussent au printemps suivant"
+          ],
+          "explanation": "Vers de terre, cloportes, champignons et bactéries les transforment en sels minéraux pour les plantes."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qui transforme le lait en yaourt ?",
+          "answer": "Des bactéries",
+          "wrong": [
+            "Des moisissures vertes",
+            "Du froid et du sel",
+            "De la farine et du sucre"
+          ],
+          "explanation": "On les ajoute au lait tiède et on attend quelques heures. C'est une fermentation."
+        },
+        {
+          "type": "classic",
+          "question": "Quels micro-organismes font lever la pâte à pain ?",
+          "answer": "Des levures",
+          "wrong": [
+            "Des virus",
+            "Des algues",
+            "Des acariens"
+          ],
+          "explanation": "Elles se nourrissent de la pâte et rejettent un gaz, le dioxyde de carbone, qui fait des bulles."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi garde-t-on les aliments au réfrigérateur ?",
+          "answer": "Le froid ralentit la multiplication des microbes",
+          "wrong": [
+            "Le froid tue tous les microbes",
+            "Le froid ajoute des vitamines",
+            "Le froid transforme les microbes en eau"
+          ],
+          "explanation": "Vers 4 °C, ils se multiplient très lentement. C'est la chaleur forte qui les tue."
+        },
+        {
+          "type": "classic",
+          "question": "Que se passe-t-il à la puberté ?",
+          "answer": "Le corps devient capable de se reproduire",
+          "wrong": [
+            "Les dernières dents de lait tombent",
+            "Le corps s'arrête de grandir pour toujours",
+            "Le corps attrape une maladie d'adolescent"
+          ],
+          "explanation": "Elle commence en général entre 8 et 13 ans chez les filles, entre 9 et 14 ans chez les garçons."
+        }
+      ]
+    },
+    {
+      "name": "Sciences 6e · La Terre dans l'espace",
+      "description": "Système solaire, saisons, Lune, écosystèmes et colères de la Terre.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quelle est l'étoile de notre système solaire ?",
+          "answer": "Le Soleil",
+          "wrong": [
+            "L'étoile polaire",
+            "Vénus",
+            "La Lune"
+          ],
+          "explanation": "Une étoile produit sa propre lumière. Une planète renvoie celle qu'elle reçoit."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de planètes tournent autour du Soleil ?",
+          "answer": "8",
+          "wrong": [
+            "7",
+            "9",
+            "12"
+          ],
+          "explanation": "Mercure, Vénus, la Terre, Mars, Jupiter, Saturne, Uranus et Neptune. Depuis 2006, Pluton est une planète naine."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi y a-t-il le jour et la nuit ?",
+          "answer": "La Terre tourne sur elle-même",
+          "wrong": [
+            "La Terre tourne autour du Soleil",
+            "Le Soleil tourne autour de la Terre",
+            "La Lune cache le Soleil"
+          ],
+          "explanation": "Elle fait un tour en 24 heures environ. Le côté éclairé vit le jour, l'autre la nuit."
+        },
+        {
+          "type": "classic",
+          "question": "En combien de temps la Terre fait-elle le tour du Soleil ?",
+          "answer": "Un peu plus de 365 jours",
+          "wrong": [
+            "Exactement 24 heures",
+            "Environ 29 jours",
+            "Environ 10 ans"
+          ],
+          "explanation": "365 jours et presque 6 heures. On rattrape ces heures avec le 29 février, tous les quatre ans."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi y a-t-il des saisons ?",
+          "answer": "L'axe de la Terre est penché",
+          "wrong": [
+            "La Terre se rapproche du Soleil en été",
+            "Le Soleil chauffe moins fort en hiver",
+            "La Lune refroidit la Terre en hiver"
+          ],
+          "explanation": "En été, notre moitié de la Terre est penchée vers le Soleil : les jours sont longs et ses rayons tapent plus droit."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi la Lune brille-t-elle ?",
+          "answer": "Elle renvoie la lumière du Soleil",
+          "wrong": [
+            "Elle produit sa propre lumière",
+            "Elle est couverte de glace",
+            "Elle reflète les lumières des villes"
+          ],
+          "explanation": "La Lune est un gros caillou gris. Sans le Soleil, on ne la verrait pas."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de temps sépare deux pleines lunes ?",
+          "answer": "Environ un mois",
+          "wrong": [
+            "Une semaine",
+            "Deux semaines",
+            "Un an"
+          ],
+          "explanation": "29 jours et demi. La Lune tourne autour de la Terre : c'est notre satellite naturel."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi la vie est-elle possible sur Terre ?",
+          "answer": "Il y a de l'eau liquide et une atmosphère",
+          "wrong": [
+            "C'est la planète la plus proche du Soleil",
+            "C'est la plus grosse planète du système solaire",
+            "C'est la seule planète qui tourne"
+          ],
+          "explanation": "Ni trop près ni trop loin du Soleil : l'eau n'y est ni toute gelée ni toute changée en vapeur."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un écosystème ?",
+          "answer": "Un milieu et les êtres vivants qui l'habitent",
+          "wrong": [
+            "Un appareil qui économise l'énergie",
+            "Une loi qui protège la nature",
+            "Un ensemble de planètes autour d'une étoile"
+          ],
+          "explanation": "Une forêt, une mare, un récif de corail ou même une vieille souche."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que la biodiversité ?",
+          "answer": "La variété des êtres vivants",
+          "wrong": [
+            "L'agriculture sans pesticides",
+            "Le nombre d'arbres d'une forêt",
+            "Le recyclage des déchets"
+          ],
+          "explanation": "Des espèces nombreuses, des milieux nombreux, et des individus tous un peu différents."
+        },
+        {
+          "type": "classic",
+          "question": "Comment les animaux de nos régions passent-ils l'hiver ?",
+          "answer": "Certains migrent, d'autres hibernent ou font des réserves",
+          "wrong": [
+            "Ils changent d'espèce, puis reviennent au printemps",
+            "Ils arrêtent tous de respirer jusqu'au printemps",
+            "Ils vont tous vivre au fond des lacs"
+          ],
+          "explanation": "L'hirondelle part en Afrique, le hérisson dort, l'écureuil cache des noisettes."
+        },
+        {
+          "type": "classic",
+          "question": "Comment s'appelle la roche en fusion qui se trouve sous un volcan ?",
+          "answer": "Le magma",
+          "wrong": [
+            "La lave",
+            "La cendre",
+            "Le cratère"
+          ],
+          "explanation": "Une fois sorti à la surface, sans ses gaz, le magma s'appelle la lave."
+        },
+        {
+          "type": "classic",
+          "question": "Que faut-il faire pendant un séisme, si l'on est à l'intérieur ?",
+          "answer": "S'abriter sous un meuble solide",
+          "wrong": [
+            "Prendre l'ascenseur pour sortir",
+            "Courir sur le balcon",
+            "Se coller contre une fenêtre"
+          ],
+          "explanation": "On protège sa tête et on attend la fin des secousses. Ensuite, on sort calmement, par l'escalier."
+        }
+      ]
+    }
+  ]
+}

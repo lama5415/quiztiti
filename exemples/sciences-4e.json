@@ -1,0 +1,617 @@
+{
+  "format": "quiztiti-deck",
+  "version": 1,
+  "decks": [
+    {
+      "name": "SVT 4e · La Terre bouge et se réchauffe",
+      "description": "Séismes, plaques, montagnes, climat et effet de serre.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Que mesure la magnitude d'un séisme ?",
+          "answer": "L'énergie libérée par le séisme",
+          "wrong": [
+            "Les dégâts observés en surface",
+            "La durée des secousses",
+            "La distance jusqu'à l'épicentre"
+          ],
+          "explanation": "Les dégâts, eux, se mesurent avec l'intensité, notée de I à XII."
+        },
+        {
+          "type": "classic",
+          "question": "Comment s'appellent les grands morceaux rigides qui forment la surface de la Terre ?",
+          "answer": "Les plaques lithosphériques",
+          "wrong": [
+            "Les strates sédimentaires",
+            "Les failles sismiques",
+            "Les continents"
+          ],
+          "explanation": "Une douzaine de grandes plaques, d'environ 100 km d'épaisseur. Elles reposent sur une couche moins rigide, l'asthénosphère."
+        },
+        {
+          "type": "classic",
+          "question": "À quelle vitesse les plaques se déplacent-elles ?",
+          "answer": "Quelques centimètres par an",
+          "wrong": [
+            "Quelques mètres par jour",
+            "Quelques kilomètres par an",
+            "Un millimètre par siècle"
+          ],
+          "explanation": "À peu près la vitesse à laquelle poussent tes ongles. On la mesure avec des GPS."
+        },
+        {
+          "type": "classic",
+          "question": "Que se passe-t-il au niveau d'une dorsale océanique ?",
+          "answer": "Deux plaques s'écartent",
+          "wrong": [
+            "Deux plaques se cognent",
+            "Une plaque plonge sous une autre",
+            "Une plaque se dissout dans l'eau"
+          ],
+          "explanation": "Du magma remonte entre les deux et forme un nouveau plancher océanique."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une subduction ?",
+          "answer": "Une plaque plonge sous une autre",
+          "wrong": [
+            "Deux plaques s'éloignent l'une de l'autre",
+            "Un volcan s'effondre sur lui-même",
+            "Un continent se coupe en deux"
+          ],
+          "explanation": "Cela crée des fosses très profondes, des séismes puissants et des volcans explosifs."
+        },
+        {
+          "type": "classic",
+          "question": "Que provoque la collision de deux continents ?",
+          "answer": "Une chaîne de montagnes",
+          "wrong": [
+            "Un nouvel océan",
+            "Une dorsale",
+            "Une fosse sous-marine"
+          ],
+          "explanation": "Les Alpes et l'Himalaya se sont formés ainsi. L'Himalaya grandit encore."
+        },
+        {
+          "type": "classic",
+          "question": "Quel savant propose la dérive des continents en 1912 ?",
+          "answer": "Alfred Wegener",
+          "wrong": [
+            "Charles Darwin",
+            "Louis Pasteur",
+            "Albert Einstein"
+          ],
+          "explanation": "Il remarque que l'Amérique du Sud et l'Afrique s'emboîtent. On ne le croit pas de son vivant."
+        },
+        {
+          "type": "classic",
+          "question": "D'où vient surtout la chaleur interne de la Terre ?",
+          "answer": "De la radioactivité des roches",
+          "wrong": [
+            "Des rayons du Soleil",
+            "Des incendies souterrains",
+            "Du frottement de l'air"
+          ],
+          "explanation": "Elles contiennent un peu d'uranium, de thorium et de potassium radioactifs. Une partie de la chaleur date aussi de la formation de la Terre."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qui provoque le plus souvent un tsunami ?",
+          "answer": "Un séisme sous-marin",
+          "wrong": [
+            "Une tempête en mer",
+            "Une grande marée",
+            "Un iceberg qui fond"
+          ],
+          "explanation": "Le fond de la mer se soulève d'un coup et pousse toute l'eau au-dessus."
+        },
+        {
+          "type": "classic",
+          "question": "Comment réduit-on le risque sismique ?",
+          "answer": "Avec des bâtiments parasismiques et des exercices",
+          "wrong": [
+            "En annonçant la date exacte des séismes",
+            "En remplissant les failles de béton",
+            "En interdisant les volcans actifs"
+          ],
+          "explanation": "On ne peut pas empêcher l'aléa, mais on peut protéger les habitants."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi fait-il plus chaud à l'équateur qu'aux pôles ?",
+          "answer": "Les rayons du Soleil y arrivent plus droit",
+          "wrong": [
+            "L'équateur est plus près du Soleil",
+            "Les volcans y sont plus nombreux",
+            "Les pôles ne sont jamais éclairés"
+          ],
+          "explanation": "Aux pôles, les rayons arrivent en biais et s'étalent sur une plus grande surface."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que l'effet de serre ?",
+          "answer": "Des gaz de l'atmosphère retiennent une partie de la chaleur",
+          "wrong": [
+            "Un trou dans l'atmosphère laisse entrer plus de soleil",
+            "Les nuages empêchent la chaleur d'arriver au sol",
+            "Les serres des agriculteurs réchauffent l'air"
+          ],
+          "explanation": "Il est naturel et utile : sans lui, il ferait environ −18 °C en moyenne sur Terre."
+        },
+        {
+          "type": "classic",
+          "question": "Laquelle de ces ressources met des millions d'années à se former ?",
+          "answer": "Le pétrole",
+          "wrong": [
+            "Le bois",
+            "Le vent",
+            "L'eau de pluie"
+          ],
+          "explanation": "C'est une ressource non renouvelable à l'échelle d'une vie humaine. Comme le charbon et le gaz naturel."
+        }
+      ]
+    },
+    {
+      "name": "SVT 4e · Reproduction, nerfs et santé",
+      "description": "Puberté, grossesse, contraception, système nerveux et muscles.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qui déclenche les changements de la puberté ?",
+          "answer": "Des hormones transportées par le sang",
+          "wrong": [
+            "Des microbes présents dans l'air",
+            "Des vitamines apportées par les repas",
+            "Des efforts physiques trop intenses"
+          ],
+          "explanation": "Le cerveau donne le signal, puis les testicules ou les ovaires produisent leurs hormones."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une hormone ?",
+          "answer": "Une substance libérée dans le sang",
+          "wrong": [
+            "Un nerf qui relie le cerveau à un muscle",
+            "Une cellule qui détruit les microbes",
+            "Un nutriment apporté par les aliments"
+          ],
+          "explanation": "Elle modifie le fonctionnement d'un organe, l'organe cible. Une petite quantité suffit."
+        },
+        {
+          "type": "classic",
+          "question": "Où les spermatozoïdes sont-ils produits ?",
+          "answer": "Dans les testicules",
+          "wrong": [
+            "Dans la vessie",
+            "Dans la prostate",
+            "Dans le pénis"
+          ],
+          "explanation": "À partir de la puberté et toute la vie, par millions chaque jour."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que l'ovulation ?",
+          "answer": "La libération d'un ovule par un ovaire",
+          "wrong": [
+            "L'écoulement de sang par le vagin",
+            "La rencontre d'un ovule et d'un spermatozoïde",
+            "L'installation de l'embryon dans l'utérus"
+          ],
+          "explanation": "Une fois par cycle, vers le milieu : souvent autour du 14e jour, mais cela varie beaucoup."
+        },
+        {
+          "type": "classic",
+          "question": "D'où vient le sang des règles ?",
+          "answer": "De la paroi de l'utérus",
+          "wrong": [
+            "D'une blessure des ovaires",
+            "De la vessie",
+            "De l'intestin"
+          ],
+          "explanation": "Elle s'est épaissie pour accueillir un embryon. Sans grossesse, sa partie superficielle s'élimine."
+        },
+        {
+          "type": "classic",
+          "question": "Où l'embryon s'installe-t-il au début d'une grossesse ?",
+          "answer": "Dans l'utérus",
+          "wrong": [
+            "Dans un ovaire",
+            "Dans l'estomac",
+            "Dans le vagin"
+          ],
+          "explanation": "Dans sa paroi, environ une semaine après la fécondation. Cela s'appelle la nidation."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi sert le placenta ?",
+          "answer": "Aux échanges entre la mère et le fœtus",
+          "wrong": [
+            "À protéger le fœtus des chocs",
+            "À produire les ovules",
+            "À fermer l'utérus pendant la grossesse"
+          ],
+          "explanation": "Il laisse passer le dioxygène et les nutriments, et reprend les déchets."
+        },
+        {
+          "type": "classic",
+          "question": "Comment la pilule contraceptive agit-elle surtout ?",
+          "answer": "Elle bloque l'ovulation",
+          "wrong": [
+            "Elle détruit les spermatozoïdes",
+            "Elle protège des infections",
+            "Elle interrompt une grossesse"
+          ],
+          "explanation": "Elle contient des hormones. Sans ovule, pas de fécondation possible."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une IST ?",
+          "answer": "Une infection transmise lors de rapports sexuels",
+          "wrong": [
+            "Une maladie transmise par les parents à la naissance",
+            "Une allergie qui apparaît à la puberté",
+            "Une blessure qui empêche d'avoir des enfants"
+          ],
+          "explanation": "Le VIH, le papillomavirus ou la chlamydia, par exemple. Beaucoup ne donnent aucun signe au début."
+        },
+        {
+          "type": "classic",
+          "question": "Quel organe commande les mouvements volontaires ?",
+          "answer": "Le cerveau",
+          "wrong": [
+            "Le cœur",
+            "Le muscle lui-même",
+            "L'estomac"
+          ],
+          "explanation": "Le message descend par la moelle épinière, puis par un nerf, jusqu'au muscle."
+        },
+        {
+          "type": "classic",
+          "question": "Comment les organes des sens préviennent-ils le cerveau ?",
+          "answer": "Par des messages nerveux",
+          "wrong": [
+            "Par des hormones",
+            "Par des globules rouges",
+            "Par des ondes radio"
+          ],
+          "explanation": "Ils circulent dans les nerfs sensitifs, sous forme électrique."
+        },
+        {
+          "type": "classic",
+          "question": "Comment un muscle fait-il bouger un os ?",
+          "answer": "Il se contracte et tire sur l'os",
+          "wrong": [
+            "Il s'allonge et pousse l'os",
+            "Il se gonfle d'air et soulève l'os",
+            "Il chauffe et ramollit l'os"
+          ],
+          "explanation": "Il est attaché à l'os par un tendon. L'os tourne autour de l'articulation."
+        },
+        {
+          "type": "classic",
+          "question": "Quel effet l'alcool a-t-il sur les réflexes ?",
+          "answer": "Il les ralentit",
+          "wrong": [
+            "Il les accélère",
+            "Il ne les change pas",
+            "Il les supprime pour toujours"
+          ],
+          "explanation": "Il gêne la communication entre les cellules nerveuses. Même un seul verre a un effet."
+        },
+        {
+          "type": "classic",
+          "question": "Combien d'heures de sommeil par nuit sont conseillées à un adolescent ?",
+          "answer": "De 8 à 10 heures",
+          "wrong": [
+            "De 4 à 5 heures",
+            "De 5 à 6 heures",
+            "De 13 à 14 heures"
+          ],
+          "explanation": "En dormant, le cerveau range ce qu'il a appris dans la journée."
+        }
+      ]
+    },
+    {
+      "name": "Physique-chimie 4e · Atomes, molécules et réactions",
+      "description": "De quoi la matière est faite, et comment elle se transforme.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "De quoi une molécule est-elle faite ?",
+          "answer": "D'atomes liés entre eux",
+          "wrong": [
+            "De cellules très petites",
+            "De grains de poussière",
+            "De gouttes d'eau"
+          ],
+          "explanation": "Il existe une centaine de sortes d'atomes, rangées dans le tableau périodique."
+        },
+        {
+          "type": "classic",
+          "question": "Combien d'atomes y a-t-il dans une molécule d'eau, H₂O ?",
+          "answer": "3",
+          "wrong": [
+            "1",
+            "2",
+            "4"
+          ],
+          "explanation": "Deux atomes d'hydrogène (H₂) et un atome d'oxygène (O)."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le symbole de l'atome d'azote ?",
+          "answer": "N",
+          "wrong": [
+            "A",
+            "Az",
+            "Na"
+          ],
+          "explanation": "Du latin nitrogenium. En anglais, azote se dit nitrogen."
+        },
+        {
+          "type": "classic",
+          "question": "Que contient une molécule de formule CO₂ ?",
+          "answer": "Un atome de carbone et deux d'oxygène",
+          "wrong": [
+            "Deux atomes de carbone et un d'oxygène",
+            "Un atome de cobalt et deux d'azote",
+            "Deux atomes de carbone et deux d'oxygène"
+          ],
+          "explanation": "C'est le dioxyde de carbone. « Di » veut dire deux : deux oxygènes."
+        },
+        {
+          "type": "classic",
+          "question": "Dans quel état les molécules se touchent-elles tout en glissant les unes sur les autres ?",
+          "answer": "L'état liquide",
+          "wrong": [
+            "L'état solide",
+            "L'état gazeux",
+            "Aucun état"
+          ],
+          "explanation": "Dans un solide, elles sont serrées et presque immobiles. Dans un gaz, elles sont éloignées et très agitées."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi peut-on comprimer un gaz ?",
+          "answer": "Il y a du vide entre ses molécules",
+          "wrong": [
+            "Ses molécules rétrécissent quand on appuie",
+            "Un gaz ne contient pas de molécules",
+            "Ses molécules se collent aux parois"
+          ],
+          "explanation": "En appuyant, on rapproche les molécules. La pression augmente."
+        },
+        {
+          "type": "classic",
+          "question": "À quoi reconnaît-on une transformation chimique ?",
+          "answer": "De nouvelles substances apparaissent",
+          "wrong": [
+            "La matière change seulement d'état",
+            "La masse totale augmente",
+            "La matière change seulement de forme"
+          ],
+          "explanation": "Les réactifs disparaissent et des produits se forment. Les atomes sont les mêmes, mais arrangés autrement."
+        },
+        {
+          "type": "classic",
+          "question": "Quels sont les réactifs quand on brûle du carbone ?",
+          "answer": "Le carbone et le dioxygène",
+          "wrong": [
+            "Le carbone et le diazote",
+            "Le dioxyde de carbone et l'eau",
+            "Le carbone et l'eau"
+          ],
+          "explanation": "Carbone + dioxygène → dioxyde de carbone. Sans dioxygène, pas de combustion."
+        },
+        {
+          "type": "classic",
+          "question": "Que produit la combustion complète du méthane ?",
+          "answer": "Du dioxyde de carbone et de l'eau",
+          "wrong": [
+            "Du dioxygène et du carbone",
+            "Du diazote et de l'eau",
+            "Du dihydrogène et du sel"
+          ],
+          "explanation": "Le méthane CH₄ est le gaz de ville. CH₄ + 2 O₂ → CO₂ + 2 H₂O."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi le monoxyde de carbone est-il si dangereux ?",
+          "answer": "Il est mortel et on ne peut ni le voir ni le sentir",
+          "wrong": [
+            "Il sent très mauvais et pique les yeux",
+            "Il est lourd et recouvre le sol de poussière",
+            "Il refroidit l'air de la maison d'un seul coup"
+          ],
+          "explanation": "Il se forme quand un appareil brûle sans assez de dioxygène. Il prend la place du dioxygène dans le sang."
+        },
+        {
+          "type": "classic",
+          "question": "On brûle 3 g de carbone avec 8 g de dioxygène, sans reste. Quelle masse de dioxyde de carbone obtient-on ?",
+          "answer": "11 g",
+          "wrong": [
+            "5 g",
+            "8 g",
+            "24 g"
+          ],
+          "explanation": "La masse se conserve : 3 + 8 = 11."
+        },
+        {
+          "type": "classic",
+          "question": "Complète l'équation : C + O₂ → …",
+          "answer": "CO₂",
+          "wrong": [
+            "CO",
+            "C₂O",
+            "2 CO₂"
+          ],
+          "explanation": "À gauche : un C et deux O. À droite, il faut exactement les mêmes atomes."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est à peu près la masse d'un litre d'air ?",
+          "answer": "1,2 g",
+          "wrong": [
+            "0 g",
+            "120 g",
+            "1 kg"
+          ],
+          "explanation": "L'air est léger, mais il a une masse. Un mètre cube d'air pèse environ 1,2 kg."
+        }
+      ]
+    },
+    {
+      "name": "Physique-chimie 4e · Électricité, lumière et son",
+      "description": "Tension, intensité, loi d'Ohm, vitesse de la lumière et du son.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Avec quel appareil mesure-t-on l'intensité du courant, et comment le branche-t-on ?",
+          "answer": "Un ampèremètre, en série",
+          "wrong": [
+            "Un ampèremètre, en dérivation",
+            "Un voltmètre, en série",
+            "Un voltmètre, en dérivation"
+          ],
+          "explanation": "L'intensité se mesure en ampères (A). La tension se mesure avec un voltmètre, en dérivation."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est l'unité de la tension électrique ?",
+          "answer": "Le volt",
+          "wrong": [
+            "L'ampère",
+            "L'ohm",
+            "Le watt"
+          ],
+          "explanation": "Symbole V. Une pile ronde : 1,5 V. Une prise de courant en France : 230 V, donc danger."
+        },
+        {
+          "type": "classic",
+          "question": "Une pile de 9 V alimente deux lampes identiques en série. Quelle tension chaque lampe reçoit-elle ?",
+          "answer": "4,5 V",
+          "wrong": [
+            "3 V",
+            "9 V",
+            "18 V"
+          ],
+          "explanation": "En série, les tensions s'ajoutent : 4,5 + 4,5 = 9."
+        },
+        {
+          "type": "classic",
+          "question": "Un courant de 0,5 A arrive à un nœud. Une branche en prend 0,2 A. Combien en passe-t-il dans l'autre ?",
+          "answer": "0,3 A",
+          "wrong": [
+            "0,1 A",
+            "0,5 A",
+            "0,7 A"
+          ],
+          "explanation": "Le courant se partage : 0,5 = 0,2 + 0,3."
+        },
+        {
+          "type": "classic",
+          "question": "Que fait une résistance ajoutée en série dans un circuit ?",
+          "answer": "Elle diminue l'intensité du courant",
+          "wrong": [
+            "Elle augmente l'intensité du courant",
+            "Elle fabrique du courant",
+            "Elle change le sens du courant"
+          ],
+          "explanation": "Plus sa valeur, en ohms (Ω), est grande, plus le courant est faible. Elle chauffe en même temps."
+        },
+        {
+          "type": "classic",
+          "question": "Une résistance de 100 Ω est traversée par un courant de 0,05 A. Quelle est la tension à ses bornes ?",
+          "answer": "5 V",
+          "wrong": [
+            "0,5 V",
+            "20 V",
+            "2 000 V"
+          ],
+          "explanation": "Loi d'Ohm : U = R × I = 100 × 0,05 = 5."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la vitesse de la lumière dans le vide ?",
+          "answer": "300 000 km/s",
+          "wrong": [
+            "340 m/s",
+            "300 km/h",
+            "30 000 m/s"
+          ],
+          "explanation": "Soit 300 millions de mètres par seconde. Rien ne va plus vite."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la vitesse du son dans l'air ?",
+          "answer": "Environ 340 m/s",
+          "wrong": [
+            "Environ 340 km/s",
+            "Environ 34 m/s",
+            "Environ 3 400 m/s"
+          ],
+          "explanation": "Soit environ 1 200 km/h. Il va plus vite dans l'eau, et encore plus vite dans l'acier."
+        },
+        {
+          "type": "classic",
+          "question": "Tu entends le tonnerre 3 secondes après avoir vu l'éclair. À quelle distance est l'orage ?",
+          "answer": "Environ 1 km",
+          "wrong": [
+            "Environ 100 m",
+            "Environ 3 km",
+            "Environ 10 km"
+          ],
+          "explanation": "340 × 3 = 1 020 mètres. La lumière, elle, arrive presque tout de suite."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une année-lumière ?",
+          "answer": "La distance que la lumière parcourt en un an",
+          "wrong": [
+            "Une année où les nuits sont très courtes",
+            "La durée de vie d'une étoile",
+            "Le temps que met le Soleil à nous éclairer"
+          ],
+          "explanation": "Environ 9 500 milliards de kilomètres. On l'utilise pour les étoiles."
+        },
+        {
+          "type": "classic",
+          "question": "Que dit la fréquence d'un son, en hertz ?",
+          "answer": "S'il est grave ou aigu",
+          "wrong": [
+            "S'il est fort ou faible",
+            "S'il est rapide ou lent",
+            "S'il est proche ou lointain"
+          ],
+          "explanation": "Peu de vibrations par seconde : son grave. Beaucoup : son aigu. L'oreille humaine entend de 20 à 20 000 Hz environ."
+        },
+        {
+          "type": "classic",
+          "question": "À partir de quel niveau sonore une écoute prolongée abîme-t-elle l'oreille ?",
+          "answer": "Environ 85 décibels",
+          "wrong": [
+            "Environ 20 décibels",
+            "Environ 40 décibels",
+            "Environ 160 décibels"
+          ],
+          "explanation": "C'est le bruit d'une rue très animée ou d'une cantine. Un concert dépasse souvent 100 dB."
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le mouvement d'une nacelle de grande roue qui tourne toujours à la même vitesse ?",
+          "answer": "Circulaire et uniforme",
+          "wrong": [
+            "Rectiligne et uniforme",
+            "Circulaire et accéléré",
+            "Rectiligne et ralenti"
+          ],
+          "explanation": "Circulaire décrit la trajectoire, uniforme décrit la valeur de la vitesse."
+        }
+      ]
+    }
+  ]
+}
