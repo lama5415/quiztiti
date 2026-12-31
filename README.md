@@ -93,6 +93,15 @@ Un site statique ne peut pas envoyer de notification quand il est fermé. Un pet
 
 Pour l'installer ailleurs : créer un espace KV, reporter son identifiant dans [`rappels/wrangler.toml`](rappels/wrangler.toml), adapter `SITE` dans `worker.js`, lancer `npx wrangler deploy` dans `rappels/`, puis reporter l'adresse obtenue dans `REMINDER_URL` ([`js/app.js`](js/app.js)). Les clés de signature se créent toutes seules à la première demande et restent dans l'espace KV. Tant que `REMINDER_URL` est vide, l'appli ne propose pas les rappels.
 
+## Jeux de soirée
+
+Le dossier [`games/`](games/), servi à l'adresse `/games/`, contient trois jeux à part de l'appli : la Banane chaude, le Bluff de Titi et le Ouistiti infiltré. L'appli n'y renvoie pas. Les catégories, mots, gages et questions sont dans [`games/contenu.js`](games/contenu.js).
+
+- **La Banane chaude** et **le Ouistiti infiltré** se jouent avec un seul téléphone, et sans réseau une fois la page ouverte.
+- **Le Bluff de Titi** se joue sur plusieurs téléphones, comme le Kahoot à plusieurs (PeerJS), ou sur un seul appareil qu'on se passe si le réseau bloque les connexions.
+
+Ces jeux n'empruntent à l'appli que les mascottes, la police, l'icône et PeerJS. Après une modification, augmentez les `?v=` dans [`games/index.html`](games/index.html) ; le numéro de version de l'appli ne change pas. Le QR code est dessiné par [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) (licence MIT).
+
 ## Lancer en local
 
 Ouvrez simplement `index.html` dans un navigateur, ou servez le dossier :
