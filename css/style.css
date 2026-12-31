@@ -499,11 +499,12 @@ textarea { resize: vertical; min-height: 70px; }
   .card-item .actions { align-self: flex-end; }
 }
 
-/* ---------- Mascottes et réverbères ---------- */
+/* ---------- Mascottes et thèmes ---------- */
 
 .mascot { display: block; width: 100%; height: auto; }
 
-.lamp { display: block; }
+/* Un dessin de thème : un jour ou un chapitre (voir js/themes.js). */
+.mark { display: block; }
 .lamp .halo { fill: none; }
 .lamp .post { stroke: #a7a0ea; stroke-width: 4; stroke-linecap: round; fill: none; }
 .lamp .roof { fill: #a7a0ea; }
@@ -522,7 +523,7 @@ textarea { resize: vertical; min-height: 70px; }
 }
 .hero h1 { margin: 0; font-size: 1.6rem; font-weight: 800; letter-spacing: -.02em; }
 .hero-scene { position: relative; min-height: 204px; display: flex; }
-.roofs { position: absolute; left: 0; bottom: 0; width: 100%; height: 196px; }
+.scene { position: absolute; left: 0; bottom: 0; width: 100%; height: 196px; }
 .talk {
   position: relative;
   width: 100%;
@@ -552,7 +553,7 @@ textarea { resize: vertical; min-height: 70px; }
 
 .week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
 .day { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: .82rem; font-weight: 700; color: #cfcaf7; }
-.day .lamp { width: 40px; }
+.day .mark { width: 40px; }
 .day.now { color: var(--lamp); }
 
 .big-btn {
@@ -630,6 +631,20 @@ button:focus-visible { outline: 3px solid var(--lamp); outline-offset: 2px; }
 .path-choice strong { font-size: 1.25rem; font-weight: 800; }
 .path-choice:hover { background: var(--accent-soft); }
 
+.themes { display: grid; gap: 18px; margin: 18px 0 12px; }
+.theme { gap: 8px; }
+.theme-days, .theme-steps { display: flex; align-items: flex-end; justify-content: center; background: var(--night-2); }
+.theme-days { gap: 26px; padding: 14px 14px 4px; border-radius: 14px 14px 0 0; }
+.theme-steps { gap: 4%; margin-top: -8px; padding: 6px 14px 14px; border-radius: 0 0 14px 14px; }
+.theme-days .mark { width: 52px; }
+.theme-steps .mark { width: 16%; max-width: 60px; }
+.theme[aria-pressed="true"] { box-shadow: 0 0 0 4px var(--lamp); }
+.theme-on { font-weight: 700; color: var(--accent); }
+
+.grown { display: flex; align-items: center; gap: 14px; padding: 12px 16px; border-radius: 20px; background: var(--night-2); color: #dcd8fb; line-height: 1.35; }
+.grown .mark { width: 56px; flex-shrink: 0; }
+.grown strong { display: block; color: #fff; font-size: 1.1rem; }
+
 /* ---------- Séance du jour et épreuves ---------- */
 
 .session { display: flex; flex-direction: column; gap: 14px; max-width: 640px; margin: 0 auto; }
@@ -686,7 +701,7 @@ button:focus-visible { outline: 3px solid var(--lamp); outline-offset: 2px; }
 .verdict-head .mascot { width: 72px; flex-shrink: 0; }
 
 .end-scene { position: relative; min-height: 290px; display: flex; align-items: flex-end; justify-content: center; gap: 4px; padding: 20px 20px 14px; }
-.end-scene .lamp { position: relative; width: 128px; }
+.end-scene .mark { position: relative; width: 128px; }
 .end-scene .mascot { position: relative; width: 190px; }
 .hero.end h1 { font-size: 2.3rem; line-height: 1.05; }
 .hats-panel { background: var(--night-2); border-radius: 20px; padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 12px; }
@@ -728,6 +743,7 @@ button.hat:enabled { cursor: pointer; }
 .street { background: var(--night); color: #fff; padding: 24px 20px; }
 .street h1 { font-size: 1.8rem; font-weight: 800; letter-spacing: -.02em; }
 .street > p { margin: 0; color: #dcd8fb; line-height: 1.4; }
+.street > .link-btn { padding: 0; }
 /* D'un parcours suivi à l'autre : au-dessus du panneau de nuit. */
 .path-tabs { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; }
 .path-tabs::-webkit-scrollbar { display: none; }
@@ -812,13 +828,13 @@ button.hat:enabled { cursor: pointer; }
   cursor: pointer;
 }
 .chapter:hover { background: var(--night-2); }
-.chapter .lamp { grid-row: 1 / 3; width: 48px; }
+.chapter .mark { grid-row: 1 / 3; width: 48px; }
 .chapter-name { grid-column: 2 / 4; align-self: end; font-size: 1.06rem; font-weight: 700; line-height: 1.2; }
 .chapter .mastery { align-self: start; margin-top: 4px; height: 8px; background: var(--night-3); }
 .chapter .mastery .known { background: var(--lamp); }
 .chapter .mastery .started { background: #a7a0ea; }
 .chapter-count { align-self: start; text-align: right; font-size: .9rem; font-weight: 600; color: #dcd8fb; }
-.chapter.skipped .lamp, .chapter.skipped .mastery { opacity: .4; }
+.chapter.skipped .mark, .chapter.skipped .mastery { opacity: .4; }
 .chapter.skipped .chapter-name { color: #cfcaf7; }
 
 .exam-card { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 16px; padding: 18px; border-radius: 20px; background: var(--night-3); }
@@ -911,10 +927,11 @@ button.hat:enabled { cursor: pointer; }
   .hero-scene { min-height: 330px; }
   .talk { padding: 28px 12px 26px 28px; }
   .hero-main { padding: 28px 32px 32px 20px; }
-  .roofs { height: 210px; }
+  .scene { height: 210px; -webkit-mask-image: linear-gradient(to right, #000 78%, transparent); mask-image: linear-gradient(to right, #000 78%, transparent); }
   .end-scene { min-height: 420px; }
   .street { padding: 32px; }
   .subject-tabs { margin: 18px 0 16px; padding: 0; }
+  .themes { grid-template-columns: 1fr 1fr; }
   .chapters { display: grid; grid-template-columns: 1fr 1fr; column-gap: 28px; }
   .choice { display: grid; grid-template-columns: 2fr 3fr; column-gap: 36px; grid-template-rows: auto 1fr; }
   .choice .steps { grid-area: 1 / 2 / 3 / 3; }
@@ -968,12 +985,14 @@ button.hat:enabled { cursor: pointer; }
 /* ---------- Petits mouvements ---------- */
 
 @media (prefers-reduced-motion: no-preference) {
-  .end-scene .lamp .halo { animation: lamp-on .9s ease-out; transform-origin: 24px 25px; }
+  .end-scene .mark .halo { animation: lamp-on .9s ease-out; transform-origin: 24px 25px; }
   .end-scene .lamp .glass { animation: glass-on .5s ease-out; }
+  .end-scene .watering.lit .fall { animation: drop-fall .7s ease-in; }
   .end-scene .mascot, .verdict.good .mascot { animation: hop .7s ease-out; }
   .talk .mascot { animation: breathe 3.6s ease-in-out infinite; transform-origin: 50% 100%; }
 }
 @keyframes lamp-on { from { transform: scale(.1); opacity: 0; } 60% { transform: scale(1.12); } }
 @keyframes glass-on { from { fill: var(--night-2); } }
+@keyframes drop-fall { from { transform: translateY(-40px); opacity: 0; } }
 @keyframes hop { 0%, 100% { transform: none; } 30% { transform: translateY(-14px) rotate(-3deg); } 60% { transform: translateY(0) rotate(2deg); } }
 @keyframes breathe { 50% { transform: scale(1.02, .985); } }
