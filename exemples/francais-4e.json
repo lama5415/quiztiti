@@ -48,6 +48,7 @@
           "type": "classic",
           "question": "Dans « La ville dont je parle est ancienne », quel est l'antécédent du pronom relatif ?",
           "answer": "« La ville »",
+          "accept": [],
           "wrong": [
             "« je »",
             "« dont »",
@@ -126,6 +127,9 @@
           "type": "classic",
           "question": "Dans « Elle paraît sérieuse », quelle est la fonction de « sérieuse » ?",
           "answer": "Attribut du sujet",
+          "accept": [
+            "attribut"
+          ],
           "wrong": [
             "Épithète",
             "COD",
@@ -299,6 +303,9 @@
           "type": "classic",
           "question": "Comment s'accorde le participe passé employé avec « être » ?",
           "answer": "Avec le sujet",
+          "accept": [
+            "le sujet"
+          ],
           "wrong": [
             "Avec le COD placé avant",
             "Avec le COD placé après",
@@ -357,7 +364,7 @@
           "wrong": [
             "Quand il est déterminant devant un nom",
             "Quand il est placé devant un nom pluriel",
-            "Quand il veut dire « chacun d'eux »"
+            "Quand il est pronom et veut dire « chacun d'eux »"
           ],
           "explanation": "« Elle est tout étonnée. » Exception : devant un adjectif féminin commençant par une consonne ou un h aspiré, il s'accorde : « toute surprise »."
         },
@@ -471,7 +478,7 @@
           "question": "Qu'est-ce qu'une personnification ?",
           "answer": "Donner des traits humains à une chose ou un animal",
           "wrong": [
-            "Donner des traits d'animal à une personne",
+            "Donner des traits d'animal ou de plante à une personne",
             "Remplacer un nom propre par une description",
             "Exagérer la réalité pour frapper le lecteur"
           ],
@@ -585,6 +592,7 @@
           "type": "classic",
           "question": "« Boire un verre » : quelle figure de style ?",
           "answer": "Une métonymie",
+          "accept": [],
           "wrong": [
             "Une métaphore",
             "Une hyperbole",

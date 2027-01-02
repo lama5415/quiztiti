@@ -13,7 +13,8 @@
                    feminine : à préciser si ce nom est féminin, pour écrire « elle attend ».
    lines         : ce que dit la mascotte ; ce qui manque est repris de VOICE, plus bas.
                    {n} : la série (« 5 jours »), {step} : la matière qui reste.
-                   good est dit par l'hôte, bad par Chouquette.
+                   good est dit par l'hôte, bad par Chouquette. Sans filet (réponse à écrire), l'hôte
+                   dit dare avant, et dared à la place de good.
    reminders     : idem, appli fermée. any remplace les répliques ordinaires.
 
    Tous les dessins de jour et de chapitre tiennent dans 48 x 72, sur fond de nuit. */
@@ -275,7 +276,9 @@
       "Je parie une banane que tu fais 10 sur 10."
     ],
     good: ["Dans le mille.", "Pile !", "Exact.", "Ça, c'est su.", "Propre."],
-    bad: ["Pas grave, on la retente à la fin.", "Raté, mais c'est comme ça qu'on retient."]
+    bad: ["Pas grave, on la retente à la fin.", "Raté, mais c'est comme ça qu'on retient."],
+    dare: ["Plus de choix, plus de filet. Je parie que tu sèches.", "La reconnaître, c'est facile. L'écrire, je demande à voir.", "J'ai caché les réponses. Je parie que tu les cherches."],
+    dared: ["Écrit sans filet. J'ai perdu mon pari.", "Sans les choix ? Bon. Chapeau.", "Et de tête, en plus. Ça, c'est su pour de bon."]
   };
 
   function voice(own) {
@@ -368,7 +371,9 @@
         ],
         custom: "Ce nid, c'est toi qui l'as construit. Ce sont les plus solides.",
         good: ["Juste.", "Bien vu.", "Exact. Rien ne t'échappe.", "Hou, joli.", "C'est bien ça."],
-        bad: ["Se tromper, c'est apprendre où regarder. On la retente à la fin.", "Pas encore. On la retente à la fin."]
+        bad: ["Se tromper, c'est apprendre où regarder. On la retente à la fin.", "Pas encore. On la retente à la fin."],
+        dare: ["Celle-ci, tu la connais. Cherche-la dans ta mémoire, sans te presser.", "Sans les choix, cette fois. C'est en cherchant qu'on retient."],
+        dared: ["Tu ne l'as pas reconnue : tu l'as retrouvée. C'est bien mieux.", "De mémoire, et juste. Elle ne s'envolera plus."]
       }),
       reminders: {
         any: ["Dix questions, sans te presser. Une chouette ne court jamais.", "Un peu chaque jour vaut mieux que beaucoup la veille."],
@@ -411,7 +416,9 @@
         ],
         custom: "Ce parcours, c'était mon idée. Demande à Chouquette. Non, ne lui demande pas.",
         good: ["Juste. Un coup de chance.", "Exact. Je te l'avais soufflé par la pensée.", "Juste. Je le savais aussi. Depuis à peu près maintenant.", "Bon. D'accord. C'est juste.", "Pile ! J'allais le dire."],
-        bad: ["Titi dit que la question était louche. On la retente à la fin.", "Raté, mais Titi ne savait pas non plus. On la retente à la fin."]
+        bad: ["Titi dit que la question était louche. On la retente à la fin.", "Raté, mais Titi ne savait pas non plus. On la retente à la fin."],
+        dare: ["J'ai mangé les choix. Par accident. Trois fois.", "Sans les choix, personne n'y arrive. Enfin, pas moi.", "Je connais la réponse, mais je préfère te laisser la place."],
+        dared: ["Tu as lu dans mes pensées. C'est de la triche, mais c'est juste.", "Sans les choix ? Le stylo était truqué.", "D'accord, j'ai perdu. Mais avec beaucoup d'élégance."]
       }),
       reminders: {
         any: ["J'ai déjà fêté ma victoire d'aujourd'hui. Il te reste dix questions pour tout gâcher.", "J'ai parié que tu m'oublierais aujourd'hui. Ne me donne pas raison, je deviendrais insupportable."],

@@ -44,6 +44,7 @@
           "type": "classic",
           "question": "Une solution a un pH de 3. Elle est…",
           "answer": "acide",
+          "accept": [],
           "wrong": [
             "basique",
             "neutre",
@@ -55,6 +56,13 @@
           "type": "classic",
           "question": "Quel ion est responsable de l'acidité ?",
           "answer": "L'ion hydrogène H⁺",
+          "accept": [
+            "H⁺",
+            "l'ion hydrogène",
+            "les ions hydrogène",
+            "l'ion H⁺",
+            "les ions H⁺"
+          ],
           "wrong": [
             "L'ion hydroxyde HO⁻",
             "L'ion chlorure Cl⁻",
@@ -77,6 +85,9 @@
           "type": "classic",
           "question": "Quel gaz se forme quand l'acide chlorhydrique attaque le fer ?",
           "answer": "Le dihydrogène",
+          "accept": [
+            "H₂"
+          ],
           "wrong": [
             "Le dioxygène",
             "Le dioxyde de carbone",
@@ -99,6 +110,7 @@
           "type": "classic",
           "question": "Un objet de 540 g occupe 200 cm³. Quelle est sa masse volumique ?",
           "answer": "2,7 g/cm³",
+          "accept": [],
           "wrong": [
             "0,37 g/cm³",
             "27 g/cm³",
@@ -132,6 +144,14 @@
           "type": "classic",
           "question": "On ajoute de la soude et un précipité bleu apparaît. Quel ion est présent ?",
           "answer": "L'ion cuivre II",
+          "accept": [
+            "l'ion cuivre",
+            "cuivre II",
+            "cuivre 2",
+            "Cu2+",
+            "l'ion Cu2+",
+            "les ions cuivre II"
+          ],
           "wrong": [
             "L'ion fer II",
             "L'ion fer III",
@@ -150,6 +170,7 @@
           "type": "classic",
           "question": "Convertis 90 km/h en m/s.",
           "answer": "25 m/s",
+          "accept": [],
           "wrong": [
             "9 m/s",
             "32,4 m/s",
@@ -172,6 +193,10 @@
           "type": "classic",
           "question": "Une voiture roule deux fois plus vite. Son énergie cinétique est multipliée par…",
           "answer": "4",
+          "accept": [
+            "quatre",
+            "par 4"
+          ],
           "wrong": [
             "2",
             "3",
@@ -194,6 +219,7 @@
           "type": "classic",
           "question": "Quel est le poids d'un élève de 50 kg sur Terre (g = 9,8 N/kg) ?",
           "answer": "490 N",
+          "accept": [],
           "wrong": [
             "5,1 N",
             "50 N",
@@ -227,6 +253,9 @@
           "type": "classic",
           "question": "Un radiateur branché sur 230 V est traversé par 10 A. Quelle est sa puissance ?",
           "answer": "2 300 W",
+          "accept": [
+            "2,3 kW"
+          ],
           "wrong": [
             "23 W",
             "240 W",
@@ -238,6 +267,9 @@
           "type": "classic",
           "question": "Un four de 2 000 W fonctionne 30 minutes. Quelle énergie consomme-t-il ?",
           "answer": "1 kWh",
+          "accept": [
+            "1 000 Wh"
+          ],
           "wrong": [
             "4 kWh",
             "60 kWh",
@@ -273,7 +305,7 @@
           "answer": "Le son a besoin de matière pour se propager",
           "wrong": [
             "Le son y va trop vite pour l'oreille",
-            "Il y fait trop froid pour les ondes",
+            "Il y fait trop froid pour que les ondes se forment",
             "La lumière étouffe tous les bruits"
           ],
           "explanation": "Dans l'air, il avance à environ 340 m/s. La lumière, elle, traverse le vide à 300 000 km/s."
@@ -289,6 +321,7 @@
           "type": "classic",
           "question": "Combien de chromosomes contient une cellule humaine, hors gamètes ?",
           "answer": "46",
+          "accept": [],
           "wrong": [
             "23",
             "44",
@@ -301,7 +334,7 @@
           "question": "Qu'est-ce qu'un gène ?",
           "answer": "Une portion d'ADN qui intervient dans un caractère",
           "wrong": [
-            "Un chromosome entier venu du père",
+            "Un chromosome entier transmis par le père ou la mère",
             "Une cellule qui se reproduit",
             "Un caractère visible du corps"
           ],
@@ -322,6 +355,9 @@
           "type": "classic",
           "question": "Une personne a les allèles A et O. Quel est son groupe sanguin ?",
           "answer": "A",
+          "accept": [
+            "le groupe A"
+          ],
           "wrong": [
             "O",
             "AB",
@@ -333,6 +369,7 @@
           "type": "classic",
           "question": "Quel est le caryotype d'un garçon pour la paire de chromosomes sexuels ?",
           "answer": "XY",
+          "accept": [],
           "wrong": [
             "XX",
             "YY",
@@ -369,7 +406,7 @@
           "wrong": [
             "Une cellule-œuf se divise en deux gamètes",
             "Deux cellules de 46 chromosomes fusionnent",
-            "L'ovule perd tous ses chromosomes"
+            "L'ovule perd tous ses chromosomes et garde ceux du père"
           ],
           "explanation": "23 + 23 = 46. Le hasard de la méiose et de la fécondation rend chaque individu unique (sauf les vrais jumeaux)."
         },
@@ -391,7 +428,7 @@
           "wrong": [
             "Les individus choisissent leurs caractères",
             "Les plus grands mangent toujours les petits",
-            "Les espèces ne changent jamais"
+            "Les espèces ne changent jamais au cours du temps"
           ],
           "explanation": "Leurs allèles deviennent plus fréquents au fil des générations. Personne ne « décide » de s'adapter."
         },
@@ -428,6 +465,7 @@
           "type": "classic",
           "question": "Quelle est la première réaction de défense contre des microbes ?",
           "answer": "La phagocytose",
+          "accept": [],
           "wrong": [
             "La production d'anticorps",
             "La vaccination",
@@ -439,6 +477,7 @@
           "type": "classic",
           "question": "Quelles cellules produisent les anticorps ?",
           "answer": "Les lymphocytes B",
+          "accept": [],
           "wrong": [
             "Les lymphocytes T",
             "Les globules rouges",
@@ -451,7 +490,7 @@
           "question": "Pourquoi un vaccin protège-t-il ?",
           "answer": "Il crée une mémoire immunitaire avant l'infection",
           "wrong": [
-            "Il tue les microbes déjà présents",
+            "Il tue les microbes déjà présents dans le sang",
             "Il remplace les globules blancs",
             "Il empêche les microbes de toucher la peau"
           ],
@@ -461,6 +500,9 @@
           "type": "classic",
           "question": "Contre quoi les antibiotiques agissent-ils ?",
           "answer": "Les bactéries",
+          "accept": [
+            "contre les bactéries"
+          ],
           "wrong": [
             "Les virus",
             "Les allergies",
@@ -472,10 +514,14 @@
           "type": "classic",
           "question": "Quel moyen protège à la fois d'une grossesse et des IST ?",
           "answer": "Le préservatif",
+          "accept": [
+            "le préservatif masculin",
+            "les préservatifs"
+          ],
           "wrong": [
             "La pilule",
             "Le stérilet",
-            "L'implant"
+            "L'implant contraceptif"
           ],
           "explanation": "Les autres empêchent la grossesse mais ne protègent pas des infections comme le VIH."
         },
@@ -494,6 +540,9 @@
           "type": "classic",
           "question": "Où les nutriments passent-ils dans le sang ?",
           "answer": "Dans l'intestin grêle",
+          "accept": [
+            "l'intestin"
+          ],
           "wrong": [
             "Dans l'estomac",
             "Dans l'œsophage",
@@ -507,7 +556,7 @@
           "answer": "Par des substances chimiques, au niveau des synapses",
           "wrong": [
             "Par le sang, au niveau du cœur",
-            "Par un contact entre deux os",
+            "Par des globules rouges, qui circulent d'un neurone à l'autre",
             "Par la lumière, au niveau de l'œil"
           ],
           "explanation": "Le message est électrique le long du neurone, chimique à la synapse. L'alcool et les drogues le perturbent."
@@ -518,7 +567,7 @@
           "answer": "La météo décrit le temps sur quelques jours, le climat des moyennes sur 30 ans",
           "wrong": [
             "La météo décrit le monde, le climat une seule ville",
-            "La météo décrit la pluie, le climat la température",
+            "La météo décrit la pluie et le vent, le climat seulement la température",
             "Aucune, les deux mots sont synonymes"
           ],
           "explanation": "Une semaine froide ne contredit donc pas le réchauffement climatique."
@@ -540,7 +589,7 @@
           "answer": "Aux frontières des plaques lithosphériques",
           "wrong": [
             "Au centre des océans uniquement",
-            "Partout avec la même fréquence",
+            "Au centre des plaques, loin de leurs bords",
             "Seulement sous les volcans éteints"
           ],
           "explanation": "Les plaques bougent de quelques centimètres par an. Les roches cassent brusquement au niveau d'une faille."
@@ -579,7 +628,7 @@
           "question": "Quel est le rôle d'un actionneur ?",
           "answer": "Transformer l'énergie reçue en action",
           "wrong": [
-            "Mesurer la température",
+            "Mesurer la température et la lumière",
             "Stocker les données",
             "Afficher le cahier des charges"
           ],
@@ -603,7 +652,7 @@
           "wrong": [
             "Le prix payé par chaque client",
             "Le nom des ouvriers de l'usine",
-            "Le programme écrit ligne par ligne"
+            "Le programme du robot, écrit ligne par ligne"
           ],
           "explanation": "Il dit ce que l'objet doit faire et dans quelles limites (coût, taille, sécurité…)."
         },
@@ -612,9 +661,9 @@
           "question": "Qu'est-ce qu'un algorithme ?",
           "answer": "Une suite d'instructions pour résoudre un problème",
           "wrong": [
-            "Un langage de programmation",
+            "Un langage de programmation réservé aux experts",
             "Une panne informatique",
-            "Un composant électronique"
+            "Un composant électronique qui stocke des données"
           ],
           "explanation": "Une recette de cuisine en est un. Le programme est sa traduction dans un langage."
         },
@@ -636,7 +685,7 @@
           "answer": "Une instruction conditionnelle",
           "wrong": [
             "Une boucle infinie",
-            "Une variable",
+            "Une variable initialisée à 10",
             "Un commentaire"
           ],
           "explanation": "L'action n'est faite que si la condition est vraie."
@@ -646,7 +695,7 @@
           "question": "À quoi sert une adresse IP ?",
           "answer": "À identifier un appareil sur un réseau",
           "wrong": [
-            "À protéger un mot de passe",
+            "À protéger un mot de passe contre le vol",
             "À mesurer la vitesse du Wi-Fi",
             "À ranger des fichiers"
           ],
@@ -656,6 +705,9 @@
           "type": "classic",
           "question": "Combien de bits y a-t-il dans un octet ?",
           "answer": "8",
+          "accept": [
+            "huit"
+          ],
           "wrong": [
             "2",
             "10",

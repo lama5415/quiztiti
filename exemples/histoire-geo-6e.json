@@ -11,6 +11,7 @@
           "type": "classic",
           "question": "Sur quel continent apparaissent les premiers humains ?",
           "answer": "En Afrique",
+          "accept": [],
           "wrong": [
             "En Europe",
             "En Asie",
@@ -22,6 +23,9 @@
           "type": "classic",
           "question": "Comment s'appelle l'espèce humaine actuelle ?",
           "answer": "Homo sapiens",
+          "accept": [
+            "sapiens"
+          ],
           "wrong": [
             "Homo erectus",
             "Homo habilis",
@@ -47,7 +51,7 @@
           "wrong": [
             "Par l'agriculture et l'élevage",
             "Par le commerce entre les villes",
-            "Par la culture du riz et du maïs"
+            "Par la culture du blé, du riz et du maïs dans des champs"
           ],
           "explanation": "Ils sont nomades : ils se déplacent selon les saisons et les animaux."
         },
@@ -77,8 +81,9 @@
           "type": "classic",
           "question": "Où apparaissent les premières cités-États, il y a plus de 5 000 ans ?",
           "answer": "En Mésopotamie",
+          "accept": [],
           "wrong": [
-            "En Gaule",
+            "En Amérique du Nord",
             "En Grèce",
             "À Rome"
           ],
@@ -88,6 +93,9 @@
           "type": "classic",
           "question": "Comment s'appelle l'écriture des Mésopotamiens ?",
           "answer": "Le cunéiforme",
+          "accept": [
+            "l'écriture cunéiforme"
+          ],
           "wrong": [
             "Les hiéroglyphes",
             "L'alphabet grec",
@@ -110,6 +118,9 @@
           "type": "classic",
           "question": "Quelle invention marque, pour les historiens, la fin de la Préhistoire ?",
           "answer": "L'écriture",
+          "accept": [
+            "l'invention de l'écriture"
+          ],
           "wrong": [
             "Le feu",
             "La roue",
@@ -121,6 +132,7 @@
           "type": "classic",
           "question": "Comment appelle-t-on le roi de l'Égypte antique ?",
           "answer": "Le pharaon",
+          "accept": [],
           "wrong": [
             "Le scribe",
             "Le consul",
@@ -132,6 +144,7 @@
           "type": "classic",
           "question": "Quel fleuve fait vivre l'Égypte antique ?",
           "answer": "Le Nil",
+          "accept": [],
           "wrong": [
             "Le Tigre",
             "L'Euphrate",
@@ -172,6 +185,7 @@
           "type": "classic",
           "question": "Qui a composé l'Iliade et l'Odyssée, selon la tradition ?",
           "answer": "Homère",
+          "accept": [],
           "wrong": [
             "Ulysse",
             "Périclès",
@@ -183,6 +197,7 @@
           "type": "classic",
           "question": "En l'honneur de quel dieu les jeux Olympiques antiques ont-ils lieu ?",
           "answer": "Zeus",
+          "accept": [],
           "wrong": [
             "Poséidon",
             "Apollon",
@@ -194,6 +209,7 @@
           "type": "classic",
           "question": "Quelle divinité protège la cité d'Athènes ?",
           "answer": "Athéna",
+          "accept": [],
           "wrong": [
             "Héra",
             "Aphrodite",
@@ -227,9 +243,12 @@
           "type": "classic",
           "question": "Quelle bataille les Athéniens gagnent-ils contre les Perses en 490 avant J.-C. ?",
           "answer": "Marathon",
+          "accept": [
+            "la bataille de Marathon"
+          ],
           "wrong": [
             "Alésia",
-            "Actium",
+            "Les Thermopyles",
             "Troie"
           ],
           "explanation": "Dix ans plus tard, ils gagnent aussi une bataille navale, à Salamine."
@@ -238,6 +257,7 @@
           "type": "classic",
           "question": "Selon la légende, qui fonde Rome en 753 avant J.-C. ?",
           "answer": "Romulus",
+          "accept": [],
           "wrong": [
             "Énée",
             "Jules César",
@@ -260,6 +280,7 @@
           "type": "classic",
           "question": "Quel régime Rome adopte-t-elle en 509 avant J.-C. ?",
           "answer": "La République",
+          "accept": [],
           "wrong": [
             "L'Empire",
             "La monarchie",
@@ -282,6 +303,11 @@
           "type": "classic",
           "question": "Quel texte raconte l'histoire et la foi des Hébreux ?",
           "answer": "La Bible hébraïque",
+          "accept": [
+            "la Bible",
+            "la Torah",
+            "l'Ancien Testament"
+          ],
           "wrong": [
             "Le Coran",
             "L'Odyssée d'Homère",
@@ -300,6 +326,9 @@
           "type": "classic",
           "question": "Quel général romain conquiert la Gaule entre 58 et 51 avant J.-C. ?",
           "answer": "Jules César",
+          "accept": [
+            "César"
+          ],
           "wrong": [
             "Auguste",
             "Hannibal",
@@ -311,6 +340,10 @@
           "type": "classic",
           "question": "Qui est le premier empereur romain ?",
           "answer": "Auguste",
+          "accept": [
+            "Octave",
+            "Octave Auguste"
+          ],
           "wrong": [
             "Jules César",
             "Néron",
@@ -347,7 +380,7 @@
           "wrong": [
             "Tous les esclaves de l'Empire sont libérés",
             "Tous les chrétiens de l'Empire sont chassés",
-            "Toutes les femmes de l'Empire peuvent voter"
+            "Toutes les femmes de l'Empire peuvent voter et devenir consuls"
           ],
           "explanation": "Avant, la citoyenneté romaine se gagnait peu à peu : soldats, notables, cités récompensées."
         },
@@ -366,10 +399,14 @@
           "type": "classic",
           "question": "Dans quel monument les Romains regardent-ils les combats de gladiateurs ?",
           "answer": "L'amphithéâtre",
+          "accept": [
+            "le Colisée",
+            "les arènes"
+          ],
           "wrong": [
             "Le théâtre",
             "Le forum",
-            "Les thermes"
+            "L'arc de triomphe"
           ],
           "explanation": "Le plus grand est le Colisée, à Rome. Nîmes et Arles en ont un aussi, les « arènes »."
         },
@@ -377,6 +414,7 @@
           "type": "classic",
           "question": "Dans quelle province de l'Empire romain le christianisme naît-il ?",
           "answer": "La Judée",
+          "accept": [],
           "wrong": [
             "La Gaule",
             "La Grèce",
@@ -399,10 +437,14 @@
           "type": "classic",
           "question": "Quel empereur autorise le christianisme en 313 ?",
           "answer": "Constantin",
+          "accept": [
+            "Constantin Ier",
+            "l'empereur Constantin"
+          ],
           "wrong": [
             "Néron",
             "Auguste",
-            "Trajan"
+            "Marc Aurèle"
           ],
           "explanation": "Par l'édit de Milan. À la fin du siècle, Théodose en fait la seule religion officielle."
         },
@@ -410,6 +452,7 @@
           "type": "classic",
           "question": "Quelle marchandise chinoise donne son nom à la route entre la Chine et la Méditerranée ?",
           "answer": "La soie",
+          "accept": [],
           "wrong": [
             "Le thé",
             "Le papier",
@@ -421,6 +464,11 @@
           "type": "classic",
           "question": "Quelle dynastie gouverne la Chine au temps de l'Empire romain ?",
           "answer": "Les Han",
+          "accept": [
+            "la dynastie Han",
+            "la dynastie des Han",
+            "Han"
+          ],
           "wrong": [
             "Les Ming",
             "Les Mongols",
@@ -442,7 +490,7 @@
           "wrong": [
             "Une ville qui possède un métro",
             "La plus vieille ville d'un pays",
-            "Une ville construite au bord de la mer"
+            "Une ville construite au bord de la mer, autour d'un grand port"
           ],
           "explanation": "On y trouve des habitants nombreux, mais aussi des pouvoirs, des sièges d'entreprises, des universités, des musées."
         },
@@ -528,7 +576,7 @@
           "question": "Où les humains s'installent-ils le plus ?",
           "answer": "Dans les plaines et près des côtes",
           "wrong": [
-            "Au centre des grands déserts",
+            "Au cœur des grandes forêts, loin des côtes",
             "Sur les plus hautes montagnes",
             "Près des pôles Nord et Sud"
           ],
@@ -549,6 +597,7 @@
           "type": "classic",
           "question": "Quel continent va gagner le plus d'habitants d'ici à 2050 ?",
           "answer": "L'Afrique",
+          "accept": [],
           "wrong": [
             "L'Europe",
             "L'Océanie",
@@ -570,7 +619,7 @@
           "wrong": [
             "La partie la plus profonde de l'océan",
             "La frontière entre deux pays voisins",
-            "La rive d'un fleuve en montagne"
+            "La rive d'un fleuve, depuis sa source jusqu'à la mer"
           ],
           "explanation": "Plages, falaises, ports, stations balnéaires : beaucoup d'activités s'y serrent."
         },
@@ -589,6 +638,11 @@
           "type": "classic",
           "question": "Comment s'appellent les grandes boîtes en métal empilées sur les navires de commerce ?",
           "answer": "Des conteneurs",
+          "accept": [
+            "un conteneur",
+            "des containers",
+            "un container"
+          ],
           "wrong": [
             "Des terminaux",
             "Des vraquiers",
@@ -600,6 +654,7 @@
           "type": "classic",
           "question": "Quel est le plus grand port d'Europe ?",
           "answer": "Rotterdam",
+          "accept": [],
           "wrong": [
             "Marseille",
             "Le Havre",
@@ -613,7 +668,7 @@
           "answer": "On y bâtit des hôtels, des routes et des ports",
           "wrong": [
             "On y remplace les plages par des champs",
-            "On y ferme les magasins pendant l'été",
+            "On y ferme les magasins et les hôtels pendant tout l'été",
             "On y interdit la baignade toute l'année"
           ],
           "explanation": "Il crée des emplois, mais consomme beaucoup d'eau et d'espace, et produit des déchets."
@@ -658,7 +713,7 @@
           "wrong": [
             "Une loi qui protège les animaux sauvages",
             "Une ressource que l'on trouve facilement",
-            "Un sentier interdit aux voitures"
+            "Un sentier de montagne interdit aux voitures et aux vélos"
           ],
           "explanation": "Le froid, la sécheresse, l'altitude, les pentes ou la forêt dense, par exemple."
         },
@@ -669,7 +724,7 @@
           "wrong": [
             "Une grande dune poussée par le vent",
             "Une illusion provoquée par la chaleur",
-            "Une route suivie par les caravanes"
+            "Une route que suivent les caravanes entre deux villes"
           ],
           "explanation": "Sous les palmiers dattiers, à l'ombre, poussent des fruits, des légumes et des céréales."
         },
@@ -677,6 +732,12 @@
           "type": "classic",
           "question": "Quelle est la première cause de déforestation en Amazonie ?",
           "answer": "L'élevage de bovins",
+          "accept": [
+            "l'élevage",
+            "l'élevage bovin",
+            "l'élevage de vaches",
+            "l'élevage de bœufs"
+          ],
           "wrong": [
             "Le tourisme",
             "La pêche",

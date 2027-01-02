@@ -11,6 +11,7 @@
           "type": "classic",
           "question": "Complète : « Yesterday, I ___ to the cinema. »",
           "answer": "went",
+          "accept": [],
           "wrong": [
             "go",
             "gone",
@@ -22,6 +23,7 @@
           "type": "classic",
           "question": "Complète : « Where ___ you go last summer? »",
           "answer": "did",
+          "accept": [],
           "wrong": [
             "do",
             "was",
@@ -33,6 +35,9 @@
           "type": "classic",
           "question": "Complète : « She ___ a shower when the phone rang. »",
           "answer": "was having",
+          "accept": [
+            "was taking"
+          ],
           "wrong": [
             "is having",
             "were having",
@@ -44,6 +49,9 @@
           "type": "classic",
           "question": "Complète : « I have ___ this film twice. »",
           "answer": "seen",
+          "accept": [
+            "watched"
+          ],
           "wrong": [
             "saw",
             "see",
@@ -55,6 +63,7 @@
           "type": "classic",
           "question": "Complète : « They have lived here ___ 2015. »",
           "answer": "since",
+          "accept": [],
           "wrong": [
             "for",
             "ago",
@@ -66,6 +75,7 @@
           "type": "classic",
           "question": "Complète : « I have known her ___ five years. »",
           "answer": "for",
+          "accept": [],
           "wrong": [
             "since",
             "ago",
@@ -77,6 +87,7 @@
           "type": "classic",
           "question": "Complète : « I saw him two days ___ . »",
           "answer": "ago",
+          "accept": [],
           "wrong": [
             "since",
             "for",
@@ -88,6 +99,7 @@
           "type": "classic",
           "question": "Complète : « My bag is ___ than yours. » (heavy)",
           "answer": "heavier",
+          "accept": [],
           "wrong": [
             "more heavy",
             "heavyer",
@@ -99,6 +111,7 @@
           "type": "classic",
           "question": "Complète : « The book is ___ than the film. » (interesting)",
           "answer": "more interesting",
+          "accept": [],
           "wrong": [
             "interestinger",
             "most interesting",
@@ -110,6 +123,7 @@
           "type": "classic",
           "question": "Complète : « Tokyo is one of the ___ cities in the world. » (big)",
           "answer": "biggest",
+          "accept": [],
           "wrong": [
             "bigger",
             "most big",
@@ -121,6 +135,11 @@
           "type": "classic",
           "question": "Quels sont le comparatif et le superlatif de « good » ?",
           "answer": "Better, the best",
+          "accept": [
+            "better, best",
+            "better and the best",
+            "better and best"
+          ],
           "wrong": [
             "Gooder, the goodest",
             "More good, the most good",
@@ -132,6 +151,9 @@
           "type": "classic",
           "question": "Complète : « You ___ wear a seat belt. It's the law. »",
           "answer": "must",
+          "accept": [
+            "have to"
+          ],
           "wrong": [
             "can",
             "might",
@@ -154,6 +176,9 @@
           "type": "classic",
           "question": "Complète : « You look tired. You ___ go to bed. »",
           "answer": "should",
+          "accept": [
+            "ought to"
+          ],
           "wrong": [
             "shouldn't",
             "mustn't",
@@ -165,6 +190,9 @@
           "type": "classic",
           "question": "Complète : « Look at those clouds! It ___ rain. »",
           "answer": "is going to",
+          "accept": [
+            "'s going to"
+          ],
           "wrong": [
             "will to",
             "goes to",
@@ -176,6 +204,9 @@
           "type": "classic",
           "question": "Complète : « Your bag looks heavy. I ___ help you! »",
           "answer": "will",
+          "accept": [
+            "'ll"
+          ],
           "wrong": [
             "am",
             "going to",
@@ -187,6 +218,9 @@
           "type": "classic",
           "question": "Complète : « If it rains tomorrow, we ___ at home. »",
           "answer": "will stay",
+          "accept": [
+            "'ll stay"
+          ],
           "wrong": [
             "stayed",
             "staying",
@@ -198,6 +232,9 @@
           "type": "classic",
           "question": "Complète : « There isn't ___ milk in the fridge. »",
           "answer": "any",
+          "accept": [
+            "much"
+          ],
           "wrong": [
             "some",
             "many",
@@ -209,6 +246,7 @@
           "type": "classic",
           "question": "Complète : « How ___ brothers do you have? »",
           "answer": "many",
+          "accept": [],
           "wrong": [
             "much",
             "any",
@@ -220,6 +258,9 @@
           "type": "classic",
           "question": "Complète : « The girl ___ lives next door is my friend. »",
           "answer": "who",
+          "accept": [
+            "that"
+          ],
           "wrong": [
             "which",
             "whose",
@@ -231,6 +272,7 @@
           "type": "classic",
           "question": "Complète : « This castle ___ in 1250. »",
           "answer": "was built",
+          "accept": [],
           "wrong": [
             "built",
             "is build",

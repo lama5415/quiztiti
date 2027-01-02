@@ -54,6 +54,7 @@
           "type": "classic",
           "question": "Rends 84/126 irréductible.",
           "answer": "2/3",
+          "accept": [],
           "wrong": [
             "42/63",
             "3/2",
@@ -65,6 +66,9 @@
           "type": "classic",
           "question": "On veut partager exactement 24 croissants et 36 pains au chocolat en paniers identiques. Combien de paniers au maximum ?",
           "answer": "12 paniers",
+          "accept": [
+            "12"
+          ],
           "wrong": [
             "6 paniers",
             "24 paniers",
@@ -175,6 +179,9 @@
           "type": "classic",
           "question": "Factorise : 5x² + 10x",
           "answer": "5x(x + 2)",
+          "accept": [
+            "5x(2 + x)"
+          ],
           "wrong": [
             "5x(x + 10)",
             "5(x + 2)",
@@ -208,6 +215,9 @@
           "type": "classic",
           "question": "Résous : 4x − 7 = 2x + 9",
           "answer": "x = 8",
+          "accept": [
+            "8"
+          ],
           "wrong": [
             "x = 1",
             "x = 16",
@@ -230,6 +240,7 @@
           "type": "classic",
           "question": "Soit f(x) = 2x + 3. Calcule f(5).",
           "answer": "13",
+          "accept": [],
           "wrong": [
             "10",
             "28",
@@ -241,6 +252,7 @@
           "type": "classic",
           "question": "Soit f(x) = 2x + 3. Quel est l'antécédent de 11 ?",
           "answer": "4",
+          "accept": [],
           "wrong": [
             "25",
             "7",
@@ -318,6 +330,7 @@
           "type": "classic",
           "question": "M est sur [AB] et N sur [AC], avec AM = 3, AB = 5, BC = 10 et (MN) // (BC). Que vaut MN ?",
           "answer": "6",
+          "accept": [],
           "wrong": [
             "8",
             "15",
@@ -362,6 +375,7 @@
           "type": "classic",
           "question": "Hypoténuse de 10 cm, angle de 60°. Que vaut le côté adjacent à cet angle ?",
           "answer": "5 cm",
+          "accept": [],
           "wrong": [
             "8,7 cm",
             "20 cm",
@@ -417,6 +431,7 @@
           "type": "classic",
           "question": "Rappel Pythagore : côtés 5 et 12 autour de l'angle droit, hypoténuse ?",
           "answer": "13",
+          "accept": [],
           "wrong": [
             "17",
             "169",
@@ -450,6 +465,7 @@
           "type": "classic",
           "question": "Une tour projette une ombre de 12 m quand un bâton de 1 m projette une ombre de 40 cm. Hauteur de la tour ?",
           "answer": "30 m",
+          "accept": [],
           "wrong": [
             "4,8 m",
             "48 m",
@@ -489,6 +505,7 @@
           "type": "classic",
           "question": "Trouve la médiane de : 5 ; 8 ; 9 ; 12 ; 20.",
           "answer": "9",
+          "accept": [],
           "wrong": [
             "10,8",
             "15",
@@ -500,6 +517,7 @@
           "type": "classic",
           "question": "Notes : 8 (coef 2), 14 (coef 3). Moyenne pondérée ?",
           "answer": "11,6",
+          "accept": [],
           "wrong": [
             "11",
             "29",
@@ -533,6 +551,12 @@
           "type": "classic",
           "question": "Un sac : 3 rouges, 2 vertes. On tire SANS remise deux boules. P(rouge) au 2e tirage si la 1re était rouge ?",
           "answer": "1/2",
+          "accept": [
+            "0,5",
+            "50 %",
+            "2/4",
+            "1 chance sur 2"
+          ],
           "wrong": [
             "3/5",
             "2/5",
@@ -544,6 +568,9 @@
           "type": "classic",
           "question": "P(A) = 0,35. Que vaut la probabilité de l'événement contraire ?",
           "answer": "0,65",
+          "accept": [
+            "65 %"
+          ],
           "wrong": [
             "−0,35",
             "0,35",
@@ -555,6 +582,7 @@
           "type": "classic",
           "question": "Un prix passe de 50 € à 58 €. Quel est le pourcentage d'augmentation ?",
           "answer": "16 %",
+          "accept": [],
           "wrong": [
             "8 %",
             "13,8 %",
@@ -577,6 +605,9 @@
           "type": "classic",
           "question": "À quel coefficient multiplicateur correspond une baisse de 30 % ?",
           "answer": "0,70",
+          "accept": [
+            "70 %"
+          ],
           "wrong": [
             "0,30",
             "1,30",
@@ -599,6 +630,7 @@
           "type": "classic",
           "question": "Une voiture parcourt 45 km en 36 minutes. Vitesse moyenne en km/h ?",
           "answer": "75 km/h",
+          "accept": [],
           "wrong": [
             "125 km/h",
             "27 km/h",

@@ -724,6 +724,18 @@ button:focus-visible { outline: 3px solid var(--lamp); outline-offset: 2px; }
   .answer-btn:hover:enabled { border-color: var(--accent); }
 }
 
+/* Sans filet : la réponse à écrire, puis, si l'appli ne sait pas juger, les deux à comparer. */
+.typed .guess-row { margin-top: 12px; }
+.typed input { min-width: 0; min-height: 52px; font-size: 1.1rem; font-weight: 700; }
+.dare { display: flex; align-items: center; gap: 12px; font-weight: 600; line-height: 1.35; }
+.dare .mascot { width: 60px; flex-shrink: 0; }
+.typed-note { margin: 8px 0 0; color: var(--muted); font-size: .95rem; }
+.typed-note.nudge { padding: 10px 14px; border-radius: 14px; background: var(--amber-soft); color: var(--text); font-size: 1rem; font-weight: 600; }
+.compare { display: flex; flex-direction: column; gap: 11px; }
+.compare p { margin: 0; padding: 12px 16px; border: 2px solid var(--line); border-radius: 16px; background: var(--surface); font-size: 1.06rem; font-weight: 700; overflow-wrap: anywhere; }
+.compare small { display: block; margin-bottom: 2px; color: var(--muted); font-size: .9rem; font-weight: 600; }
+.compare-ask { margin: 4px 0 0; font-weight: 600; }
+
 .flip-answer { padding: 20px; border-radius: 18px; background: var(--surface); color: var(--accent); font-size: 1.25rem; font-weight: 700; white-space: pre-wrap; }
 
 .verdict { display: flex; flex-direction: column; gap: 12px; padding: 16px 18px 20px; border-radius: 20px; }

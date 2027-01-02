@@ -22,6 +22,11 @@
           "type": "classic",
           "question": "Combien d'Africains la traite atlantique a-t-elle déportés vers l'Amérique ?",
           "answer": "Plus de 12 millions",
+          "accept": [
+            "12 millions",
+            "12,5 millions",
+            "12 000 000"
+          ],
           "wrong": [
             "Environ 1 million",
             "Environ 4 millions",
@@ -77,6 +82,7 @@
           "type": "classic",
           "question": "Quel grand ouvrage Diderot et d'Alembert dirigent-ils ?",
           "answer": "L'Encyclopédie",
+          "accept": [],
           "wrong": [
             "Candide",
             "Du contrat social",
@@ -88,6 +94,7 @@
           "type": "classic",
           "question": "Quel philosophe défend la séparation des pouvoirs ?",
           "answer": "Montesquieu",
+          "accept": [],
           "wrong": [
             "Voltaire",
             "Rousseau",
@@ -99,6 +106,10 @@
           "type": "classic",
           "question": "Contre quoi Voltaire se bat-il dans l'affaire Calas ?",
           "answer": "L'intolérance religieuse",
+          "accept": [
+            "l'intolérance",
+            "l'intolérance envers les protestants"
+          ],
           "wrong": [
             "Le prix trop élevé du pain",
             "La vente des livres interdits",
@@ -122,7 +133,7 @@
           "question": "Qu'est-ce qu'un despote éclairé ?",
           "answer": "Un souverain absolu qui reprend des idées des Lumières",
           "wrong": [
-            "Un philosophe choisi comme roi par le peuple",
+            "Un philosophe que le peuple a choisi pour remplacer le roi",
             "Un roi qui abandonne tous ses pouvoirs",
             "Un ministre qui conseille en secret le roi"
           ],
@@ -132,6 +143,10 @@
           "type": "classic",
           "question": "Quel pays proclame son indépendance le 4 juillet 1776 ?",
           "answer": "Les États-Unis",
+          "accept": [
+            "les USA",
+            "les États-Unis d'Amérique"
+          ],
           "wrong": [
             "Le Canada",
             "Le Mexique",
@@ -174,7 +189,7 @@
           "answer": "Les Parisiens prennent la Bastille",
           "wrong": [
             "Le roi est guillotiné",
-            "La République est proclamée",
+            "La République est proclamée à Versailles",
             "Les privilèges sont abolis"
           ],
           "explanation": "Cette prison est le symbole du pouvoir absolu. Le peuple cherche aussi de la poudre pour ses fusils."
@@ -183,6 +198,11 @@
           "type": "classic",
           "question": "Qu'est-ce que l'Assemblée abolit dans la nuit du 4 août 1789 ?",
           "answer": "Les privilèges",
+          "accept": [
+            "les droits féodaux",
+            "les privilèges et les droits féodaux",
+            "les privilèges de la noblesse"
+          ],
           "wrong": [
             "La monarchie",
             "L'esclavage",
@@ -205,6 +225,7 @@
           "type": "classic",
           "question": "Qui écrit la Déclaration des droits de la femme et de la citoyenne en 1791 ?",
           "answer": "Olympe de Gouges",
+          "accept": [],
           "wrong": [
             "Marie-Antoinette",
             "Charlotte Corday",
@@ -216,6 +237,11 @@
           "type": "classic",
           "question": "Quand la République est-elle proclamée pour la première fois en France ?",
           "answer": "En septembre 1792",
+          "accept": [
+            "1792",
+            "le 21 septembre 1792",
+            "le 22 septembre 1792"
+          ],
           "wrong": [
             "En juillet 1789",
             "En janvier 1793",
@@ -230,7 +256,7 @@
           "wrong": [
             "Une épidémie qui frappe Paris",
             "Une révolte de paysans contre les seigneurs",
-            "Une défaite de l'armée française"
+            "Une défaite de l'armée française face à l'Angleterre"
           ],
           "explanation": "En 1793 et 1794, avec Robespierre et le Comité de salut public."
         },
@@ -238,6 +264,10 @@
           "type": "classic",
           "question": "Comment Napoléon Bonaparte arrive-t-il au pouvoir en 1799 ?",
           "answer": "Par un coup d'État",
+          "accept": [
+            "le coup d'État du 18 Brumaire",
+            "avec un coup d'État"
+          ],
           "wrong": [
             "Par une élection",
             "Par héritage",
@@ -263,7 +293,7 @@
           "wrong": [
             "Un livre de bonnes manières pour la cour",
             "Un langage secret utilisé par l'armée",
-            "Une liste des nobles de l'Empire"
+            "Une liste des nobles qui ont le droit de servir l'Empereur"
           ],
           "explanation": "Il garantit l'égalité devant la loi et la propriété. Mais il place la femme sous l'autorité de son mari."
         },
@@ -271,6 +301,9 @@
           "type": "classic",
           "question": "Quelle bataille met fin au règne de Napoléon en juin 1815 ?",
           "answer": "Waterloo",
+          "accept": [
+            "la bataille de Waterloo"
+          ],
           "wrong": [
             "Austerlitz",
             "Iéna",
@@ -282,6 +315,9 @@
           "type": "classic",
           "question": "Quelle colonie française devient indépendante en 1804, après une révolte d'esclaves ?",
           "answer": "Haïti",
+          "accept": [
+            "Saint-Domingue"
+          ],
           "wrong": [
             "La Martinique",
             "La Guyane",
@@ -300,6 +336,7 @@
           "type": "classic",
           "question": "Quelle machine est au cœur de la première révolution industrielle ?",
           "answer": "La machine à vapeur",
+          "accept": [],
           "wrong": [
             "Le moteur à essence",
             "La machine à calculer",
@@ -311,6 +348,10 @@
           "type": "classic",
           "question": "Dans quel pays la révolution industrielle commence-t-elle ?",
           "answer": "Au Royaume-Uni",
+          "accept": [
+            "l'Angleterre",
+            "la Grande-Bretagne"
+          ],
           "wrong": [
             "En France",
             "En Allemagne",
@@ -322,10 +363,14 @@
           "type": "classic",
           "question": "Quel moyen de transport change la vie des Européens à partir des années 1830 ?",
           "answer": "Le chemin de fer",
+          "accept": [
+            "le train",
+            "les trains"
+          ],
           "wrong": [
             "L'automobile",
             "L'avion",
-            "Le vélo"
+            "Le tramway électrique"
           ],
           "explanation": "En 1870, la France compte déjà plus de 15 000 km de voies ferrées."
         },
@@ -357,7 +402,7 @@
           "answer": "La liberté d'entreprendre, sans que l'État s'en mêle",
           "wrong": [
             "Le partage des usines entre tous les ouvriers",
-            "L'interdiction du commerce avec l'étranger",
+            "Le contrôle par l'État des prix, des salaires et des usines",
             "Le retour des privilèges de la noblesse"
           ],
           "explanation": "Il s'appuie sur la propriété privée et la concurrence. Adam Smith en est un grand penseur."
@@ -369,7 +414,7 @@
           "wrong": [
             "Le retour d'un roi pour protéger les ouvriers",
             "Des usines plus grandes et des patrons plus riches",
-            "La fin des machines et le retour aux champs"
+            "La fin des machines et le retour de tous les ouvriers aux champs"
           ],
           "explanation": "Avec Friedrich Engels, il publie le Manifeste du parti communiste en 1848."
         },
@@ -377,6 +422,11 @@
           "type": "classic",
           "question": "Que décide la France le 27 avril 1848 ?",
           "answer": "L'abolition de l'esclavage",
+          "accept": [
+            "abolir l'esclavage",
+            "elle abolit l'esclavage",
+            "la fin de l'esclavage"
+          ],
           "wrong": [
             "Le droit de vote des femmes",
             "La conquête de l'Algérie",
@@ -388,6 +438,7 @@
           "type": "classic",
           "question": "En quelle année la France commence-t-elle la conquête de l'Algérie ?",
           "answer": "1830",
+          "accept": [],
           "wrong": [
             "1789",
             "1848",
@@ -413,7 +464,7 @@
           "wrong": [
             "Ils cherchent un climat plus doux",
             "Ils appliquent une loi de l'ONU",
-            "Ils remboursent une dette ancienne"
+            "Ils remboursent une dette ancienne de leurs rois"
           ],
           "explanation": "Cette « mission civilisatrice » s'appuie sur des idées racistes, sans aucun fondement."
         },
@@ -450,6 +501,9 @@
           "type": "classic",
           "question": "Quel roi arrive au pouvoir après la révolution de juillet 1830 ?",
           "answer": "Louis-Philippe",
+          "accept": [
+            "Louis-Philippe Ier"
+          ],
           "wrong": [
             "Charles X",
             "Louis XVIII",
@@ -472,6 +526,9 @@
           "type": "classic",
           "question": "Que fait Louis-Napoléon Bonaparte le 2 décembre 1851 ?",
           "answer": "Un coup d'État",
+          "accept": [
+            "il fait un coup d'État"
+          ],
           "wrong": [
             "Il quitte la France",
             "Il abolit l'esclavage",
@@ -483,6 +540,10 @@
           "type": "classic",
           "question": "Quelle défaite fait tomber le Second Empire en 1870 ?",
           "answer": "Sedan",
+          "accept": [
+            "la bataille de Sedan",
+            "la défaite de Sedan"
+          ],
           "wrong": [
             "Waterloo",
             "Verdun",
@@ -508,7 +569,7 @@
           "wrong": [
             "L'interdiction de l'école pour les filles",
             "La fin des vacances d'été pour les élèves",
-            "La création des universités de médecine"
+            "La création d'un uniforme obligatoire pour tous les élèves"
           ],
           "explanation": "Obligatoire de 6 à 13 ans, pour les garçons et les filles."
         },
@@ -530,7 +591,7 @@
           "wrong": [
             "Le vol de tableaux dans un musée",
             "La faillite d'une grande banque",
-            "L'assassinat d'un président"
+            "L'assassinat d'un président de la République à Lyon"
           ],
           "explanation": "Accusé d'espionnage en 1894, le capitaine Alfred Dreyfus est envoyé au bagne. Il est reconnu innocent en 1906."
         },
@@ -538,6 +599,9 @@
           "type": "classic",
           "question": "Qui publie « J'accuse…! » dans un journal, en janvier 1898 ?",
           "answer": "Émile Zola",
+          "accept": [
+            "Zola"
+          ],
           "wrong": [
             "Victor Hugo",
             "Jean Jaurès",
@@ -571,6 +635,10 @@
           "type": "classic",
           "question": "Comment appelle-t-on les femmes qui réclament le droit de vote vers 1900 ?",
           "answer": "Les suffragettes",
+          "accept": [
+            "les suffragistes",
+            "une suffragette"
+          ],
           "wrong": [
             "Les cantinières",
             "Les midinettes",
@@ -600,6 +668,9 @@
           "type": "classic",
           "question": "Comment appelle-t-on une ville de plus de 10 millions d'habitants ?",
           "answer": "Une mégapole",
+          "accept": [
+            "une mégacité"
+          ],
           "wrong": [
             "Une mégalopole",
             "Une banlieue",
@@ -613,7 +684,7 @@
           "answer": "Une ville dont l'influence s'étend au monde entier",
           "wrong": [
             "Une ville où l'on parle toutes les langues",
-            "Une ville qui a accueilli une Coupe du monde",
+            "Une ville qui a déjà accueilli une Coupe du monde de football",
             "Une ville de plus de dix millions d'habitants"
           ],
           "explanation": "New York, Londres, Tokyo et Paris. Elles concentrent bourses, sièges d'entreprises, universités et culture."
@@ -625,7 +696,7 @@
           "wrong": [
             "Le mélange de toutes les populations dans un même quartier",
             "L'agrandissement de la ville sur la campagne",
-            "L'interdiction des voitures dans le centre-ville"
+            "L'interdiction des voitures dans le centre-ville et les rues commerçantes"
           ],
           "explanation": "Le prix des logements trie les habitants. À l'extrême, des quartiers riches se ferment par des murs."
         },
@@ -644,6 +715,9 @@
           "type": "classic",
           "question": "Combien de personnes vivent dans un autre pays que celui où elles sont nées ?",
           "answer": "Environ 300 millions",
+          "accept": [
+            "300 000 000"
+          ],
           "wrong": [
             "Environ 3 millions",
             "Environ 30 millions",
@@ -669,7 +743,7 @@
           "wrong": [
             "Une personne qui voyage pour visiter le monde",
             "Une personne envoyée à l'étranger par son entreprise",
-            "Une personne qui habite loin de son travail"
+            "Une personne qui s'installe à l'étranger pour gagner davantage d'argent"
           ],
           "explanation": "La convention de Genève de 1951 protège ceux qui sont persécutés dans leur pays."
         },
@@ -688,6 +762,7 @@
           "type": "classic",
           "question": "Quel pays reçoit le plus de touristes étrangers ?",
           "answer": "La France",
+          "accept": [],
           "wrong": [
             "Les États-Unis",
             "L'Italie",
@@ -702,7 +777,7 @@
           "wrong": [
             "Faire oublier le lieu par les voyageurs",
             "Empêcher les avions de se poser",
-            "Faire baisser le prix des restaurants"
+            "Faire baisser les prix et fuir tous les commerçants"
           ],
           "explanation": "Venise, Barcelone ou Dubrovnik cherchent à limiter le nombre de visiteurs."
         },
@@ -710,6 +785,9 @@
           "type": "classic",
           "question": "Quelle mer est à la fois une grande destination de vacances et une route très dangereuse pour les migrants ?",
           "answer": "La Méditerranée",
+          "accept": [
+            "la mer Méditerranée"
+          ],
           "wrong": [
             "La mer Baltique",
             "La mer du Nord",
@@ -730,7 +808,7 @@
           "answer": "L'augmentation des échanges entre toutes les régions du monde",
           "wrong": [
             "La création d'un gouvernement pour toute la planète",
-            "La disparition des frontières entre les pays",
+            "La disparition de toutes les frontières et de tous les États du monde",
             "La fabrication de tous les objets dans un seul pays"
           ],
           "explanation": "Des marchandises, mais aussi de l'argent, des informations et des personnes."
@@ -739,6 +817,9 @@
           "type": "classic",
           "question": "Quelle part des marchandises échangées dans le monde voyage par la mer ?",
           "answer": "Plus de 80 %",
+          "accept": [
+            "80 %"
+          ],
           "wrong": [
             "Environ 10 %",
             "Environ 30 %",
@@ -750,6 +831,9 @@
           "type": "classic",
           "question": "Quel canal relie la Méditerranée à la mer Rouge ?",
           "answer": "Le canal de Suez",
+          "accept": [
+            "Suez"
+          ],
           "wrong": [
             "Le canal de Panama",
             "Le canal du Midi",
@@ -764,7 +848,7 @@
           "wrong": [
             "Une zone de mer interdite à tous les bateaux",
             "Une zone industrielle construite dans un port",
-            "Une zone de pêche ouverte à tous les pays"
+            "Une zone de pêche ouverte aux bateaux de tous les pays"
           ],
           "explanation": "Zone économique exclusive. Elle s'étend jusqu'à 200 milles des côtes, environ 370 km."
         },
@@ -772,6 +856,11 @@
           "type": "classic",
           "question": "Où se trouvent la plupart des plus grands ports du monde ?",
           "answer": "En Asie de l'Est",
+          "accept": [
+            "en Asie",
+            "en Chine",
+            "Asie orientale"
+          ],
           "wrong": [
             "En Europe du Nord",
             "En Amérique du Sud",
@@ -794,6 +883,7 @@
           "type": "classic",
           "question": "Dans quelle région des États-Unis se trouve la Silicon Valley ?",
           "answer": "En Californie",
+          "accept": [],
           "wrong": [
             "En Floride",
             "Au Texas",
@@ -838,6 +928,7 @@
           "type": "classic",
           "question": "Qu'est-ce que beaucoup de pays africains exportent surtout ?",
           "answer": "Des matières premières",
+          "accept": [],
           "wrong": [
             "Des avions et des trains",
             "Des téléphones et des ordinateurs",
@@ -860,6 +951,7 @@
           "type": "classic",
           "question": "Quelle est la plus grande ville du Nigeria ?",
           "answer": "Lagos",
+          "accept": [],
           "wrong": [
             "Abuja",
             "Nairobi",

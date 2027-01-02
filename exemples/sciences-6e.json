@@ -11,6 +11,7 @@
           "type": "classic",
           "question": "Un caillou plongé dans une éprouvette fait monter l'eau de 50 mL à 70 mL. Quel est son volume ?",
           "answer": "20 mL",
+          "accept": [],
           "wrong": [
             "50 mL",
             "70 mL",
@@ -22,6 +23,7 @@
           "type": "classic",
           "question": "Avec quel instrument mesure-t-on une masse ?",
           "answer": "Une balance",
+          "accept": [],
           "wrong": [
             "Un thermomètre",
             "Une éprouvette graduée",
@@ -33,6 +35,9 @@
           "type": "classic",
           "question": "Dans quel état un corps garde-t-il sa forme, même si on change de récipient ?",
           "answer": "L'état solide",
+          "accept": [
+            "solide"
+          ],
           "wrong": [
             "L'état liquide",
             "L'état gazeux",
@@ -55,6 +60,10 @@
           "type": "classic",
           "question": "Comment s'appelle le passage de l'état liquide à l'état gazeux ?",
           "answer": "La vaporisation",
+          "accept": [
+            "l'évaporation",
+            "l'ébullition"
+          ],
           "wrong": [
             "La fusion",
             "La solidification",
@@ -66,6 +75,13 @@
           "type": "classic",
           "question": "Le sucre « disparaît » dans l'eau. Que s'est-il passé ?",
           "answer": "Il s'est dissous",
+          "accept": [
+            "il est dissous",
+            "dissous",
+            "il se dissout",
+            "la dissolution",
+            "une dissolution"
+          ],
           "wrong": [
             "Il a fondu",
             "Il s'est évaporé",
@@ -110,6 +126,11 @@
           "type": "classic",
           "question": "Une voiture va de plus en plus vite. Comment est son mouvement ?",
           "answer": "Accéléré",
+          "accept": [
+            "il est accéléré",
+            "il accélère",
+            "un mouvement accéléré"
+          ],
           "wrong": [
             "Ralenti",
             "Uniforme",
@@ -121,6 +142,7 @@
           "type": "classic",
           "question": "Une cycliste roule à 5 mètres par seconde. Quelle distance parcourt-elle en 10 secondes ?",
           "answer": "50 m",
+          "accept": [],
           "wrong": [
             "2 m",
             "15 m",
@@ -172,6 +194,9 @@
           "type": "classic",
           "question": "La chauve-souris vole, a des poils et allaite ses petits. Dans quel groupe la classe-t-on ?",
           "answer": "Les mammifères",
+          "accept": [
+            "un mammifère"
+          ],
           "wrong": [
             "Les oiseaux",
             "Les insectes",
@@ -183,6 +208,9 @@
           "type": "classic",
           "question": "Combien de pattes un insecte a-t-il ?",
           "answer": "Six",
+          "accept": [
+            "6"
+          ],
           "wrong": [
             "Quatre",
             "Huit",
@@ -194,6 +222,12 @@
           "type": "classic",
           "question": "Par quel être vivant une chaîne alimentaire commence-t-elle presque toujours ?",
           "answer": "Un végétal",
+          "accept": [
+            "une plante",
+            "les plantes",
+            "les végétaux",
+            "un végétal vert"
+          ],
           "wrong": [
             "Un herbivore",
             "Un carnivore",
@@ -219,7 +253,7 @@
           "wrong": [
             "De lumière, d'engrais et de vent",
             "De terre, de sel et de froid",
-            "D'ombre, de sucre et d'insectes"
+            "D'ombre, de sucre et de beaucoup d'insectes"
           ],
           "explanation": "La plupart des graines n'ont pas besoin de lumière : elles germent sous la terre."
         },
@@ -251,7 +285,7 @@
           "answer": "Un grand changement de forme entre la larve et l'adulte",
           "wrong": [
             "La perte des poils à l'arrivée de l'été",
-            "Le voyage vers les pays chauds en automne",
+            "Le voyage vers les pays chauds en automne, avant le froid",
             "Un long sommeil pendant tout l'hiver"
           ],
           "explanation": "La chenille devient papillon, le têtard devient grenouille."
@@ -271,6 +305,11 @@
           "type": "classic",
           "question": "Qu'est-ce qui transforme le lait en yaourt ?",
           "answer": "Des bactéries",
+          "accept": [
+            "les bactéries",
+            "des ferments lactiques",
+            "les ferments"
+          ],
           "wrong": [
             "Des moisissures vertes",
             "Du froid et du sel",
@@ -282,6 +321,10 @@
           "type": "classic",
           "question": "Quels micro-organismes font lever la pâte à pain ?",
           "answer": "Des levures",
+          "accept": [
+            "la levure",
+            "les levures"
+          ],
           "wrong": [
             "Des virus",
             "Des algues",
@@ -294,7 +337,7 @@
           "question": "Pourquoi garde-t-on les aliments au réfrigérateur ?",
           "answer": "Le froid ralentit la multiplication des microbes",
           "wrong": [
-            "Le froid tue tous les microbes",
+            "Le froid tue tous les microbes en quelques heures",
             "Le froid ajoute des vitamines",
             "Le froid transforme les microbes en eau"
           ],
@@ -322,6 +365,7 @@
           "type": "classic",
           "question": "Quelle est l'étoile de notre système solaire ?",
           "answer": "Le Soleil",
+          "accept": [],
           "wrong": [
             "L'étoile polaire",
             "Vénus",
@@ -333,6 +377,9 @@
           "type": "classic",
           "question": "Combien de planètes tournent autour du Soleil ?",
           "answer": "8",
+          "accept": [
+            "huit"
+          ],
           "wrong": [
             "7",
             "9",
@@ -388,6 +435,14 @@
           "type": "classic",
           "question": "Combien de temps sépare deux pleines lunes ?",
           "answer": "Environ un mois",
+          "accept": [
+            "un mois",
+            "29 jours",
+            "29,5 jours",
+            "30 jours",
+            "28 jours",
+            "4 semaines"
+          ],
           "wrong": [
             "Une semaine",
             "Deux semaines",
@@ -443,6 +498,7 @@
           "type": "classic",
           "question": "Comment s'appelle la roche en fusion qui se trouve sous un volcan ?",
           "answer": "Le magma",
+          "accept": [],
           "wrong": [
             "La lave",
             "La cendre",
