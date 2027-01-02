@@ -5,6 +5,14 @@
   font-weight: 200 800;
   font-display: swap;
 }
+/* Les lettres vietnamiennes, à part : le fichier n'est chargé que si la page en contient. */
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("fonts/bricolage-grotesque-vietnamien.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+  unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+306, U+31B, U+1EA2-1EA3, U+1EAE-1EB7, U+1EBA-1EBD, U+1EC8-1ECB, U+1ECE-1ECF, U+1EDA-1EF9, U+20AB;
+}
 
 :root {
   /* Le site n'a qu'un thème. Sans « only », Chrome et d'autres navigateurs le repeignent en
@@ -404,6 +412,9 @@ textarea { resize: vertical; min-height: 70px; }
 .more-body .ask-ai { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border); }
 .study-card .more, .study-card > .ask-ai, .explanation + .more, .explanation + .ask-ai, .feedback + .more { margin-top: 14px; }
 .verdict > .ask-ai small { color: inherit; }
+.listen { align-self: center; }
+.verdict .listen { align-self: flex-start; }
+.card .explanation + .listen, .card .listen + .more, .card .listen + .ask-ai { margin-top: 14px; }
 
 /* ---------- Quiz ---------- */
 

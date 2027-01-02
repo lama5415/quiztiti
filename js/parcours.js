@@ -786,6 +786,199 @@ window.PATHS = {
     ]
   },
 
+  vietnamien: {
+    name: "Le vietnamien",
+    ordered: true,
+    intro: "Je débute en vietnamien, sans rien connaître à la langue. J'apprends l'accent de Hanoï.",
+    title: "La ruelle des Six Tons",
+    of: "des Six Tons",
+    summary: "Les bases pour se débrouiller : les six tons, lire, se présenter, faire des phrases, compter, commander un phở et demander son chemin. Aucune connaissance nécessaire.",
+    exam: { name: "Défi", when: "Quand tu te sens prêt" },
+    tips: "Voir des conseils",
+    subjects: [
+      {
+        id: "sons", name: "Lire et écouter",
+        chapters: [
+          { file: "vietnamien.json", deck: "Vietnamien · Premier contact", name: "Premier contact" },
+          { file: "vietnamien.json", deck: "Vietnamien · Les six tons", name: "Les six tons" },
+          { file: "vietnamien.json", deck: "Vietnamien · Les voyelles", name: "Les voyelles" },
+          { file: "vietnamien.json", deck: "Vietnamien · Les consonnes", name: "Les consonnes" }
+        ],
+        mission: {
+          name: "Le fantôme et le plant de riz",
+          time: "20 minutes",
+          need: "Un téléphone ou un ordinateur avec du son, une feuille et un endroit où personne ne t'entend",
+          goal: "Entendre les six tons, puis les faire reconnaître à une machine.",
+          steps: [
+            { text: "Trouve une voix vietnamienne : le bouton « Écouter » des fiches ou, s'il n'apparaît pas, Google Traduction réglé sur le vietnamien." },
+            { text: "Fais-lui dire ces six mots, un par un, deux fois chacun.", code: "ma\nmà\nmá\nmả\nmã\nmạ" },
+            { text: "Sur la feuille, dessine le chemin de la voix pour chacun : une ligne plate, une pente, une montée, une vallée, une ligne cassée, une chute." },
+            { text: "Répète-les en suivant ton dessin du doigt. Exagère : au début, trop, c'est juste assez." },
+            { text: "Change le clavier de ton téléphone pour le vietnamien, ou ouvre le micro de Google Traduction. Dis « xin chào », puis « cảm ơn », puis « phở »." },
+            { text: "Regarde ce qui s'écrit. Recommence jusqu'à ce que la machine écrive les bons accents." },
+            { text: "Pour finir, dis « bạn », « bàn » et « bán ». Combien en a-t-elle reconnu : l'ami, la table, la vente ?" }
+          ],
+          notes: [
+            "La machine n'a pas toujours raison : sur un mot seul, elle devine beaucoup. Deux sur trois, c'est déjà très bien.",
+            "Si la voix prononce le d de « áo dài » comme un y, elle a l'accent du Sud. Elle confondra aussi « mả » et « mã ». Ce n'est pas ton oreille.",
+            "Le ton le plus difficile est « mã », celui qui se casse. Fais d'abord les cinq autres.",
+            "Le plus gros piège est ta voix de Français, qui monte pour poser une question et descend en fin de phrase. Ici, seul le signe commande.",
+            "Pas de bouton « Écouter » ? Ton appareil n'a pas de voix vietnamienne. On peut souvent en ajouter une, dans les réglages, du côté de la langue ou de la synthèse vocale."
+          ]
+        }
+      },
+      {
+        id: "rencontre", name: "Faire connaissance",
+        chapters: [
+          { file: "vietnamien.json", deck: "Vietnamien · Bonjour, merci, pardon", name: "Bonjour, merci, pardon" },
+          { file: "vietnamien.json", deck: "Vietnamien · Je, tu : une affaire de famille", name: "Je et tu" },
+          { file: "vietnamien.json", deck: "Vietnamien · Se présenter", name: "Se présenter" },
+          { file: "vietnamien.json", deck: "Vietnamien · La famille", name: "La famille" }
+        ],
+        mission: {
+          name: "Ton arbre, en vietnamien",
+          time: "une demi-heure",
+          need: "Une grande feuille, des feutres, et ta famille ou tes amis, même en photo",
+          goal: "Dessiner les tiens avec les bons mots, et te présenter à voix haute sans lire.",
+          steps: [
+            { text: "Dessine ton arbre, avec les vrais liens : parents, grands-parents, frères et sœurs, oncles et tantes. Tu peux y mettre tes amis ou ton chat." },
+            { text: "Sous chaque personne, écris le mot vietnamien, accents compris : bố, mẹ, ông, bà, anh, chị, em…" },
+            { text: "À côté, écris comment tu dis « je » quand tu lui parles. Avec tes parents, c'est « con »." },
+            { text: "Choisis trois personnes, et salue-les avec le bon mot : « Chào… » Elles n'ont pas besoin de comprendre." },
+            { text: "Présente quelqu'un à quelqu'un d'autre : « Đây là… tôi. »" },
+            { text: "Prépare ta présentation : ton nom, ton pays, et que tu parles un peu vietnamien.", code: "Xin chào!\nTôi tên là …\nTôi là người …\nTôi nói được một chút tiếng Việt." },
+            { text: "Dis-la trois fois en lisant, puis une fois sans la feuille, en te filmant si tu veux." }
+          ],
+          notes: [
+            "Avec ton grand frère : lui est « anh », toi « em ». Avec ta petite sœur, c'est toi qui es « anh » ou « chị », et elle « em ».",
+            "Avec tes grands-parents, tu es « cháu », dans le Nord. Le mot veut dire petit-enfant, mais aussi neveu ou nièce.",
+            "Pour un oncle ou une tante : « bác » s'il est l'aîné de ton parent. Sinon, « chú » pour le petit frère de ton père, et « cô » pour sa petite sœur. Côté mère, c'est « cậu » et « dì ».",
+            "Pour le chat, « con mèo » convient. Il ne répondra pas davantage en vietnamien.",
+            "Une erreur de pronom n'est pas grave : les Vietnamiens eux-mêmes hésitent, et demandent l'âge."
+          ]
+        }
+      },
+      {
+        id: "phrases", name: "Faire des phrases",
+        chapters: [
+          { file: "vietnamien.json", deck: "Vietnamien · Des verbes qui ne bougent pas", name: "Les verbes" },
+          { file: "vietnamien.json", deck: "Vietnamien · Oui, non, et les questions", name: "Oui, non, et les questions" },
+          { file: "vietnamien.json", deck: "Vietnamien · Un chat, deux livres, trois bananes", name: "Un chat, deux livres" }
+        ],
+        mission: {
+          name: "La machine à phrases",
+          time: "une demi-heure",
+          need: "Une feuille, des ciseaux et un crayon",
+          goal: "Fabriquer vingt phrases avec dix-huit mots, sans rien conjuguer.",
+          steps: [
+            { text: "Découpe dix-huit petits papiers et écris un mot sur chacun.", code: "tôi, bạn, mèo\năn, uống, thích, muốn\nphở, cá, trà, cà phê\nkhông, có, đã, đang, sẽ\ngì, rồi" },
+            { text: "Pose trois papiers : qui, fait quoi, quoi. Lis la phrase à voix haute, et dis ce qu'elle raconte." },
+            { text: "Ajoute « không » devant le verbe. Puis remplace-le par « đã », « đang » et « sẽ ». Quatre phrases de plus." },
+            { text: "Transforme-la en question avec « có… không? » Il te manque un papier : fabrique un second « không », ou enlève « có »." },
+            { text: "Remplace la fin par « gì ». Qu'as-tu demandé ?" },
+            { text: "Continue jusqu'à vingt phrases, et note la plus absurde." },
+            { text: "Ferme les yeux, tire trois papiers, et remets-les dans le bon ordre, si c'est possible." }
+          ],
+          notes: [
+            "Exemple complet : Mèo ăn cá. Mèo không ăn cá. Mèo đã ăn cá. Mèo đang ăn cá. Mèo sẽ ăn cá. Mèo có ăn cá không? Mèo ăn gì? Mèo ăn cá rồi.",
+            "Deux verbes peuvent se suivre : Tôi muốn ăn phở. Tôi thích uống trà.",
+            "« Cá ăn mèo » est une phrase parfaitement correcte. C'est le poisson qui a changé.",
+            "Évite « đã » et « rồi » dans la même phrase pour commencer. Ça existe, mais un seul suffit.",
+            "Pas besoin de relire une règle : si la phrase suit l'ordre « qui, fait quoi, quoi », elle a toutes les chances d'être bonne."
+          ]
+        }
+      },
+      {
+        id: "compter", name: "Compter",
+        chapters: [
+          { file: "vietnamien.json", deck: "Vietnamien · Compter jusqu'à dix", name: "Jusqu'à dix" },
+          { file: "vietnamien.json", deck: "Vietnamien · Les grands nombres et les prix", name: "Grands nombres et prix" },
+          { file: "vietnamien.json", deck: "Vietnamien · L'heure et les jours", name: "L'heure et les jours" }
+        ],
+        mission: {
+          name: "Une journée en chiffres",
+          time: "15 minutes, réparties sur une journée",
+          need: "Un escalier, une montre, un téléphone et un ticket de caisse",
+          goal: "Dire en vietnamien tous les nombres que tu croises.",
+          steps: [
+            { text: "Monte un escalier en comptant les marches à voix basse : một, hai, ba… Redescends en comptant à l'envers." },
+            { text: "Trois fois dans la journée, dis l'heure : « Bây giờ là… giờ. » Arrondis à la demi-heure avec « rưỡi »." },
+            { text: "Dis ton numéro de téléphone, chiffre par chiffre, en commençant par « không »." },
+            { text: "Dis ton âge, puis celui d'une personne de ta famille : « Tôi … tuổi. »" },
+            { text: "Dis la date du jour : d'abord le jour de la semaine, puis « ngày », puis « tháng ».", code: "Hôm nay là thứ …, ngày …, tháng …" },
+            { text: "Prends un ticket de caisse, et choisis trois articles. Multiplie chaque prix par 28 000, à la calculatrice, et annonce-le en « nghìn »." },
+            { text: "Le soir, compte jusqu'à cent, de dix en dix." }
+          ],
+          notes: [
+            "De dix en dix : mười, hai mươi, ba mươi, bốn mươi, năm mươi, sáu mươi, bảy mươi, tám mươi, chín mươi, một trăm.",
+            "Un article à 2,50 € donne 70 000 dongs : « bảy mươi nghìn ». Arrondis toujours au millier.",
+            "Pour les jours du mois de 1 à 10, on ajoute souvent « mùng » : mùng một, mùng hai. « Ngày một » se comprend aussi.",
+            "Les pièges du jour : 15 est « mười lăm », 21 est « hai mươi mốt », mercredi est « thứ tư » et avril, « tháng tư ».",
+            "Le taux de 28 000 dongs pour un euro date de la fin de 2026. Il bouge : vérifie avant de partir en voyage."
+          ]
+        }
+      },
+      {
+        id: "table", name: "À table",
+        chapters: [
+          { file: "vietnamien.json", deck: "Vietnamien · Boire et manger", name: "Boire et manger" },
+          { file: "vietnamien.json", deck: "Vietnamien · Commander et payer", name: "Commander et payer" }
+        ],
+        mission: {
+          name: "Anh ơi, cho tôi một bát phở !",
+          time: "le temps d'un repas",
+          need: "Un restaurant vietnamien ou, sinon, ta cuisine et quelqu'un pour jouer le serveur",
+          goal: "Commander, remercier et demander l'addition en vietnamien.",
+          steps: [
+            { text: "Avant d'y aller, cherche le menu en ligne. Repère les mots que tu connais : phở, bò, gà, cá, cơm, trà." },
+            { text: "Prépare tes trois phrases, et répète-les en chemin.", code: "Cho tôi một … ạ.\nKhông cay ạ.\nTính tiền ạ!" },
+            { text: "Dis bonjour en entrant. Si la personne te répond en vietnamien, respire : tu connais « Tôi nói được một chút tiếng Việt »." },
+            { text: "Commande au moins une chose en vietnamien." },
+            { text: "Après la première bouchée, dis ce que tu en penses : « Ngon quá! »" },
+            { text: "Demande comment se dit un plat ou un ingrédient que tu ne connais pas, en le montrant : « Cái này là gì? »" },
+            { text: "Demande l'addition, remercie, et dis au revoir. Note un mot nouveau en sortant." }
+          ],
+          notes: [
+            "Choisis « anh », « chị », « cô » ou « chú » en regardant la personne. Dans le doute, un simple « ạ » à la fin rend tout poli.",
+            "Beaucoup de familles vietnamiennes de France viennent du Sud. Elles diront « tô » pour le bol, « dạ » pour oui, et « y » là où tu as appris « z ».",
+            "Tout le personnel d'un restaurant vietnamien ne parle pas vietnamien. Si c'est le cas, souris, et garde ta phrase pour la prochaine fois.",
+            "À la maison, le faux serveur peut tenir la feuille des réponses. Il a le droit de dire « Đắt quá! » à ta place.",
+            "On te répond en français ? C'est normal. Tu as quand même commandé en vietnamien."
+          ]
+        }
+      },
+      {
+        id: "ville", name: "En ville",
+        chapters: [
+          { file: "vietnamien.json", deck: "Vietnamien · Demander son chemin", name: "Demander son chemin" },
+          { file: "vietnamien.json", deck: "Vietnamien · Se débrouiller", name: "Se débrouiller" }
+        ],
+        mission: {
+          name: "Le chauffeur de xe ôm",
+          time: "une demi-heure",
+          need: "Une autre personne, un petit objet à cacher, et un appartement, un jardin ou un parc",
+          goal: "Guider quelqu'un jusqu'à un trésor sans un mot de français.",
+          steps: [
+            { text: "Apprends cinq ordres à l'autre personne : ce sont les seuls mots permis.", code: "đi thẳng = tout droit\nrẽ trái = à gauche\nrẽ phải = à droite\ndừng = stop\nđi chậm = doucement" },
+            { text: "Cache l'objet pendant qu'elle ferme les yeux. Annonce « gần » quand elle s'approche, et « xa » quand elle s'éloigne." },
+            { text: "Guide-la jusqu'au trésor. Si elle ne comprend pas, elle doit dire « Tôi không hiểu », et tu répètes." },
+            { text: "Échangez les rôles. C'est plus difficile d'écouter que de parler." },
+            { text: "Dernière partie, seul : ouvre une carte en ligne et cherche « Ga Hà Nội ». Choisis un restaurant à quelques rues de là." },
+            { text: "Décris le chemin à voix haute, de la gare au restaurant, comme si tu parlais au chauffeur. Termine par « Dừng ở đây ạ! »" },
+            { text: "Récompense : commande, trouve ça délicieux, et paie. Tu sais tout faire." }
+          ],
+          notes: [
+            "Un exemple de trajet : « Anh ơi, cho tôi đi phố … Đi thẳng. Rẽ phải. Đi thẳng. Rẽ trái. Dừng ở đây ạ. Bao nhiêu tiền? »",
+            "« Trái » et « phải » se mélangent au début. « Phải » veut aussi dire juste : la droite, le bon droit.",
+            "Sur la carte, beaucoup de rues du centre de Hanoï commencent par « Phố » ou « P. », et les avenues par « Đường ».",
+            "Te voilà au bout de la ruelle. Pour continuer : des chansons avec les paroles, une application d'échange avec des Vietnamiens, et la dame du restaurant, qui te demandera de tes nouvelles.",
+            "Et si quelqu'un te dit que tu parles bien : « Dạ, một chút thôi ạ. »"
+          ]
+        }
+      }
+    ]
+  },
+
   tennis: {
     name: "Le tennis",
     ordered: true,
