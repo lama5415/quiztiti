@@ -144,7 +144,7 @@
           "wrong": [
             "Une phrase avec un seul nom",
             "Une phrase de moins de cinq mots",
-            "Une phrase sans aucun complément"
+            "Une phrase sans aucun complément du verbe"
           ],
           "explanation": "Ex. : « Le soleil brille. » Une phrase simple peut être longue : c'est le nombre de verbes conjugués qui compte."
         },
@@ -154,7 +154,7 @@
           "since": 26,
           "answer": "Une phrase avec plusieurs verbes conjugués",
           "wrong": [
-            "Une phrase difficile à comprendre",
+            "Une phrase difficile à comprendre ou à lire",
             "Une phrase de plus de dix mots",
             "Une phrase avec plusieurs adjectifs"
           ],
@@ -282,6 +282,9 @@
           "question": "À quel temps est « elle avait mangé » ?",
           "since": 26,
           "answer": "Au plus-que-parfait",
+          "accept": [
+            "le plus-que-parfait"
+          ],
           "wrong": [
             "Au passé composé",
             "À l'imparfait",
@@ -321,6 +324,7 @@
           "type": "classic",
           "question": "À quelles personnes conjugue-t-on l'impératif présent ?",
           "answer": "Tu, nous, vous",
+          "accept": [],
           "wrong": [
             "Je, tu, il",
             "Tu, vous, ils",
@@ -365,6 +369,7 @@
           "type": "classic",
           "question": "Quel est le participe passé de : prendre, faire, dire, mettre ?",
           "answer": "Pris, fait, dit, mis",
+          "accept": [],
           "wrong": [
             "Prit, fait, dit, mit",
             "Pris, fais, dis, mis",
@@ -459,6 +464,9 @@
           "type": "classic",
           "question": "Comment accorde-t-on le verbe quand il y a plusieurs sujets ?",
           "answer": "Au pluriel",
+          "accept": [
+            "le pluriel"
+          ],
           "wrong": [
             "Avec le premier sujet seulement",
             "Avec le sujet le plus proche seulement",
@@ -509,7 +517,7 @@
           "question": "Comment deviner la lettre muette à la fin d'un mot comme « grand » ou « chat » ?",
           "answer": "On cherche le féminin ou un mot de la famille",
           "wrong": [
-            "On met le mot au pluriel",
+            "On met le mot au pluriel et on écoute la fin",
             "On cherche un mot qui rime avec lui",
             "On ajoute toujours un t à la fin"
           ],
@@ -592,10 +600,13 @@
           "type": "classic",
           "question": "Quels sont les trois niveaux (registres) de langue ?",
           "answer": "Familier, courant, soutenu",
+          "accept": [
+            "soutenu, courant, familier"
+          ],
           "wrong": [
             "Oral, écrit, imprimé",
             "Passé, présent, futur",
-            "Propre, figuré, imagé"
+            "Ancien, moderne, étranger"
           ],
           "explanation": "« Bouquin » est familier, « livre » courant, « ouvrage » soutenu. On choisit selon la personne à qui l'on parle et la situation."
         },
@@ -606,7 +617,7 @@
           "wrong": [
             "Les mots formés sur le même radical",
             "Tous les sens d'un même mot",
-            "Les mots qui se prononcent pareil"
+            "Les mots qui se prononcent de la même façon"
           ],
           "explanation": "Champ lexical de la mer : vague, sel, marin, plage, navire…"
         },

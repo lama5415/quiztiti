@@ -14,7 +14,7 @@
           "wrong": [
             "Le retour des citadins vers les villages isolés",
             "La construction du métro dans toutes les villes",
-            "Le déplacement des usines vers l'étranger"
+            "Le déplacement des usines et des emplois industriels vers les pays étrangers"
           ],
           "explanation": "Les métropoles comme Paris, Lyon ou Toulouse attirent emplois, universités et sièges d'entreprises."
         },
@@ -24,7 +24,7 @@
           "answer": "L'extension de la ville sur les campagnes voisines",
           "wrong": [
             "La rénovation des vieux centres-villes",
-            "La destruction des grands ensembles",
+            "La destruction des grands ensembles de banlieue",
             "Le départ des habitants vers l'étranger"
           ],
           "explanation": "Les gens s'y installent pour la maison avec jardin et les prix plus bas, mais dépendent de la voiture."
@@ -33,6 +33,12 @@
           "type": "classic",
           "question": "Comment appelle-t-on les trajets quotidiens entre domicile et travail ?",
           "answer": "Les migrations pendulaires",
+          "accept": [
+            "les mouvements pendulaires",
+            "les déplacements pendulaires",
+            "les trajets pendulaires",
+            "une migration pendulaire"
+          ],
           "wrong": [
             "Les migrations saisonnières",
             "L'exode rural",
@@ -58,7 +64,7 @@
           "answer": "Un site réunissant recherche, université et entreprises innovantes",
           "wrong": [
             "Un port spécialisé dans les conteneurs",
-            "Un magasin géant d'appareils électroniques",
+            "Un centre commercial géant consacré aux appareils électroniques et aux jeux",
             "Une usine entièrement robotisée"
           ],
           "explanation": "Exemple : Sophia Antipolis, près de Nice."
@@ -67,6 +73,11 @@
           "type": "classic",
           "question": "Quel secteur emploie le plus de Français ?",
           "answer": "Les services",
+          "accept": [
+            "le tertiaire",
+            "le secteur tertiaire",
+            "le secteur des services"
+          ],
           "wrong": [
             "L'industrie",
             "L'agriculture",
@@ -79,7 +90,7 @@
           "question": "Qu'est-ce qu'une délocalisation ?",
           "answer": "Le transfert d'une activité vers un autre pays",
           "wrong": [
-            "L'ouverture d'une ferme en ville",
+            "L'ouverture d'une ferme en plein centre-ville",
             "Le déménagement d'un salarié",
             "La vente de produits locaux au marché"
           ],
@@ -124,7 +135,7 @@
           "answer": "Ce sont des interfaces, ouvertes aux échanges",
           "wrong": [
             "Les impôts y sont interdits par la loi",
-            "Il n'y a pas de concurrence étrangère",
+            "Les entreprises étrangères n'ont pas le droit d'y venir",
             "Le climat y est toujours plus doux"
           ],
           "explanation": "Une interface est une zone de contact entre deux espaces. Exemple : Le Havre, sur la façade maritime de l'Europe du Nord-Ouest."
@@ -141,7 +152,7 @@
           "question": "À quoi sert l'aménagement du territoire ?",
           "answer": "À réduire les inégalités entre les territoires",
           "wrong": [
-            "À supprimer les petites communes",
+            "À supprimer les communes les moins peuplées",
             "À fixer le prix des logements",
             "À dessiner les frontières du pays"
           ],
@@ -151,6 +162,7 @@
           "type": "classic",
           "question": "Combien la France compte-t-elle de régions depuis 2016 ?",
           "answer": "18",
+          "accept": [],
           "wrong": [
             "13",
             "22",
@@ -195,6 +207,7 @@
           "type": "classic",
           "question": "Combien d'États l'Union européenne compte-t-elle depuis le départ du Royaume-Uni ?",
           "answer": "27",
+          "accept": [],
           "wrong": [
             "12",
             "28",
@@ -208,7 +221,7 @@
           "answer": "Circuler sans contrôle aux frontières intérieures",
           "wrong": [
             "Payer avec la même monnaie partout",
-            "Voter pour le même président",
+            "Voter pour élire un même président dans tous les pays membres",
             "Étudier dans la même langue"
           ],
           "explanation": "Ne confonds pas avec la zone euro, qui partage la monnaie. Les deux espaces n'ont pas les mêmes membres."
@@ -217,9 +230,10 @@
           "type": "classic",
           "question": "Dans quelle ville le Parlement européen a-t-il son siège officiel ?",
           "answer": "Strasbourg",
+          "accept": [],
           "wrong": [
             "Paris",
-            "Berlin",
+            "Copenhague",
             "Genève"
           ],
           "explanation": "Des réunions ont aussi lieu à Bruxelles, où siège la Commission européenne."
@@ -239,6 +253,7 @@
           "type": "classic",
           "question": "Comment appelle-t-on l'influence d'un pays par sa culture et son image ?",
           "answer": "Le soft power",
+          "accept": [],
           "wrong": [
             "Le hard power",
             "Le veto",
@@ -271,7 +286,7 @@
           "wrong": [
             "Les religions sont interdites en France",
             "L'État finance toutes les religions à égalité",
-            "Chaque ville choisit sa religion officielle"
+            "Chaque commune choisit sa religion officielle par un vote"
           ],
           "explanation": "Elle s'appuie sur la loi de 1905, qui sépare les Églises et l'État."
         },
@@ -279,6 +294,11 @@
           "type": "classic",
           "question": "Qui vote les lois ?",
           "answer": "Le Parlement",
+          "accept": [
+            "l'Assemblée nationale et le Sénat",
+            "le Sénat et l'Assemblée nationale",
+            "les députés et les sénateurs"
+          ],
           "wrong": [
             "Le président de la République",
             "Le Conseil constitutionnel",
@@ -291,7 +311,7 @@
           "question": "À quoi sert la séparation des pouvoirs ?",
           "answer": "À empêcher qu'une seule personne ait tous les pouvoirs",
           "wrong": [
-            "À partager le pays en plusieurs régions",
+            "À partager le pays en régions qui votent chacune leurs lois",
             "À séparer les hommes et les femmes au vote",
             "À confier la justice au gouvernement"
           ],
@@ -303,7 +323,7 @@
           "answer": "Un État où tous, dirigeants compris, respectent la loi",
           "wrong": [
             "Un État où la police fait la loi",
-            "Un État où le chef décide seul du droit",
+            "Un État où le chef décide seul du droit et des peines",
             "Un État sans impôts ni règlements"
           ],
           "explanation": "Les droits de chacun y sont protégés par des juges indépendants."
@@ -315,7 +335,7 @@
           "wrong": [
             "Écrire les lois à la place des députés",
             "Juger les crimes les plus graves",
-            "Nommer les ministres du gouvernement"
+            "Nommer les ministres et diriger le gouvernement"
           ],
           "explanation": "Il compte neuf membres nommés. Les crimes sont jugés par la cour d'assises ou la cour criminelle."
         },
@@ -323,6 +343,9 @@
           "type": "classic",
           "question": "À quel âge doit-on se faire recenser en mairie ?",
           "answer": "16 ans",
+          "accept": [
+            "16"
+          ],
           "wrong": [
             "14 ans",
             "18 ans",
@@ -348,7 +371,7 @@
           "wrong": [
             "Le fait de voter plusieurs fois",
             "L'élection de plusieurs présidents",
-            "L'obligation d'adhérer à un parti"
+            "L'obligation d'adhérer à un parti politique"
           ],
           "explanation": "Sans choix possible ni débat, il n'y a pas de démocratie."
         },

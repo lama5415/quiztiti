@@ -9,102 +9,130 @@
     {
      "type": "classic",
      "question": "to be (être) — prétérit et participe passé ?",
-     "answer": "was/were / been"
+     "answer": "was/were / been",
+     "accept": [
+      "was / been",
+      "was, were, been"
+     ]
     },
     {
      "type": "classic",
      "question": "to have (avoir) — prétérit et participe passé ?",
-     "answer": "had / had"
+     "answer": "had / had",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to do (faire) — prétérit et participe passé ?",
-     "answer": "did / done"
+     "answer": "did / done",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to go (aller) — prétérit et participe passé ?",
-     "answer": "went / gone"
+     "answer": "went / gone",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to come (venir) — prétérit et participe passé ?",
-     "answer": "came / come"
+     "answer": "came / come",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to see (voir) — prétérit et participe passé ?",
-     "answer": "saw / seen"
+     "answer": "saw / seen",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to say (dire) — prétérit et participe passé ?",
-     "answer": "said / said"
+     "answer": "said / said",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to get (obtenir, devenir) — prétérit et participe passé ?",
-     "answer": "got / got (gotten en anglais américain)"
+     "answer": "got / got (gotten en anglais américain)",
+     "accept": [
+      "got / got",
+      "got / gotten"
+     ]
     },
     {
      "type": "classic",
      "question": "to make (faire, fabriquer) — prétérit et participe passé ?",
-     "answer": "made / made"
+     "answer": "made / made",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to take (prendre) — prétérit et participe passé ?",
-     "answer": "took / taken"
+     "answer": "took / taken",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to know (savoir, connaître) — prétérit et participe passé ?",
-     "answer": "knew / known"
+     "answer": "knew / known",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to think (penser) — prétérit et participe passé ?",
-     "answer": "thought / thought"
+     "answer": "thought / thought",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to give (donner) — prétérit et participe passé ?",
-     "answer": "gave / given"
+     "answer": "gave / given",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to find (trouver) — prétérit et participe passé ?",
-     "answer": "found / found"
+     "answer": "found / found",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to tell (dire, raconter) — prétérit et participe passé ?",
-     "answer": "told / told"
+     "answer": "told / told",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to eat (manger) — prétérit et participe passé ?",
-     "answer": "ate / eaten"
+     "answer": "ate / eaten",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to drink (boire) — prétérit et participe passé ?",
-     "answer": "drank / drunk"
+     "answer": "drank / drunk",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to sleep (dormir) — prétérit et participe passé ?",
-     "answer": "slept / slept"
+     "answer": "slept / slept",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to read (lire) — prétérit et participe passé ?",
-     "answer": "read / read — même orthographe, mais prononcés « red »"
+     "answer": "read / read — même orthographe, mais prononcés « red »",
+     "accept": [
+      "read / read"
+     ]
     },
     {
      "type": "classic",
      "question": "to write (écrire) — prétérit et participe passé ?",
-     "answer": "wrote / written"
+     "answer": "wrote / written",
+     "accept": []
     }
    ]
   },
@@ -115,102 +143,124 @@
     {
      "type": "classic",
      "question": "to buy (acheter) — prétérit et participe passé ?",
-     "answer": "bought / bought"
+     "answer": "bought / bought",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to bring (apporter) — prétérit et participe passé ?",
-     "answer": "brought / brought"
+     "answer": "brought / brought",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to catch (attraper) — prétérit et participe passé ?",
-     "answer": "caught / caught"
+     "answer": "caught / caught",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to choose (choisir) — prétérit et participe passé ?",
-     "answer": "chose / chosen"
+     "answer": "chose / chosen",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to drive (conduire) — prétérit et participe passé ?",
-     "answer": "drove / driven"
+     "answer": "drove / driven",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to fall (tomber) — prétérit et participe passé ?",
-     "answer": "fell / fallen"
+     "answer": "fell / fallen",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to feel (ressentir) — prétérit et participe passé ?",
-     "answer": "felt / felt"
+     "answer": "felt / felt",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to fly (voler) — prétérit et participe passé ?",
-     "answer": "flew / flown"
+     "answer": "flew / flown",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to forget (oublier) — prétérit et participe passé ?",
-     "answer": "forgot / forgotten"
+     "answer": "forgot / forgotten",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to hear (entendre) — prétérit et participe passé ?",
-     "answer": "heard / heard"
+     "answer": "heard / heard",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to keep (garder) — prétérit et participe passé ?",
-     "answer": "kept / kept"
+     "answer": "kept / kept",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to leave (partir, laisser) — prétérit et participe passé ?",
-     "answer": "left / left"
+     "answer": "left / left",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to lose (perdre) — prétérit et participe passé ?",
-     "answer": "lost / lost"
+     "answer": "lost / lost",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to meet (rencontrer) — prétérit et participe passé ?",
-     "answer": "met / met"
+     "answer": "met / met",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to pay (payer) — prétérit et participe passé ?",
-     "answer": "paid / paid"
+     "answer": "paid / paid",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to put (mettre) — prétérit et participe passé ?",
-     "answer": "put / put — invariable !"
+     "answer": "put / put — invariable !",
+     "accept": [
+      "put / put"
+     ]
     },
     {
      "type": "classic",
      "question": "to run (courir) — prétérit et participe passé ?",
-     "answer": "ran / run"
+     "answer": "ran / run",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to sing (chanter) — prétérit et participe passé ?",
-     "answer": "sang / sung"
+     "answer": "sang / sung",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to speak (parler) — prétérit et participe passé ?",
-     "answer": "spoke / spoken"
+     "answer": "spoke / spoken",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to win (gagner) — prétérit et participe passé ?",
-     "answer": "won / won"
+     "answer": "won / won",
+     "accept": []
     }
    ]
   },
@@ -221,102 +271,122 @@
     {
      "type": "classic",
      "question": "to begin (commencer) — prétérit et participe passé ?",
-     "answer": "began / begun"
+     "answer": "began / begun",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to break (casser) — prétérit et participe passé ?",
-     "answer": "broke / broken"
+     "answer": "broke / broken",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to build (construire) — prétérit et participe passé ?",
-     "answer": "built / built"
+     "answer": "built / built",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to draw (dessiner) — prétérit et participe passé ?",
-     "answer": "drew / drawn"
+     "answer": "drew / drawn",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to forgive (pardonner) — prétérit et participe passé ?",
-     "answer": "forgave / forgiven"
+     "answer": "forgave / forgiven",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to hide (cacher) — prétérit et participe passé ?",
-     "answer": "hid / hidden"
+     "answer": "hid / hidden",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to hold (tenir) — prétérit et participe passé ?",
-     "answer": "held / held"
+     "answer": "held / held",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to lend (prêter) — prétérit et participe passé ?",
-     "answer": "lent / lent"
+     "answer": "lent / lent",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to mean (signifier) — prétérit et participe passé ?",
-     "answer": "meant / meant"
+     "answer": "meant / meant",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to ride (monter à vélo, à cheval) — prétérit et participe passé ?",
-     "answer": "rode / ridden"
+     "answer": "rode / ridden",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to ring (sonner) — prétérit et participe passé ?",
-     "answer": "rang / rung"
+     "answer": "rang / rung",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to rise (se lever, monter) — prétérit et participe passé ?",
-     "answer": "rose / risen"
+     "answer": "rose / risen",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to send (envoyer) — prétérit et participe passé ?",
-     "answer": "sent / sent"
+     "answer": "sent / sent",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to shake (secouer) — prétérit et participe passé ?",
-     "answer": "shook / shaken"
+     "answer": "shook / shaken",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to steal (voler, dérober) — prétérit et participe passé ?",
-     "answer": "stole / stolen"
+     "answer": "stole / stolen",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to teach (enseigner) — prétérit et participe passé ?",
-     "answer": "taught / taught"
+     "answer": "taught / taught",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to throw (lancer) — prétérit et participe passé ?",
-     "answer": "threw / thrown"
+     "answer": "threw / thrown",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to understand (comprendre) — prétérit et participe passé ?",
-     "answer": "understood / understood"
+     "answer": "understood / understood",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to wear (porter un vêtement) — prétérit et participe passé ?",
-     "answer": "wore / worn"
+     "answer": "wore / worn",
+     "accept": []
     },
     {
      "type": "classic",
      "question": "to wake (se réveiller) — prétérit et participe passé ?",
-     "answer": "woke / woken"
+     "answer": "woke / woken",
+     "accept": []
     }
    ]
   },

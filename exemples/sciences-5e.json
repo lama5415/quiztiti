@@ -11,6 +11,7 @@
           "type": "classic",
           "question": "Comment s'appelle le passage de l'état solide à l'état liquide ?",
           "answer": "La fusion",
+          "accept": [],
           "wrong": [
             "La solidification",
             "La vaporisation",
@@ -22,6 +23,10 @@
           "type": "classic",
           "question": "À quelle température l'eau pure bout-elle au niveau de la mer ?",
           "answer": "100 °C",
+          "accept": [
+            "100°",
+            "100"
+          ],
           "wrong": [
             "0 °C",
             "50 °C",
@@ -44,6 +49,9 @@
           "type": "classic",
           "question": "L'eau et l'huile forment un mélange…",
           "answer": "hétérogène",
+          "accept": [
+            "un mélange hétérogène"
+          ],
           "wrong": [
             "homogène",
             "pur",
@@ -55,6 +63,7 @@
           "type": "classic",
           "question": "On dissout 5 g de sel dans 100 g d'eau. Quelle est la masse de la solution ?",
           "answer": "105 g",
+          "accept": [],
           "wrong": [
             "95 g",
             "100 g",
@@ -68,7 +77,7 @@
           "answer": "Une solution où l'on ne peut plus dissoudre de soluté",
           "wrong": [
             "Une solution qui contient très peu de soluté",
-            "Une solution que l'on a filtrée deux fois",
+            "Une solution que l'on a filtrée jusqu'à la rendre pure",
             "Une solution qui vient de geler"
           ],
           "explanation": "Si on ajoute encore du sel, il reste au fond du récipient."
@@ -77,6 +86,10 @@
           "type": "classic",
           "question": "Quelle technique sépare le sable de l'eau ?",
           "answer": "La filtration",
+          "accept": [
+            "filtrer",
+            "le filtrage"
+          ],
           "wrong": [
             "La dissolution",
             "La fusion",
@@ -88,6 +101,7 @@
           "type": "classic",
           "question": "Quel gaz est le plus abondant dans l'air ?",
           "answer": "Le diazote",
+          "accept": [],
           "wrong": [
             "Le dioxygène",
             "Le dioxyde de carbone",
@@ -122,7 +136,7 @@
           "question": "Dans une maison, pourquoi les lampes sont-elles branchées en dérivation ?",
           "answer": "Si l'une grille, les autres restent allumées",
           "wrong": [
-            "Elles consomment moins de verre",
+            "Elles consomment beaucoup moins d'électricité",
             "Elles s'allument toutes en même temps",
             "Le courant ne passe que dans une seule"
           ],
@@ -132,6 +146,7 @@
           "type": "classic",
           "question": "Un cycliste parcourt 30 km en 2 h. Quelle est sa vitesse moyenne ?",
           "answer": "15 km/h",
+          "accept": [],
           "wrong": [
             "28 km/h",
             "32 km/h",
@@ -151,7 +166,7 @@
           "question": "Où le dioxygène passe-t-il dans le sang ?",
           "answer": "Dans les alvéoles des poumons",
           "wrong": [
-            "Dans la trachée",
+            "Dans la trachée, avant les poumons",
             "Dans l'estomac",
             "Dans le cœur"
           ],
@@ -162,10 +177,14 @@
           "question": "Quel gaz est plus abondant dans l'air expiré que dans l'air inspiré ?",
           "was": "Quel gaz rejetons-nous davantage en expirant ?",
           "answer": "Le dioxyde de carbone",
+          "accept": [
+            "le CO₂",
+            "le gaz carbonique"
+          ],
           "wrong": [
             "Le dioxygène",
             "Le diazote",
-            "L'hélium"
+            "Le monoxyde de carbone"
           ],
           "explanation": "Nos organes le produisent en utilisant le dioxygène et les nutriments pour avoir de l'énergie."
         },
@@ -187,7 +206,7 @@
           "wrong": [
             "Fabriquer les nutriments",
             "Filtrer l'air que l'on respire",
-            "Commander les mouvements"
+            "Commander les mouvements des muscles"
           ],
           "explanation": "Il se contracte environ 70 fois par minute au repos."
         },
@@ -195,6 +214,7 @@
           "type": "classic",
           "question": "Quels vaisseaux partent du cœur vers les organes ?",
           "answer": "Les artères",
+          "accept": [],
           "wrong": [
             "Les veines",
             "Les nerfs",
@@ -206,6 +226,9 @@
           "type": "classic",
           "question": "Que deviennent les aliments pendant la digestion ?",
           "answer": "Des nutriments",
+          "accept": [
+            "les nutriments"
+          ],
           "wrong": [
             "Des globules rouges",
             "Du dioxygène",
@@ -217,6 +240,13 @@
           "type": "classic",
           "question": "Comment les poissons respirent-ils ?",
           "answer": "Avec des branchies",
+          "accept": [
+            "les branchies",
+            "grâce à leurs branchies",
+            "grâce aux branchies",
+            "par leurs branchies",
+            "avec leurs branchies"
+          ],
           "wrong": [
             "Avec des poumons",
             "Par la queue",
@@ -228,6 +258,7 @@
           "type": "classic",
           "question": "Quelle est l'unité commune à tous les êtres vivants ?",
           "answer": "La cellule",
+          "accept": [],
           "wrong": [
             "Le squelette",
             "Le sang",
@@ -252,7 +283,7 @@
           "answer": "Selon les caractères qu'ils partagent",
           "wrong": [
             "Selon leur taille",
-            "Selon le lieu où ils vivent",
+            "Selon le lieu où ils vivent et se déplacent",
             "Selon leur régime alimentaire"
           ],
           "explanation": "Deux espèces qui partagent beaucoup de caractères ont une parenté proche."
@@ -261,6 +292,7 @@
           "type": "classic",
           "question": "Comment appelle-t-on le point en surface situé juste au-dessus du foyer d'un séisme ?",
           "answer": "L'épicentre",
+          "accept": [],
           "wrong": [
             "Le cratère",
             "La faille",
@@ -274,7 +306,7 @@
           "answer": "Effusive : coulées de lave ; explosive : cendres et nuées",
           "wrong": [
             "Effusive : sous la mer ; explosive : sur terre",
-            "Effusive : la nuit ; explosive : le jour",
+            "Effusive : sans aucun danger ; explosive : toujours mortelle",
             "Effusive : sans magma ; explosive : avec magma"
           ],
           "explanation": "Tout dépend du magma : fluide dans le premier cas, visqueux et riche en gaz dans le second."

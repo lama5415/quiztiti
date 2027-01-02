@@ -43,6 +43,7 @@
           "type": "classic",
           "question": "Calcule (−2) × (−3) × (−1) en trouvant d'abord le signe du produit.",
           "answer": "−6",
+          "accept": [],
           "wrong": [
             "6",
             "−5",
@@ -131,6 +132,7 @@
           "type": "classic",
           "question": "Calcule : 3 − 7 + 2 − (−4)",
           "answer": "2",
+          "accept": [],
           "wrong": [
             "−6",
             "−10",
@@ -153,6 +155,7 @@
           "type": "classic",
           "question": "Calcule 2/3 + 1/6.",
           "answer": "5/6",
+          "accept": [],
           "wrong": [
             "3/9",
             "3/6",
@@ -164,6 +167,9 @@
           "type": "classic",
           "question": "Calcule 2/5 × 3/4.",
           "answer": "3/10",
+          "accept": [
+            "0,3"
+          ],
           "wrong": [
             "5/9",
             "8/15",
@@ -181,6 +187,7 @@
           "type": "classic",
           "question": "Réduis l'expression : 3x + 5x − 2x",
           "answer": "6x",
+          "accept": [],
           "wrong": [
             "6x³",
             "10x",
@@ -192,6 +199,9 @@
           "type": "classic",
           "question": "Réduis : 4x + 3 + 2x − 7",
           "answer": "6x − 4",
+          "accept": [
+            "−4 + 6x"
+          ],
           "wrong": [
             "2x",
             "6x + 10",
@@ -203,6 +213,9 @@
           "type": "classic",
           "question": "Développe : 3(x + 2)",
           "answer": "3x + 6",
+          "accept": [
+            "6 + 3x"
+          ],
           "wrong": [
             "3x + 2",
             "x + 6",
@@ -214,6 +227,9 @@
           "type": "classic",
           "question": "Développe : −2(3x − 5)",
           "answer": "−6x + 10",
+          "accept": [
+            "10 − 6x"
+          ],
           "wrong": [
             "−6x − 10",
             "−6x − 5",
@@ -225,6 +241,9 @@
           "type": "classic",
           "question": "Supprime les parenthèses : x − (2x − 3)",
           "answer": "−x + 3",
+          "accept": [
+            "3 − x"
+          ],
           "wrong": [
             "−x − 3",
             "3x − 3",
@@ -236,6 +255,9 @@
           "type": "classic",
           "question": "Factorise : 6x + 9",
           "answer": "3(2x + 3)",
+          "accept": [
+            "3(3 + 2x)"
+          ],
           "wrong": [
             "3(2x + 9)",
             "6(x + 9)",
@@ -258,6 +280,9 @@
           "type": "classic",
           "question": "Résous : x + 5 = 12",
           "answer": "x = 7",
+          "accept": [
+            "7"
+          ],
           "wrong": [
             "x = 17",
             "x = −7",
@@ -269,6 +294,9 @@
           "type": "classic",
           "question": "Résous : 3x = 21",
           "answer": "x = 7",
+          "accept": [
+            "7"
+          ],
           "wrong": [
             "x = 18",
             "x = 63",
@@ -280,6 +308,9 @@
           "type": "classic",
           "question": "Résous : 2x + 3 = 11",
           "answer": "x = 4",
+          "accept": [
+            "4"
+          ],
           "wrong": [
             "x = 7",
             "x = 6",
@@ -291,6 +322,9 @@
           "type": "classic",
           "question": "Résous : 5x − 2 = 3x + 8",
           "answer": "x = 5",
+          "accept": [
+            "5"
+          ],
           "wrong": [
             "x = 3",
             "x = 1,25",
@@ -324,6 +358,7 @@
           "type": "classic",
           "question": "Calcule l'expression 3a² pour a = 2.",
           "answer": "12",
+          "accept": [],
           "wrong": [
             "36",
             "18",
@@ -357,6 +392,7 @@
           "type": "classic",
           "question": "Un triangle rectangle a des côtés de 3 cm et 4 cm autour de l'angle droit. Que vaut l'hypoténuse ?",
           "answer": "5 cm",
+          "accept": [],
           "wrong": [
             "7 cm",
             "25 cm",
@@ -507,6 +543,7 @@
           "type": "classic",
           "question": "À 90 km/h, quelle distance parcourt-on en 20 minutes ?",
           "answer": "30 km",
+          "accept": [],
           "wrong": [
             "45 km",
             "18 km",
@@ -529,6 +566,7 @@
           "type": "classic",
           "question": "Calcule 30 % de 150.",
           "answer": "45",
+          "accept": [],
           "wrong": [
             "5",
             "30",
@@ -540,6 +578,7 @@
           "type": "classic",
           "question": "Augmenter un prix de 20 %, c'est le multiplier par combien ?",
           "answer": "1,20",
+          "accept": [],
           "wrong": [
             "0,20",
             "20",
@@ -551,6 +590,9 @@
           "type": "classic",
           "question": "Sur une carte à l'échelle 1/25 000, que représentent 4 cm ?",
           "answer": "1 km",
+          "accept": [
+            "1 000 m"
+          ],
           "wrong": [
             "100 m",
             "10 km",
@@ -573,6 +615,7 @@
           "type": "classic",
           "question": "Notes : 10 (coefficient 1) et 16 (coefficient 2). Quelle moyenne pondérée ?",
           "answer": "14",
+          "accept": [],
           "wrong": [
             "13",
             "21",
@@ -617,6 +660,9 @@
           "type": "classic",
           "question": "La probabilité qu'il pleuve est 0,3. Quelle est la probabilité qu'il ne pleuve pas ?",
           "answer": "0,7",
+          "accept": [
+            "70 %"
+          ],
           "wrong": [
             "−0,3",
             "0,3",
@@ -628,6 +674,7 @@
           "type": "classic",
           "question": "Convertir 90 km/h en m/s ?",
           "answer": "25 m/s",
+          "accept": [],
           "wrong": [
             "324 m/s",
             "1,5 m/s",

@@ -32,6 +32,7 @@
           "type": "classic",
           "question": "Calcule : (−4) + (−6)",
           "answer": "−10",
+          "accept": [],
           "wrong": [
             "10",
             "−2",
@@ -43,6 +44,7 @@
           "type": "classic",
           "question": "Calcule : (−7) + 3",
           "answer": "−4",
+          "accept": [],
           "wrong": [
             "4",
             "−10",
@@ -54,6 +56,7 @@
           "type": "classic",
           "question": "Calcule : 5 − 8",
           "answer": "−3",
+          "accept": [],
           "wrong": [
             "3",
             "−13",
@@ -77,6 +80,7 @@
           "question": "Quelle est la valeur absolue de −7 ?",
           "since": 25,
           "answer": "7",
+          "accept": [],
           "wrong": [
             "−7",
             "0",
@@ -88,6 +92,11 @@
           "type": "classic",
           "question": "Comment s'appellent les deux coordonnées d'un point dans un repère ?",
           "answer": "L'abscisse et l'ordonnée",
+          "accept": [
+            "abscisse et ordonnée",
+            "l'ordonnée et l'abscisse",
+            "ordonnée et abscisse"
+          ],
           "wrong": [
             "L'origine et l'unité",
             "La longueur et la largeur",
@@ -99,6 +108,7 @@
           "type": "classic",
           "question": "Calcule : 20 − (5 + 3) × 2",
           "answer": "4",
+          "accept": [],
           "wrong": [
             "24",
             "18",
@@ -110,6 +120,7 @@
           "type": "classic",
           "question": "Calcule astucieusement 7 × 102 avec la distributivité.",
           "answer": "714",
+          "accept": [],
           "wrong": [
             "702",
             "7 014",
@@ -132,6 +143,7 @@
           "type": "classic",
           "question": "Simplifie la fraction 12/18.",
           "answer": "2/3",
+          "accept": [],
           "wrong": [
             "6/12",
             "3/2",
@@ -143,6 +155,7 @@
           "type": "classic",
           "question": "Calcule : 1/3 + 5/6",
           "answer": "7/6",
+          "accept": [],
           "wrong": [
             "6/9",
             "6/6",
@@ -155,6 +168,7 @@
           "question": "Calcule : 3/8 + 1/6",
           "since": 25,
           "answer": "13/24",
+          "accept": [],
           "wrong": [
             "4/14",
             "4/24",
@@ -205,6 +219,7 @@
           "type": "classic",
           "question": "Quel nombre positif a pour carré 144 ?",
           "answer": "12",
+          "accept": [],
           "wrong": [
             "72",
             "13",
@@ -216,6 +231,7 @@
           "type": "classic",
           "question": "Calcule : 3 × 5² − 7",
           "answer": "68",
+          "accept": [],
           "wrong": [
             "218",
             "23",
@@ -238,6 +254,7 @@
           "type": "classic",
           "question": "Calcule 4x + 3 pour x = 5.",
           "answer": "23",
+          "accept": [],
           "wrong": [
             "48",
             "32",
@@ -249,6 +266,9 @@
           "type": "classic",
           "question": "Développe : 5(x + 4)",
           "answer": "5x + 20",
+          "accept": [
+            "20 + 5x"
+          ],
           "wrong": [
             "5x + 4",
             "x + 20",
@@ -260,6 +280,9 @@
           "type": "classic",
           "question": "Factorise : 7x + 21",
           "answer": "7(x + 3)",
+          "accept": [
+            "7(3 + x)"
+          ],
           "wrong": [
             "7(x + 21)",
             "28x",
@@ -271,6 +294,7 @@
           "type": "classic",
           "question": "Réduis : 7x + x",
           "answer": "8x",
+          "accept": [],
           "wrong": [
             "7x²",
             "8x²",
@@ -282,6 +306,9 @@
           "type": "classic",
           "question": "Résous : x + 8 = 15",
           "answer": "x = 7",
+          "accept": [
+            "7"
+          ],
           "wrong": [
             "x = 23",
             "x = 120",
@@ -293,6 +320,9 @@
           "type": "classic",
           "question": "Résous : 6x = 30",
           "answer": "x = 5",
+          "accept": [
+            "5"
+          ],
           "wrong": [
             "x = 24",
             "x = 36",
@@ -304,6 +334,11 @@
           "type": "classic",
           "question": "Trois cahiers identiques coûtent 12 € en tout. Quelle équation permet de trouver le prix x d'un cahier ?",
           "answer": "3x = 12",
+          "accept": [
+            "3 × x = 12",
+            "x × 3 = 12",
+            "12 = 3x"
+          ],
           "wrong": [
             "x + 3 = 12",
             "x = 3 × 12",
@@ -343,6 +378,11 @@
           "type": "classic",
           "question": "2 kg de pommes coûtent 5 €. Quel est le coefficient de proportionnalité (prix au kg) ?",
           "answer": "2,50 € par kg",
+          "accept": [
+            "2,50 €",
+            "2,50 €/kg",
+            "2,50"
+          ],
           "wrong": [
             "0,40 € par kg",
             "3 € par kg",
@@ -354,6 +394,7 @@
           "type": "classic",
           "question": "Calcule 20 % de 80.",
           "answer": "16",
+          "accept": [],
           "wrong": [
             "4",
             "60",
@@ -365,6 +406,7 @@
           "type": "classic",
           "question": "Dans une classe de 25 élèves, 15 sont des filles. Quel pourcentage ?",
           "answer": "60 %",
+          "accept": [],
           "wrong": [
             "15 %",
             "40 %",
@@ -376,6 +418,7 @@
           "type": "classic",
           "question": "Écris 3/4 en pourcentage.",
           "answer": "75 %",
+          "accept": [],
           "wrong": [
             "34 %",
             "3,4 %",
@@ -387,6 +430,10 @@
           "type": "classic",
           "question": "Sur une carte à l'échelle 1/50 000, que représentent 2 cm ?",
           "answer": "1 km",
+          "accept": [
+            "1 000 m",
+            "100 000 cm"
+          ],
           "wrong": [
             "100 m",
             "10 km",
@@ -398,6 +445,7 @@
           "type": "classic",
           "question": "Une recette pour 6 personnes utilise 300 g de riz. Combien pour 9 personnes ?",
           "answer": "450 g",
+          "accept": [],
           "wrong": [
             "303 g",
             "400 g",
@@ -431,6 +479,7 @@
           "type": "classic",
           "question": "Un article à 40 € est soldé à −25 %. Quel est le nouveau prix ?",
           "answer": "30 €",
+          "accept": [],
           "wrong": [
             "15 €",
             "10 €",
@@ -442,6 +491,7 @@
           "type": "classic",
           "question": "60 km parcourus en 1 h 30 à allure régulière : combien en 30 min ?",
           "answer": "20 km",
+          "accept": [],
           "wrong": [
             "30 km",
             "15 km",
@@ -464,6 +514,9 @@
           "type": "classic",
           "question": "Complète : passer de 8 à 2, c'est multiplier par… ?",
           "answer": "1/4",
+          "accept": [
+            "0,25"
+          ],
           "wrong": [
             "4",
             "−6",
@@ -492,6 +545,9 @@
           "type": "classic",
           "question": "Que vaut la somme des angles d'un triangle ?",
           "answer": "180°",
+          "accept": [
+            "180"
+          ],
           "wrong": [
             "90°",
             "360°",
@@ -503,6 +559,9 @@
           "type": "classic",
           "question": "Deux angles d'un triangle mesurent 50° et 60°. Que vaut le troisième ?",
           "answer": "70°",
+          "accept": [
+            "70"
+          ],
           "wrong": [
             "110°",
             "80°",
@@ -724,6 +783,11 @@
           "type": "classic",
           "question": "Formule de l'aire d'un parallélogramme ?",
           "answer": "base × hauteur",
+          "accept": [
+            "b × h",
+            "hauteur × base",
+            "base fois hauteur"
+          ],
           "wrong": [
             "(base × hauteur) ÷ 2",
             "base × côté penché",
@@ -768,6 +832,7 @@
           "type": "classic",
           "question": "1 m³ = combien de litres ?",
           "answer": "1 000 L",
+          "accept": [],
           "wrong": [
             "1 L",
             "10 L",
@@ -790,6 +855,9 @@
           "type": "classic",
           "question": "Sur un diagramme circulaire, quel angle représente 25 % ?",
           "answer": "90°",
+          "accept": [
+            "90"
+          ],
           "wrong": [
             "25°",
             "45°",
@@ -801,6 +869,7 @@
           "type": "classic",
           "question": "Calcule la moyenne de la série : 8 ; 12 ; 13 ; 15.",
           "answer": "12",
+          "accept": [],
           "wrong": [
             "48",
             "12,5",
@@ -823,6 +892,11 @@
           "type": "classic",
           "question": "Un sac contient 3 boules rouges et 2 bleues. Probabilité de tirer une rouge ?",
           "answer": "3/5",
+          "accept": [
+            "0,6",
+            "60 %",
+            "3 chances sur 5"
+          ],
           "wrong": [
             "3/2",
             "1/3",
@@ -834,6 +908,9 @@
           "type": "classic",
           "question": "Que vaut la somme des probabilités de toutes les issues d'une expérience ?",
           "answer": "1",
+          "accept": [
+            "100 %"
+          ],
           "wrong": [
             "0",
             "100",

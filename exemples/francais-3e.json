@@ -55,7 +55,7 @@
           "question": "Quels sont les trois types de discours rapporté ?",
           "answer": "Direct, indirect, indirect libre",
           "wrong": [
-            "Direct, inversé, narratif",
+            "Direct, inversé, narratif libre",
             "Actif, passif, pronominal",
             "Oral, écrit, indirect"
           ],
@@ -142,6 +142,7 @@
           "type": "classic",
           "question": "À la voix passive, qui fait l'action ?",
           "answer": "Le complément d'agent",
+          "accept": [],
           "wrong": [
             "Le sujet",
             "Le COD",
@@ -220,7 +221,7 @@
           "question": "Qu'est-ce que le gérondif et qu'exprime-t-il ?",
           "answer": "« En » + participe présent : simultanéité, manière, moyen",
           "wrong": [
-            "« En » + participe passé : antériorité, cause",
+            "« En » + participe passé : antériorité, cause, condition",
             "« Pour » + infinitif : but, intention",
             "Participe présent seul : ordre, conseil"
           ],
@@ -367,6 +368,7 @@
           "type": "classic",
           "question": "Complète : « … soient tes doutes, continue. »",
           "answer": "Quels que",
+          "accept": [],
           "wrong": [
             "Quelques",
             "Quelque",
@@ -473,7 +475,7 @@
           "question": "Qu'est-ce qu'une métonymie ? Donne deux exemples.",
           "answer": "Désigner une chose par une autre qui lui est liée",
           "wrong": [
-            "Désigner une chose par son contraire",
+            "Désigner une chose par un mot qui dit le contraire",
             "Comparer deux choses à l'aide de « comme »",
             "Attribuer des traits humains à une chose"
           ],
@@ -598,6 +600,7 @@
           "type": "classic",
           "question": "« La Ville lumière », « le billet vert » : quelle figure ?",
           "answer": "Une périphrase",
+          "accept": [],
           "wrong": [
             "Une litote",
             "Une hyperbole",
@@ -611,7 +614,7 @@
           "answer": "À dégager les thèmes et la tonalité du texte",
           "wrong": [
             "À trouver la date d'écriture du texte",
-            "À compter les propositions du texte",
+            "À compter les propositions de chaque phrase du texte",
             "À repérer les temps verbaux du texte"
           ],
           "explanation": "Un champ lexical de l'ombre et du froid installe une atmosphère inquiétante. Un bon réflexe pour le brevet !"

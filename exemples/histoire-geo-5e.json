@@ -11,6 +11,7 @@
           "type": "classic",
           "question": "Quelle est la capitale de l'Empire byzantin ?",
           "answer": "Constantinople",
+          "accept": [],
           "wrong": [
             "Rome",
             "Athènes",
@@ -22,6 +23,9 @@
           "type": "classic",
           "question": "Quel empereur byzantin fait construire la basilique Sainte-Sophie ?",
           "answer": "Justinien",
+          "accept": [
+            "Justinien Ier"
+          ],
           "wrong": [
             "Charlemagne",
             "Constantin",
@@ -33,6 +37,9 @@
           "type": "classic",
           "question": "En quelle année Charlemagne est-il couronné empereur ?",
           "answer": "800",
+          "accept": [
+            "l'an 800"
+          ],
           "wrong": [
             "476",
             "987",
@@ -45,6 +52,9 @@
           "type": "classic",
           "question": "Où se trouve le palais principal de Charlemagne ?",
           "answer": "À Aix-la-Chapelle",
+          "accept": [
+            "A Aix-la-Chapelle"
+          ],
           "wrong": [
             "À Versailles",
             "À Constantinople",
@@ -89,6 +99,7 @@
           "type": "classic",
           "question": "Comment s'appelle le livre sacré des musulmans ?",
           "answer": "Le Coran",
+          "accept": [],
           "wrong": [
             "La Torah",
             "La Bible",
@@ -101,7 +112,7 @@
           "question": "Qui est le calife ?",
           "answer": "Le successeur de Mahomet, chef des musulmans",
           "wrong": [
-            "Le savant qui traduit les textes grecs",
+            "Le savant qui traduit les textes grecs en arabe",
             "Le gardien qui appelle à la prière",
             "Le marchand qui dirige les caravanes"
           ],
@@ -122,6 +133,13 @@
           "type": "classic",
           "question": "Quel est le but de la première croisade, lancée en 1095 ?",
           "answer": "Prendre Jérusalem",
+          "accept": [
+            "Jérusalem",
+            "reprendre Jérusalem",
+            "délivrer Jérusalem",
+            "libérer Jérusalem",
+            "conquérir Jérusalem"
+          ],
           "wrong": [
             "Découvrir l'Amérique",
             "Conquérir l'Angleterre",
@@ -153,7 +171,7 @@
           "answer": "Les terres sur lesquelles un seigneur exerce son pouvoir",
           "wrong": [
             "La cérémonie où l'on devient chevalier",
-            "L'impôt payé à l'Église par les paysans",
+            "L'impôt que les paysans versent chaque année à l'Église",
             "L'assemblée des marchands d'une ville"
           ],
           "explanation": "Elle comprend la réserve (pour le seigneur) et les tenures (cultivées par les paysans)."
@@ -173,6 +191,7 @@
           "type": "classic",
           "question": "Comment appelle-t-on la terre donnée par un suzerain à son vassal ?",
           "answer": "Un fief",
+          "accept": [],
           "wrong": [
             "Une dîme",
             "Une tenure",
@@ -184,6 +203,7 @@
           "type": "classic",
           "question": "Comment appelle-t-on la cérémonie où l'on devient chevalier ?",
           "answer": "L'adoubement",
+          "accept": [],
           "wrong": [
             "Le sacre",
             "L'hommage",
@@ -208,7 +228,7 @@
           "answer": "Le régulier vit en monastère, le séculier parmi les fidèles",
           "wrong": [
             "Le régulier est riche, le séculier est pauvre",
-            "Le régulier obéit au roi, le séculier au pape",
+            "Le régulier obéit seulement au roi, le séculier seulement au pape",
             "Le régulier est marié, le séculier ne l'est pas"
           ],
           "explanation": "Les moines suivent une règle (d'où « régulier »). Les prêtres et les évêques vivent dans le monde."
@@ -228,6 +248,7 @@
           "type": "classic",
           "question": "Quel roi fonde la dynastie capétienne en 987 ?",
           "answer": "Hugues Capet",
+          "accept": [],
           "wrong": [
             "Philippe Auguste",
             "Saint Louis",
@@ -239,6 +260,9 @@
           "type": "classic",
           "question": "Quelle bataille Philippe Auguste gagne-t-il en 1214 ?",
           "answer": "Bouvines",
+          "accept": [
+            "la bataille de Bouvines"
+          ],
           "wrong": [
             "Azincourt",
             "Marignan",
@@ -250,10 +274,13 @@
           "type": "classic",
           "question": "Quelle maladie tue environ un tiers des Européens à partir de 1347 ?",
           "answer": "La peste noire",
+          "accept": [
+            "la peste"
+          ],
           "wrong": [
             "Le choléra",
             "La variole",
-            "La grippe"
+            "La grippe espagnole"
           ],
           "explanation": "Elle arrive d'Asie par les bateaux des marchands. En France, elle frappe surtout en 1348."
         },
@@ -261,6 +288,10 @@
           "type": "classic",
           "question": "Quels royaumes s'affrontent pendant la guerre de Cent Ans ?",
           "answer": "La France et l'Angleterre",
+          "accept": [
+            "l'Angleterre et la France",
+            "France Angleterre"
+          ],
           "wrong": [
             "La France et l'Espagne",
             "L'Angleterre et l'Écosse",
@@ -272,6 +303,7 @@
           "type": "classic",
           "question": "Quelle ville Jeanne d'Arc délivre-t-elle en 1429 ?",
           "answer": "Orléans",
+          "accept": [],
           "wrong": [
             "Rouen",
             "Paris",
@@ -303,7 +335,7 @@
           "answer": "On peut faire le tour du monde par la mer",
           "wrong": [
             "La Terre est au centre de l'Univers",
-            "L'Afrique et l'Amérique se touchent",
+            "L'Amérique et l'Asie se touchent par le nord",
             "Il n'existe que deux océans"
           ],
           "explanation": "Magellan meurt en route, mais un de ses navires boucle le premier tour du monde."
@@ -314,7 +346,7 @@
           "answer": "De diffuser les livres plus vite et moins cher",
           "wrong": [
             "De peindre des tableaux en couleurs",
-            "De traduire les livres automatiquement",
+            "De traduire les livres latins dans toutes les langues",
             "De conserver les livres sous l'eau"
           ],
           "explanation": "Vers 1450. Auparavant, des copistes, souvent des moines, recopiaient les livres à la main."
@@ -324,7 +356,7 @@
           "question": "Qui sont les humanistes ?",
           "answer": "Des savants qui placent l'être humain au centre de leur pensée",
           "wrong": [
-            "Des médecins qui soignent les pauvres gratuitement",
+            "Des médecins qui soignent gratuitement les pauvres des grandes villes",
             "Des soldats qui refusent de faire la guerre",
             "Des prêtres qui partent en Amérique"
           ],
@@ -334,10 +366,15 @@
           "type": "classic",
           "question": "Qui a peint la Joconde ?",
           "answer": "Léonard de Vinci",
+          "accept": [
+            "Vinci",
+            "de Vinci",
+            "Leonardo da Vinci"
+          ],
           "wrong": [
             "Michel-Ange",
             "Raphaël",
-            "Botticelli"
+            "Sandro Botticelli"
           ],
           "explanation": "Peintre, ingénieur, savant. Il finit sa vie en France, invité par François Ier."
         },
@@ -348,7 +385,7 @@
           "wrong": [
             "Les voyages vers l'Amérique",
             "L'invention de l'imprimerie",
-            "La richesse des marchands"
+            "La richesse des marchands et des banquiers"
           ],
           "explanation": "On payait pour réduire le temps passé au purgatoire. Sa critique donne naissance au protestantisme."
         },
@@ -369,7 +406,7 @@
           "answer": "Un massacre de protestants à Paris",
           "wrong": [
             "Le sacre d'Henri IV à Reims",
-            "La victoire de Marignan",
+            "La victoire de François Ier à Marignan",
             "La mort de Louis XIV"
           ],
           "explanation": "C'est l'un des pires moments des guerres de Religion, qui déchirent la France de 1562 à 1598."
@@ -381,7 +418,7 @@
           "wrong": [
             "Le partage du royaume entre deux religions",
             "L'interdiction de toutes les religions",
-            "Le mariage du roi avec une protestante"
+            "L'expulsion de tous les protestants hors du royaume"
           ],
           "explanation": "Il met fin aux guerres de Religion. Louis XIV le révoque en 1685."
         },
@@ -392,7 +429,7 @@
           "wrong": [
             "Un régime où le roi est élu par le peuple",
             "Un régime où le roi obéit à un parlement",
-            "Un régime sans roi ni empereur"
+            "Un régime sans roi, dirigé par une assemblée élue"
           ],
           "explanation": "Louis XIV dit tenir son pouvoir de Dieu : c'est la monarchie de droit divin."
         },
@@ -402,7 +439,7 @@
           "answer": "Pour les surveiller et montrer sa puissance",
           "wrong": [
             "Pour leur apprendre à cultiver la terre",
-            "Pour les protéger de la peste",
+            "Pour les protéger de la peste qui ravage Paris",
             "Pour leur rendre le pouvoir"
           ],
           "explanation": "La cour s'y installe en 1682. Occupés à plaire au roi, les nobles ne complotent plus."
@@ -418,6 +455,10 @@
           "type": "classic",
           "question": "Combien d'êtres humains y a-t-il environ sur Terre ?",
           "answer": "Environ 8 milliards",
+          "accept": [
+            "8 000 000 000",
+            "plus de 8 milliards"
+          ],
           "wrong": [
             "Environ 800 millions",
             "Environ 3 milliards",
@@ -429,6 +470,7 @@
           "type": "classic",
           "question": "Quel est le pays le plus peuplé du monde depuis 2023 ?",
           "answer": "L'Inde",
+          "accept": [],
           "wrong": [
             "La Chine",
             "Les États-Unis",
@@ -454,7 +496,7 @@
           "wrong": [
             "Le nombre d'habitants au km²",
             "La température moyenne d'un pays",
-            "La taille de l'armée et du territoire"
+            "La taille de l'armée, du territoire et des villes"
           ],
           "explanation": "L'indice de développement humain va de 0 à 1. Plus il est proche de 1, plus le pays est développé."
         },
@@ -473,6 +515,10 @@
           "type": "classic",
           "question": "Quelle part de l'eau de la planète est de l'eau douce ?",
           "answer": "Environ 3 %",
+          "accept": [
+            "moins de 3 %",
+            "2,5 %"
+          ],
           "wrong": [
             "Environ 30 %",
             "Environ 50 %",
@@ -486,10 +532,10 @@
           "answer": "L'énergie solaire",
           "wrong": [
             "Le pétrole",
-            "Le charbon",
+            "L'énergie nucléaire",
             "Le gaz naturel"
           ],
-          "explanation": "Les trois autres sont des énergies fossiles : elles s'épuisent et rejettent du CO₂."
+          "explanation": "Le pétrole et le gaz sont des énergies fossiles : elles s'épuisent et rejettent du CO₂. Le nucléaire rejette peu de CO₂, mais l'uranium s'épuise aussi."
         },
         {
           "type": "classic",
@@ -498,7 +544,7 @@
           "wrong": [
             "Fermer sa cuisine à clé la nuit",
             "Ne manger que des produits locaux",
-            "Interdire les produits importés"
+            "Interdire les produits importés de pays lointains"
           ],
           "explanation": "Des centaines de millions de personnes souffrent encore de la faim, à cause de la pauvreté, des guerres ou du climat."
         },
@@ -520,7 +566,7 @@
           "wrong": [
             "La présence de nombreuses écoles",
             "Des bâtiments aux normes",
-            "Un bon système d'alerte"
+            "Un bon système d'alerte et des secours entraînés"
           ],
           "explanation": "Un même séisme fait bien plus de victimes là où les bâtiments sont fragiles et les secours rares."
         },
@@ -529,7 +575,7 @@
           "question": "Qu'est-ce qu'un réfugié climatique ?",
           "answer": "Une personne qui part à cause de son environnement dégradé",
           "wrong": [
-            "Un touriste qui cherche le soleil",
+            "Un touriste qui part chaque hiver chercher le soleil ailleurs",
             "Un scientifique qui étudie la météo",
             "Un habitant qui change de quartier"
           ],

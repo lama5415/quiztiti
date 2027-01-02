@@ -11,6 +11,10 @@
           "type": "classic",
           "question": "Comment demande-t-on « Quelle heure est-il ? » en anglais ?",
           "answer": "What time is it?",
+          "accept": [
+            "what's the time?",
+            "what is the time?"
+          ],
           "wrong": [
             "What hour is it?",
             "How much time is it?",
@@ -23,6 +27,12 @@
           "type": "classic",
           "question": "Comment dit-on « Il est 3 h » (3:00) en anglais ?",
           "answer": "It's three o'clock",
+          "accept": [
+            "it is three o'clock",
+            "three o'clock",
+            "it's 3 o'clock",
+            "it is 3 o'clock"
+          ],
           "wrong": [
             "It's three hours",
             "It's three times",
@@ -71,6 +81,10 @@
           "type": "classic",
           "question": "Comment dit-on 7:05 avec « past » ou « to » ?",
           "answer": "It's five past seven",
+          "accept": [
+            "it is five past seven",
+            "five past seven"
+          ],
           "wrong": [
             "It's seven past five",
             "It's five to seven",
@@ -95,6 +109,10 @@
           "type": "classic",
           "question": "Comment dit-on 9:20 avec « past » ou « to » ?",
           "answer": "It's twenty past nine",
+          "accept": [
+            "it is twenty past nine",
+            "twenty past nine"
+          ],
           "wrong": [
             "It's twenty to nine",
             "It's nine past twenty",
@@ -107,6 +125,10 @@
           "type": "classic",
           "question": "Comment dit-on 6:25 avec « past » ou « to » ?",
           "answer": "It's twenty-five past six",
+          "accept": [
+            "it is twenty-five past six",
+            "twenty-five past six"
+          ],
           "wrong": [
             "It's twenty-five to six",
             "It's twenty-five past seven",
@@ -119,6 +141,10 @@
           "type": "classic",
           "question": "Comment dit-on 4:30 avec « half » ?",
           "answer": "It's half past four",
+          "accept": [
+            "it is half past four",
+            "half past four"
+          ],
           "wrong": [
             "It's half past five",
             "It's half to five",
@@ -131,6 +157,10 @@
           "type": "classic",
           "question": "Comment dit-on 10:35 avec « past » ou « to » ?",
           "answer": "It's twenty-five to eleven",
+          "accept": [
+            "it is twenty-five to eleven",
+            "twenty-five to eleven"
+          ],
           "wrong": [
             "It's twenty-five to ten",
             "It's twenty-five past ten",
@@ -143,6 +173,10 @@
           "type": "classic",
           "question": "Comment dit-on 7:40 avec « past » ou « to » ?",
           "answer": "It's twenty to eight",
+          "accept": [
+            "it is twenty to eight",
+            "twenty to eight"
+          ],
           "wrong": [
             "It's twenty to seven",
             "It's twenty past eight",
@@ -167,6 +201,10 @@
           "type": "classic",
           "question": "Comment dit-on 11:55 avec « past » ou « to » ?",
           "answer": "It's five to twelve",
+          "accept": [
+            "it is five to twelve",
+            "five to twelve"
+          ],
           "wrong": [
             "It's five to eleven",
             "It's five past twelve",
@@ -179,6 +217,12 @@
           "type": "classic",
           "question": "Quelle heure est-il : « It's ten to one » ?",
           "answer": "12 h 50",
+          "accept": [
+            "0 h 50",
+            "une heure moins dix",
+            "1 heure moins 10",
+            "1 h moins 10"
+          ],
           "wrong": [
             "1 h 10",
             "10 h 01",
@@ -191,6 +235,11 @@
           "type": "classic",
           "question": "Quelle heure est-il : « It's half past eight » ?",
           "answer": "8 h 30",
+          "accept": [
+            "20 h 30",
+            "8 heures et demie",
+            "huit heures et demie"
+          ],
           "wrong": [
             "7 h 30",
             "9 h 30",
@@ -203,6 +252,12 @@
           "type": "classic",
           "question": "Quelle heure est-il : « It's a quarter to twelve » ?",
           "answer": "11 h 45",
+          "accept": [
+            "23 h 45",
+            "midi moins le quart",
+            "minuit moins le quart",
+            "12 h moins le quart"
+          ],
           "wrong": [
             "12 h 15",
             "12 h 45",
@@ -215,6 +270,9 @@
           "type": "classic",
           "question": "Comment lit-on 8:05 à la manière d'une horloge numérique ?",
           "answer": "Eight oh five",
+          "accept": [
+            "it's eight oh five"
+          ],
           "wrong": [
             "Eight five",
             "Eight and five",
@@ -239,6 +297,10 @@
           "type": "classic",
           "question": "Comment écrit-on 19 h avec « a.m. » ou « p.m. » ?",
           "answer": "7 p.m.",
+          "accept": [
+            "it's 7 p.m.",
+            "it is 7 p.m."
+          ],
           "wrong": [
             "7 a.m.",
             "9 p.m.",
@@ -263,6 +325,7 @@
           "type": "classic",
           "question": "Complète : « The film starts ___ 8 o'clock. »",
           "answer": "at",
+          "accept": [],
           "wrong": [
             "in",
             "on",
@@ -287,6 +350,11 @@
           "type": "classic",
           "question": "En anglais britannique familier, quelle heure est « half three » ?",
           "answer": "3 h 30",
+          "accept": [
+            "15 h 30",
+            "3 heures et demie",
+            "trois heures et demie"
+          ],
           "wrong": [
             "2 h 30",
             "3 h 15",

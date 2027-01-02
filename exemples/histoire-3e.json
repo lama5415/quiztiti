@@ -35,6 +35,10 @@
           "type": "classic",
           "question": "Comment appelle-t-on la phase de la guerre où les armées s'enterrent dans les tranchées ?",
           "answer": "La guerre de position",
+          "accept": [
+            "la guerre de tranchées",
+            "la guerre des tranchées"
+          ],
           "wrong": [
             "La guerre de mouvement",
             "La guerre éclair",
@@ -47,6 +51,7 @@
           "type": "classic",
           "question": "En quelle année a lieu la bataille de Verdun ?",
           "answer": "1916",
+          "accept": [],
           "wrong": [
             "1914",
             "1917",
@@ -184,6 +189,9 @@
           "type": "classic",
           "question": "Qui dirige le gouvernement du Front populaire en France en 1936 ?",
           "answer": "Léon Blum",
+          "accept": [
+            "Blum"
+          ],
           "wrong": [
             "Philippe Pétain",
             "Georges Clemenceau",
@@ -225,6 +233,9 @@
           "type": "classic",
           "question": "Quelle bataille marque un tournant de la guerre en Europe, avec la défaite allemande de février 1943 ?",
           "answer": "La bataille de Stalingrad",
+          "accept": [
+            "Stalingrad"
+          ],
           "wrong": [
             "La bataille de Midway",
             "La bataille d'Angleterre",
@@ -260,6 +271,7 @@
           "type": "classic",
           "question": "Quelle est la devise du régime de Vichy ?",
           "answer": "Travail, Famille, Patrie",
+          "accept": [],
           "wrong": [
             "Liberté, Égalité, Fraternité",
             "Ordre, Honneur, Progrès",
@@ -314,6 +326,10 @@
           "type": "classic",
           "question": "Quelle organisation est créée en 1945 pour maintenir la paix dans le monde ?",
           "answer": "L'ONU",
+          "accept": [
+            "l'Organisation des Nations unies",
+            "les Nations unies"
+          ],
           "wrong": [
             "La SDN",
             "L'OTAN",
@@ -340,7 +356,7 @@
           "wrong": [
             "Les combats ont lieu surtout en Sibérie",
             "Aucun conflit n'éclate dans le monde entier",
-            "Les deux camps signent la paix chaque hiver"
+            "Les deux camps signent un traité de paix dès le début"
           ],
           "explanation": "La dissuasion nucléaire empêche le choc direct. Mais il y a des conflits indirects, comme en Corée ou au Vietnam."
         },
@@ -348,6 +364,7 @@
           "type": "classic",
           "question": "En quelle année le mur de Berlin est-il construit ?",
           "answer": "1961",
+          "accept": [],
           "wrong": [
             "1945",
             "1953",
@@ -359,6 +376,11 @@
           "type": "classic",
           "question": "Quelle crise de 1962 fait craindre une guerre nucléaire ?",
           "answer": "La crise de Cuba",
+          "accept": [
+            "la crise des missiles",
+            "la crise des missiles de Cuba",
+            "Cuba"
+          ],
           "wrong": [
             "Le blocus de Berlin",
             "La crise de Suez",
@@ -382,6 +404,7 @@
           "type": "classic",
           "question": "En quelle année l'Algérie devient-elle indépendante ?",
           "answer": "1962",
+          "accept": [],
           "wrong": [
             "1947",
             "1954",
@@ -393,6 +416,10 @@
           "type": "classic",
           "question": "Quel pays d'Asie devient indépendant en 1947 ?",
           "answer": "L'Inde",
+          "accept": [
+            "le Pakistan",
+            "l'Inde et le Pakistan"
+          ],
           "wrong": [
             "Le Japon",
             "La Chine",
@@ -415,6 +442,9 @@
           "type": "classic",
           "question": "Quel traité de 1992 crée l'Union européenne ?",
           "answer": "Le traité de Maastricht",
+          "accept": [
+            "Maastricht"
+          ],
           "wrong": [
             "Le traité de Rome",
             "Le traité de Versailles",
@@ -426,6 +456,13 @@
           "type": "classic",
           "question": "Quel événement de 1991 marque la fin du monde bipolaire ?",
           "answer": "La disparition de l'URSS",
+          "accept": [
+            "la fin de l'URSS",
+            "la chute de l'URSS",
+            "l'éclatement de l'URSS",
+            "la dislocation de l'URSS",
+            "l'effondrement de l'URSS"
+          ],
           "wrong": [
             "La mort de Staline",
             "La réunification du Vietnam",
@@ -440,7 +477,7 @@
           "wrong": [
             "Le mur de Berlin s'effondre",
             "L'euro entre en circulation",
-            "La guerre du Golfe commence"
+            "La guerre du Golfe commence dans le désert"
           ],
           "explanation": "Commis par Al-Qaida, ils font près de 3 000 morts et ouvrent une période de lutte contre le terrorisme."
         }
@@ -455,6 +492,10 @@
           "type": "classic",
           "question": "Qui dirige le gouvernement provisoire à la Libération, en 1944 ?",
           "answer": "Charles de Gaulle",
+          "accept": [
+            "de Gaulle",
+            "le général de Gaulle"
+          ],
           "wrong": [
             "Philippe Pétain",
             "Jean Moulin",
@@ -466,6 +507,7 @@
           "type": "classic",
           "question": "Quand les Françaises obtiennent-elles le droit de vote ?",
           "answer": "En 1944",
+          "accept": [],
           "wrong": [
             "En 1918",
             "En 1936",
@@ -477,9 +519,12 @@
           "type": "classic",
           "question": "Qu'est-ce qui est créé en 1945 pour protéger les Français face à la maladie et à la vieillesse ?",
           "answer": "La Sécurité sociale",
+          "accept": [
+            "la Sécu"
+          ],
           "wrong": [
             "Les congés payés",
-            "Le RSA",
+            "Le revenu de solidarité active",
             "L'école gratuite"
           ],
           "explanation": "Elle figurait dans le programme du Conseil national de la Résistance. Les congés payés datent de 1936."
@@ -488,6 +533,12 @@
           "type": "classic",
           "question": "Quelle République naît en 1958 ?",
           "answer": "La Ve République",
+          "accept": [
+            "la Ve",
+            "la 5e République",
+            "la 5ème République",
+            "la cinquième République"
+          ],
           "wrong": [
             "La IIIe République",
             "La IVe République",
@@ -513,7 +564,7 @@
           "wrong": [
             "Un coup d'État militaire à Alger",
             "L'élection de François Mitterrand",
-            "L'abolition de la peine de mort"
+            "Un référendum qui approuve la Ve République et sa Constitution"
           ],
           "explanation": "Les jeunes contestent l'autorité et la société de consommation. Des millions de salariés font grève."
         },
@@ -523,7 +574,7 @@
           "answer": "L'interruption volontaire de grossesse",
           "wrong": [
             "Le vote dès 18 ans",
-            "Le mariage pour tous",
+            "Le mariage entre personnes de même sexe",
             "Le divorce"
           ],
           "explanation": "Simone Veil, ministre de la Santé, défend ce texte à l'Assemblée. La majorité à 18 ans date de 1974."
@@ -534,7 +585,7 @@
           "answer": "L'abolition de la peine de mort",
           "wrong": [
             "La semaine de 35 heures",
-            "La création du RMI",
+            "La création du revenu minimum d'insertion",
             "La majorité à 18 ans"
           ],
           "explanation": "Il est alors ministre de la Justice de François Mitterrand, élu en mai 1981."
@@ -546,7 +597,7 @@
           "wrong": [
             "Un gouvernement formé de deux présidents",
             "Une alliance entre deux pays européens",
-            "Une assemblée sans aucune majorité"
+            "Une Assemblée nationale sans aucune majorité claire"
           ],
           "explanation": "La première a lieu en 1986 : François Mitterrand (gauche) et Jacques Chirac (droite)."
         },
@@ -554,6 +605,9 @@
           "type": "classic",
           "question": "Comment appelle-t-on la période de forte croissance de 1945 à 1973 ?",
           "answer": "Les Trente Glorieuses",
+          "accept": [
+            "les 30 Glorieuses"
+          ],
           "wrong": [
             "La Belle Époque",
             "Les Années folles",
@@ -567,7 +621,7 @@
           "answer": "Autant de candidates que de candidats aux élections",
           "wrong": [
             "Le même nombre de partis dans chaque ville",
-            "Le même salaire pour tous les métiers",
+            "Le même salaire pour les femmes et les hommes à poste égal",
             "Autant de jeunes que d'adultes à l'Assemblée"
           ],
           "explanation": "Elle favorise l'égal accès des femmes et des hommes aux mandats électoraux."

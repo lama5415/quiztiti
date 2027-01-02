@@ -11,6 +11,7 @@
           "type": "classic",
           "question": "Complète : « I ___ eleven years old. »",
           "answer": "am",
+          "accept": [],
           "wrong": [
             "have",
             "has",
@@ -22,6 +23,7 @@
           "type": "classic",
           "question": "Complète : « They ___ my friends. »",
           "answer": "are",
+          "accept": [],
           "wrong": [
             "is",
             "am",
@@ -33,6 +35,9 @@
           "type": "classic",
           "question": "Complète : « She ___ two brothers. »",
           "answer": "has got",
+          "accept": [
+            "has"
+          ],
           "wrong": [
             "have got",
             "is got",
@@ -44,6 +49,7 @@
           "type": "classic",
           "question": "Complète : « He ___ football every Saturday. »",
           "answer": "plays",
+          "accept": [],
           "wrong": [
             "play",
             "playing",
@@ -55,6 +61,9 @@
           "type": "classic",
           "question": "Comment dit-on « Il n'aime pas le lait » en anglais ?",
           "answer": "He doesn't like milk",
+          "accept": [
+            "he does not like milk"
+          ],
           "wrong": [
             "He don't like milk",
             "He not likes milk",
@@ -66,6 +75,7 @@
           "type": "classic",
           "question": "Comment demande-t-on « Aimes-tu les chiens ? » en anglais ?",
           "answer": "Do you like dogs?",
+          "accept": [],
           "wrong": [
             "Like you dogs?",
             "Are you like dogs?",
@@ -88,6 +98,7 @@
           "type": "classic",
           "question": "Quel est le pluriel de « child » (un enfant) ?",
           "answer": "Children",
+          "accept": [],
           "wrong": [
             "Childs",
             "Childrens",
@@ -99,6 +110,7 @@
           "type": "classic",
           "question": "Complète : « I eat ___ apple every day. »",
           "answer": "an",
+          "accept": [],
           "wrong": [
             "a",
             "am",
@@ -110,6 +122,7 @@
           "type": "classic",
           "question": "Comment dit-on « un chat noir » en anglais ?",
           "answer": "A black cat",
+          "accept": [],
           "wrong": [
             "A cat black",
             "A blacks cat",
@@ -121,6 +134,7 @@
           "type": "classic",
           "question": "Comment dit-on « le chien de Tom » en anglais ?",
           "answer": "Tom's dog",
+          "accept": [],
           "wrong": [
             "Toms dog",
             "The dog's Tom",
@@ -132,6 +146,9 @@
           "type": "classic",
           "question": "Sam a un vélo. Comment dit-on « son vélo » en anglais ?",
           "answer": "His bike",
+          "accept": [
+            "his bicycle"
+          ],
           "wrong": [
             "Her bike",
             "Its bike",
@@ -165,6 +182,11 @@
           "type": "classic",
           "question": "Complète : « Look! It ___ . Take your umbrella. »",
           "answer": "is raining",
+          "accept": [
+            "'s raining",
+            "it's raining",
+            "it is raining"
+          ],
           "wrong": [
             "rains",
             "raining",
@@ -176,6 +198,7 @@
           "type": "classic",
           "question": "Complète : « ___ are two cats in the garden. »",
           "answer": "There",
+          "accept": [],
           "wrong": [
             "It",
             "This",

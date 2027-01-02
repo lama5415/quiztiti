@@ -211,9 +211,10 @@
   }
 
   // Applique le résultat d'une révision : réussite → boîte suivante ; échec → boîte 1.
-  function applyLeitner(card, known) {
+  // helped : réussie avec un coup de pouce, la fiche reste dans sa boîte.
+  function applyLeitner(card, known, helped) {
     if (!card.srs) card.srs = { box: 1, due: todayStr() };
-    card.srs.box = known ? Math.min(card.srs.box + 1, LEITNER_MAX_BOX) : 1;
+    card.srs.box = !known ? 1 : helped ? card.srs.box : Math.min(card.srs.box + 1, LEITNER_MAX_BOX);
     card.srs.due = addDays(todayStr(), LEITNER_DAYS[card.srs.box]);
     card.srs.n = (card.srs.n || 0) + 1; // nombre de révisions : 0 = fiche jamais vue
   }
@@ -646,6 +647,8 @@
           if (wrong.length) card.wrong = wrong;
           if (typeof c.hint === "string" && c.hint.trim()) card.hint = c.hint.trim();
           if (typeof c.explanation === "string" && c.explanation.trim()) card.explanation = c.explanation.trim();
+          // Autres façons d'écrire la réponse : la fiche peut se taper (voir saisie.js).
+          if (Array.isArray(c.accept)) card.accept = c.accept.map(function (a) { return String(a).trim(); }).filter(Boolean);
           if (typeof c.sig === "string") card.sig = c.sig; // voir cardSig
           // Conserve la progression Leitner si le fichier importé en contient.
           if (c.srs && typeof c.srs === "object" &&
@@ -996,6 +999,7 @@
 
     if (cardId) {
       var card = findCard(deck, cardId);
+      if (card.accept && card.answer !== data.answer) delete card.accept; // ces variantes étaient celles de l'ancienne réponse
       Object.assign(card, data);
       toast("Fiche modifiée.");
     } else {
@@ -2831,7 +2835,7 @@
 
   // Remplace le contenu d'une fiche sans toucher à sa progression.
   function copyCard(old, card) {
-    ["question", "answer", "wrong", "hint", "explanation", "sig"].forEach(function (k) {
+    ["question", "answer", "accept", "wrong", "hint", "explanation", "sig"].forEach(function (k) {
       if (card[k] === undefined) delete old[k]; else old[k] = card[k];
     });
   }
@@ -2845,7 +2849,9 @@
   var bundledAsked = {}; // jour où chaque fichier a été demandé
 
   function cardSig(card) {
-    var text = JSON.stringify([card.question, card.answer, card.wrong || [], card.hint || "", card.explanation || ""]), h = 5381;
+    var parts = [card.question, card.answer, card.wrong || [], card.hint || "", card.explanation || ""];
+    if (card.accept) parts.push(card.accept); // seulement s'il y en a : les empreintes d'avant restent valables
+    var text = JSON.stringify(parts), h = 5381;
     for (var i = 0; i < text.length; i++) h = (h * 33 ^ text.charCodeAt(i)) >>> 0;
     return h.toString(36);
   }
@@ -3194,7 +3200,7 @@
         html += '<div class="subject-line"><span>' + esc(s.name) + '</span>' + masteryBar(st) +
           '<span class="counter">' + st.known + " sur " + st.total + '</span></div>';
       });
-      html += '<p class="hint">Une fiche est sue quand tu l\'as réussie deux fois, à quelques jours d\'écart. La partie pâle de la barre montre les fiches commencées.</p></section>';
+      html += '<p class="hint">Une fiche est sue quand tu l\'as réussie deux fois sans aide, à quelques jours d\'écart. Après, certaines reviennent sans les choix : à toi d\'écrire. La partie pâle de la barre montre les fiches commencées.</p></section>';
     } else {
       html += '<section class="card"><h2>Tes paquets</h2><p>La séance du jour pioche dans tous tes paquets de fiches.</p>' +
         '<div class="row mt"><button class="btn" onclick="App.openDecks()">Voir mes fiches</button>' +
@@ -3480,10 +3486,16 @@
   function openDaily() {
     var s = session;
     if (s.index >= s.items.length) { renderDailyEnd(); return; }
-    var card = s.items[s.index].card;
+    var item = s.items[s.index], card = item.card;
     s.choices = isQuizCard(card) ? shuffle([card.answer].concat(shuffle(card.wrong).slice(0, 3))) : null;
     s.picked = null;
     s.revealed = false;
+    // Sans filet : une fiche déjà sue s'écrit, sans les choix. Ratée, elle se retente de la même façon.
+    s.typed = window.canType(card) && (item.retry ? item.typed : isKnown(card));
+    s.dare = s.typed ? pickLine(currentTheme().lines.dare) : "";
+    s.guess = "";
+    s.nudge = ""; // « presque » : une deuxième chance, une seule
+    s.helped = false; // un indice ou les choix : la fiche ne montera pas de boîte
     s.good = null; // null tant qu'on n'a pas répondu
     renderDaily();
   }
@@ -3514,7 +3526,7 @@
     view = "daily";
     var s = session, item = s.items[s.index], card = item.card, answered = s.good !== null;
     var deck = findDeck(item.deckId), at = chapterOf(deck);
-    var label = item.retry ? "On la retente" : (item.aside ? "Révision éclair : " : "") + (at ? at.subject.name + ", " + at.chapter.name : deck.name);
+    var label = item.retry ? "On la retente" : (s.typed ? "Sans filet : " : item.aside ? "Révision éclair : " : "") + (at ? at.subject.name + ", " + at.chapter.name : deck.name);
 
     var html = '<div class="session"><div class="session-top">' +
       '<button class="close-btn" aria-label="Quitter la séance" onclick="App.back()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5L19 19M19 5L5 19"/></svg></button>' +
@@ -3522,7 +3534,9 @@
       '<span class="counter">' + (s.index + 1) + " sur " + s.items.length + '</span></div>' +
       '<p class="session-label">' + esc(label) + '</p><h1 class="session-question">' + escFr(card.question) + '</h1>';
 
-    if (s.choices) {
+    if (s.typed) {
+      html += answered ? answersHtml((s.good || !s.guess ? [] : [s.guess]).concat(card.answer), 0, card.answer, "") : typedHtml(card);
+    } else if (s.choices) {
       html += answersHtml(s.choices, s.picked, answered ? card.answer : null, "answerDaily");
     } else if (s.revealed) {
       html += '<div class="flip-answer">' + escFr(card.answer) + '</div>';
@@ -3533,8 +3547,11 @@
         (s.good ? drawTalker(host(), "proud") : drawTalker("chouquette", "happy")) +
         '<strong>' + esc(s.line) + '</strong></div>' +
         (card.explanation ? '<p>' + escFr(card.explanation) + '</p>' : '') +
-        helpHtml(card, s.good ? card.answer : s.choices ? s.choices[s.picked] : null) +
+        (s.good && s.helped && item.counts ? '<p>Avec un coup de pouce : on la revoit ' + humanDelay(todayStr(), card.srs.due) + ', pour voir si tu la sais sans.</p>' : '') +
+        helpHtml(card, s.good ? card.answer : s.typed ? s.guess || null : s.choices ? s.choices[s.picked] : null) +
         '<button class="big-btn blue" id="daily-next" onclick="App.nextDaily()">' + (s.index + 1 < s.items.length ? "Continuer" : "Terminer la séance") + '</button></div>';
+    } else if (s.typed) {
+      html += typedFootHtml(card);
     } else if (!s.choices) {
       html += '<div class="session-foot">' + (s.revealed
         ? '<button class="btn danger" onclick="App.gradeDaily(false)">Je ne savais pas</button><button class="btn success" onclick="App.gradeDaily(true)">Je savais</button>'
@@ -3548,10 +3565,54 @@
     var next = document.getElementById("daily-next");
     if (next) { next.focus({ preventScroll: true }); if (answered) next.scrollIntoView({ block: "nearest" }); }
     else window.scrollTo(0, 0);
+    var input = document.getElementById("typed");
+    if (input) { input.focus({ preventScroll: true }); input.setSelectionRange(s.guess.length, s.guess.length); }
+  }
+
+  // Le champ à remplir ou, si l'appli ne sait pas juger la réponse, les deux à comparer.
+  function typedHtml(card) {
+    var s = session;
+    if (s.revealed) {
+      return '<div class="compare"><p><small>Ta réponse</small>' + escFr(s.guess) + '</p><p><small>La réponse attendue</small>' + escFr(card.answer) + '</p></div>' +
+        '<p class="compare-ask">Est-ce que ça veut dire la même chose ?</p>';
+    }
+    // Pas de correcteur : il soufflerait la réponse.
+    return '<form class="typed" onsubmit="App.submitDaily();return false"><div class="dare">' + drawTalker(host(), "happy") + '<span>' + esc(s.dare) + '</span></div>' +
+      '<div class="guess-row"><input type="text" id="typed" aria-label="Ta réponse" aria-describedby="typed-note" placeholder="Écris ta réponse" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" value="' + esc(s.guess) + '">' +
+      '<button class="btn primary">Valider</button></div>' +
+      '<p class="typed-note' + (s.nudge ? ' nudge' : '') + '" id="typed-note" role="status">' + (s.nudge ? escFr(s.nudge) : "Majuscules et accents ne comptent pas.") + '</p></form>';
+  }
+
+  function typedFootHtml(card) {
+    var hint = card.hint && session.hintShown === session.index;
+    return '<div class="session-foot">' + (session.revealed
+      ? '<button class="btn danger" onclick="App.gradeDaily(false)">Non, pas vraiment</button><button class="btn success" onclick="App.gradeDaily(true)">Oui, c\'est pareil</button>'
+      : (hint ? '<p class="quiz-hint">' + escFr(card.hint) + '</p>' : card.hint ? '<button class="btn" onclick="App.showDailyHint()">Un indice ?</button>' : '') +
+        (session.choices ? '<button class="btn" onclick="App.showDailyChoices()">Voir les choix</button>' : '<button class="btn" onclick="App.gradeDaily(false)">Je ne sais pas</button>')) + '</div>';
+  }
+
+  function submitDaily() {
+    var s = session, input = document.getElementById("typed");
+    s.guess = input.value.trim();
+    if (!s.guess) { input.focus(); return; }
+    var found = window.checkTyped(s.items[s.index].card, s.guess);
+    if (found === "good" || found === "bad") { gradeDaily(found === "good"); return; }
+    if (found !== "maybe" && !s.nudge) s.nudge = found === "near" ? "Presque ! Il y a une ou deux lettres à changer." : s.guess + " quoi ? Il manque quelque chose.";
+    else s.revealed = true;
+    renderDaily();
+  }
+
+  function showDailyChoices() {
+    session.typed = false;
+    session.helped = true;
+    renderDaily();
   }
 
   function showDailyHint() {
+    var input = document.getElementById("typed");
+    if (input) session.guess = input.value;
     session.hintShown = session.index;
+    session.helped = true;
     renderDaily();
   }
 
@@ -3574,13 +3635,14 @@
     if (item.retry) {
       s.line = good ? pickLine(["Et voilà, rattrapée.", "Tu vois, ça rentre."]) : "Elle est coriace. On la revoit demain.";
     } else {
-      s.line = good ? pickLine(currentTheme().lines.good) : pickLine(currentTheme().lines.bad);
+      var lines = currentTheme().lines;
+      s.line = pickLine(!good ? lines.bad : s.typed && !s.helped ? lines.dared : lines.good);
       var knew = isKnown(card);
       // Une fiche réussie en avance ne monte pas de boîte : il faut un vrai délai.
-      if (!good || item.counts) applyLeitner(card, good);
+      if (!good || item.counts) applyLeitner(card, good, s.helped);
       if (!knew && isKnown(card)) s.learned++;
       if (good) s.score++;
-      else { s.missed++; s.items.push({ card: card, deckId: item.deckId, retry: true }); }
+      else { s.missed++; s.items.push({ card: card, deckId: item.deckId, retry: true, typed: s.typed }); }
       save();
       s.won = countAnswer() || s.won;
       // Validée dès la dernière question prévue, avant les fiches à retenter.
@@ -4737,6 +4799,8 @@
     revealDaily: revealDaily,
     gradeDaily: gradeDaily,
     showDailyHint: showDailyHint,
+    showDailyChoices: showDailyChoices,
+    submitDaily: submitDaily,
     nextDaily: nextDaily,
     openExam: renderExamIntro,
     startExam: startExam,

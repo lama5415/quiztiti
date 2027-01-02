@@ -43,6 +43,10 @@
           "type": "classic",
           "question": "Quel est le comparatif de supériorité de « bon » ? Et de « mauvais » ?",
           "answer": "Meilleur ; pire",
+          "accept": [
+            "meilleur et pire",
+            "meilleur et plus mauvais"
+          ],
           "wrong": [
             "Plus bon ; plus pire",
             "Mieux ; moins bon",
@@ -207,6 +211,11 @@
           "type": "classic",
           "question": "Futur de « appeler » et « jeter » à la 1re personne ?",
           "answer": "J'appellerai, je jetterai",
+          "accept": [
+            "j'appellerai et je jetterai",
+            "appellerai, jetterai",
+            "appellerai et jetterai"
+          ],
           "wrong": [
             "J'appelerai, je jeterai",
             "J'appèlerai, je jèterai",
@@ -278,6 +287,7 @@
           "type": "classic",
           "question": "Quel est le participe passé de : vivre, naître, courir, offrir ?",
           "answer": "Vécu, né, couru, offert",
+          "accept": [],
           "wrong": [
             "Vivu, naît, couri, offri",
             "Vécu, naqui, couru, offri",
@@ -372,6 +382,9 @@
           "type": "classic",
           "question": "Comment s'accorde le participe passé avec l'auxiliaire être ?",
           "answer": "Avec le sujet",
+          "accept": [
+            "le sujet"
+          ],
           "wrong": [
             "Avec le COD placé après",
             "Il ne s'accorde jamais",
@@ -525,7 +538,7 @@
           "wrong": [
             "Prêter un comportement animal à une personne",
             "Comparer deux personnes avec « comme »",
-            "Décrire une personne en détail"
+            "Décrire une personne en détail, de la tête aux pieds"
           ],
           "explanation": "« Les vagues murmuraient », « la vieille maison nous observait »."
         },

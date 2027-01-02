@@ -22,6 +22,7 @@
           "type": "classic",
           "question": "Écris en chiffres : « trois mille quarante-deux »",
           "answer": "3 042",
+          "accept": [],
           "wrong": [
             "342",
             "3 402",
@@ -110,6 +111,7 @@
           "type": "classic",
           "question": "Arrondis 3,678 au dixième près.",
           "answer": "3,7",
+          "accept": [],
           "wrong": [
             "3,6",
             "3,68",
@@ -133,6 +135,7 @@
           "question": "Calcule : 45 × 0,1",
           "since": 26,
           "answer": "4,5",
+          "accept": [],
           "wrong": [
             "450",
             "0,45",
@@ -145,6 +148,7 @@
           "question": "Calcule : 0,3 × 0,2",
           "since": 26,
           "answer": "0,06",
+          "accept": [],
           "wrong": [
             "0,6",
             "6",
@@ -167,6 +171,7 @@
           "type": "classic",
           "question": "Écris 0,35 sous forme de fraction décimale.",
           "answer": "35/100",
+          "accept": [],
           "wrong": [
             "35/10",
             "3/5",
@@ -231,6 +236,9 @@
           "question": "Entre quels nombres entiers se trouve la fraction 7/3 ?",
           "since": 26,
           "answer": "Entre 2 et 3",
+          "accept": [
+            "2 et 3"
+          ],
           "wrong": [
             "Entre 3 et 7",
             "Entre 7 et 8",
@@ -243,6 +251,7 @@
           "question": "Calcule : 2/9 + 5/9",
           "since": 26,
           "answer": "7/9",
+          "accept": [],
           "wrong": [
             "7/18",
             "10/81",
@@ -254,6 +263,7 @@
           "type": "classic",
           "question": "Calcule les 3/4 de 20.",
           "answer": "15",
+          "accept": [],
           "wrong": [
             "5",
             "12",
@@ -266,6 +276,7 @@
           "question": "Calcule : 4 × 2/7",
           "since": 26,
           "answer": "8/7",
+          "accept": [],
           "wrong": [
             "8/28",
             "6/7",
@@ -310,6 +321,7 @@
           "type": "classic",
           "question": "3 croissants coûtent 3,60 €. Combien coûtent 5 croissants ?",
           "answer": "6 €",
+          "accept": [],
           "wrong": [
             "5,60 €",
             "18 €",
@@ -332,6 +344,7 @@
           "type": "classic",
           "question": "Calcule 10 % de 250.",
           "answer": "25",
+          "accept": [],
           "wrong": [
             "2,5",
             "240",
@@ -344,6 +357,7 @@
           "question": "Dans une classe de 25 élèves, 10 viennent à vélo. Quel pourcentage cela fait-il ?",
           "since": 26,
           "answer": "40 %",
+          "accept": [],
           "wrong": [
             "10 %",
             "25 %",
@@ -355,6 +369,10 @@
           "type": "classic",
           "question": "Sur un plan à l'échelle 1/100, que représente 1 cm ?",
           "answer": "1 m en vrai",
+          "accept": [
+            "1 m",
+            "100 cm"
+          ],
           "wrong": [
             "10 cm en vrai",
             "10 m en vrai",
@@ -366,6 +384,7 @@
           "type": "classic",
           "question": "Une recette pour 4 personnes demande 200 g de farine. Combien en faut-il pour 6 personnes ?",
           "answer": "300 g",
+          "accept": [],
           "wrong": [
             "202 g",
             "250 g",
@@ -388,6 +407,7 @@
           "type": "classic",
           "question": "Simplifie la fraction 15/20.",
           "answer": "3/4",
+          "accept": [],
           "wrong": [
             "5/10",
             "3/5",
@@ -473,6 +493,9 @@
           "question": "Combien obtient-on en ajoutant les trois angles d'un triangle ?",
           "since": 26,
           "answer": "180°",
+          "accept": [
+            "180"
+          ],
           "wrong": [
             "90°",
             "360°",
@@ -485,6 +508,9 @@
           "question": "Un triangle a un angle de 90° et un angle de 35°. Combien mesure le troisième ?",
           "since": 26,
           "answer": "55°",
+          "accept": [
+            "55"
+          ],
           "wrong": [
             "125°",
             "145°",
@@ -542,6 +568,9 @@
           "question": "Deux droites se croisent et forment un angle de 40°. Combien mesure l'angle juste en face ?",
           "since": 26,
           "answer": "40°",
+          "accept": [
+            "40"
+          ],
           "wrong": [
             "140°",
             "50°",
@@ -659,6 +688,7 @@
           "type": "classic",
           "question": "Un film commence à 20 h 35 et dure 1 h 50. À quelle heure finit-il ?",
           "answer": "22 h 25",
+          "accept": [],
           "wrong": [
             "21 h 85",
             "22 h 15",
@@ -714,6 +744,9 @@
           "type": "classic",
           "question": "1 m² = combien de dm² ? (Attention au piège !)",
           "answer": "100 dm²",
+          "accept": [
+            "100"
+          ],
           "wrong": [
             "10 dm²",
             "1 000 dm²",
@@ -736,6 +769,11 @@
           "type": "classic",
           "question": "1 litre correspond à quel volume ?",
           "answer": "1 dm³",
+          "accept": [
+            "1 dm cube",
+            "1 décimètre cube",
+            "1 000 cm³"
+          ],
           "wrong": [
             "1 cm³",
             "1 m³",
@@ -747,6 +785,7 @@
           "type": "classic",
           "question": "Convertis 2,5 L en centilitres.",
           "answer": "250 cL",
+          "accept": [],
           "wrong": [
             "25 cL",
             "2 500 cL",
@@ -758,6 +797,7 @@
           "type": "classic",
           "question": "Un rectangle a un périmètre de 20 cm et une largeur de 4 cm. Quelle est sa longueur ?",
           "answer": "6 cm",
+          "accept": [],
           "wrong": [
             "16 cm",
             "12 cm",
@@ -775,6 +815,9 @@
           "type": "classic",
           "question": "Entre quels nombres se trouve toujours une probabilité ?",
           "answer": "Entre 0 et 1",
+          "accept": [
+            "0 et 1"
+          ],
           "wrong": [
             "Entre 1 et 6",
             "Entre 1 et 10",
@@ -786,6 +829,12 @@
           "type": "classic",
           "question": "Tu lances une pièce. Quelle est la probabilité d'obtenir « pile » ?",
           "answer": "1/2",
+          "accept": [
+            "0,5",
+            "50 %",
+            "1 chance sur 2",
+            "une chance sur deux"
+          ],
           "wrong": [
             "1",
             "1/4",
@@ -797,6 +846,14 @@
           "type": "classic",
           "question": "Tu lances un dé à six faces. Quelle est la probabilité d'obtenir un nombre pair ?",
           "answer": "3/6, donc 1/2",
+          "accept": [
+            "1/2",
+            "3/6",
+            "0,5",
+            "50 %",
+            "1 chance sur 2",
+            "3 chances sur 6"
+          ],
           "wrong": [
             "1/6",
             "2/6, donc 1/3",
@@ -808,6 +865,11 @@
           "type": "classic",
           "question": "Un sac contient 3 billes rouges et 2 bleues. Tu en prends une au hasard. Quelle est la probabilité qu'elle soit rouge ?",
           "answer": "3/5",
+          "accept": [
+            "0,6",
+            "60 %",
+            "3 chances sur 5"
+          ],
           "wrong": [
             "3/2",
             "2/5",
@@ -819,6 +881,7 @@
           "type": "classic",
           "question": "Tu as 1 chance sur 4 de gagner. Écris cette probabilité en pourcentage.",
           "answer": "25 %",
+          "accept": [],
           "wrong": [
             "4 %",
             "14 %",
@@ -830,6 +893,12 @@
           "type": "classic",
           "question": "Une pièce tombe cinq fois de suite sur « face ». Au lancer suivant, quelle est la probabilité d'obtenir « pile » ?",
           "answer": "1/2, comme d'habitude",
+          "accept": [
+            "1/2",
+            "0,5",
+            "50 %",
+            "1 chance sur 2"
+          ],
           "wrong": [
             "Plus de 1/2, car « pile » est en retard",
             "Moins de 1/2, car la pièce préfère « face »",
@@ -841,6 +910,7 @@
           "type": "classic",
           "question": "Tu lances une pièce 1 000 fois. Combien de « pile » auras-tu sans doute ?",
           "answer": "Environ 500",
+          "accept": [],
           "wrong": [
             "Exactement 500",
             "Environ 100",
@@ -863,6 +933,7 @@
           "type": "classic",
           "question": "Je pense à un nombre. J'ajoute 5, je multiplie le résultat par 2 et je trouve 18. Quel est ce nombre ?",
           "answer": "4",
+          "accept": [],
           "wrong": [
             "13",
             "14",
@@ -874,6 +945,7 @@
           "type": "classic",
           "question": "Trois paquets identiques et 4 billes font 25 billes en tout. Combien y a-t-il de billes dans un paquet ?",
           "answer": "7",
+          "accept": [],
           "wrong": [
             "21",
             "29",
@@ -885,6 +957,7 @@
           "type": "classic",
           "question": "Un livre et un stylo coûtent 11 € ensemble. Le livre coûte 7 € de plus que le stylo. Combien coûte le stylo ?",
           "answer": "2 €",
+          "accept": [],
           "wrong": [
             "4 €",
             "7 €",
@@ -896,6 +969,7 @@
           "type": "classic",
           "question": "Des carrés en allumettes se suivent en se touchant : 4 allumettes pour 1 carré, 7 pour 2, 10 pour 3. Combien pour 5 carrés ?",
           "answer": "16",
+          "accept": [],
           "wrong": [
             "20",
             "13",
