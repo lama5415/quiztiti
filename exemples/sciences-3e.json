@@ -32,9 +32,9 @@
         {
           "type": "classic",
           "question": "Qu'est-ce qu'un ion ?",
-          "answer": "Un atome qui a gagné ou perdu des électrons",
+          "answer": "Un atome ou un groupe d'atomes qui a gagné ou perdu des électrons",
           "wrong": [
-            "Un atome qui a gagné ou perdu des protons",
+            "Un atome ou un groupe d'atomes qui a gagné ou perdu des protons",
             "Un noyau sans aucun neutron",
             "Une molécule formée de deux atomes"
           ],
@@ -515,7 +515,7 @@
         {
           "type": "classic",
           "question": "Quelle est la différence entre météo et climat ?",
-          "answer": "La météo décrit le temps court, le climat des moyennes sur 30 ans",
+          "answer": "La météo décrit le temps sur quelques jours, le climat des moyennes sur 30 ans",
           "wrong": [
             "La météo décrit le monde, le climat une seule ville",
             "La météo décrit la pluie, le climat la température",
@@ -631,7 +631,8 @@
         },
         {
           "type": "classic",
-          "question": "Que fait « si distance < 10 alors arrêter le moteur » ?",
+          "question": "Comment appelle-t-on « si distance < 10 alors arrêter le moteur » ?",
+          "was": "Que fait « si distance < 10 alors arrêter le moteur » ?",
           "answer": "Une instruction conditionnelle",
           "wrong": [
             "Une boucle infinie",

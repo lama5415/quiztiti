@@ -58,11 +58,11 @@
         {
           "type": "classic",
           "question": "Pourquoi parle-t-on de « guerre totale » ?",
-          "answer": "Car toute la société et toute l'économie sont mobilisées",
+          "answer": "Parce que toute la société et toute l'économie sont mobilisées",
           "wrong": [
-            "Car tous les pays du monde sans exception y participent",
-            "Car toutes les villes et tous les villages sont détruits",
-            "Car tous les combats se déroulent sans aucune trêve"
+            "Parce que tous les pays du monde sans exception y participent",
+            "Parce que toutes les villes et tous les villages sont détruits",
+            "Parce que tous les combats se déroulent sans aucune trêve"
           ],
           "hint": "Pense aux usines, aux emprunts et aux affiches.",
           "explanation": "Les États mobilisent les soldats, mais aussi les civils, les usines, l'argent (emprunts) et les esprits (propagande, censure). L'arrière participe donc à l'effort de guerre."
@@ -238,9 +238,9 @@
           "question": "Qu'est-ce que le génocide des Juifs (la Shoah) ?",
           "answer": "L'extermination organisée d'environ 6 millions de Juifs d'Europe",
           "wrong": [
-            "Le départ forcé d'environ 6 millions de Juifs vers l'Amérique du Nord",
-            "La mort accidentelle de civils juifs dans les bombardements",
-            "L'envoi temporaire des Juifs d'Europe dans des usines allemandes"
+            "L'exclusion des Juifs allemands de la citoyenneté en 1935",
+            "Les violences contre les Juifs d'Allemagne en novembre 1938",
+            "L'extermination des Arméniens de l'Empire ottoman à partir de 1915"
           ],
           "explanation": "Les nazis assassinent près de 6 millions de Juifs : ghettos, fusillades de masse par les Einsatzgruppen à l'Est, puis centres de mise à mort comme Auschwitz-Birkenau ou Treblinka. Les Tsiganes sont aussi victimes d'un génocide."
         },
