@@ -413,15 +413,15 @@ textarea { resize: vertical; min-height: 70px; }
 .quiz-hint { background: var(--amber-soft); border-radius: 14px; padding: 10px 14px; margin: 16px 0 0; }
 .card .feedback + .explanation { margin-top: 6px; }
 
-/* ---------- Kahoot ---------- */
+/* ---------- Titi-tac ---------- */
 
-.kahoot-clock { display: flex; align-items: center; gap: 14px; margin-top: 12px; }
-.kahoot-clock .progress-track { flex: 1; margin: 0; }
-#kahoot-time { font-size: 1.5rem; font-weight: 700; min-width: 2ch; text-align: right; font-variant-numeric: tabular-nums; }
-.kahoot-bar { height: 100%; width: 100%; border-radius: 999px; background: var(--accent); }
+.tac-clock { display: flex; align-items: center; gap: 14px; margin-top: 12px; }
+.tac-clock .progress-track { flex: 1; margin: 0; }
+#tac-time { font-size: 1.5rem; font-weight: 700; min-width: 2ch; text-align: right; font-variant-numeric: tabular-nums; }
+.tac-bar { height: 100%; width: 100%; border-radius: 999px; background: var(--accent); }
 
-.kahoot-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
-.kahoot-choice {
+.tac-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
+.tac-choice {
   display: flex;
   align-items: center;
   gap: 12px;
@@ -439,17 +439,19 @@ textarea { resize: vertical; min-height: 70px; }
   cursor: pointer;
 }
 @media (hover: hover) {
-  .kahoot-choice:hover:enabled { filter: brightness(.95); }
+  .tac-choice:hover:enabled { filter: brightness(.95); }
 }
-.kahoot-choice:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }
-.kahoot-choice:disabled { cursor: default; }
-.kahoot-choice small { margin-left: auto; flex-shrink: 0; font-size: .82rem; }
-.kahoot-choice.dim { opacity: .4; }
-.kahoot-choice.dim.mine { opacity: .7; }
-/* Les quatre couleurs des jeux de soirée (games/style.css). */
-.k0 { background: #ff8371; }
+.tac-choice:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }
+.tac-choice:disabled { cursor: default; }
+.tac-choice small { margin-left: auto; flex-shrink: 0; font-size: .82rem; }
+.tac-choice.dim { opacity: .4; }
+.tac-choice.dim.mine { opacity: .7; }
+.tac-tile { flex-shrink: 0; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: #fff; }
+.tac-tile svg { display: block; width: 32px; height: 32px; }
+/* Les quatre couleurs des jeux de soirée (games/style.css) : banane, casquette, réverbère, plume. */
+.k0 { background: var(--lamp); }
 .k1 { background: #7cc7ff; }
-.k2 { background: var(--lamp); }
+.k2 { background: #ff8371; }
 .k3 { background: #3ecf8e; }
 
 .multi-code { font-size: 3rem; font-weight: 800; letter-spacing: .15em; margin-right: -.15em; color: var(--accent); }
@@ -458,8 +460,8 @@ textarea { resize: vertical; min-height: 70px; }
 .board-me { font-weight: 700; color: var(--accent); }
 
 @media (max-width: 560px) {
-  .kahoot-grid { grid-template-columns: 1fr; }
-  .kahoot-choice { min-height: 60px; }
+  .tac-grid { grid-template-columns: 1fr; }
+  .tac-choice { min-height: 60px; }
 }
 
 /* ---------- Riddle ---------- */

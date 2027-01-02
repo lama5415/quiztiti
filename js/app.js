@@ -683,7 +683,7 @@
       '<div><h1>Mes fiches</h1><p class="subtitle">Elles sont rangées par paquets. Ouvre un paquet pour réviser ou jouer.</p></div>' +
       '<div class="row">' +
       '<button class="btn primary" onclick="App.newDeck()">+ Nouveau paquet</button>' +
-      '<button class="btn" onclick="App.showJoin()">🎮 Rejoindre un Kahoot</button>' +
+      '<button class="btn" onclick="App.showJoin()">🎮 Rejoindre un Titi-tac</button>' +
       '<button class="btn" onclick="App.askImport()">📥 Importer</button>' +
       '<button class="btn" onclick="App.exportAll()">📤 Tout exporter</button>' +
       '</div></div>';
@@ -845,17 +845,18 @@
 
     // Réviser ou jouer : seulement ce qui marche avec les fiches du paquet, le plus utile en premier.
     var nQuiz = quizCards(deck).length;
-    var nKahoot = Math.min(kahootCards(deck).length, KAHOOT_MAX);
+    var nTac = Math.min(titiTacCards(deck).length, TITITAC_MAX);
     var plays = [];
     if (leitner && due) plays.push(["startStudy", "🎓 Réviser (" + due + ")"]);
     if (leitner && classics.length > due) plays.push(["studyAhead", due ? "⏩ Tout réviser (" + classics.length + ")" : "⏩ Réviser en avance (" + classics.length + ")"]);
     if (!leitner && classics.length) plays.push(["startStudy", "🎓 Réviser (" + classics.length + ")"]);
     if (nQuiz) plays.push(["startQuiz", "🎯 Quiz (" + nQuiz + ")"]);
     if (riddles.length) plays.push(["startRiddles", "🕵️ Énigmes (" + riddles.length + ")"]);
-    if (nKahoot) plays.push(["startKahoot", "🎮 Kahoot en solo"], ["hostKahoot", "👥 Kahoot à plusieurs"]);
+    if (nTac) plays.push(["startTitiTac", "🎮 Titi-tac en solo"], ["hostTitiTac", "👥 Titi-tac à plusieurs"]);
     if (plays.length) html += '<div class="row mt">' + plays.map(function (play, i) {
       return '<button class="btn' + (i ? '' : ' primary') + '" onclick="App.' + play[0] + '(\'' + deck.id + '\')">' + play[1] + '</button>';
     }).join("") + '</div>';
+    if (nTac) html += '<p class="hint">Titi-tac, c\'est le quiz contre la montre : plus tu réponds vite, plus tu marques de points.</p>';
     if (classics.length && !nQuiz) html += '<p class="hint">Pour débloquer le quiz, ajoute des mauvaises réponses à tes fiches.</p>';
 
     // Récapitulatif Leitner : répartition des fiches dans les boîtes.
@@ -1305,14 +1306,23 @@
     beginQuiz(findDeck(session.deckId), shuffle(session.missed));
   }
 
-  /* ---------------- Mode Kahoot (quiz chronométré) ---------------- */
+  /* ---------------- Titi-tac (quiz chronométré) ---------------- */
 
-  var KAHOOT_MAX = 20; // questions par partie, tirées au hasard
-  var KAHOOT_SHAPES = ["▲", "◆", "●", "■"];
+  var TITITAC_MAX = 20; // questions par partie, tirées au hasard
+
+  // Un dessin par réponse, dans l'ordre des couleurs .k0 à .k3 : la banane, la casquette
+  // de Titi, le réverbère et la plume de Chouquette. En groupe, on peut dire « la banane ! ».
+  function tileSvg(i) {
+    return i === 0 ? bananaSvg() : '<svg viewBox="0 0 40 40" aria-hidden="true">' + [
+      '<path d="M5 24C2 12 11 6 21 6C31 6 38 13 35 24C26 20 14 20 5 24Z" fill="#6d62ff"/><path d="M21 6C18 10 16 15 16 20M21 6C25 10 26 15 26 20" stroke="#4a3fd6" stroke-width="1.5" fill="none"/><circle cx="21" cy="6" r="2.2" fill="#4a3fd6"/><path d="M3 26C10 19 30 19 37 26C38 31 29 27 20 27C11 27 2 31 3 26Z" fill="#332b9e"/>',
+      '<path d="M20 23V36M13 36H27" stroke="#1b1650" stroke-width="3.5" stroke-linecap="round"/><path d="M12 11H28L25 25H15Z" fill="#ffc93c" stroke="#1b1650" stroke-width="2" stroke-linejoin="round"/><path d="M10 11L20 3L30 11Z" fill="#1b1650" stroke="#1b1650" stroke-width="2" stroke-linejoin="round"/>',
+      '<path d="M11 31C7 17 17 6 34 4C35 11 33 16 30 19L25 19L28 22C24 28 18 31 11 31Z" fill="#c98a4b"/><path d="M5 37C10 27 17 18 27 11" stroke="#7a4a1e" stroke-width="2.2" stroke-linecap="round" fill="none"/>'
+    ][i - 1] + '</svg>';
+  }
 
   // Mauvaises réponses d'une fiche : les siennes si elle en a, sinon les réponses
   // d'autres fiches du même type, en privilégiant celles de longueur proche.
-  function kahootWrong(deck, card) {
+  function titiTacWrong(deck, card) {
     if (card.type === "classic" && Array.isArray(card.wrong) && card.wrong.length) {
       return shuffle(card.wrong).slice(0, 3);
     }
@@ -1331,73 +1341,73 @@
   }
 
   // Toutes les fiches (énigmes comprises) pour lesquelles on peut proposer un choix.
-  function kahootCards(deck) {
-    return deck.cards.filter(function (c) { return kahootWrong(deck, c).length > 0; });
+  function titiTacCards(deck) {
+    return deck.cards.filter(function (c) { return titiTacWrong(deck, c).length > 0; });
   }
 
-  function kahootQuestion(card) {
+  function titiTacQuestion(card) {
     return card.type === "riddle"
       ? "Qui suis-je ?\n" + card.clues.slice(0, 3).map(function (c) { return "• " + c; }).join("\n")
       : card.question;
   }
 
   // Choix mélangés et temps accordé pour une question.
-  function kahootRound(deck, card) {
-    var choices = shuffle([card.answer].concat(kahootWrong(deck, card)));
+  function titiTacRound(deck, card) {
+    var choices = shuffle([card.answer].concat(titiTacWrong(deck, card)));
     // 20 s, davantage s'il y a beaucoup à lire (60 s au plus).
-    var chars = kahootQuestion(card).length + choices.join("").length;
+    var chars = titiTacQuestion(card).length + choices.join("").length;
     return { choices: choices, limit: Math.min(20 + Math.round(Math.max(chars - 160, 0) / 20), 60) * 1000 };
   }
 
   // 1000 points pour une réponse immédiate, 500 à la dernière seconde,
   // plus 100 par bonne réponse d'affilée (500 au plus).
-  function kahootGain(left, limit, streak) {
+  function titiTacGain(left, limit, streak) {
     return Math.round(500 + 500 * left / limit) + Math.min(streak - 1, 5) * 100;
   }
 
-  function startKahoot(deckId) {
+  function startTitiTac(deckId) {
     var deck = findDeck(deckId);
     if (!deck) return;
-    var pool = shuffle(kahootCards(deck)).slice(0, KAHOOT_MAX);
+    var pool = shuffle(titiTacCards(deck)).slice(0, TITITAC_MAX);
     if (!pool.length) return;
     // Pur entraînement, comme le quiz : les boîtes Leitner ne bougent pas.
     session = {
-      mode: "kahoot", deckId: deckId, cards: pool, index: 0,
+      mode: "titi-tac", deckId: deckId, cards: pool, index: 0,
       points: 0, streak: 0, bestStreak: 0, score: 0, missed: []
     };
-    openKahootQuestion();
+    openTitiTacQuestion();
   }
 
-  function openKahootQuestion() {
+  function openTitiTacQuestion() {
     var s = session;
-    if (s.index >= s.cards.length) { renderKahootSummary(); return; }
+    if (s.index >= s.cards.length) { renderTitiTacSummary(); return; }
     var card = s.cards[s.index];
-    var round = kahootRound(findDeck(s.deckId), card);
+    var round = titiTacRound(findDeck(s.deckId), card);
     s.choices = round.choices;
     s.limit = round.limit;
     s.answered = false;
     s.picked = null;
     s.deadline = Date.now() + s.limit;
-    renderKahoot();
-    updateKahootTimer(s.limit, s.limit);
+    renderTitiTac();
+    updateTitiTacTimer(s.limit, s.limit);
 
     clearInterval(s.timer);
     s.timer = setInterval(function () {
       // Partie quittée ou question déjà répondue : le chrono s'arrête.
-      if (session !== s || view !== "kahoot" || s.answered) { clearInterval(s.timer); return; }
+      if (session !== s || view !== "titi-tac" || s.answered) { clearInterval(s.timer); return; }
       var left = s.deadline - Date.now();
-      if (left <= 0) { answerKahoot(null); return; }
-      updateKahootTimer(left, s.limit);
+      if (left <= 0) { answerTitiTac(null); return; }
+      updateTitiTacTimer(left, s.limit);
     }, 100);
   }
 
-  function updateKahootTimer(left, limit) {
-    document.getElementById("kahoot-time").textContent = Math.ceil(left / 1000);
-    document.getElementById("kahoot-bar").style.width = (left / limit * 100) + "%";
+  function updateTitiTacTimer(left, limit) {
+    document.getElementById("tac-time").textContent = Math.ceil(left / 1000);
+    document.getElementById("tac-bar").style.width = (left / limit * 100) + "%";
   }
 
   // i = indice du choix cliqué, ou null si le temps est écoulé.
-  function answerKahoot(i) {
+  function answerTitiTac(i) {
     var s = session;
     if (s.answered) return;
     var card = s.cards[s.index];
@@ -1411,28 +1421,28 @@
       s.score++;
       s.streak++;
       s.bestStreak = Math.max(s.bestStreak, s.streak);
-      s.gain = kahootGain(left, s.limit, s.streak);
+      s.gain = titiTacGain(left, s.limit, s.streak);
       s.points += s.gain;
     } else {
       s.streak = 0;
       s.missed.push(card);
     }
     if (i !== null) countAnswer();
-    renderKahoot();
+    renderTitiTac();
   }
 
-  function nextKahoot() {
+  function nextTitiTac() {
     if (!session.answered) return;
     session.index++;
-    openKahootQuestion();
+    openTitiTacQuestion();
   }
 
-  function kahootClockHtml() {
-    return '<div class="kahoot-clock"><span id="kahoot-time"></span>' +
-      '<div class="progress-track"><div class="kahoot-bar" id="kahoot-bar"></div></div></div>';
+  function titiTacClockHtml() {
+    return '<div class="tac-clock"><span id="tac-time"></span>' +
+      '<div class="progress-track"><div class="tac-bar" id="tac-bar"></div></div></div>';
   }
 
-  function kahootFeedbackHtml(gain, streak, picked) {
+  function titiTacFeedbackHtml(gain, streak, picked) {
     return '<div class="feedback ' + (gain > 0 ? "good" : "bad") + '">' +
       (gain > 0
         ? "🎉 +" + gain + " points" + (streak > 1 ? " — 🔥 série de " + streak : "")
@@ -1441,8 +1451,8 @@
 
   // o.correct : indice de la bonne réponse, une fois révélée.
   // o.waiting : réponse donnée, résultat pas encore connu.
-  function kahootGridHtml(choices, o) {
-    var html = '<div class="kahoot-grid">';
+  function titiTacGridHtml(choices, o) {
+    var html = '<div class="tac-grid">';
     choices.slice(0, 4).forEach(function (choice, i) {
       var cls = "", tag = "";
       if (o.correct !== undefined) {
@@ -1452,14 +1462,14 @@
       } else if (o.waiting && i !== o.picked) {
         cls = " dim";
       }
-      html += '<button class="kahoot-choice k' + i + cls + '" onclick="App.' + o.handler + '(' + i + ')"' +
-        (o.disabled ? " disabled" : "") + '><span aria-hidden="true">' + KAHOOT_SHAPES[i] + '</span><span>' + escFr(choice) + '</span>' + (tag ? '<small>' + tag + '</small>' : '') + '</button>';
+      html += '<button class="tac-choice k' + i + cls + '" onclick="App.' + o.handler + '(' + i + ')"' +
+        (o.disabled ? " disabled" : "") + '><span class="tac-tile">' + tileSvg(i) + '</span><span>' + escFr(choice) + '</span>' + (tag ? '<small>' + tag + '</small>' : '') + '</button>';
     });
     return html + '</div>';
   }
 
-  function renderKahoot() {
-    view = "kahoot";
+  function renderTitiTac() {
+    view = "titi-tac";
     var s = session;
     var card = s.cards[s.index];
 
@@ -1467,28 +1477,28 @@
       '<div class="row spread">' +
       '<button class="btn ghost small" onclick="App.openDeck(\'' + s.deckId + '\')">✕ Quitter</button>' +
       '<span class="counter">Question ' + (s.index + 1) + ' / ' + s.cards.length + ' — ' + plural(s.points, "point") + '</span></div>';
-    if (!s.answered) html += kahootClockHtml();
-    html += '<div class="card mt"><div class="quiz-question">' + escFr(kahootQuestion(card)) + '</div></div>';
+    if (!s.answered) html += titiTacClockHtml();
+    html += '<div class="card mt"><div class="quiz-question">' + escFr(titiTacQuestion(card)) + '</div></div>';
 
-    if (s.answered) html += kahootFeedbackHtml(s.gain, s.streak, s.picked);
-    html += kahootGridHtml(s.choices, {
-      handler: "answerKahoot", disabled: s.answered, picked: s.picked,
+    if (s.answered) html += titiTacFeedbackHtml(s.gain, s.streak, s.picked);
+    html += titiTacGridHtml(s.choices, {
+      handler: "answerTitiTac", disabled: s.answered, picked: s.picked,
       correct: s.answered ? s.choices.indexOf(card.answer) : undefined
     });
 
     if (s.answered) {
       if (card.explanation) html += '<div class="card mt"><p class="explanation">' + escFr(card.explanation) + '</p></div>';
-      html += '<div class="study-actions"><button class="btn primary" id="kahoot-next" onclick="App.nextKahoot()">' +
+      html += '<div class="study-actions"><button class="btn primary" id="tac-next" onclick="App.nextTitiTac()">' +
         (s.index + 1 < s.cards.length ? "Question suivante →" : "Voir le résultat") + '</button></div>';
     }
     appEl.innerHTML = html;
-    var next = document.getElementById("kahoot-next");
+    var next = document.getElementById("tac-next");
     if (next) next.focus({ preventScroll: true });
     else window.scrollTo(0, 0);
   }
 
-  function renderKahootSummary() {
-    view = "kahoot-summary";
+  function renderTitiTacSummary() {
+    view = "titi-tac-summary";
     var s = session;
     var total = s.cards.length;
     var pct = Math.round((s.score / total) * 100);
@@ -1498,7 +1508,7 @@
       '<div class="score-big">' + plural(s.points, "point") + '</div>' +
       '<p class="subtitle">' + s.score + ' / ' + total + ' bonnes réponses — 🔥 meilleure série : ' + s.bestStreak + '</p>' +
       '<div class="study-actions">' +
-      '<button class="btn primary" onclick="App.startKahoot(\'' + s.deckId + '\')">🔁 Rejouer</button>' +
+      '<button class="btn primary" onclick="App.startTitiTac(\'' + s.deckId + '\')">🔁 Rejouer</button>' +
       '<button class="btn ghost" onclick="App.openDeck(\'' + s.deckId + '\')">Retour au paquet</button>' +
       '</div></div>';
     if (s.missed.length) {
@@ -1512,13 +1522,13 @@
     window.scrollTo(0, 0);
   }
 
-  /* ---------------- Kahoot à plusieurs (WebRTC via PeerJS) ----------------
+  /* ---------------- Titi-tac à plusieurs (WebRTC via PeerJS) ----------------
      L'appareil de l'hôte fait autorité : il tire les questions, mesure le temps
      et compte les points. Le serveur public PeerJS ne sert qu'à mettre les
      appareils en relation. L'écran de l'hôte et ceux des joueurs affichent les
      mêmes messages, reçus par multiReceive(). */
 
-  var MULTI_PREFIX = "quiztiti-kahoot-";
+  var MULTI_PREFIX = "quiztiti-kahoot-"; // ancien nom, jamais affiché : le changer empêcherait de jouer avec une appli pas encore à jour
   var MULTI_ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"; // sans I, O, 0 ni 1
   var MULTI_MAX_PLAYERS = 30;
   var multi = null; // partie à plusieurs en cours (hôte ou joueur)
@@ -1539,20 +1549,20 @@
   }
 
   function hashCode() {
-    var m = /^#kahoot=([A-Za-z0-9]{5})$/.exec(location.hash);
+    var m = /^#(?:titi-tac|kahoot)=([A-Za-z0-9]{5})$/.exec(location.hash); // kahoot : les liens d'avant la v29
     return m ? m[1].toUpperCase() : "";
   }
 
   function multiLink() {
-    return location.href.split("#")[0] + "#kahoot=" + multi.code;
+    return location.href.split("#")[0] + "#titi-tac=" + multi.code;
   }
 
   // Identifie ce joueur pour lui rendre son score s'il se reconnecte.
   function multiKey() {
     var k = null;
     try {
-      k = sessionStorage.getItem("quiztiti.kahoot-key");
-      if (!k) { k = uid() + uid(); sessionStorage.setItem("quiztiti.kahoot-key", k); }
+      k = sessionStorage.getItem("quiztiti.titi-tac-key");
+      if (!k) { k = uid() + uid(); sessionStorage.setItem("quiztiti.titi-tac-key", k); }
     } catch (e) { /* stockage indisponible */ }
     return k || uid() + uid();
   }
@@ -1591,8 +1601,8 @@
     if (m.peer) setTimeout(function () { m.peer.destroy(); }, 300);
   }
 
-  function clearKahootHash() {
-    if (/^#kahoot/.test(location.hash)) history.replaceState(history.state, "", location.href.split("#")[0]);
+  function clearTitiTacHash() {
+    if (/^#(titi-tac|kahoot)/.test(location.hash)) history.replaceState(history.state, "", location.href.split("#")[0]);
   }
 
   function multiMessage(title, text, buttons) {
@@ -1611,19 +1621,19 @@
     }
     var deckId = m && m.deckId;
     closeMulti();
-    clearKahootHash();
+    clearTitiTacHash();
     if (deckId) renderDeck(deckId); else goBack();
   }
 
   /* ----- Côté hôte ----- */
 
-  function hostKahoot(deckId) {
+  function hostTitiTac(deckId) {
     var deck = findDeck(deckId);
-    if (!deck || !kahootCards(deck).length) return;
+    if (!deck || !titiTacCards(deck).length) return;
     closeMulti();
     session = null;
     var m = multi = { role: "host", deckId: deckId, players: [], phase: "lobby", live: false };
-    multiMessage("🎮 Kahoot à plusieurs", "Ouverture de la partie…");
+    multiMessage("🎮 Titi-tac à plusieurs", "Ouverture de la partie…");
     loadPeerJs(function (ok) {
       if (multi !== m) return;
       if (!ok) { hostFailed("Impossible de charger le module multijoueur. Vérifie ta connexion."); return; }
@@ -1634,7 +1644,7 @@
   function hostFailed(text) {
     var deckId = multi.deckId;
     multiMessage("😕 Partie impossible", text,
-      '<button class="btn primary" onclick="App.hostKahoot(\'' + deckId + '\')">🔁 Réessayer</button>');
+      '<button class="btn primary" onclick="App.hostTitiTac(\'' + deckId + '\')">🔁 Réessayer</button>');
   }
 
   function openHostPeer(m, tries) {
@@ -1742,7 +1752,7 @@
     var m = multi;
     var deck = findDeck(m.deckId);
     if (!m.players.length) return;
-    m.cards = shuffle(kahootCards(deck)).slice(0, KAHOOT_MAX);
+    m.cards = shuffle(titiTacCards(deck)).slice(0, TITITAC_MAX);
     m.players = m.players.filter(function (p) { return p.online; });
     m.players.forEach(function (p) { p.points = 0; p.streak = 0; p.score = 0; });
     m.index = -1;
@@ -1754,7 +1764,7 @@
     var m = multi;
     m.index++;
     if (m.index >= m.cards.length) { hostEnd(); return; }
-    var round = kahootRound(findDeck(m.deckId), m.cards[m.index]);
+    var round = titiTacRound(findDeck(m.deckId), m.cards[m.index]);
     m.choices = round.choices;
     m.limit = round.limit;
     m.deadline = Date.now() + round.limit;
@@ -1794,7 +1804,7 @@
       if (p.picked !== null && m.choices[p.picked] === answer) {
         p.streak++;
         p.score++;
-        p.gain = kahootGain(p.left, m.limit, p.streak);
+        p.gain = titiTacGain(p.left, m.limit, p.streak);
         p.points += p.gain;
       } else {
         p.streak = 0;
@@ -1820,7 +1830,7 @@
     if (m.phase === "end") return { t: "end", board: board, me: p ? p.name : null, total: m.index };
     var card = m.cards[m.index];
     var msg = {
-      t: m.phase, q: m.index, total: m.cards.length, text: kahootQuestion(card), choices: m.choices,
+      t: m.phase, q: m.index, total: m.cards.length, text: titiTacQuestion(card), choices: m.choices,
       picked: p ? p.picked : null, playing: !!p, points: p ? p.points : 0, me: p ? p.name : null
     };
     if (m.phase === "question") {
@@ -1852,19 +1862,19 @@
     session = null;
     view = "join";
     appEl.innerHTML =
-      '<h1>🎮 Rejoindre un Kahoot</h1><div class="card mt">' +
+      '<h1>🎮 Rejoindre un Titi-tac</h1><div class="card mt">' +
       (error ? '<div class="feedback bad">' + esc(error) + '</div>' : '') +
       '<label for="join-code">Code de la partie</label>' +
       '<input type="text" id="join-code" maxlength="5" autocomplete="off" autocapitalize="characters" value="' + esc(code || "") + '" placeholder="Ex. : K7RMX">' +
       '<label for="join-name">Ton pseudo</label>' +
-      '<input type="text" id="join-name" maxlength="20" autocomplete="off" value="' + esc(savedPseudo()) + '" onkeydown="if(event.key===\'Enter\')App.joinKahoot()">' +
+      '<input type="text" id="join-name" maxlength="20" autocomplete="off" value="' + esc(savedPseudo()) + '" onkeydown="if(event.key===\'Enter\')App.joinTitiTac()">' +
       '<p class="hint">Les autres joueurs voient ce pseudo : un surnom suffit. La mise en relation passe par le service public PeerJS, puis les appareils communiquent entre eux.</p>' +
-      '<div class="row mt"><button class="btn primary" onclick="App.joinKahoot()">🚀 Rejoindre</button>' +
+      '<div class="row mt"><button class="btn primary" onclick="App.joinTitiTac()">🚀 Rejoindre</button>' +
       '<button class="btn ghost" onclick="App.leaveMulti()">Annuler</button></div></div>';
     document.getElementById(code ? "join-name" : "join-code").focus();
   }
 
-  function joinKahoot() {
+  function joinTitiTac() {
     var code = document.getElementById("join-code").value.trim().toUpperCase();
     var name = document.getElementById("join-name").value.trim();
     if (!/^[A-Z0-9]{5}$/.test(code)) { toast("Le code compte 5 caractères."); return; }
@@ -1873,14 +1883,14 @@
     connectGuest(code, name);
   }
 
-  function rejoinKahoot() { connectGuest(multi.code, multi.name); }
+  function rejoinTitiTac() { connectGuest(multi.code, multi.name); }
 
   function connectGuest(code, name) {
     closeMulti();
     var m = multi = { role: "guest", code: code, name: name, live: false };
     // Garde le code dans l'adresse : recharger la page permet de revenir.
-    history.replaceState(history.state, "", location.href.split("#")[0] + "#kahoot=" + code);
-    multiMessage("🎮 Kahoot à plusieurs", "Connexion à la partie " + code + "…");
+    history.replaceState(history.state, "", location.href.split("#")[0] + "#titi-tac=" + code);
+    multiMessage("🎮 Titi-tac à plusieurs", "Connexion à la partie " + code + "…");
     var fail = function (text) { if (multi === m) renderJoin(code, text); };
     loadPeerJs(function (ok) {
       if (multi !== m) return;
@@ -1926,7 +1936,7 @@
     multi.gone = true;
     multi.live = false;
     multiMessage("📡 Partie interrompue", text, canRetry
-      ? '<button class="btn primary" onclick="App.rejoinKahoot()">🔁 Se reconnecter</button>' : "");
+      ? '<button class="btn primary" onclick="App.rejoinTitiTac()">🔁 Se reconnecter</button>' : "");
   }
 
   /* ----- Affichage commun ----- */
@@ -1971,14 +1981,14 @@
       if (!multiTick()) {
         clearInterval(m.timer);
         m.timeUp = true;
-        appEl.querySelectorAll(".kahoot-choice").forEach(function (b) { b.disabled = true; });
+        appEl.querySelectorAll(".tac-choice").forEach(function (b) { b.disabled = true; });
       }
     }, 100);
   }
 
   function multiTick() {
     var left = Math.max(multi.localDeadline - Date.now(), 0);
-    updateKahootTimer(left, Number(multi.last.limit));
+    updateTitiTacTimer(left, Number(multi.last.limit));
     return left > 0;
   }
 
@@ -2012,13 +2022,13 @@
     var m = multi, v = m.last, host = m.role === "host";
     var typed = document.getElementById("host-name"); // garde la saisie en cours
     var plays = host && v.me !== null;
-    var html = '<button class="btn ghost small" onclick="App.leaveMulti()">✕ Quitter</button><h1 class="mt">🎮 Kahoot à plusieurs</h1>' +
+    var html = '<button class="btn ghost small" onclick="App.leaveMulti()">✕ Quitter</button><h1 class="mt">🎮 Titi-tac à plusieurs</h1>' +
       '<p class="subtitle">' + esc(v.deck) + '</p>';
     if (host) {
       html += '<div class="card mt" style="text-align:center"><p class="counter">Code de la partie</p>' +
         '<div class="multi-code">' + m.code + '</div>' +
-        '<p class="hint">Sur les autres appareils : ouvre QuizTiti, « Rejoindre un Kahoot » dans l\'onglet « Fiches », puis tape ce code. Ou envoie le lien.</p>' +
-        '<div class="study-actions"><button class="btn" onclick="App.shareKahoot()">🔗 Partager le lien</button></div></div>' +
+        '<p class="hint">Sur les autres appareils : ouvre QuizTiti, « Rejoindre un Titi-tac » dans l\'onglet « Fiches », puis tape ce code. Ou envoie le lien.</p>' +
+        '<div class="study-actions"><button class="btn" onclick="App.shareTitiTac()">🔗 Partager le lien</button></div></div>' +
         '<div class="card mt"><label for="host-name">Ton pseudo</label>' +
         '<div class="guess-row"><input type="text" id="host-name" maxlength="20" autocomplete="off" value="' + esc(plays ? v.me : typed ? typed.value : savedPseudo()) + '"' + (plays ? " disabled" : "") + '>' +
         '<button class="btn" onclick="App.hostPlays(' + !plays + ')">' + (plays ? "Ne pas jouer" : "🙋 Je joue aussi") + '</button></div>' +
@@ -2036,10 +2046,10 @@
     if (typing) document.getElementById("host-name").focus();
   }
 
-  function shareKahoot() {
+  function shareTitiTac() {
     var link = multiLink();
     if (navigator.share) {
-      navigator.share({ title: "Kahoot QuizTiti", text: "Rejoins ma partie avec le code " + multi.code, url: link }).catch(function () {});
+      navigator.share({ title: "Titi-tac sur QuizTiti", text: "Rejoins ma partie de Titi-tac avec le code " + multi.code, url: link }).catch(function () {});
     } else if (navigator.clipboard) {
       navigator.clipboard.writeText(link).then(function () { toast("Lien copié."); }, function () { prompt("Lien de la partie :", link); });
     } else {
@@ -2051,9 +2061,9 @@
     view = "multi";
     var v = multi.last;
     var locked = !v.playing || v.picked !== null;
-    appEl.innerHTML = multiHeader(v) + kahootClockHtml() +
+    appEl.innerHTML = multiHeader(v) + titiTacClockHtml() +
       '<div class="card mt"><div class="quiz-question">' + escFr(v.text) + '</div></div>' +
-      kahootGridHtml(v.choices, { handler: "answerMulti", disabled: locked, picked: v.picked, waiting: v.playing && locked }) +
+      titiTacGridHtml(v.choices, { handler: "answerMulti", disabled: locked, picked: v.picked, waiting: v.playing && locked }) +
       '<p class="counter multi-status">' + (v.playing && locked ? "Réponse envoyée — " : "") + '<span id="multi-count">' + multiCountText() + '</span></p>';
     multiTick();
   }
@@ -2062,19 +2072,19 @@
     view = "multi";
     var m = multi, v = m.last;
     var html = multiHeader(v) + '<div class="card mt"><div class="quiz-question">' + escFr(v.text) + '</div></div>';
-    if (v.playing) html += kahootFeedbackHtml(Number(v.gain), Number(v.streak), v.picked);
-    html += kahootGridHtml(v.choices, { handler: "answerMulti", disabled: true, picked: v.picked, correct: v.correct });
+    if (v.playing) html += titiTacFeedbackHtml(Number(v.gain), Number(v.streak), v.picked);
+    html += titiTacGridHtml(v.choices, { handler: "answerMulti", disabled: true, picked: v.picked, correct: v.correct });
     if (v.explanation) html += '<div class="card mt"><p class="explanation">' + escFr(v.explanation) + '</p></div>';
     html += '<div class="card mt"><h2>Classement</h2>' + multiBoard(v.board, v.me, 5) + '</div><div class="study-actions">';
     if (m.role === "host") {
       var last = v.q + 1 >= v.total;
-      html += '<button class="btn primary" id="kahoot-next" onclick="App.hostNext()">' + (last ? "🏁 Voir le podium" : "Question suivante →") + '</button>' +
+      html += '<button class="btn primary" id="tac-next" onclick="App.hostNext()">' + (last ? "🏁 Voir le podium" : "Question suivante →") + '</button>' +
         (last ? '' : '<button class="btn ghost" onclick="App.hostFinish()">🏁 Terminer ici</button>');
     } else {
       html += '<p class="counter">L\'hôte passe à la suite…</p>';
     }
     appEl.innerHTML = html + '</div>';
-    var next = document.getElementById("kahoot-next");
+    var next = document.getElementById("tac-next");
     if (next) next.focus({ preventScroll: true });
   }
 
@@ -4699,7 +4709,7 @@
 
   window.addEventListener("popstate", function (e) {
     var n = e.state && e.state.n, last = trail.length - 1, left = false;
-    if (typeof n !== "number") { // un lien #kahoot ouvert dans l'appli : une entrée de plus
+    if (typeof n !== "number") { // un lien d'invitation ouvert dans l'appli : une entrée de plus
       base++;
       history.replaceState({ n: base + last }, "");
       return;
@@ -4839,18 +4849,18 @@
     showQuizHint: showQuizHint,
     nextQuiz: nextQuiz,
     retryQuiz: retryQuiz,
-    startKahoot: startKahoot,
-    answerKahoot: answerKahoot,
-    nextKahoot: nextKahoot,
-    hostKahoot: hostKahoot,
+    startTitiTac: startTitiTac,
+    answerTitiTac: answerTitiTac,
+    nextTitiTac: nextTitiTac,
+    hostTitiTac: hostTitiTac,
     hostPlays: hostPlays,
     hostStart: hostStart,
     hostNext: hostNext,
     hostFinish: hostFinish,
-    joinKahoot: joinKahoot,
-    rejoinKahoot: rejoinKahoot,
+    joinTitiTac: joinTitiTac,
+    rejoinTitiTac: rejoinTitiTac,
     answerMulti: answerMulti,
-    shareKahoot: shareKahoot,
+    shareTitiTac: shareTitiTac,
     leaveMulti: leaveMulti,
     showJoin: function () { renderJoin(""); },
     startRiddles: startRiddles,
@@ -4865,7 +4875,7 @@
     toggleAi: toggleAi
   };
 
-  // Un lien d'invitation (#kahoot=CODE) ouvre directement l'écran « Rejoindre ».
+  // Un lien d'invitation (#titi-tac=CODE) ouvre directement l'écran « Rejoindre ».
   progress = sanitizeProgress(readJson(PROGRESS_KEY));
   cleanCustomPaths();
   startOnLightingPath();
