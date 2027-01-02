@@ -86,8 +86,8 @@
   {
     "file": "maths-6e.json",
     "name": "Carnet Maths 6e",
-    "description": "4 paquets avec quiz : nombres, fractions et proportionnalité, géométrie, grandeurs et mesures.",
-    "badge": "4 paquets · 55 fiches"
+    "description": "5 paquets avec quiz : nombres, fractions et proportionnalité, géométrie, mesures, probas et problèmes.",
+    "badge": "5 paquets · 78 fiches"
   },
   {
     "file": "maths-5e.json",
@@ -111,7 +111,7 @@
     "file": "francais-6e.json",
     "name": "Carnet Français 6e",
     "description": "4 paquets avec quiz : grammaire, conjugaison, orthographe, vocabulaire.",
-    "badge": "4 paquets · 54 fiches"
+    "badge": "4 paquets · 61 fiches"
   },
   {
     "file": "francais-5e.json",

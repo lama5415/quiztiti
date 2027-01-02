@@ -3485,9 +3485,12 @@
     renderDaily();
   }
 
-  // Texte français échappé, avec les espaces insécables qui évitent un « ? » seul en début de ligne.
+  // Texte français échappé, avec les espaces insécables qui évitent un « ? » seul en début de ligne
+  // et les nombres coupés (1 000). Une terminaison comme -ment reste aussi d'un seul tenant.
   function escFr(s) {
-    return esc(s).replace(/ ([;:!?»%])/g, "\u00a0$1").replace(/« /g, "«\u00a0");
+    return esc(s).replace(/ ([;:!?»%€])/g, "\u00a0$1").replace(/« /g, "«\u00a0")
+      .replace(/(\d) (?=\d{3}(?!\d))/g, "$1\u00a0")
+      .replace(/(^|[\s(])(-[a-zà-ÿ]{1,8})(?![a-zà-ÿ-])/g, '$1<span class="whole">$2</span>');
   }
 
   function answersHtml(choices, picked, answer, handler) {

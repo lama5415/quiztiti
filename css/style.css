@@ -1061,3 +1061,6 @@ button.hat:enabled { cursor: pointer; }
 @keyframes drop-fall { from { transform: translateY(-40px); opacity: 0; } }
 @keyframes hop { 0%, 100% { transform: none; } 30% { transform: translateY(-14px) rotate(-3deg); } 60% { transform: translateY(0) rotate(2deg); } }
 @keyframes breathe { 50% { transform: scale(1.02, .985); } }
+
+/* Une terminaison (-ment, -aient) n'est jamais coupée après son tiret. */
+.whole { white-space: nowrap; }

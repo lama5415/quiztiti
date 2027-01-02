@@ -41,7 +41,8 @@
         },
         {
           "type": "classic",
-          "question": "Qu'est-ce qu'un COD ? Donne un exemple.",
+          "question": "Qu'est-ce qu'un COD ?",
+          "was": "Qu'est-ce qu'un COD ? Donne un exemple.",
           "answer": "Un complément du verbe, sans préposition",
           "wrong": [
             "Un complément du verbe, avec une préposition",
@@ -52,7 +53,8 @@
         },
         {
           "type": "classic",
-          "question": "Qu'est-ce qu'un COI ? Donne un exemple.",
+          "question": "Qu'est-ce qu'un COI ?",
+          "was": "Qu'est-ce qu'un COI ? Donne un exemple.",
           "answer": "Un complément du verbe, avec une préposition",
           "wrong": [
             "Un complément du verbe, sans préposition",
@@ -63,7 +65,8 @@
         },
         {
           "type": "classic",
-          "question": "Que précisent les compléments circonstanciels ? Donne trois sortes.",
+          "question": "Que précisent les compléments circonstanciels ?",
+          "was": "Que précisent les compléments circonstanciels ? Donne trois sortes.",
           "answer": "Les circonstances : temps, lieu, manière…",
           "wrong": [
             "L'objet de l'action : quoi, à quoi, à qui…",
@@ -112,14 +115,27 @@
         },
         {
           "type": "classic",
-          "question": "Quels sont les quatre types de phrases ?",
-          "answer": "Déclarative, interrogative, exclamative, injonctive",
+          "question": "Dans « le vélo de Léa », quelle est la fonction de « de Léa » ?",
+          "since": 26,
+          "answer": "Complément du nom « vélo »",
           "wrong": [
-            "Déclarative, interrogative, négative, injonctive",
-            "Affirmative, négative, simple, complexe",
-            "Déclarative, passive, exclamative, négative"
+            "Épithète du nom « vélo »",
+            "Complément d'objet indirect",
+            "Attribut du sujet"
           ],
-          "explanation": "Déclarative (.), interrogative (?), exclamative (!) et injonctive (ordre ou conseil : « Range ta chambre ! »). Affirmative et négative sont des formes, pas des types."
+          "explanation": "Il précise un nom, à l'aide d'un petit mot comme de, à, en, pour : « une tarte aux pommes », « un sac en cuir »."
+        },
+        {
+          "type": "classic",
+          "question": "Quels sont les trois types de phrases ?",
+          "was": "Quels sont les quatre types de phrases ?",
+          "answer": "Déclarative, interrogative, injonctive",
+          "wrong": [
+            "Déclarative, négative, exclamative",
+            "Affirmative, négative, interrogative",
+            "Simple, complexe, injonctive"
+          ],
+          "explanation": "Déclarative (.), interrogative (?) et injonctive (ordre ou conseil : « Range ta chambre ! »). Négative et exclamative sont des formes, pas des types."
         },
         {
           "type": "classic",
@@ -131,6 +147,42 @@
             "Une phrase sans aucun complément"
           ],
           "explanation": "Ex. : « Le soleil brille. » Une phrase simple peut être longue : c'est le nombre de verbes conjugués qui compte."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une phrase complexe ?",
+          "since": 26,
+          "answer": "Une phrase avec plusieurs verbes conjugués",
+          "wrong": [
+            "Une phrase difficile à comprendre",
+            "Une phrase de plus de dix mots",
+            "Une phrase avec plusieurs adjectifs"
+          ],
+          "explanation": "Chaque verbe conjugué est le centre d'une proposition : « Il pleut et je rentre » contient deux propositions."
+        },
+        {
+          "type": "classic",
+          "question": "« Le vent souffle, la mer monte. » Comment les deux propositions sont-elles reliées ?",
+          "since": 26,
+          "answer": "Par une virgule : elles sont juxtaposées",
+          "wrong": [
+            "Par une virgule : elles sont coordonnées",
+            "Par un petit mot : elles sont coordonnées",
+            "Par un petit mot : elles sont subordonnées"
+          ],
+          "explanation": "Juxtaposées : une virgule, un point-virgule ou deux-points. Coordonnées : mais, ou, et, donc, or, ni, car. Subordonnée : que, quand, si, parce que…"
+        },
+        {
+          "type": "classic",
+          "question": "Lequel de ces groupes ne contient que des conjonctions de coordination ?",
+          "since": 26,
+          "answer": "Mais, ou, et, donc, or, ni, car",
+          "wrong": [
+            "Que, quand, si, comme, lorsque",
+            "À, de, par, pour, sans, avec",
+            "Hier, souvent, très, jamais, ici"
+          ],
+          "explanation": "Elles relient deux mots, deux groupes ou deux propositions : « Il est petit mais costaud. »"
         },
         {
           "type": "classic",
@@ -204,6 +256,18 @@
         },
         {
           "type": "classic",
+          "question": "Quelles sont les terminaisons du conditionnel présent ?",
+          "since": 26,
+          "answer": "-rais, -rais, -rait, -rions, -riez, -raient",
+          "wrong": [
+            "-rai, -ras, -ra, -rons, -rez, -ront",
+            "-ais, -ais, -ait, -ions, -iez, -aient",
+            "-rais, -ras, -rait, -rons, -riez, -ront"
+          ],
+          "explanation": "Ex. : je voudrais, tu aimerais, nous ferions. C'est le radical du futur avec les terminaisons de l'imparfait."
+        },
+        {
+          "type": "classic",
           "question": "Comment forme-t-on le passé composé ?",
           "answer": "Être ou avoir au présent + participe passé",
           "wrong": [
@@ -215,6 +279,18 @@
         },
         {
           "type": "classic",
+          "question": "À quel temps est « elle avait mangé » ?",
+          "since": 26,
+          "answer": "Au plus-que-parfait",
+          "wrong": [
+            "Au passé composé",
+            "À l'imparfait",
+            "Au passé simple"
+          ],
+          "explanation": "Auxiliaire être ou avoir à l'imparfait + participe passé. Au passé composé, l'auxiliaire est au présent : « elle a mangé »."
+        },
+        {
+          "type": "classic",
           "question": "Quels verbes se conjuguent avec l'auxiliaire être au passé composé ?",
           "answer": "Aller, venir, partir, naître, se laver…",
           "wrong": [
@@ -223,6 +299,18 @@
             "Avoir, faire, dire, voir, pouvoir…"
           ],
           "explanation": "Ce sont des verbes de mouvement ou de changement d'état (aller, arriver, devenir…) et tous les verbes pronominaux (se laver). Attention : « courir » et « marcher » prennent avoir."
+        },
+        {
+          "type": "classic",
+          "question": "« Elles sont tombé » ou « elles sont tombées » ?",
+          "since": 26,
+          "answer": "« Elles sont tombées », accordé avec le sujet",
+          "wrong": [
+            "« Elles sont tombé », car le participe ne change pas",
+            "« Elles sont tombée », car on ajoute seulement un e",
+            "Les deux sont corrects"
+          ],
+          "explanation": "Avec l'auxiliaire être, le participe passé s'accorde en genre et en nombre avec le sujet."
         },
         {
           "type": "classic",
@@ -260,7 +348,7 @@
             "Il chanta, il finissa, il vena",
             "Il chantait, il finissait, il venait"
           ],
-          "explanation": "Trois familles de terminaisons : -a pour le 1er groupe, -it pour le 2e, -int pour venir et tenir. À ne pas confondre avec l'imparfait : il chantait, il finissait, il venait."
+          "explanation": "-a pour le 1er groupe, -it pour le 2e, -int pour venir et tenir. D'autres verbes font -ut : il courut, il voulut. L'imparfait, lui, donne : il chantait, il finissait, il venait."
         },
         {
           "type": "classic",
@@ -468,7 +556,8 @@
         },
         {
           "type": "classic",
-          "question": "Qu'est-ce qu'un préfixe ? Donne des exemples avec leur sens.",
+          "question": "Qu'est-ce qu'un préfixe ?",
+          "was": "Qu'est-ce qu'un préfixe ? Donne des exemples avec leur sens.",
           "answer": "Un élément placé avant le radical",
           "wrong": [
             "Un élément placé après le radical",
@@ -523,7 +612,8 @@
         },
         {
           "type": "classic",
-          "question": "Qu'est-ce qu'une comparaison ? Donne un exemple.",
+          "question": "Qu'est-ce qu'une comparaison ?",
+          "was": "Qu'est-ce qu'une comparaison ? Donne un exemple.",
           "answer": "Une image avec un mot outil, comme « comme »",
           "wrong": [
             "Une image sans aucun mot outil",

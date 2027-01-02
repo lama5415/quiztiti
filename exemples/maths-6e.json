@@ -8,7 +8,8 @@
       "cards": [
         {
           "type": "classic",
-          "question": "Dans le nombre 3 456,78 — quel est le chiffre des dixièmes ? Et celui des centaines ?",
+          "question": "Dans 3 456,78, quel est le chiffre des dixièmes ? Et celui des centaines ?",
+          "was": "Dans le nombre 3 456,78 — quel est le chiffre des dixièmes ? Et celui des centaines ?",
           "answer": "7 aux dixièmes, 4 aux centaines",
           "wrong": [
             "8 aux dixièmes, 4 aux centaines",
@@ -100,7 +101,8 @@
           "answer": "3,7",
           "wrong": [
             "3,15",
-            "Aucun, ils sont égaux"
+            "Aucun, ils sont égaux",
+            "On ne peut pas les comparer"
           ],
           "explanation": "3,7 = 3,70. On compare chiffre par chiffre après la virgule : 7 dixièmes > 1 dixième. Le piège : 15 est plus grand que 7, mais 3,15 n'a qu'un dixième."
         },
@@ -125,6 +127,30 @@
             "45 ; 320 ; 450"
           ],
           "explanation": "Multiplier par 10, 100… donne à chaque chiffre une valeur 10, 100 fois plus grande : la virgule semble se décaler vers la droite. Pour une division, c'est vers la gauche."
+        },
+        {
+          "type": "classic",
+          "question": "Calcule : 45 × 0,1",
+          "since": 26,
+          "answer": "4,5",
+          "wrong": [
+            "450",
+            "0,45",
+            "45,1"
+          ],
+          "explanation": "Multiplier par 0,1, c'est prendre un dixième : on divise par 10."
+        },
+        {
+          "type": "classic",
+          "question": "Calcule : 0,3 × 0,2",
+          "since": 26,
+          "answer": "0,06",
+          "wrong": [
+            "0,6",
+            "6",
+            "0,5"
+          ],
+          "explanation": "3 × 2 = 6, et des dixièmes de dixièmes sont des centièmes : 0,06."
         },
         {
           "type": "classic",
@@ -161,7 +187,8 @@
         },
         {
           "type": "classic",
-          "question": "Pose l'ordre de grandeur : 42 × 98, c'est environ… ?",
+          "question": "Sans calcul exact, 42 × 98, c'est environ combien ?",
+          "was": "Pose l'ordre de grandeur : 42 × 98, c'est environ… ?",
           "answer": "4 000",
           "wrong": [
             "400",
@@ -178,7 +205,8 @@
       "cards": [
         {
           "type": "classic",
-          "question": "Pourquoi 2/3 et 4/6 sont-elles égales ?",
+          "question": "Pourquoi les fractions 2/3 et 4/6 sont-elles égales ?",
+          "was": "Pourquoi 2/3 et 4/6 sont-elles égales ?",
           "answer": "On a multiplié le haut et le bas par 2",
           "wrong": [
             "On a ajouté 2 en haut et en bas",
@@ -200,6 +228,30 @@
         },
         {
           "type": "classic",
+          "question": "Entre quels nombres entiers se trouve la fraction 7/3 ?",
+          "since": 26,
+          "answer": "Entre 2 et 3",
+          "wrong": [
+            "Entre 3 et 7",
+            "Entre 7 et 8",
+            "Entre 1 et 2"
+          ],
+          "explanation": "2 = 6/3 et 3 = 9/3. Comme 7/3 est entre 6/3 et 9/3, il est entre 2 et 3."
+        },
+        {
+          "type": "classic",
+          "question": "Calcule : 2/9 + 5/9",
+          "since": 26,
+          "answer": "7/9",
+          "wrong": [
+            "7/18",
+            "10/81",
+            "3/9"
+          ],
+          "explanation": "Les parts sont les mêmes, des neuvièmes : 2 neuvièmes et 5 neuvièmes font 7 neuvièmes."
+        },
+        {
+          "type": "classic",
           "question": "Calcule les 3/4 de 20.",
           "answer": "15",
           "wrong": [
@@ -208,6 +260,18 @@
             "60"
           ],
           "explanation": "20 ÷ 4 = 5, puis 5 × 3 = 15. On divise par le dénominateur, on multiplie par le numérateur."
+        },
+        {
+          "type": "classic",
+          "question": "Calcule : 4 × 2/7",
+          "since": 26,
+          "answer": "8/7",
+          "wrong": [
+            "8/28",
+            "6/7",
+            "2/28"
+          ],
+          "explanation": "4 fois 2 septièmes, cela fait 8 septièmes : on multiplie seulement le numérateur."
         },
         {
           "type": "classic",
@@ -274,6 +338,18 @@
             "2 500"
           ],
           "explanation": "10 % = un dixième : on divise par 10."
+        },
+        {
+          "type": "classic",
+          "question": "Dans une classe de 25 élèves, 10 viennent à vélo. Quel pourcentage cela fait-il ?",
+          "since": 26,
+          "answer": "40 %",
+          "wrong": [
+            "10 %",
+            "25 %",
+            "15 %"
+          ],
+          "explanation": "10 sur 25, c'est comme 40 sur 100 : on multiplie les deux nombres par 4."
         },
         {
           "type": "classic",
@@ -360,6 +436,18 @@
         },
         {
           "type": "classic",
+          "question": "Deux médiatrices d'un triangle se croisent en un point. Qu'a-t-il de spécial ?",
+          "since": 26,
+          "answer": "Il est à la même distance des trois sommets",
+          "wrong": [
+            "Il est à la même distance des trois côtés",
+            "Il est toujours au milieu du plus long côté",
+            "Il est toujours à l'intérieur du triangle"
+          ],
+          "explanation": "C'est le centre du cercle qui passe par les trois sommets : le cercle circonscrit. La troisième médiatrice y passe aussi."
+        },
+        {
+          "type": "classic",
           "question": "Dans un cercle, quelle différence entre rayon, diamètre et corde ?",
           "answer": "Le rayon part du centre, le diamètre est une corde passant par le centre",
           "wrong": [
@@ -379,6 +467,30 @@
             "Isocèle : 2 côtés égaux ; équilatéral : 1 angle droit ; rectangle : 3 angles droits"
           ],
           "explanation": "Un triangle peut être isocèle et rectangle à la fois : c'est la moitié d'un carré coupé selon sa diagonale."
+        },
+        {
+          "type": "classic",
+          "question": "Combien obtient-on en ajoutant les trois angles d'un triangle ?",
+          "since": 26,
+          "answer": "180°",
+          "wrong": [
+            "90°",
+            "360°",
+            "Cela dépend du triangle"
+          ],
+          "explanation": "C'est vrai pour tous les triangles, petits ou grands, pointus ou aplatis."
+        },
+        {
+          "type": "classic",
+          "question": "Un triangle a un angle de 90° et un angle de 35°. Combien mesure le troisième ?",
+          "since": 26,
+          "answer": "55°",
+          "wrong": [
+            "125°",
+            "145°",
+            "65°"
+          ],
+          "explanation": "90 + 35 = 125, et 180 − 125 = 55."
         },
         {
           "type": "classic",
@@ -412,6 +524,30 @@
             "Aigu < 45° ; droit = 45° ; obtus > 45° ; plat = 90°"
           ],
           "explanation": "Aigu : entre 0° et 90°. Droit : exactement 90°. Obtus : entre 90° et 180°. Plat : 180°."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que la bissectrice d'un angle ?",
+          "since": 26,
+          "answer": "La demi-droite qui le partage en deux angles égaux",
+          "wrong": [
+            "La perpendiculaire à un segment en son milieu",
+            "Le segment qui relie ses deux côtés",
+            "La parallèle à l'un de ses côtés"
+          ],
+          "explanation": "Elle part du sommet de l'angle. Pour un angle de 80°, elle fait deux angles de 40°."
+        },
+        {
+          "type": "classic",
+          "question": "Deux droites se croisent et forment un angle de 40°. Combien mesure l'angle juste en face ?",
+          "since": 26,
+          "answer": "40°",
+          "wrong": [
+            "140°",
+            "50°",
+            "80°"
+          ],
+          "explanation": "Deux angles face à face, opposés par le sommet, sont égaux. Les deux autres mesurent 180 − 40 = 140°."
         },
         {
           "type": "classic",
@@ -470,7 +606,8 @@
         },
         {
           "type": "classic",
-          "question": "Comment nomme-t-on un angle avec trois lettres, par exemple le sommet en B ?",
+          "question": "Avec trois lettres, comment nomme-t-on un angle de sommet B ?",
+          "was": "Comment nomme-t-on un angle avec trois lettres, par exemple le sommet en B ?",
           "answer": "La lettre du sommet au milieu : ABC",
           "wrong": [
             "La lettre du sommet au début : BAC",
@@ -627,6 +764,144 @@
             "5 cm"
           ],
           "explanation": "Le demi-périmètre vaut L + l = 10 cm, donc L = 10 − 4 = 6 cm."
+        }
+      ]
+    },
+    {
+      "name": "Maths 6e · Probabilités et problèmes",
+      "description": "Chances de gagner, enquêtes, nombres à deviner et suites de dessins.",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Entre quels nombres se trouve toujours une probabilité ?",
+          "answer": "Entre 0 et 1",
+          "wrong": [
+            "Entre 1 et 6",
+            "Entre 1 et 10",
+            "Entre 1 et 1 000"
+          ],
+          "explanation": "0 : c'est impossible. 1 : c'est certain. Entre les deux : cela peut arriver."
+        },
+        {
+          "type": "classic",
+          "question": "Tu lances une pièce. Quelle est la probabilité d'obtenir « pile » ?",
+          "answer": "1/2",
+          "wrong": [
+            "1",
+            "1/4",
+            "2"
+          ],
+          "explanation": "Il y a 2 résultats possibles, aussi faciles à obtenir l'un que l'autre, et 1 seul est « pile »."
+        },
+        {
+          "type": "classic",
+          "question": "Tu lances un dé à six faces. Quelle est la probabilité d'obtenir un nombre pair ?",
+          "answer": "3/6, donc 1/2",
+          "wrong": [
+            "1/6",
+            "2/6, donc 1/3",
+            "4/6, donc 2/3"
+          ],
+          "explanation": "Trois faces sont paires : 2, 4 et 6. Cela fait 3 chances sur 6."
+        },
+        {
+          "type": "classic",
+          "question": "Un sac contient 3 billes rouges et 2 bleues. Tu en prends une au hasard. Quelle est la probabilité qu'elle soit rouge ?",
+          "answer": "3/5",
+          "wrong": [
+            "3/2",
+            "2/5",
+            "1/2"
+          ],
+          "explanation": "Il y a 5 billes en tout, dont 3 rouges : 3 chances sur 5."
+        },
+        {
+          "type": "classic",
+          "question": "Tu as 1 chance sur 4 de gagner. Écris cette probabilité en pourcentage.",
+          "answer": "25 %",
+          "wrong": [
+            "4 %",
+            "14 %",
+            "40 %"
+          ],
+          "explanation": "1 sur 4, c'est 25 sur 100 : on multiplie les deux nombres par 25."
+        },
+        {
+          "type": "classic",
+          "question": "Une pièce tombe cinq fois de suite sur « face ». Au lancer suivant, quelle est la probabilité d'obtenir « pile » ?",
+          "answer": "1/2, comme d'habitude",
+          "wrong": [
+            "Plus de 1/2, car « pile » est en retard",
+            "Moins de 1/2, car la pièce préfère « face »",
+            "1, car c'est forcément le tour de « pile »"
+          ],
+          "explanation": "Une pièce n'a pas de mémoire : chaque lancer recommence à zéro."
+        },
+        {
+          "type": "classic",
+          "question": "Tu lances une pièce 1 000 fois. Combien de « pile » auras-tu sans doute ?",
+          "answer": "Environ 500",
+          "wrong": [
+            "Exactement 500",
+            "Environ 100",
+            "Environ 900"
+          ],
+          "explanation": "La probabilité est 1/2, et la moitié de 1 000 est 500. Mais le hasard fait varier un peu le résultat."
+        },
+        {
+          "type": "classic",
+          "question": "Tu veux savoir quel sport préfèrent les élèves de ta classe. Comment faire ?",
+          "answer": "Poser la même question à tous les élèves",
+          "wrong": [
+            "Poser la question à tes meilleurs amis",
+            "Demander à chacun s'il aime ton sport préféré",
+            "Regarder quel sport passe le plus à la télé"
+          ],
+          "explanation": "On note ensuite les réponses dans un tableau : une ligne par sport, avec le nombre d'élèves."
+        },
+        {
+          "type": "classic",
+          "question": "Je pense à un nombre. J'ajoute 5, je multiplie le résultat par 2 et je trouve 18. Quel est ce nombre ?",
+          "answer": "4",
+          "wrong": [
+            "13",
+            "14",
+            "46"
+          ],
+          "explanation": "On remonte le chemin : 18 ÷ 2 = 9, puis 9 − 5 = 4."
+        },
+        {
+          "type": "classic",
+          "question": "Trois paquets identiques et 4 billes font 25 billes en tout. Combien y a-t-il de billes dans un paquet ?",
+          "answer": "7",
+          "wrong": [
+            "21",
+            "29",
+            "4"
+          ],
+          "explanation": "25 − 4 = 21 billes dans les trois paquets, puis 21 ÷ 3 = 7."
+        },
+        {
+          "type": "classic",
+          "question": "Un livre et un stylo coûtent 11 € ensemble. Le livre coûte 7 € de plus que le stylo. Combien coûte le stylo ?",
+          "answer": "2 €",
+          "wrong": [
+            "4 €",
+            "7 €",
+            "9 €"
+          ],
+          "explanation": "11 − 7 = 4 € : c'est le prix de deux stylos. Un stylo coûte donc 2 €."
+        },
+        {
+          "type": "classic",
+          "question": "Des carrés en allumettes se suivent en se touchant : 4 allumettes pour 1 carré, 7 pour 2, 10 pour 3. Combien pour 5 carrés ?",
+          "answer": "16",
+          "wrong": [
+            "20",
+            "13",
+            "15"
+          ],
+          "explanation": "On ajoute 3 allumettes à chaque nouveau carré : 4, 7, 10, 13, 16."
         }
       ]
     }

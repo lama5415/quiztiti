@@ -3,9 +3,9 @@
    racine qu'en sous-dossier (ex. : https://user.github.io/quiztiti/).
    C'est aussi lui qui affiche les rappels de Titi quand l'appli est fermée. */
 
-importScripts("js/themes.js?v=25", "js/rappels.js?v=25");
+importScripts("js/themes.js?v=26", "js/rappels.js?v=26");
 
-var CACHE = "quiztiti-v25";
+var CACHE = "quiztiti-v26";
 var STATE_CACHE = "quiztiti-etat"; // état des joueurs, déposé par l'appli (voir saveReminderState)
 
 // Coquille de l'application, mise en cache dès l'installation. À chaque version, changer
@@ -14,13 +14,13 @@ var STATE_CACHE = "quiztiti-etat"; // état des joueurs, déposé par l'appli (v
 var SHELL = [
   "./",
   "./index.html",
-  "./css/style.css?v=25",
+  "./css/style.css?v=26",
   "./css/fonts/bricolage-grotesque.woff2",
-  "./js/mascottes.js?v=25",
-  "./js/parcours.js?v=25",
-  "./js/lettres.js?v=25",
-  "./js/themes.js?v=25",
-  "./js/app.js?v=25",
+  "./js/mascottes.js?v=26",
+  "./js/parcours.js?v=26",
+  "./js/lettres.js?v=26",
+  "./js/themes.js?v=26",
+  "./js/app.js?v=26",
   "./js/vendor/peerjs.min.js",
   "./explications/sixieme.json",
   "./explications/cinquieme.json",

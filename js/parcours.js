@@ -33,7 +33,8 @@ window.PATHS = {
           { file: "maths-6e.json", deck: "Maths 6e · Nombres et calculs", name: "Nombres et calculs" },
           { file: "maths-6e.json", deck: "Maths 6e · Fractions et proportionnalité", name: "Fractions et proportionnalité" },
           { file: "maths-6e.json", deck: "Maths 6e · Géométrie", name: "Géométrie" },
-          { file: "maths-6e.json", deck: "Maths 6e · Grandeurs et mesures", name: "Grandeurs et mesures" }
+          { file: "maths-6e.json", deck: "Maths 6e · Grandeurs et mesures", name: "Grandeurs et mesures" },
+          { file: "maths-6e.json", deck: "Maths 6e · Probabilités et problèmes", name: "Probabilités et problèmes" }
         ]
       },
       {
@@ -51,7 +52,7 @@ window.PATHS = {
         chapters: [
           { file: "sciences-6e.json", deck: "Sciences 6e · Le monde vivant", name: "Le monde vivant" },
           { file: "sciences-6e.json", deck: "Sciences 6e · Matière, mouvement et énergie", name: "Matière, mouvement, énergie" },
-          { file: "sciences-6e.json", deck: "Sciences 6e · La Terre dans l'espace", name: "La Terre dans l'espace" }
+          { file: "sciences-6e.json", deck: "Sciences 6e · La Terre dans l'espace", name: "La Terre, planète vivante" }
         ]
       },
       {
