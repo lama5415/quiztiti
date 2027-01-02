@@ -567,6 +567,225 @@ window.PATHS = {
     ]
   },
 
+  biais: {
+    name: "Les biais cognitifs",
+    ordered: true,
+    intro: "Je découvre les biais cognitifs, sans rien connaître à la psychologie.",
+    title: "L'impasse des Certitudes",
+    of: "des Certitudes",
+    summary: "Pourquoi nous nous trompons tous dans le même sens, et comment s'en protéger : la mémoire, le hasard, les magasins, le groupe et les fausses nouvelles. À partir de 13 ans.",
+    exam: { name: "Défi", when: "Quand tu te sens prêt" },
+    tips: "Voir des pistes",
+    subjects: [
+      {
+        id: "cerveau", name: "Ton cerveau",
+        chapters: [
+          { file: "biais.json", deck: "Biais · Le cerveau pressé", name: "Le cerveau pressé" },
+          { file: "biais.json", deck: "Biais · Voir sans voir", name: "Voir sans voir" },
+          { file: "biais.json", deck: "Biais · La mémoire qui invente", name: "La mémoire qui invente" }
+        ],
+        mission: {
+          name: "Le mot fantôme",
+          time: "15 minutes",
+          need: "Deux ou trois personnes, du papier et des crayons",
+          goal: "Faire naître un faux souvenir chez quelqu'un, en moins de cinq minutes.",
+          steps: [
+            { text: "Annonce un petit test de mémoire, et rien de plus. Chacun garde son crayon posé." },
+            { text: "Lis cette liste à voix haute, un mot toutes les deux secondes : lit, repos, rêve, nuit, oreiller, réveil, couette, sieste, fatigue, ronfler, pyjama, calme." },
+            { text: "Parle d'autre chose pendant une minute. Demande par exemple à chacun de compter de 50 à 0, de trois en trois." },
+            { text: "Chacun écrit tous les mots dont il se souvient, sans se concerter." },
+            { text: "Cherche le mot « sommeil » dans les listes. Ne dis rien encore. Demande seulement : « Es-tu sûr de l'avoir entendu ? De zéro à dix ? »" },
+            { text: "Relis la liste à voix haute. Le mot n'y était pas." },
+            { text: "Explique ce qui s'est passé : tu as piégé ta famille, tu lui dois bien ça. Puis demande à quelqu'un de te piéger avec une autre liste." }
+          ],
+          notes: [
+            "Le mot « dormir » compte aussi : il n'y était pas non plus.",
+            "Si personne ne se trompe, essaie cette liste, un autre jour : miel, gâteau, bonbon, chocolat, goûter, dessert, confiture, tarte, caramel, glace, biscuit, sirop. Le mot fantôme est « sucre ».",
+            "Regarde aussi les mots les mieux retenus : souvent ceux du début et de la fin.",
+            "Personne n'a mal répondu. Sa mémoire a retenu l'idée, puis elle a complété. Elle fait ça toute la journée.",
+            "Pour voir le gorille, cherche « selective attention test » en vidéo. Ça ne marche qu'avec quelqu'un qui n'est pas au courant."
+          ]
+        }
+      },
+      {
+        id: "croire", name: "Croire",
+        chapters: [
+          { file: "biais.json", deck: "Biais · Avoir raison à tout prix", name: "Avoir raison à tout prix" },
+          { file: "biais.json", deck: "Biais · Des signes partout", name: "Des signes partout" }
+        ],
+        mission: {
+          name: "La règle secrète",
+          time: "une demi-heure",
+          need: "Une personne curieuse, une feuille, et une opinion à toi",
+          goal: "Voir le biais de confirmation à l'œuvre chez quelqu'un, puis chez toi.",
+          steps: [
+            { text: "Écris sur un papier plié : « trois nombres de plus en plus grands ». C'est ta règle secrète." },
+            { text: "Dis à l'autre : « 2, 4, 6 respecte ma règle. Propose-moi d'autres suites de trois nombres, je réponds oui ou non. Annonce la règle seulement quand tu en es sûr. »" },
+            { text: "Note toutes ses propositions dans deux colonnes, les « oui » et les « non »." },
+            { text: "Quand la partie est finie, montrez-vous la feuille. Combien de « non » a-t-il cherchés exprès ?" },
+            { text: "À toi, maintenant. Écris une opinion à laquelle tu tiens, sur un sujet pas trop grave : un jeu, une marque, un sportif, une méthode de travail." },
+            { text: "Écris dessous ce qui te ferait changer d'avis. Une seule chose, précise." },
+            { text: "Cherche cette chose pendant dix minutes, aussi sérieusement que si tu voulais la trouver." }
+          ],
+          notes: [
+            "La plupart des gens proposent 8, 10, 12, puis 20, 22, 24, et annoncent « des nombres pairs ». Ils n'ont demandé que des « oui ».",
+            "Les bons essais sont ceux qui ont l'air bêtes : 1, 2, 3, ou 7, 3, 50, ou 5, 5, 5.",
+            "Si tu ne trouves rien qui pourrait te faire changer d'avis, c'est intéressant aussi. Ce n'est peut-être pas une opinion, mais un goût. Et un goût n'a pas besoin de preuves.",
+            "Tu as sans doute trouvé des excuses à ce qui te contredisait. Note la meilleure : c'est un beau spécimen.",
+            "Changer d'avis n'est pas obligatoire. Savoir pourquoi on le garde, c'est déjà beaucoup."
+          ]
+        }
+      },
+      {
+        id: "hasard", name: "Le hasard et les nombres",
+        chapters: [
+          { file: "biais.json", deck: "Biais · Le hasard", name: "Le hasard" },
+          { file: "biais.json", deck: "Biais · Les nombres qui trompent", name: "Les nombres qui trompent" },
+          { file: "biais.json", deck: "Biais · Ce qui vient à l'esprit", name: "Ce qui vient à l'esprit" }
+        ],
+        mission: {
+          name: "Le faux hasard",
+          time: "20 minutes",
+          need: "Deux autres personnes, une pièce de monnaie et deux feuilles",
+          goal: "Reconnaître le vrai hasard du hasard inventé, au premier coup d'œil.",
+          steps: [
+            { text: "Sors de la pièce. Il ne faut pas que tu voies la suite." },
+            { text: "La première personne lance vraiment la pièce 50 fois, et note P ou F à chaque lancer." },
+            { text: "La seconde personne n'a pas de pièce. Elle invente 50 lancers, en essayant de faire le plus naturel possible." },
+            { text: "Elles mélangent les deux feuilles, puis t'appellent." },
+            { text: "Sur chaque feuille, entoure la plus longue série de la même lettre." },
+            { text: "Annonce laquelle est vraie, et explique pourquoi." },
+            { text: "Refaites la partie en changeant les rôles. Maintenant que tout le monde connaît le truc, est-ce plus difficile ?" }
+          ],
+          notes: [
+            "La vraie feuille a presque toujours une série de quatre, cinq, six, ou même plus. Sur 50 lancers, il y a environ quatre chances sur cinq d'avoir une série d'au moins cinq.",
+            "Quand on invente, on change de lettre trop souvent. Après trois P, la main a envie d'écrire F : c'est l'erreur du joueur.",
+            "Tu t'es trompé ? Ça arrive aussi au hasard d'avoir l'air sage. C'est pour ça qu'on refait la partie.",
+            "Un hasard trop bien réparti est suspect. Ça vaut aussi pour les mesures d'un compte rendu de physique."
+          ]
+        }
+      },
+      {
+        id: "choisir", name: "Choisir",
+        chapters: [
+          { file: "biais.json", deck: "Biais · Gagner et perdre", name: "Gagner et perdre" },
+          { file: "biais.json", deck: "Biais · Demain, c'est loin", name: "Demain, c'est loin" },
+          { file: "biais.json", deck: "Biais · Au magasin", name: "Au magasin" }
+        ],
+        mission: {
+          name: "L'inspection du magasin",
+          time: "une demi-heure, pendant les courses",
+          need: "Un supermarché, ou un site de vente, et de quoi noter",
+          goal: "Trouver cinq pièges à biais en liberté, sans rien acheter de plus.",
+          steps: [
+            { text: "Avant d'entrer, écris ce qu'il faut acheter, et combien tu penses payer en tout." },
+            { text: "Trouve un prix qui finit par 99, et arrondis-le. Change-t-il de tête ?" },
+            { text: "Trouve un prix barré, ou une promotion. Cherche le prix au kilo ou au litre : est-ce vraiment une affaire ?" },
+            { text: "Trouve un produit vendu en trois tailles. Compare les prix au kilo. L'une des trois sert-elle de leurre ?" },
+            { text: "Cherche un « plus que quelques jours », un « édition limitée » ou un « offert »." },
+            { text: "Dans un rayon, regarde ce qui est à hauteur de tes yeux, puis tout en bas. Compare les prix au kilo." },
+            { text: "À la caisse, compare avec ta liste et ta prévision. Qu'est-ce qui s'est ajouté, et à cause de quel piège ?" }
+          ],
+          notes: [
+            "Le prix au kilo est écrit en petit sur l'étiquette du rayon. C'est l'information la plus utile, et la moins visible.",
+            "Le grand format n'est pas toujours le moins cher au kilo. Vérifie, tu auras parfois une surprise.",
+            "Ce que le magasin veut vendre est souvent à hauteur des yeux. Pour les céréales et les bonbons, regarde à hauteur des yeux des petits.",
+            "Sur un site : cherche les comptes à rebours, les « 12 personnes regardent cet article » et les cases déjà cochées.",
+            "Un piège n'est pas toujours un mensonge. Une vraie promotion existe. Le but est de choisir toi-même, et pas de tout refuser."
+          ]
+        }
+      },
+      {
+        id: "autres", name: "Les autres",
+        chapters: [
+          { file: "biais.json", deck: "Biais · Juger quelqu'un", name: "Juger quelqu'un" },
+          { file: "biais.json", deck: "Biais · Le groupe", name: "Le groupe" }
+        ],
+        mission: {
+          name: "L'avocat des agaçants",
+          time: "une journée, quinze minutes en tout",
+          need: "Une feuille, un crayon, et des gens autour de toi",
+          goal: "Défendre, dans ta tête, ceux qui t'agacent. Puis voir ce que ça change.",
+          steps: [
+            { text: "Pendant la journée, note trois fois où quelqu'un t'agace. Écris ce que la personne a fait, et seulement ça. « Il a claqué la porte », pas « il est mal élevé »." },
+            { text: "Pour chaque geste, écris la première explication qui t'est venue." },
+            { text: "Ajoute deux autres explications, qui parlent de sa situation et pas de son caractère." },
+            { text: "Si tu peux, renseigne-toi, sans reproche : « Ça va ? Tu avais l'air pressé tout à l'heure. »" },
+            { text: "Souviens-toi d'une fois où tu as fait la même chose. Quelle était ton explication à toi ?" },
+            { text: "Dernière épreuve : une fois dans la journée, sois la première voix. Pose la question que personne n'ose poser, ou dis ton désaccord, calmement." }
+          ],
+          notes: [
+            "Il a claqué la porte : un courant d'air, une mauvaise nouvelle, les bras chargés.",
+            "Elle n'a pas dit bonjour : elle ne t'a pas vu, elle pensait à son contrôle, ou elle croyait que c'était toi qui l'ignorais.",
+            "Tu n'auras pas toujours la réponse. L'important est d'avoir eu trois hypothèses au lieu d'une.",
+            "Comprendre n'oblige pas à tout accepter. Si quelqu'un te fait du mal, ou recommence sans arrêt, parles-en à un adulte de confiance.",
+            "Pour la dernière épreuve, écoute bien : après la première question, il y en a souvent une deuxième."
+          ]
+        }
+      },
+      {
+        id: "toi", name: "Toi",
+        chapters: [
+          { file: "biais.json", deck: "Biais · Se surestimer", name: "Se surestimer" },
+          { file: "biais.json", deck: "Biais · Se croire au centre", name: "Se croire au centre" }
+        ],
+        mission: {
+          name: "Le vélo et la chanson",
+          time: "une demi-heure",
+          need: "Du papier, un crayon, une table, et une personne qui a de l'oreille",
+          goal: "Mesurer l'écart entre ce que tu crois savoir et ce que tu sais.",
+          steps: [
+            { text: "Note de zéro à dix : « Je sais comment est fait un vélo. »" },
+            { text: "Dessine un vélo de mémoire, avec le cadre, les pédales et la chaîne. Interdiction de regarder." },
+            { text: "Compare avec un vrai vélo, ou une photo. Pourrait-on rouler sur le tien ? Remets-toi une note." },
+            { text: "Deuxième partie. Choisis cinq chansons que tout le monde connaît. Écris combien l'autre en trouvera, d'après toi." },
+            { text: "Tapote chaque chanson sur la table, du bout du doigt, sans fredonner. L'autre a le droit à une réponse par chanson." },
+            { text: "Comptez, puis échangez les rôles." },
+            { text: "Pour finir, explique à voix haute une leçon que tu penses savoir, sans ouvrir ton cahier. Note l'endroit où tu cales." }
+          ],
+          notes: [
+            "Erreurs classiques du vélo : une chaîne qui passe autour des deux roues, des pédales fixées à la roue avant, ou un cadre qui empêche de tourner.",
+            "La chaîne relie les pédales à la roue arrière, et seulement à elle.",
+            "Pour les chansons, une sur cinq est déjà un bon résultat. Celui qui tapote est presque toujours étonné, et un peu vexé.",
+            "Quand tu écoutes, pense à ce que tu ressentais quand tu tapotais. C'est exactement ce que vit un prof devant une classe perdue.",
+            "L'endroit où tu cales est la meilleure chose à réviser ce soir."
+          ]
+        }
+      },
+      {
+        id: "defense", name: "Se défendre",
+        chapters: [
+          { file: "biais.json", deck: "Biais · Les écrans et les infos", name: "Les écrans et les infos" },
+          { file: "biais.json", deck: "Biais · Les études à relire", name: "Les études à relire" },
+          { file: "biais.json", deck: "Biais · La boîte à outils", name: "La boîte à outils" }
+        ],
+        mission: {
+          name: "Le carnet de prévisions",
+          time: "20 minutes, puis 10 minutes une semaine plus tard",
+          need: "Une feuille, un crayon, et la patience d'attendre sept jours",
+          goal: "Découvrir à quel point tu peux te faire confiance.",
+          steps: [
+            { text: "Écris dix prévisions pour la semaine, qu'on pourra vérifier. « Il pleuvra samedi. » « J'aurai fini ce livre. » « Mon équipe gagnera. »" },
+            { text: "À côté de chacune, écris à quel point tu en es sûr : 50, 60, 70, 80, 90 ou 100 %." },
+            { text: "Ajoute une prévision de durée : combien de minutes te prendra un devoir précis ? Chronomètre-le." },
+            { text: "Choisis un projet de la semaine, et fais son pré-mortem : « C'est raté. Que s'est-il passé ? » Trois raisons, et une parade pour chacune." },
+            { text: "Plie la feuille, et range-la. Interdiction de corriger." },
+            { text: "Une semaine après, ouvre-la et coche ce qui était juste." },
+            { text: "Additionne tes pourcentages et divise par 100 : c'est le nombre de bonnes réponses que tu attendais. Compare avec le vrai." }
+          ],
+          notes: [
+            "Exemple : dix prévisions à 80 % font 800, donc 8 bonnes réponses attendues. Si tu en as 5, tu te surestimes.",
+            "« 50 % » veut dire « je n'en sais rien ». C'est une réponse honnête, et sous-utilisée.",
+            "Regarde surtout tes « 100 % ». Si l'un d'eux est faux, encadre-le.",
+            "Dix prévisions, c'est peu : le hasard y joue beaucoup. Recommence plusieurs semaines avant de conclure quoi que ce soit.",
+            "Pour la durée du devoir, garde le résultat. La prochaine fois, tu auras une vraie mesure au lieu d'un espoir.",
+            "Te voilà au bout de l'impasse. Il n'y avait pas de certitude au fond, seulement de meilleures questions. Fais demi-tour : c'est le but."
+          ]
+        }
+      }
+    ]
+  },
+
   tennis: {
     name: "Le tennis",
     ordered: true,

@@ -57,6 +57,7 @@
     if (p.path === "quatrieme") lines.push("Pythagore t'attend au coin. L'angle est droit, tu ne peux pas le rater.");
     if (p.path === "informatique") lines.push("Le terminal clignote. Il attend ta commande.");
     if (p.path === "philo") lines.push("Une question t'attend. Elle a 2 600 ans, mais elle commence à s'impatienter.");
+    if (p.path === "biais") lines.push("« Je le ferai demain. » Ce biais a un nom, et il a une fiche.");
     if (p.path === "tennis") lines.push("Égalité ! Il te manque dix questions pour prendre l'avantage.");
     if (p.path === "foot") lines.push("On joue le temps additionnel. Il te reste dix questions pour marquer.");
     if (p.path === "vin") lines.push("La cave t'attend. Dix questions, et pas une goutte.");

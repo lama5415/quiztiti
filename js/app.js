@@ -1,5 +1,5 @@
 /* QuizTiti — fiches question/réponse, quiz (QCM) et énigmes à indices progressifs,
-   avec une séance du jour, une série à ne pas casser et des parcours (6e, 5e, 4e, brevet, informatique, philosophie, tennis, foot, vin).
+   avec une séance du jour, une série à ne pas casser et des parcours (6e, 5e, 4e, brevet, informatique, philosophie, biais cognitifs, tennis, foot, vin).
    Application 100 % statique : les données vivent dans le localStorage. */
 
 (function () {
@@ -3044,6 +3044,9 @@
     }
     if (progress.path === "philo") {
       lines.push(who === "titi" ? "Je pense, donc je mange. Descartes a dû oublier la fin." : "Titi dit : « Je pense, donc je mange. » Descartes n'avait pas prévu ça.", "Socrate savait qu'il ne savait rien. Il manquait juste dix questions.");
+    }
+    if (progress.path === "biais") {
+      lines.push(who === "titi" ? "Moi, des biais ? Aucun. J'ai vérifié tout seul, et je suis d'accord avec moi." : "Titi n'a aucun biais. Il a vérifié tout seul, et il est d'accord avec lui.", "Tu penses en avoir pour deux minutes. C'est l'erreur de planification. Compte-en cinq.");
     }
     if (progress.path === "tennis") {
       lines.push(who === "titi" ? "Mon revers est à deux mains et une queue." : "Titi s'entraîne à l'amortie. Avec une banane, ça s'entend.", "Dix questions, premier service. Tu as droit à deux balles.");

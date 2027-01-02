@@ -1,0 +1,2316 @@
+{
+  "format": "quiztiti-deck",
+  "version": 1,
+  "decks": [
+    {
+      "name": "Biais · Le cerveau pressé",
+      "description": "Ce qu'est un biais, d'où il vient, et pourquoi on ne s'en débarrasse pas.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'un biais cognitif ?",
+          "answer": "Une erreur que presque tout le monde fait dans le même sens",
+          "wrong": [
+            "Une erreur de calcul faite au hasard, un jour de fatigue",
+            "Une maladie du cerveau, qui ne touche que quelques personnes",
+            "Un mensonge raconté aux autres pour les convaincre"
+          ],
+          "hint": "Une balance mal réglée se trompe toujours du même côté.",
+          "explanation": "Une erreur au hasard part dans tous les sens. Un biais pousse toujours du même côté : c'est pour ça qu'on peut le prévoir."
+        },
+        {
+          "type": "classic",
+          "question": "Quels amis ont lancé l'étude des biais, dans les années 1970 ?",
+          "answer": "Daniel Kahneman et Amos Tversky",
+          "wrong": [
+            "Sigmund Freud et Carl Jung",
+            "Jean Piaget et Maria Montessori",
+            "Pierre et Marie Curie"
+          ],
+          "hint": "Pour leur premier article, ils ont tiré à pile ou face l'ordre de leurs noms.",
+          "explanation": "Leur article le plus célèbre date de 1974. En 2002, Kahneman, un psychologue, a reçu le prix Nobel d'économie. Tversky était mort en 1996."
+        },
+        {
+          "type": "classic",
+          "question": "Une heuristique, qu'est-ce que c'est ?",
+          "answer": "Un raccourci de pensée, rapide et souvent utile",
+          "wrong": [
+            "Une formule de maths, lente mais toujours exacte",
+            "Un souvenir ancien, que l'on croyait perdu",
+            "Une question piège, posée par un professeur"
+          ],
+          "hint": "Le mot a la même racine que « eurêka ! », le cri d'Archimède.",
+          "explanation": "Au lieu de tout calculer, l'esprit prend un chemin plus court. La plupart du temps, il arrive au bon endroit."
+        },
+        {
+          "type": "classic",
+          "question": "Dans le livre de Kahneman, qu'appelle-t-on le « système 1 » ?",
+          "answer": "La pensée rapide, qui marche toute seule",
+          "wrong": [
+            "La pensée lente, qui demande un effort",
+            "Le côté gauche du cerveau, celui des mots",
+            "La mémoire des premières années de la vie"
+          ],
+          "hint": "C'est lui qui finit la phrase « Il était une… ».",
+          "explanation": "Le système 1 répond tout de suite, sans qu'on lui demande. Le système 2 réfléchit et vérifie, mais il est lent et un peu paresseux."
+        },
+        {
+          "type": "classic",
+          "question": "Une batte et une balle coûtent 1,10 € en tout. La batte coûte 1 € de plus que la balle. Combien coûte la balle ?",
+          "answer": "5 centimes",
+          "wrong": [
+            "10 centimes",
+            "1 centime",
+            "15 centimes"
+          ],
+          "hint": "Vérifie : ajoute 1 € à ta réponse, puis fais le total.",
+          "explanation": "La balle à 0,05 €, la batte à 1,05 € : total 1,10 €. Avec une balle à 10 centimes, la batte vaudrait 1,10 €, et le total 1,20 €."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi notre cerveau prend-il des raccourcis ?",
+          "answer": "Décider vite est souvent plus utile que bien décider",
+          "wrong": [
+            "On n'utilise que dix pour cent de son cerveau",
+            "Les écrans ont abîmé notre façon de réfléchir",
+            "L'école ne nous a jamais appris à prendre notre temps"
+          ],
+          "hint": "Un bruit dans les hautes herbes : le vent, ou un fauve ?",
+          "explanation": "Fuir pour rien coûte un peu de souffle. Rester une fois de trop coûte la vie. Mieux vaut alors se tromper du bon côté."
+        },
+        {
+          "type": "classic",
+          "question": "Deux traits ont l'air inégaux. Tu les mesures : ils sont égaux. Que se passe-t-il quand tu les regardes à nouveau ?",
+          "answer": "Tu continues à les voir inégaux",
+          "wrong": [
+            "L'illusion a disparu pour de bon",
+            "L'illusion s'inverse : l'autre paraît plus long",
+            "Tu ne vois plus que les pointes des flèches"
+          ],
+          "hint": "Savoir et voir sont deux choses différentes.",
+          "explanation": "C'est l'illusion de Müller-Lyer, avec ses pointes de flèches. La règle convainc ton esprit, mais pas tes yeux."
+        },
+        {
+          "type": "classic",
+          "question": "Le mot « ROUGE » est écrit à l'encre bleue. Pourquoi est-ce difficile de dire la couleur de l'encre ?",
+          "answer": "On lit le mot sans le vouloir",
+          "wrong": [
+            "Le bleu se voit moins bien que le rouge",
+            "Les yeux mélangent les deux couleurs",
+            "On oublie le nom des couleurs quand on est pressé"
+          ],
+          "hint": "Essaie de regarder un mot sans le lire.",
+          "explanation": "C'est l'effet Stroop, décrit en 1935. Lire est devenu automatique : le mot arrive avant la couleur."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la différence entre un biais et un mensonge ?",
+          "answer": "Avec un biais, on croit vraiment ce qu'on dit",
+          "wrong": [
+            "Un biais s'écrit, un mensonge se dit à voix haute",
+            "Un mensonge est toujours plus grave qu'un biais",
+            "Il n'y en a pas : les deux cherchent à tromper"
+          ],
+          "hint": "Qui est la première victime d'un biais ?",
+          "explanation": "Le menteur connaît la vérité et la cache. Avec un biais, on se trompe de bonne foi, et on est la première personne trompée."
+        },
+        {
+          "type": "classic",
+          "question": "Peut-on se débarrasser de tous ses biais ?",
+          "answer": "Non, mais on peut les prévoir et s'en protéger",
+          "wrong": [
+            "Oui, il suffit de bien les connaître",
+            "Oui, ils disparaissent tout seuls avec l'âge",
+            "Non, et il n'y a donc rien à faire"
+          ],
+          "hint": "On ne soigne pas une illusion d'optique. On sort une règle.",
+          "explanation": "Kahneman les a étudiés pendant cinquante ans, et disait que son intuition n'avait guère progressé. Il s'appuyait sur des méthodes."
+        }
+      ]
+    },
+    {
+      "name": "Biais · Voir sans voir",
+      "description": "Un gorille, un passant remplacé et un trou dans l'œil : l'attention rate plus de choses qu'elle ne croit.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Tu comptes des passes de basket sur une vidéo. Une personne déguisée en gorille traverse la scène. Que se passe-t-il ?",
+          "answer": "La moitié des gens environ ne la voient pas",
+          "wrong": [
+            "Tout le monde la voit, et perd le compte",
+            "Tout le monde la voit, mais personne n'ose le dire",
+            "Seuls les gens très âgés ne la voient pas"
+          ],
+          "hint": "Le gorille s'arrête, se frappe la poitrine, et repart.",
+          "explanation": "L'expérience de Simons et Chabris date de 1999. Quand l'attention est prise ailleurs, même une chose énorme peut passer inaperçue."
+        },
+        {
+          "type": "classic",
+          "question": "On cache un petit gorille dans des images de poumons. Combien de radiologues le remarquent, sur 24 ?",
+          "answer": "4",
+          "wrong": [
+            "12",
+            "20",
+            "24"
+          ],
+          "hint": "Ils cherchaient de toutes petites taches blanches.",
+          "explanation": "Vingt sur vingt-quatre ne l'ont pas vu, alors qu'il était 48 fois plus gros que les taches recherchées. L'étude date de 2013."
+        },
+        {
+          "type": "classic",
+          "question": "Tu renseignes un passant. Deux ouvriers passent entre vous avec une porte, et le passant est remplacé par un autre. Et alors ?",
+          "answer": "Environ une personne sur deux ne remarque rien",
+          "wrong": [
+            "Tout le monde s'arrête de parler, stupéfait",
+            "On s'en aperçoit toujours, grâce à la voix",
+            "On s'en aperçoit toujours, mais par politesse on se tait"
+          ],
+          "hint": "On appelle ça la « cécité au changement ».",
+          "explanation": "L'expérience a eu lieu sur un campus américain, en 1998. On retient « quelqu'un cherche son chemin », pas son visage ni son pull."
+        },
+        {
+          "type": "classic",
+          "question": "Dans chaque œil, une petite zone ne voit rien. Pourquoi ne la remarque-t-on pas ?",
+          "answer": "Le cerveau remplit le trou avec ce qu'il y a autour",
+          "wrong": [
+            "Elle est cachée derrière la paupière du haut",
+            "Elle ne se forme que chez les gens qui portent des lunettes",
+            "Elle se ferme dès qu'il y a assez de lumière"
+          ],
+          "hint": "C'est l'endroit où le nerf optique quitte l'œil.",
+          "explanation": "Là où le nerf sort, il n'y a aucun capteur. Le cerveau devine ce qui manque, et ne te prévient pas."
+        },
+        {
+          "type": "classic",
+          "question": "Le son dit « ba », mais les lèvres à l'écran disent « ga ». Qu'entend-on souvent ?",
+          "answer": "« da »",
+          "wrong": [
+            "« ba »",
+            "« ga »",
+            "Rien du tout"
+          ],
+          "hint": "Ferme les yeux, et le son change.",
+          "explanation": "C'est l'effet McGurk, publié en 1976. Les yeux et les oreilles se mettent d'accord sur un son que personne n'a prononcé."
+        },
+        {
+          "type": "classic",
+          "question": "Dans une pièce bruyante, tu suis une conversation. Qu'est-ce qui peut soudain attirer ton oreille ailleurs ?",
+          "answer": "Ton prénom",
+          "wrong": [
+            "Un mot très long",
+            "Une date",
+            "Un mensonge"
+          ],
+          "hint": "Quelqu'un parle de toi ?",
+          "explanation": "On parle de l'effet « cocktail ». On croit ne rien entendre du reste, mais une partie de l'esprit surveille."
+        },
+        {
+          "type": "classic",
+          "question": "On te fait choisir entre deux photos, puis on te tend l'autre en douce. Que font la plupart des gens ?",
+          "answer": "Ils expliquent pourquoi ils ont choisi celle-là",
+          "wrong": [
+            "Ils rendent la photo et se fâchent",
+            "Ils demandent à recommencer le test",
+            "Ils s'excusent, et disent avoir choisi au hasard"
+          ],
+          "hint": "Un tour de magie fait par des chercheurs suédois, en 2005.",
+          "explanation": "Environ trois échanges sur quatre sont passés inaperçus. Et les gens justifiaient un choix qu'ils n'avaient jamais fait."
+        },
+        {
+          "type": "classic",
+          "question": "Comment un magicien cache-t-il un geste fait devant tout le monde ?",
+          "answer": "Il envoie l'attention ailleurs",
+          "wrong": [
+            "Il va plus vite que l'œil humain",
+            "Il baisse la lumière au bon moment",
+            "Il attend que tout le monde cligne des yeux"
+          ],
+          "hint": "Il regarde sa main gauche. Toi aussi.",
+          "explanation": "On appelle ça le détournement d'attention. Le geste est souvent lent, mais personne ne le regarde."
+        },
+        {
+          "type": "classic",
+          "question": "Réviser en répondant à des messages : que fait vraiment ton cerveau ?",
+          "answer": "Il passe de l'un à l'autre, et perd du temps à chaque fois",
+          "wrong": [
+            "Il fait les deux en même temps, si on est jeune",
+            "Il révise avec le côté gauche et répond avec le droit",
+            "Il apprend mieux, car il reste bien éveillé"
+          ],
+          "hint": "Essaie de réciter l'alphabet tout en comptant de trois en trois.",
+          "explanation": "Pour deux tâches qui demandent de réfléchir, l'attention fait des allers-retours. Chacun coûte du temps et des erreurs."
+        },
+        {
+          "type": "classic",
+          "question": "« Combien d'animaux de chaque espèce Moïse a-t-il pris dans l'arche ? » Que répondent la plupart des gens ?",
+          "answer": "« Deux », sans voir que c'était Noé",
+          "wrong": [
+            "« Zéro », car ils repèrent le piège",
+            "« Sept », comme les jours de la semaine",
+            "« Ça dépend de la taille de l'arche »"
+          ],
+          "hint": "Relis bien le nom.",
+          "explanation": "L'arche, c'est Noé. Mais Moïse colle si bien avec ce genre d'histoire que l'erreur passe."
+        }
+      ]
+    },
+    {
+      "name": "Biais · La mémoire qui invente",
+      "description": "Un souvenir n'est pas un film. C'est une histoire qu'on réécrit.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "À quoi ressemble le plus un souvenir ?",
+          "answer": "À une histoire qu'on réécrit à chaque fois",
+          "wrong": [
+            "À un film rangé dans une boîte",
+            "À une photo qui pâlit un peu chaque année",
+            "À un fichier, intact ou effacé"
+          ],
+          "hint": "Un même repas de fête, raconté par trois cousins.",
+          "explanation": "Se souvenir, c'est reconstruire. On part de quelques morceaux vrais, et on bouche les trous."
+        },
+        {
+          "type": "classic",
+          "question": "Des témoins ont vu le même accident de voiture. Qu'est-ce qui peut changer la vitesse qu'ils annoncent ?",
+          "answer": "Le verbe utilisé dans la question",
+          "wrong": [
+            "La couleur des deux voitures",
+            "L'heure à laquelle on les interroge",
+            "Le nombre de policiers présents"
+          ],
+          "hint": "Les voitures « se sont touchées », ou « se sont fracassées » ?",
+          "explanation": "Elizabeth Loftus et John Palmer l'ont montré en 1974. Avec « fracassées », les gens donnaient une vitesse plus élevée, pour le même film."
+        },
+        {
+          "type": "classic",
+          "question": "Peut-on faire « se souvenir » quelqu'un d'une chose qui n'a jamais eu lieu ?",
+          "answer": "Oui, chez une partie des gens",
+          "wrong": [
+            "Oui, chez tout le monde, en cinq minutes",
+            "Non, c'est impossible",
+            "Seulement sous hypnose"
+          ],
+          "hint": "« Tu te rappelles, le jour où on t'a perdu au centre commercial ? »",
+          "explanation": "En 1995, des chercheuses ont glissé une fausse histoire parmi de vrais souvenirs d'enfance. Un quart des gens y ont cru, au moins en partie."
+        },
+        {
+          "type": "classic",
+          "question": "On te lit : lit, repos, rêve, nuit, oreiller, réveil. Quel mot absent crois-tu souvent avoir entendu ?",
+          "answer": "Sommeil",
+          "wrong": [
+            "Cuisine",
+            "Voiture",
+            "Montagne"
+          ],
+          "hint": "Tous les mots de la liste tournent autour de lui.",
+          "explanation": "Dans ce genre de test, près d'une personne sur deux « se rappelle » le mot absent. L'esprit retient le thème, puis complète."
+        },
+        {
+          "type": "classic",
+          "question": "Tu revois très bien le moment où tu as appris une énorme nouvelle. Que valent ces souvenirs si nets ?",
+          "answer": "Ils changent comme les autres, mais on en reste très sûr",
+          "wrong": [
+            "Ils sont exacts, car l'émotion les grave pour toujours",
+            "Ils disparaissent toujours en quelques semaines",
+            "Ils sont faux du début à la fin"
+          ],
+          "hint": "Un psychologue a fait écrire ses étudiants le lendemain, puis près de trois ans après.",
+          "explanation": "Après l'explosion de la navette Challenger, en 1986, beaucoup d'étudiants avaient changé de version, sans cesser d'y croire."
+        },
+        {
+          "type": "classic",
+          "question": "« Je le savais depuis le début ! » Comment s'appelle ce biais ?",
+          "answer": "Le biais rétrospectif",
+          "wrong": [
+            "Le biais d'ancrage",
+            "Le biais du survivant",
+            "Le biais de négativité"
+          ],
+          "hint": "« Rétro », comme dans rétroviseur.",
+          "explanation": "Une fois le résultat connu, il paraît évident. On oublie à quel point on hésitait avant."
+        },
+        {
+          "type": "classic",
+          "question": "Une minute dans l'eau glacée, ou la même plus trente secondes un peu moins froides : que préfère-t-on refaire ?",
+          "answer": "La plus longue, car elle finit mieux",
+          "wrong": [
+            "La plus courte, car elle fait moins mal",
+            "Aucune des deux, tout le monde refuse",
+            "N'importe laquelle, on a tout oublié"
+          ],
+          "hint": "On se souvient surtout du pire moment, et de la fin.",
+          "explanation": "C'est la règle « pic-fin », testée par Kahneman en 1993. Environ sept personnes sur dix ont choisi l'épreuve la plus longue."
+        },
+        {
+          "type": "classic",
+          "question": "On te lit une liste de vingt mots. Lesquels retiens-tu le mieux ?",
+          "answer": "Ceux du début et ceux de la fin",
+          "wrong": [
+            "Ceux du milieu",
+            "Les plus longs",
+            "Un mot sur trois, régulièrement"
+          ],
+          "hint": "Le milieu des choses est toujours un peu flou.",
+          "explanation": "Le début a eu le temps d'être répété. La fin résonne encore dans l'oreille. Le milieu n'a ni l'un ni l'autre."
+        },
+        {
+          "type": "classic",
+          "question": "Beaucoup de gens « revoient » le bout noir de la queue de Pikachu. Où est le problème ?",
+          "answer": "Le bout de sa queue est jaune",
+          "wrong": [
+            "Sa queue a changé de couleur en 2010",
+            "Pikachu n'a pas de queue",
+            "Le bout de sa queue est rouge"
+          ],
+          "hint": "Ses oreilles, elles, ont bien le bout noir.",
+          "explanation": "On appelle ces faux souvenirs partagés « effet Mandela ». Le noir des oreilles a déteint sur la queue, dans la tête de tout le monde."
+        },
+        {
+          "type": "classic",
+          "question": "Des adultes se rappellent avoir serré la main de Bugs Bunny à Disneyland. Pourquoi est-ce impossible ?",
+          "answer": "Bugs Bunny n'est pas un personnage de Disney",
+          "wrong": [
+            "Bugs Bunny ne serre la main à personne",
+            "Disneyland n'a jamais eu de personnages costumés",
+            "Bugs Bunny n'existait pas encore"
+          ],
+          "hint": "Il vient de chez Warner Bros., le concurrent.",
+          "explanation": "On leur avait montré une fausse publicité. Ensuite, environ une personne sur six a « retrouvé » ce souvenir."
+        }
+      ]
+    },
+    {
+      "name": "Biais · Avoir raison à tout prix",
+      "description": "On cherche des preuves pour, et on oublie les preuves contre.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "« 2, 4, 6 » respecte ma règle secrète. Tu essaies « 8, 10, 12 » : oui. « 20, 22, 24 » : oui. Que faire maintenant ?",
+          "answer": "Essayer une suite que ta règle interdit",
+          "wrong": [
+            "Annoncer ta règle, deux oui suffisent",
+            "Essayer encore une suite de nombres pairs",
+            "Essayer la même avec des nombres plus grands"
+          ],
+          "hint": "Un « non » t'apprendrait plus qu'un troisième « oui ».",
+          "explanation": "La règle était seulement : trois nombres de plus en plus grands. Un essai comme « 3, 7, 50 » aurait montré que « pairs » n'y est pour rien."
+        },
+        {
+          "type": "classic",
+          "question": "« Si une carte a une voyelle d'un côté, elle a un nombre pair de l'autre. » Tu vois A, K, 4 et 7. Lesquelles retourner ?",
+          "answer": "A et 7",
+          "wrong": [
+            "A et 4",
+            "A seulement",
+            "Les quatre"
+          ],
+          "hint": "Quelles cartes pourraient prouver que la règle est fausse ?",
+          "explanation": "Derrière A, un nombre impair casserait la règle. Derrière 7, une voyelle aussi. Derrière 4, peu importe ce qu'on trouve."
+        },
+        {
+          "type": "classic",
+          "question": "On te fait croire une chose, puis on t'apprend que les preuves étaient inventées. Que devient ta croyance ?",
+          "answer": "Il en reste souvent un bout",
+          "wrong": [
+            "Elle s'efface aussitôt",
+            "Elle se change en son contraire",
+            "Elle double toujours de force"
+          ],
+          "hint": "Les preuves sont parties. Les explications que tu avais trouvées, non.",
+          "explanation": "C'est la persévérance des croyances. Entre-temps, on s'est trouvé de bonnes raisons d'y croire, et ces raisons restent."
+        },
+        {
+          "type": "classic",
+          "question": "Une étude te donne raison, une autre te donne tort. Que fait-on souvent ?",
+          "answer": "On cherche les défauts de celle qui dérange",
+          "wrong": [
+            "On les lit toutes les deux avec le même soin",
+            "On les oublie toutes les deux",
+            "On fait la moyenne des deux résultats"
+          ],
+          "hint": "« Puis-je y croire ? », ou « suis-je obligé d'y croire ? »",
+          "explanation": "On appelle ça le raisonnement motivé. On demande peu de preuves à ce qui plaît, et beaucoup à ce qui gêne."
+        },
+        {
+          "type": "classic",
+          "question": "Le renard de la fable n'attrape pas les raisins, et déclare qu'ils sont trop verts. Que fait-il, pour un psychologue ?",
+          "answer": "Il réduit sa dissonance cognitive",
+          "wrong": [
+            "Il retrouve un faux souvenir",
+            "Il corrige une illusion d'optique",
+            "Il subit l'effet de groupe"
+          ],
+          "hint": "Il les voulait, il ne les a pas : ça grince.",
+          "explanation": "Deux idées se heurtent : « je les veux », « je ne les aurai pas ». Il change la plus facile à changer."
+        },
+        {
+          "type": "classic",
+          "question": "Corriger quelqu'un avec des faits le rend-il encore plus sûr de son erreur ?",
+          "answer": "Rarement : en général, la correction aide un peu",
+          "wrong": [
+            "Toujours : mieux vaut ne jamais rien corriger",
+            "Presque toujours, surtout si les faits sont solides",
+            "Jamais : il change d'avis tout de suite et pour de bon"
+          ],
+          "hint": "On a beaucoup parlé d'un « effet retour de flamme ».",
+          "explanation": "Une étude de 2010 l'avait suggéré. En 2019, des chercheurs l'ont cherché sur 52 sujets différents, sans le retrouver."
+        },
+        {
+          "type": "classic",
+          "question": "En 1847, à Vienne, un médecin montre que se laver les mains sauve des mères. Comment réagissent beaucoup de confrères ?",
+          "answer": "Ils refusent d'y croire",
+          "wrong": [
+            "Ils l'imitent dès le lendemain",
+            "Ils lui offrent une récompense",
+            "Ils vérifient, et trouvent le contraire"
+          ],
+          "hint": "Il s'appelait Ignace Semmelweis.",
+          "explanation": "Accepter l'idée, c'était admettre qu'on avait transmis la mort de ses propres mains. C'était très dur à entendre."
+        },
+        {
+          "type": "classic",
+          "question": "« Quelle preuve te ferait changer d'avis ? » Pourquoi cette question est-elle si utile ?",
+          "answer": "Si la réponse est « aucune », les faits n'y peuvent rien",
+          "wrong": [
+            "Elle oblige l'autre à avouer qu'il a tort",
+            "Elle fait gagner du temps pour trouver une réponse",
+            "Elle montre qu'on est la personne la plus intelligente"
+          ],
+          "hint": "Pose-la-toi d'abord.",
+          "explanation": "Une croyance qui accepte toutes les preuves pour, et aucune preuve contre, ne dépend plus des faits."
+        },
+        {
+          "type": "classic",
+          "question": "Tu tapes « dangers du lait » dans un moteur de recherche. Que vas-tu surtout trouver ?",
+          "answer": "Les dangers du lait, vrais ou faux",
+          "wrong": [
+            "Un résumé équilibré du pour et du contre",
+            "Les bienfaits du lait, pour compenser",
+            "Des recettes, car la question est trop vague"
+          ],
+          "hint": "La réponse ressemble à la question.",
+          "explanation": "Le moteur répond à tes mots. Si la question penche, les réponses penchent aussi."
+        },
+        {
+          "type": "classic",
+          "question": "Que notait Darwin tout de suite, de peur de l'oublier ?",
+          "answer": "Les faits qui contredisaient ses idées",
+          "wrong": [
+            "Les compliments de ses collègues",
+            "Les noms des animaux qu'il avait mangés",
+            "Les idées de ses concurrents"
+          ],
+          "hint": "Il avait remarqué que ceux-là s'échappent plus vite que les autres.",
+          "explanation": "Il appelait ça une « règle d'or ». Un fait qui dérange s'oublie bien plus facilement qu'un fait qui arrange, disait-il."
+        }
+      ]
+    },
+    {
+      "name": "Biais · Des signes partout",
+      "description": "Des visages dans les nuages, des horoscopes et des chaussettes porte-bonheur.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Tu vois un visage dans une prise de courant. Comment s'appelle ce phénomène ?",
+          "answer": "La paréidolie",
+          "wrong": [
+            "La synesthésie",
+            "L'amnésie",
+            "La procrastination"
+          ],
+          "hint": "Ça marche aussi avec les nuages, les voitures et les tartines.",
+          "explanation": "Le cerveau cherche des visages partout. Il préfère en voir un de trop plutôt qu'en rater un."
+        },
+        {
+          "type": "classic",
+          "question": "« Tu as parfois des doutes, même si tu ne les montres pas. » Pourquoi ce portrait semble-t-il si juste ?",
+          "answer": "Il convient à presque tout le monde",
+          "wrong": [
+            "La personne qui l'a écrit te connaît bien",
+            "Il s'appuie sur ta date de naissance",
+            "Tu es quelqu'un de très particulier"
+          ],
+          "hint": "Fais-le lire à la personne à côté de toi.",
+          "explanation": "En 1948, Bertram Forer a donné le même portrait à tous ses étudiants, en leur disant qu'il était personnel. Note moyenne : plus de 4 sur 5."
+        },
+        {
+          "type": "classic",
+          "question": "Des pigeons reçoivent du grain à heures fixes, quoi qu'ils fassent. Que se mettent à faire plusieurs d'entre eux ?",
+          "answer": "De petits rituels, comme tourner sur place",
+          "wrong": [
+            "La sieste, entre deux distributions",
+            "Des réserves, en cas de panne",
+            "La queue, du plus gros au plus petit d'entre eux"
+          ],
+          "hint": "Expérience de Skinner, en 1948.",
+          "explanation": "Un pigeon tournait quand le grain est tombé. Il recommence, le grain retombe, et tout se passe comme s'il y croyait."
+        },
+        {
+          "type": "classic",
+          "question": "« Les soirs de pleine lune, les urgences débordent. » Que disent les comptages ?",
+          "answer": "On ne trouve pas de vrai lien",
+          "wrong": [
+            "C'est vrai partout dans le monde",
+            "C'est vrai, mais seulement en hiver",
+            "C'est l'inverse, elles sont vides"
+          ],
+          "hint": "Qui remarque une soirée agitée sans pleine lune ?",
+          "explanation": "Quand c'est agité et que la lune est pleine, on s'en souvient. Les autres soirs, non. C'est une corrélation illusoire."
+        },
+        {
+          "type": "classic",
+          "question": "« Un événement aussi énorme ne peut pas avoir une cause aussi banale. » Quel biais est-ce ?",
+          "answer": "Le biais de proportionnalité",
+          "wrong": [
+            "Le biais rétrospectif",
+            "Le biais d'ancrage",
+            "Le biais d'automatisation"
+          ],
+          "hint": "Un seul homme, un simple accident : ça paraît trop petit.",
+          "explanation": "Nous attendons une grande cause pour un grand effet. C'est une des portes d'entrée des théories du complot."
+        },
+        {
+          "type": "classic",
+          "question": "Tu penses à une amie, et elle t'appelle juste à ce moment. Comment savoir si c'est étrange ?",
+          "answer": "Compter aussi les fois où elle n'appelle pas",
+          "wrong": [
+            "Lui demander si elle a eu un pressentiment",
+            "Attendre que ça arrive une deuxième fois",
+            "Vérifier si c'était un vendredi 13"
+          ],
+          "hint": "À combien de personnes as-tu pensé aujourd'hui ?",
+          "explanation": "Tu penses à beaucoup de gens chaque jour. Un jour ou l'autre, l'un d'eux appelle au bon moment, et c'est ce jour-là que tu retiens."
+        },
+        {
+          "type": "classic",
+          "question": "En sautant des lettres, on trouve des « messages cachés » dans la Bible. Et dans Moby Dick, avec la même méthode ?",
+          "answer": "On en trouve de tout aussi étonnants",
+          "wrong": [
+            "On n'en trouve aucun, c'est un roman",
+            "On en trouve, mais seulement sur les baleines",
+            "On en trouve, mais ils sont tous en latin"
+          ],
+          "hint": "Un mathématicien a essayé, pour voir.",
+          "explanation": "Avec assez de lettres et assez de façons de sauter, on finit par tout trouver. Même des assassinats célèbres, dans une histoire de baleine."
+        },
+        {
+          "type": "classic",
+          "question": "Dans un petit film de 1944, deux triangles et un rond se déplacent. Que racontent presque tous les spectateurs ?",
+          "answer": "Une dispute, avec un méchant et des victimes",
+          "wrong": [
+            "Une leçon de géométrie, avec des angles",
+            "Un accident de la route, filmé depuis un avion",
+            "Rien du tout, ils décrivent des formes"
+          ],
+          "hint": "Le grand triangle a très mauvaise réputation.",
+          "explanation": "Fritz Heider et Marianne Simmel l'ont montré : dès que ça bouge d'une certaine façon, on prête des intentions, même à des figures."
+        },
+        {
+          "type": "classic",
+          "question": "Tu as pris un sirop, et ton rhume a disparu en une semaine. Que peux-tu en conclure ?",
+          "answer": "Rien : un rhume passe souvent tout seul",
+          "wrong": [
+            "Le sirop marche, tu l'as vérifié toi-même",
+            "Le sirop ne marche pas, c'est prouvé",
+            "Il fallait en prendre deux fois plus"
+          ],
+          "hint": "Que se serait-il passé sans le sirop ?",
+          "explanation": "« Après » ne veut pas dire « à cause de ». Pour savoir, il faut comparer avec des gens qui n'en ont pas pris."
+        },
+        {
+          "type": "classic",
+          "question": "Une voyante annonce vingt choses. Trois se réalisent. Que raconte-t-on ensuite ?",
+          "answer": "Les trois qui sont tombées juste",
+          "wrong": [
+            "Les dix-sept qui ont raté",
+            "Les vingt, avec le score exact à la fin",
+            "Seulement la plus ancienne"
+          ],
+          "hint": "Un tri discret, et la réputation est faite.",
+          "explanation": "On oublie les prédictions ratées, et on répète les réussies. Avec assez d'essais, n'importe qui finit par avoir raison."
+        }
+      ]
+    },
+    {
+      "name": "Biais · Le hasard",
+      "description": "Une pièce n'a pas de mémoire, et la chance n'a jamais de retard.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Une pièce normale est tombée cinq fois de suite sur pile. Quelle est la chance de face au prochain lancer ?",
+          "answer": "Une sur deux",
+          "wrong": [
+            "Bien plus d'une sur deux, face est en retard",
+            "Bien moins d'une sur deux, pile est en forme",
+            "Une sur six, car c'est le sixième lancer"
+          ],
+          "hint": "La pièce se souvient-elle de quelque chose ?",
+          "explanation": "C'est l'erreur du joueur : croire que le hasard doit se rattraper. La pièce n'a ni mémoire, ni sens de la justice."
+        },
+        {
+          "type": "classic",
+          "question": "En 1913, au casino de Monte-Carlo, la boule tombe sur le noir encore et encore. Que font les joueurs ?",
+          "answer": "Ils misent de plus en plus sur le rouge",
+          "wrong": [
+            "Ils misent tous sur le noir",
+            "Ils quittent la table en riant",
+            "Ils demandent à changer la boule et la roue"
+          ],
+          "hint": "Ils pensaient que le rouge « devait » sortir.",
+          "explanation": "Le noir est sorti 26 fois de suite. À chaque tour, les joueurs étaient plus sûrs du rouge, et le casino plus riche."
+        },
+        {
+          "type": "classic",
+          "question": "Le mode aléatoire jouait parfois deux fois de suite le même artiste, et les auditeurs se plaignaient. Qu'a-t-on fait ?",
+          "answer": "On l'a rendu moins aléatoire",
+          "wrong": [
+            "On l'a rendu plus aléatoire",
+            "On a demandé à chacun de voter",
+            "On a raccourci les chansons"
+          ],
+          "hint": "Le vrai hasard fait des paquets.",
+          "explanation": "Apple et Spotify ont modifié leur mode aléatoire. Nous attendons du hasard qu'il soit bien réparti, et il ne l'est pas."
+        },
+        {
+          "type": "classic",
+          "question": "Un grand hôpital et un petit. Lequel a le plus de journées avec plus de 60 % de garçons à la naissance ?",
+          "answer": "Le petit hôpital",
+          "wrong": [
+            "Le grand hôpital",
+            "Les deux, à égalité",
+            "Aucun, c'est toujours 50 %"
+          ],
+          "hint": "Avec deux naissances dans la journée, on tombe vite sur 100 %.",
+          "explanation": "Avec peu de cas, les écarts sont énormes. Avec beaucoup, tout se rapproche de la moitié. Pourtant, la plupart des gens répondent « à égalité »."
+        },
+        {
+          "type": "classic",
+          "question": "Combien faut-il de personnes pour avoir une chance sur deux que deux d'entre elles aient le même anniversaire ?",
+          "answer": "23",
+          "wrong": [
+            "57",
+            "183",
+            "366"
+          ],
+          "hint": "On cherche n'importe quelle paire, pas quelqu'un né le même jour que toi.",
+          "explanation": "Avec 23 personnes, on peut former 253 paires. Il suffit qu'une seule tombe juste."
+        },
+        {
+          "type": "classic",
+          "question": "Au loto, beaucoup de gens préfèrent choisir leurs numéros eux-mêmes. Qu'est-ce que ça change à leurs chances de gagner ?",
+          "answer": "Rien",
+          "wrong": [
+            "Elles doublent",
+            "Elles augmentent un tout petit peu",
+            "Elles baissent un peu"
+          ],
+          "hint": "Les boules ne savent pas qui a coché la grille.",
+          "explanation": "C'est l'illusion de contrôle, décrite par Ellen Langer en 1975. Choisir donne l'impression de peser sur le hasard."
+        },
+        {
+          "type": "classic",
+          "question": "Tu as 19, bien au-dessus de tes notes habituelles. À quoi s'attendre au contrôle suivant ?",
+          "answer": "Une note plus proche de tes notes habituelles",
+          "wrong": [
+            "Un 20, car la série est lancée",
+            "Une très mauvaise note, pour que ça s'équilibre",
+            "Exactement la même note"
+          ],
+          "hint": "Un exploit, c'est du travail, plus un peu de chance.",
+          "explanation": "C'est la régression vers la moyenne. Le travail reste, mais la chance ne revient pas à chaque fois."
+        },
+        {
+          "type": "classic",
+          "question": "« Quand je crie après un mauvais vol, le suivant est meilleur », dit un instructeur. Que s'est-il sans doute passé ?",
+          "answer": "Le vol suivant aurait été meilleur de toute façon",
+          "wrong": [
+            "Crier est la meilleure façon d'apprendre à piloter",
+            "Crier rend les gestes plus précis",
+            "Le pilote avait fait exprès de mal voler"
+          ],
+          "hint": "Et quand il félicite un vol parfait, comment est le suivant ?",
+          "explanation": "Kahneman a vécu la scène avec l'armée de l'air israélienne. Un vol raté est souvent suivi d'un vol normal, avec ou sans cris."
+        },
+        {
+          "type": "classic",
+          "question": "Une basketteuse vient de marquer trois paniers de suite. A-t-elle vraiment « la main chaude » ?",
+          "answer": "Peut-être un peu, mais bien moins qu'on ne croit",
+          "wrong": [
+            "Oui, elle va réussir presque tous les suivants",
+            "Non, elle a épuisé sa chance et va rater",
+            "Non, et plus aucun chercheur n'en discute"
+          ],
+          "hint": "Les chercheurs eux-mêmes ont changé d'avis en route.",
+          "explanation": "En 1985, une étude a conclu à une pure illusion. En 2018, deux économistes y ont trouvé une erreur de calcul : il reste sans doute un petit effet."
+        },
+        {
+          "type": "classic",
+          "question": "Il a roulé sans ceinture, et il est arrivé entier. Était-ce une bonne décision ?",
+          "answer": "Non, il a eu de la chance",
+          "wrong": [
+            "Oui, puisque tout s'est bien passé",
+            "Oui, la ceinture ne sert que sur les longs trajets",
+            "On ne peut jamais juger une décision"
+          ],
+          "hint": "Imagine mille conducteurs qui font pareil.",
+          "explanation": "Juger une décision à son seul résultat, c'est le biais du résultat. Une mauvaise décision peut bien finir, et une bonne mal finir."
+        }
+      ]
+    },
+    {
+      "name": "Biais · Les nombres qui trompent",
+      "description": "Une roue de loterie, une employée de banque, trois portes et une chèvre.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Une roue s'arrête sur 10 ou sur 65. Puis on demande quelle part des pays de l'ONU est africaine. Que voit-on ?",
+          "answer": "Ceux qui ont vu 65 répondent plus haut",
+          "wrong": [
+            "Ceux qui ont vu 65 répondent plus bas",
+            "La roue ne change rien aux réponses",
+            "Tout le monde recopie le nombre de la roue"
+          ],
+          "hint": "Le premier nombre est comme une ancre : on ne s'en éloigne pas assez.",
+          "explanation": "Réponse moyenne : 25 % après un 10, et 45 % après un 65. Tout le monde croyait pourtant que la roue tournait au hasard."
+        },
+        {
+          "type": "classic",
+          "question": "Tu vends ton vieux vélo. Pourquoi est-ce souvent malin d'annoncer ton prix en premier ?",
+          "answer": "Ton prix sert d'ancre à la discussion",
+          "wrong": [
+            "L'acheteur n'a plus le droit de discuter",
+            "La loi t'oblige à t'y tenir",
+            "L'acheteur se sent obligé d'ajouter un peu"
+          ],
+          "hint": "La suite va tourner autour d'un nombre. Autant que ce soit le tien.",
+          "explanation": "Même si l'autre le trouve trop haut, il va discuter à partir de ce nombre, et finir plus près de toi."
+        },
+        {
+          "type": "classic",
+          "question": "Linda, 31 ans, a étudié la philosophie et milite contre les injustices. Qu'est-ce qui est le plus probable ?",
+          "answer": "Elle est employée de banque",
+          "wrong": [
+            "Elle est employée de banque et féministe",
+            "Elle est employée de banque, féministe et écologiste",
+            "Ces trois phrases sont aussi probables"
+          ],
+          "hint": "Les employées de banque féministes sont toutes aussi… quoi ?",
+          "explanation": "Ajouter une condition ne peut que réduire la chance. Pourtant, environ 85 % des gens ont choisi « employée de banque et féministe »."
+        },
+        {
+          "type": "classic",
+          "question": "Une maladie touche 1 personne sur 1 000. Un test sonne à tort pour 5 % des gens sains. Il sonne pour toi : es-tu malade ?",
+          "answer": "Sans doute pas : environ 2 chances sur 100",
+          "wrong": [
+            "Presque sûrement : 95 chances sur 100",
+            "Peut-être : une chance sur deux",
+            "Sûrement : un test ne se trompe pas"
+          ],
+          "hint": "Imagine 1 000 personnes testées, et compte toutes les sonneries.",
+          "explanation": "Sur 1 000 personnes : 1 malade, et environ 50 personnes saines pour qui le test sonne à tort. Soit 1 malade sur 51 sonneries."
+        },
+        {
+          "type": "classic",
+          "question": "Des avions de guerre rentrent criblés de trous aux ailes, et presque jamais au moteur. Où ajouter du blindage ?",
+          "answer": "Sur le moteur",
+          "wrong": [
+            "Sur les ailes",
+            "Partout, à parts égales",
+            "Nulle part, puisqu'ils reviennent"
+          ],
+          "hint": "Où sont les avions qu'on ne peut pas examiner ?",
+          "explanation": "Ceux qui ont été touchés au moteur ne sont pas rentrés. C'est le biais du survivant, compris par le statisticien Abraham Wald pendant la Seconde Guerre mondiale."
+        },
+        {
+          "type": "classic",
+          "question": "Combien donnerais-tu pour sauver 2 000 oiseaux ? Et pour 200 000 ? Que répondent les gens, en moyenne ?",
+          "answer": "À peu près la même somme",
+          "wrong": [
+            "Cent fois plus pour 200 000",
+            "Dix fois plus pour 200 000",
+            "Deux fois moins pour 200 000"
+          ],
+          "hint": "On imagine un seul oiseau, couvert de pétrole.",
+          "explanation": "Dans une étude de 1993 : 80 dollars pour 2 000 oiseaux, et 88 pour 200 000. C'est l'insensibilité à l'ampleur."
+        },
+        {
+          "type": "classic",
+          "question": "Trois portes, une voiture. Tu choisis la 1. L'animateur, qui sait tout, ouvre la 3 : une chèvre. Faut-il changer pour la 2 ?",
+          "answer": "Oui, ça double tes chances",
+          "wrong": [
+            "Non, ça les divise par deux",
+            "Peu importe, c'est une chance sur deux",
+            "Peu importe, c'est une chance sur trois"
+          ],
+          "hint": "Imagine cent portes. Tu en choisis une, il en ouvre 98.",
+          "explanation": "Ta porte avait une chance sur trois, et ça ne change pas. Les deux autres chances se retrouvent toutes derrière la porte 2."
+        },
+        {
+          "type": "classic",
+          "question": "Des nénuphars doublent de surface chaque jour et couvrent l'étang en 48 jours. Quand en couvrent-ils la moitié ?",
+          "answer": "Le 47e jour",
+          "wrong": [
+            "Le 24e jour",
+            "Le 12e jour",
+            "Le 36e jour"
+          ],
+          "hint": "Pars de la fin, et recule d'un jour.",
+          "explanation": "Si la surface double chaque jour, la veille du dernier jour, l'étang est couvert à moitié."
+        },
+        {
+          "type": "classic",
+          "question": "« Cet aliment double le risque de maladie ! » Quelle est la première question à poser ?",
+          "answer": "Quel était le risque au départ ?",
+          "wrong": [
+            "Combien coûte cet aliment ?",
+            "Depuis quand en mange-t-on ?",
+            "Dans quel pays est-il fabriqué ?"
+          ],
+          "hint": "Doubler ses chances au loto ne rend pas riche.",
+          "explanation": "Passer de 1 cas sur un million à 2 cas, c'est un risque doublé, et toujours minuscule."
+        },
+        {
+          "type": "classic",
+          "question": "Bocal A : 1 bille rouge sur 10. Bocal B : 8 rouges sur 100. Il faut tirer une rouge. Lequel tente beaucoup de gens ?",
+          "answer": "Le B, même s'il est moins bon",
+          "wrong": [
+            "Le A, car ses chances sont meilleures",
+            "Le A, car il est plus petit",
+            "Aucun, ils voient que c'est pareil"
+          ],
+          "hint": "Huit, ça fait plus que un. Et en bas de la fraction ?",
+          "explanation": "10 % contre 8 % : le A est meilleur. Mais on voit huit billes rouges, et on oublie les 92 autres."
+        }
+      ]
+    },
+    {
+      "name": "Biais · Ce qui vient à l'esprit",
+      "description": "Requins, avions et gros titres : ce qui se voit bien n'est pas ce qui arrive souvent.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Les requins tuent bien moins de gens que les moustiques. Pourquoi font-ils plus peur ?",
+          "answer": "Une attaque de requin s'imagine et se raconte mieux",
+          "wrong": [
+            "Les requins vivent plus près des grandes villes",
+            "Les moustiques préviennent avant de piquer",
+            "Les requins sont de plus en plus nombreux"
+          ],
+          "hint": "Pense au nombre de films sur chacun des deux.",
+          "explanation": "C'est l'heuristique de disponibilité : ce qui vient vite à l'esprit paraît fréquent. Et les images fortes viennent vite."
+        },
+        {
+          "type": "classic",
+          "question": "Après le 11 septembre 2001, beaucoup d'Américains ont préféré la voiture à l'avion. Avec quelle conséquence ?",
+          "answer": "Plus de morts sur les routes",
+          "wrong": [
+            "Moins de morts en tout",
+            "Aucun changement mesurable",
+            "Plus d'accidents d'avion"
+          ],
+          "hint": "La voiture tue bien plus souvent, mais sans faire la une.",
+          "explanation": "Le psychologue Gerd Gigerenzer estime à environ 1 500 le nombre de morts en plus sur les routes, en un an."
+        },
+        {
+          "type": "classic",
+          "question": "On demande à certains 6 exemples où ils ont su s'affirmer, et à d'autres 12. Qui se juge ensuite le plus affirmé ?",
+          "answer": "Ceux qui en ont cherché 6",
+          "wrong": [
+            "Ceux qui en ont cherché 12",
+            "Les deux groupes, pareil",
+            "Ceux qui n'en ont trouvé aucun"
+          ],
+          "hint": "Les six premiers viennent tout seuls. Et les suivants ?",
+          "explanation": "Trouver douze exemples est pénible. On se dit : si j'ai tant de mal, c'est que je ne suis pas comme ça."
+        },
+        {
+          "type": "classic",
+          "question": "Paul est timide, ordonné, et adore les détails. Est-il plus probablement bibliothécaire ou agriculteur ?",
+          "answer": "Agriculteur, car ils sont bien plus nombreux",
+          "wrong": [
+            "Bibliothécaire, car le portrait lui ressemble",
+            "Bibliothécaire, car les agriculteurs sont bavards",
+            "Les deux, exactement à égalité"
+          ],
+          "hint": "Combien y a-t-il d'hommes bibliothécaires ? Et d'agriculteurs ?",
+          "explanation": "Le portrait colle au cliché, alors on oublie de compter. Or une petite part d'agriculteurs timides, ça fait déjà beaucoup de monde."
+        },
+        {
+          "type": "classic",
+          "question": "Dix compliments et une critique dans la journée. À quoi penses-tu en te couchant ?",
+          "answer": "À la critique",
+          "wrong": [
+            "Au premier compliment",
+            "Au nombre de compliments",
+            "À rien, tout s'équilibre"
+          ],
+          "hint": "Une goutte d'encre dans un verre d'eau se voit. Une goutte d'eau dans l'encre, non.",
+          "explanation": "C'est le biais de négativité : en général, le mauvais pèse plus lourd que le bon."
+        },
+        {
+          "type": "classic",
+          "question": "Depuis 1990, qu'est devenue la part des enfants du monde qui meurent avant cinq ans ?",
+          "answer": "Elle a baissé de plus de moitié",
+          "wrong": [
+            "Elle a doublé",
+            "Elle n'a presque pas bougé",
+            "Elle a augmenté d'un quart"
+          ],
+          "hint": "As-tu vu passer un gros titre là-dessus ?",
+          "explanation": "En 1990, c'était environ 1 enfant sur 11. Aujourd'hui, c'est environ 1 sur 27."
+        },
+        {
+          "type": "classic",
+          "question": "Tu apprends un mot nouveau, et tu le vois partout le lendemain. Que s'est-il passé ?",
+          "answer": "Il était déjà là, et tu le remarques enfin",
+          "wrong": [
+            "Il est devenu à la mode en une nuit",
+            "Quelqu'un l'a glissé exprès sur ton chemin",
+            "Tu l'imagines, il n'est nulle part"
+          ],
+          "hint": "Ça marche aussi avec le modèle de la nouvelle voiture familiale.",
+          "explanation": "C'est l'illusion de fréquence. L'attention s'est allumée sur ce mot, et chaque rencontre semble confirmer qu'il est partout."
+        },
+        {
+          "type": "classic",
+          "question": "« Qui vole un œuf vole un bœuf. » Pourquoi une phrase qui rime semble-t-elle plus vraie ?",
+          "answer": "Ce qui passe facilement paraît vrai",
+          "wrong": [
+            "Les proverbes sont vérifiés depuis des siècles",
+            "Les poètes mentent moins que les autres",
+            "La rime oblige à réfléchir davantage"
+          ],
+          "hint": "Les slogans le savent très bien.",
+          "explanation": "Une phrase claire, jolie ou déjà connue se lit sans effort. L'esprit prend cette aisance pour un signe de vérité."
+        },
+        {
+          "type": "classic",
+          "question": "Il a neigé ce matin. « Tu vois, le climat ne se réchauffe pas ! » Où est l'erreur ?",
+          "answer": "On juge des dizaines d'années avec un seul matin",
+          "wrong": [
+            "On confond la neige et la grêle",
+            "On croit qu'il peut neiger en hiver",
+            "On oublie que la neige protège le sol du grand froid"
+          ],
+          "hint": "La météo, c'est l'humeur. Le climat, c'est le caractère.",
+          "explanation": "Ce qui est sous nos yeux compte trop. Le climat est une moyenne, calculée sur des dizaines d'années et sur toute la planète."
+        },
+        {
+          "type": "classic",
+          "question": "« Ce que tu vois est tout ce qu'il y a. » Que veut dire Kahneman avec cette formule ?",
+          "answer": "On juge avec ce qu'on a, sans voir ce qui manque",
+          "wrong": [
+            "Il ne faut croire que ce qu'on a vu soi-même",
+            "Le monde est plus simple qu'il n'en a l'air",
+            "Les yeux sont plus fiables que les mots"
+          ],
+          "hint": "Un seul témoin raconte la dispute. L'histoire est limpide.",
+          "explanation": "Avec peu d'informations, on bâtit une histoire qui se tient, et on en devient sûr. L'esprit ne signale pas les trous."
+        }
+      ]
+    },
+    {
+      "name": "Biais · Gagner et perdre",
+      "description": "Une tasse, un avion et un film raté : pourquoi perdre fait si mal.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Perdre 20 €, ou gagner 20 € : qu'est-ce qui remue le plus, en général ?",
+          "answer": "Perdre 20 €",
+          "wrong": [
+            "Gagner 20 €",
+            "Les deux, exactement pareil",
+            "Aucun des deux, c'est trop peu"
+          ],
+          "hint": "Tu trouves un billet le matin, et tu en perds un autre à midi. À quoi penses-tu le soir ?",
+          "explanation": "C'est l'aversion à la perte. Selon les études, une perte pèse souvent jusqu'à deux fois plus lourd qu'un gain de même taille."
+        },
+        {
+          "type": "classic",
+          "question": "« 90 % des opérés survivent », ou « 10 % des opérés meurent » : qu'est-ce qui change ?",
+          "answer": "La réaction des gens, pas les faits",
+          "wrong": [
+            "Les faits : la seconde opération est pire",
+            "Rien du tout : tout le monde voit que c'est pareil",
+            "Le prix de l'opération"
+          ],
+          "hint": "Un verre à moitié vide et un verre à moitié plein contiennent la même eau.",
+          "explanation": "C'est l'effet de cadrage. Dans une étude de 1982, même des médecins choisissaient plus souvent l'opération avec la première phrase."
+        },
+        {
+          "type": "classic",
+          "question": "600 malades. Programme A : 200 sont sauvés. Programme B : 400 meurent. Lequel est le meilleur ?",
+          "answer": "Aucun : c'est le même",
+          "wrong": [
+            "Le A",
+            "Le B",
+            "Ça dépend de la maladie"
+          ],
+          "hint": "Fais la soustraction.",
+          "explanation": "Sur 600, si 200 sont sauvés, 400 meurent. Une phrase parle de vies, l'autre de morts."
+        },
+        {
+          "type": "classic",
+          "question": "On offre une tasse à la moitié d'un groupe, puis on laisse chacun vendre ou acheter. Que voit-on ?",
+          "answer": "Les vendeurs en demandent environ deux fois plus",
+          "wrong": [
+            "Les acheteurs en proposent deux fois trop",
+            "Tout le monde tombe d'accord sur un prix moyen",
+            "Tout le monde rend sa tasse"
+          ],
+          "hint": "Elle est à moi depuis dix minutes, et elle a déjà quelque chose de spécial.",
+          "explanation": "C'est l'effet de dotation : une chose prend de la valeur parce qu'elle est à nous. L'expérience a été publiée en 1990."
+        },
+        {
+          "type": "classic",
+          "question": "Le film est nul, et la place a coûté 10 €. Tu restes « pour ne pas gâcher ». Où est l'erreur ?",
+          "answer": "L'argent est perdu, que tu restes ou non",
+          "wrong": [
+            "Dix euros, ce n'est pas assez cher",
+            "Il fallait demander un autre film",
+            "On ne sort jamais d'une salle avant la fin"
+          ],
+          "hint": "Que peux-tu encore sauver : les 10 €, ou la soirée ?",
+          "explanation": "C'est le biais des coûts irrécupérables. En restant, tu perds les dix euros, et une heure en plus."
+        },
+        {
+          "type": "classic",
+          "question": "Ce piège des dépenses passées a aussi un nom d'avion : l'« effet Concorde ». Pourquoi ?",
+          "answer": "On l'a continué malgré des comptes désastreux",
+          "wrong": [
+            "On l'a fabriqué beaucoup trop vite",
+            "On l'a abandonné juste avant son premier vol",
+            "On l'a vendu deux fois trop cher"
+          ],
+          "hint": "Un avion splendide, payé par la France et le Royaume-Uni.",
+          "explanation": "Bien avant la fin, on savait qu'il ne serait pas rentable. Mais on avait tant dépensé qu'il semblait impossible d'arrêter."
+        },
+        {
+          "type": "classic",
+          "question": "Don d'organes : il fallait s'inscrire en Allemagne, et se désinscrire en Autriche. Quel écart, dans une étude de 2003 ?",
+          "answer": "12 % de donneurs, contre plus de 99 %",
+          "wrong": [
+            "45 % de donneurs, contre 55 %",
+            "12 % de donneurs dans les deux pays",
+            "99 % en Allemagne, contre 12 % en Autriche"
+          ],
+          "hint": "La case est déjà cochée. Qui va la décocher ?",
+          "explanation": "Presque tout le monde garde l'option choisie d'avance. C'est l'effet du choix par défaut."
+        },
+        {
+          "type": "classic",
+          "question": "Sur un penalty, rester au centre du but arrête le plus de tirs. Que font pourtant les gardiens ?",
+          "answer": "Ils plongent presque toujours",
+          "wrong": [
+            "Ils restent au centre une fois sur deux",
+            "Ils avancent vers le tireur",
+            "Ils attendent que le ballon soit parti"
+          ],
+          "hint": "Rester debout et prendre un but : de quoi aurait-on l'air ?",
+          "explanation": "Sur 286 penaltys étudiés, ils ont plongé 94 fois sur 100. Ceux qui sont restés au centre ont arrêté un tir sur trois."
+        },
+        {
+          "type": "classic",
+          "question": "Sur un podium olympique, qui a souvent l'air plus content : l'argent ou le bronze ?",
+          "answer": "Le bronze",
+          "wrong": [
+            "L'argent",
+            "Les deux, exactement pareil",
+            "L'argent en été, le bronze en hiver"
+          ],
+          "hint": "À quoi pense chacun : à la place juste au-dessus, ou à celle juste en dessous ?",
+          "explanation": "L'argent se compare à l'or qu'il vient de rater. Le bronze se compare à la quatrième place, sans médaille."
+        },
+        {
+          "type": "classic",
+          "question": "4 000 € avec 80 chances sur 100, ou 3 000 € à coup sûr ? Que choisissent la plupart des gens ?",
+          "answer": "Les 3 000 € à coup sûr",
+          "wrong": [
+            "Les 4 000 €, car ça rapporte plus en moyenne",
+            "L'un ou l'autre, moitié moitié",
+            "Aucun des deux, par prudence"
+          ],
+          "hint": "« Un tiens vaut mieux que deux tu l'auras. »",
+          "explanation": "En moyenne, le pari rapporte 3 200 €. Mais la certitude nous plaît tant que nous acceptons de la payer."
+        }
+      ]
+    },
+    {
+      "name": "Biais · Demain, c'est loin",
+      "description": "Pourquoi les travaux durent, et pourquoi le régime commence toujours lundi.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "10 € aujourd'hui plutôt que 12 € demain : beaucoup de gens disent oui. Et 10 € dans 30 jours, ou 12 € dans 31 ?",
+          "answer": "Ils préfèrent attendre les 12 €",
+          "wrong": [
+            "Ils préfèrent encore les 10 €",
+            "Ils refusent les deux",
+            "Ils ne voient pas la différence"
+          ],
+          "hint": "L'attente est la même : un jour. Seul « aujourd'hui » a disparu.",
+          "explanation": "C'est le biais du présent. Ce qui est là, tout de suite, brille plus que tout le reste."
+        },
+        {
+          "type": "classic",
+          "question": "Des étudiants prévoient de finir leur mémoire en 34 jours. Combien en mettent-ils, en moyenne ?",
+          "answer": "Environ 56 jours",
+          "wrong": [
+            "Environ 20 jours",
+            "Environ 34 jours",
+            "Environ 180 jours"
+          ],
+          "hint": "Même leur prévision « si tout va mal » était trop courte.",
+          "explanation": "C'est l'erreur de planification. On imagine le scénario où tout se passe bien, et il n'arrive presque jamais."
+        },
+        {
+          "type": "classic",
+          "question": "Que dit la loi de Hofstadter ?",
+          "answer": "Tout prend plus de temps que prévu, même quand on la connaît",
+          "wrong": [
+            "Plus on a de temps devant soi, mieux on travaille",
+            "Un travail bien prévu se termine toujours exactement à l'heure",
+            "Le dernier jour vaut à lui seul tous les autres réunis"
+          ],
+          "hint": "C'est une loi qui se mord la queue.",
+          "explanation": "Douglas Hofstadter l'a écrite avec humour en 1979. Elle dit aussi pourquoi les biais résistent : les connaître ne suffit pas."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi Ulysse se fait-il attacher au mât avant de passer près des sirènes ?",
+          "answer": "Il sait que, sur le moment, il ne résistera pas",
+          "wrong": [
+            "Il a le mal de mer, et peur de tomber à l'eau",
+            "Il veut prouver sa force à ses marins",
+            "Il a perdu un pari contre Poséidon"
+          ],
+          "hint": "Il décide à froid, pour le moment où il aura chaud.",
+          "explanation": "C'est un engagement d'avance : le toi d'aujourd'hui se protège du toi de tout à l'heure."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi vaut-il mieux éviter de faire les courses en ayant faim ?",
+          "answer": "On décide pour la semaine avec la faim du moment",
+          "wrong": [
+            "Les magasins montent leurs prix à midi",
+            "La faim empêche de lire les étiquettes",
+            "On marche moins vite, et on rate les promotions"
+          ],
+          "hint": "Ton ventre ne sait pas qu'on est lundi, et que le gâteau est pour samedi.",
+          "explanation": "On imagine mal un état où l'on n'est pas. Avec la faim, tout le chariot a l'air raisonnable."
+        },
+        {
+          "type": "classic",
+          "question": "Une rupture, une mauvaise note, un déménagement : qu'est-ce que nous prévoyons mal ?",
+          "answer": "Combien de temps nous serons tristes",
+          "wrong": [
+            "Si nous serons tristes ou joyeux",
+            "Qui nous consolera en premier",
+            "Ce que nous mangerons ce jour-là"
+          ],
+          "hint": "On sait que ça fera mal. On se trompe sur la suite.",
+          "explanation": "On surestime souvent la durée de ses émotions. Daniel Gilbert et Timothy Wilson appellent ça le biais d'impact."
+        },
+        {
+          "type": "classic",
+          "question": "On demande à des gens leurs risques d'avoir un accident, comparés à ceux des autres. Que répond la majorité ?",
+          "answer": "Moins de risques que les autres",
+          "wrong": [
+            "Autant de risques que les autres",
+            "Plus de risques que les autres",
+            "Aucun risque, pour personne"
+          ],
+          "hint": "Tout le monde ne peut pas être plus à l'abri que les autres.",
+          "explanation": "C'est le biais d'optimisme, décrit par Neil Weinstein en 1980. Le malheur, c'est pour les autres."
+        },
+        {
+          "type": "classic",
+          "question": "On demande aux gens combien ils ont changé en dix ans, et combien ils changeront dans les dix prochains. Que disent-ils ?",
+          "answer": "Beaucoup changé, mais c'est presque fini",
+          "wrong": [
+            "Peu changé, mais ça va commencer",
+            "Beaucoup changé, et ce n'est pas fini",
+            "Presque pas, ni avant ni après"
+          ],
+          "hint": "À 18 ans comme à 60, chacun se croit arrivé.",
+          "explanation": "C'est l'« illusion de fin de l'histoire », étudiée en 2013 sur plus de 19 000 personnes. À tout âge, on se croit terminé."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi prend-on ses bonnes résolutions un lundi, ou le 1er janvier ?",
+          "answer": "Une date qui marque un début donne de l'élan",
+          "wrong": [
+            "Le corps change de rythme ces jours-là",
+            "La volonté se recharge pendant le week-end",
+            "Les autres jours, on les oublie plus vite"
+          ],
+          "hint": "Une page blanche, ça donne envie d'écrire.",
+          "explanation": "C'est l'effet « nouveau départ ». En 2014, des chercheurs ont vu que les gens vont plus à la salle de sport en début de semaine, de mois et d'année."
+        },
+        {
+          "type": "classic",
+          "question": "Tu repousses un gros devoir depuis deux semaines. Quelle est la meilleure astuce ?",
+          "answer": "En faire cinq minutes, maintenant",
+          "wrong": [
+            "Promettre d'y passer tout dimanche",
+            "Attendre d'en avoir vraiment envie",
+            "Penser très fort à la note finale"
+          ],
+          "hint": "Le plus dur n'est pas de continuer. C'est de commencer.",
+          "explanation": "Le biais du présent grossit l'effort immédiat. Cinq minutes, c'est si petit qu'il n'a presque rien à grossir."
+        }
+      ]
+    },
+    {
+      "name": "Biais · Au magasin",
+      "description": "Prix en 99, faux choix et biscuits rares : ce que les vendeurs savent de toi.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Petit pop-corn à 3 €, grand à 7 €. On ajoute un moyen à 6,50 €. À quoi sert-il ?",
+          "answer": "À faire paraître le grand avantageux",
+          "wrong": [
+            "À contenter ceux qui ont une petite faim",
+            "À écouler les boîtes de taille moyenne",
+            "À faire baisser les ventes du grand"
+          ],
+          "hint": "Presque personne ne l'achète, et c'est prévu.",
+          "explanation": "C'est l'effet de leurre. Pour 50 centimes de plus, on se dit qu'il serait bête de ne pas prendre le grand."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi tant de prix finissent-ils par 99 centimes ?",
+          "answer": "On retient surtout le premier chiffre",
+          "wrong": [
+            "La loi interdit les prix ronds",
+            "Ça permet de rendre la monnaie plus vite",
+            "Il faut bien utiliser les pièces d'un centime"
+          ],
+          "hint": "9,99 €, c'est « neuf euros et quelque chose ».",
+          "explanation": "On lit de gauche à droite. 9,99 est rangé avec les 9, alors que c'est 10, à un centime près."
+        },
+        {
+          "type": "classic",
+          "question": "« Avant 120 €, maintenant 60 € ! » Quel biais ce prix barré utilise-t-il ?",
+          "answer": "L'ancrage",
+          "wrong": [
+            "Le biais rétrospectif",
+            "L'effet Stroop",
+            "La paréidolie"
+          ],
+          "hint": "Le premier nombre vu sert de point de départ.",
+          "explanation": "Le 120 fait paraître le 60 petit. Sans lui, tu te demanderais seulement si l'objet vaut 60 €."
+        },
+        {
+          "type": "classic",
+          "question": "Un bon chocolat à 14 centimes, un ordinaire à 1 centime. On baisse chaque prix de 1 centime. Que se passe-t-il ?",
+          "answer": "L'ordinaire, devenu gratuit, passe devant",
+          "wrong": [
+            "Rien, l'écart de prix est resté le même",
+            "Le bon chocolat se vend deux fois mieux",
+            "Plus personne ne veut de chocolat"
+          ],
+          "hint": "Zéro n'est pas un prix comme les autres.",
+          "explanation": "Avec un prix, on achetait surtout le bon. À zéro, tout le monde se jette sur l'ordinaire. L'étude date de 2007."
+        },
+        {
+          "type": "classic",
+          "question": "Les mêmes biscuits, dans un bocal plein ou dans un bocal presque vide. Lesquels font le plus envie ?",
+          "answer": "Ceux du bocal presque vide",
+          "wrong": [
+            "Ceux du bocal plein",
+            "Les deux, exactement pareil",
+            "Aucun, on se méfie des bocaux"
+          ],
+          "hint": "S'il en reste si peu, c'est sûrement qu'ils sont bons.",
+          "explanation": "L'expérience date de 1975. Ce qui est rare, ou qui va le devenir, paraît plus précieux."
+        },
+        {
+          "type": "classic",
+          "question": "Tu as monté cette étagère un peu bancale. Pourquoi la trouves-tu si belle ?",
+          "answer": "On donne plus de valeur à ce qu'on a fait soi-même",
+          "wrong": [
+            "On oublie très vite les défauts d'un objet neuf",
+            "Les meubles en kit sont mieux dessinés que les autres",
+            "Le bois embellit quand on le visse"
+          ],
+          "hint": "L'effet porte le nom d'un magasin suédois.",
+          "explanation": "C'est l'effet Ikea. Dans une étude de 2012, des gens payaient leur propre meuble bien plus cher que le même, monté par un autre."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi une marque paie-t-elle pour afficher seulement son nom, sans rien expliquer ?",
+          "answer": "On finit par préférer ce qu'on a souvent vu",
+          "wrong": [
+            "La loi interdit de décrire un produit",
+            "Une affiche presque vide coûte moins cher",
+            "Les explications font fuir les clients"
+          ],
+          "hint": "À force de croiser un visage, on le trouve sympathique.",
+          "explanation": "C'est l'effet de simple exposition, décrit par Robert Zajonc en 1968. Ce qui est familier rassure, même sans y penser."
+        },
+        {
+          "type": "classic",
+          "question": "Trois casques audio : 30 €, 60 € et 90 €. Lequel tente le plus quand on n'y connaît rien ?",
+          "answer": "Celui à 60 €",
+          "wrong": [
+            "Celui à 30 €",
+            "Celui à 90 €",
+            "Aucun, on rentre chez soi"
+          ],
+          "hint": "Ni radin, ni fou.",
+          "explanation": "C'est l'effet de compromis : le milieu paraît toujours raisonnable, même si l'on ne sait pas ce qu'on achète."
+        },
+        {
+          "type": "classic",
+          "question": "Un stand propose 24 confitures, un autre 6. Que disait la célèbre étude de 2000 ?",
+          "answer": "On achète plus au stand de 6",
+          "wrong": [
+            "On achète plus au stand de 24",
+            "On achète autant aux deux stands",
+            "On n'achète que la fraise"
+          ],
+          "hint": "Trop de choix, et on repart les mains vides.",
+          "explanation": "30 % d'acheteurs devant 6 pots, contre 3 % devant 24. Mais en 2010, le bilan d'une cinquantaine d'études a trouvé un effet moyen presque nul."
+        },
+        {
+          "type": "classic",
+          "question": "S'abonner prend un clic, se désabonner demande un appel et deux formulaires. Comment appelle-t-on ces pièges ?",
+          "answer": "Des interfaces trompeuses",
+          "wrong": [
+            "Des erreurs d'affichage",
+            "Des pare-feu",
+            "Des options de confort"
+          ],
+          "hint": "En anglais, on dit « dark patterns ».",
+          "explanation": "L'écran est conçu pour utiliser tes biais : case cochée d'avance, faux compte à rebours, bouton « non » presque invisible."
+        }
+      ]
+    },
+    {
+      "name": "Biais · Juger quelqu'un",
+      "description": "On voit un geste, et on croit connaître la personne.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Quelqu'un te bouscule sans s'excuser. « Quel malpoli ! » Qu'oublies-tu sans doute ?",
+          "answer": "Sa situation : il court peut-être à l'hôpital",
+          "wrong": [
+            "Son âge : les jeunes sont toujours pressés",
+            "Ton caractère : tu es trop sensible",
+            "Son droit : un couloir est à tout le monde"
+          ],
+          "hint": "Tu as vu son geste, pas sa journée.",
+          "explanation": "C'est l'erreur fondamentale d'attribution : on explique les actes des autres par leur caractère, et on oublie les circonstances."
+        },
+        {
+          "type": "classic",
+          "question": "« Je suis en retard à cause du bus. Lui, il est en retard parce qu'il est… » Comment finit-on la phrase, en général ?",
+          "answer": "« … mal organisé. »",
+          "wrong": [
+            "« … dans le même bus. »",
+            "« … tombé en panne. »",
+            "« … arrivé trop tôt hier. »"
+          ],
+          "hint": "Les mêmes dix minutes, deux explications.",
+          "explanation": "Pour ses propres torts, on cite les circonstances. Pour ceux des autres, on cite le caractère."
+        },
+        {
+          "type": "classic",
+          "question": "Quelqu'un est beau et bien habillé. On le croit aussi intelligent et honnête. Comment s'appelle cet effet ?",
+          "answer": "L'effet de halo",
+          "wrong": [
+            "L'effet Stroop",
+            "L'effet de leurre",
+            "L'effet Mandela"
+          ],
+          "hint": "Comme la lumière qui déborde autour d'une lampe.",
+          "explanation": "Une qualité visible déteint sur toutes les autres. Edward Thorndike l'a décrit en 1920, en étudiant les notes données à des militaires par leurs chefs."
+        },
+        {
+          "type": "classic",
+          "question": "« Intelligent, travailleur, critique, envieux. » Que se passe-t-il si on lit la liste à l'envers ?",
+          "answer": "La personne paraît moins sympathique",
+          "wrong": [
+            "La personne paraît plus intelligente",
+            "Rien ne change, ce sont les mêmes mots",
+            "On ne retient plus aucun mot"
+          ],
+          "hint": "Le premier mot donne la couleur des suivants.",
+          "explanation": "Solomon Asch l'a montré en 1946 avec une liste de ce genre. C'est l'effet de primauté : les premiers mots pèsent plus lourd."
+        },
+        {
+          "type": "classic",
+          "question": "« S'il lui est arrivé malheur, c'est qu'il l'a bien cherché. » Quelle croyance se cache derrière ?",
+          "answer": "La croyance en un monde juste",
+          "wrong": [
+            "La croyance au hasard",
+            "La peur du regard des autres",
+            "Le goût des coïncidences"
+          ],
+          "hint": "Elle rassure celui qui parle, pas celui qui souffre.",
+          "explanation": "Si le malheur ne touche que ceux qui le méritent, alors je suis à l'abri. C'est rassurant, et cruel."
+        },
+        {
+          "type": "classic",
+          "question": "On annonce à des profs que certains élèves, en fait tirés au sort, vont beaucoup progresser. Que voit l'étude de 1968 ?",
+          "answer": "Certains progressent plus que les autres",
+          "wrong": [
+            "Ils progressent moins, à cause de la pression",
+            "Les profs devinent le tirage au sort",
+            "Toute l'école progresse d'un coup"
+          ],
+          "hint": "L'effet porte le nom d'un sculpteur amoureux de sa statue.",
+          "explanation": "C'est l'effet Pygmalion : l'attente du prof change sa façon de regarder, d'encourager, et de patienter."
+        },
+        {
+          "type": "classic",
+          "question": "Que conseille le rasoir de Hanlon ?",
+          "answer": "Ne vois pas de méchanceté là où une maladresse suffit",
+          "wrong": [
+            "Méfie-toi toujours des gens qui sont trop gentils",
+            "Coupe les ponts avec les personnes qui t'agacent",
+            "Choisis toujours l'explication la plus compliquée"
+          ],
+          "hint": "En philosophie, un rasoir sert à couper les explications en trop.",
+          "explanation": "On prête vite de mauvaises intentions. Un oubli, la fatigue ou un malentendu expliquent déjà la plupart des choses."
+        },
+        {
+          "type": "classic",
+          "question": "Des étudiants croisent un homme qui semble souffrir. Qu'est-ce qui prédit le mieux s'ils vont s'arrêter ?",
+          "answer": "S'ils sont pressés ou non",
+          "wrong": [
+            "S'ils sont croyants ou non",
+            "S'ils ont bon caractère ou non",
+            "S'ils ont des frères et sœurs ou non"
+          ],
+          "hint": "Ils étudiaient la religion, et certains allaient parler du Bon Samaritain.",
+          "explanation": "Étude de 1973. Parmi ceux qui avaient le temps, 63 % ont aidé. Parmi les très pressés, 10 %."
+        },
+        {
+          "type": "classic",
+          "question": "En France, on envoie les mêmes CV, avec un nom à consonance maghrébine ou française. Que montre l'étude de 2021 ?",
+          "answer": "Le premier nom reçoit environ un tiers de réponses en moins",
+          "wrong": [
+            "Les deux noms reçoivent exactement autant de réponses",
+            "Le premier nom reçoit environ un tiers de réponses en plus",
+            "Aucune entreprise ne répond à ces CV"
+          ],
+          "hint": "Pourtant, les diplômes et l'expérience étaient équivalents.",
+          "explanation": "Des chercheurs ont répondu à 2 400 offres d'emploi, avec des CV équivalents. C'est l'origine supposée qui faisait la différence."
+        },
+        {
+          "type": "classic",
+          "question": "Tirage au sort : l'un pose des questions difficiles de son choix, l'autre répond. Qui paraît le plus cultivé ?",
+          "answer": "Celui qui pose les questions",
+          "wrong": [
+            "Celui qui répond",
+            "Les deux, puisque c'est un tirage au sort",
+            "Le public, qui ne dit rien"
+          ],
+          "hint": "Il connaît toutes les réponses. Forcément.",
+          "explanation": "Étude de 1977. On choisit ses questions dans ce qu'on sait déjà. Le public oublie cet avantage."
+        }
+      ]
+    },
+    {
+      "name": "Biais · Le groupe",
+      "description": "Des traits mal mesurés, des décharges électriques et un empereur tout nu.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Dans une pièce, tous donnent la même réponse, visiblement fausse. C'est ton tour. Que montre l'expérience de Solomon Asch ?",
+          "answer": "Trois personnes sur quatre cèdent au moins une fois",
+          "wrong": [
+            "Presque tout le monde dit la vérité à chaque fois",
+            "Tout le monde cède, et à chaque fois",
+            "La plupart des gens quittent la pièce"
+          ],
+          "hint": "Il s'agissait seulement de comparer la longueur de quelques traits.",
+          "explanation": "Année 1951. Les autres étaient des complices, et ils se trompaient exprès."
+        },
+        {
+          "type": "classic",
+          "question": "Un homme en blouse demande d'envoyer des décharges de plus en plus fortes. Combien vont jusqu'au bout, en 1963 ?",
+          "answer": "Environ 65 %",
+          "wrong": [
+            "Environ 1 %",
+            "Environ 15 %",
+            "Environ 95 %"
+          ],
+          "hint": "Des psychiatres avaient prédit une personne sur mille.",
+          "explanation": "C'est l'expérience de Stanley Milgram sur l'obéissance. Les décharges étaient fausses, mais on ne le disait qu'à la fin."
+        },
+        {
+          "type": "classic",
+          "question": "Tu as un malaise au milieu d'une foule. Quelle phrase a le plus de chances de marcher ?",
+          "answer": "« Vous, au pull rouge, appelez le 15 ! »",
+          "wrong": [
+            "« Au secours, est-ce que quelqu'un peut m'aider ? »",
+            "« Pardon de vous déranger, ça ne va pas très bien. »",
+            "« Il faudrait que quelqu'un appelle les pompiers ! »"
+          ],
+          "hint": "« Quelqu'un », c'est personne.",
+          "explanation": "Plus il y a de témoins, plus chacun se dit qu'un autre va agir. C'est l'effet spectateur. Désigner une personne le casse."
+        },
+        {
+          "type": "classic",
+          "question": "À New York, en 1969, des complices s'arrêtent et fixent une fenêtre. Que font les passants ?",
+          "answer": "Plus les complices sont nombreux, plus ils lèvent la tête",
+          "wrong": [
+            "Ils accélèrent, de peur que quelque chose ne leur tombe dessus",
+            "Ils ne regardent que s'il n'y a qu'un seul complice",
+            "Ils ne remarquent rien, ils sont trop pressés"
+          ],
+          "hint": "Si quinze personnes regardent, c'est qu'il y a quelque chose, non ?",
+          "explanation": "Quand on ne sait pas quoi penser, on regarde les autres. On appelle ça la preuve sociale."
+        },
+        {
+          "type": "classic",
+          "question": "On fait écouter les mêmes chansons inconnues dans huit mondes séparés, avec un classement. Que voit-on ?",
+          "answer": "Chaque monde a ses propres tubes",
+          "wrong": [
+            "Les mêmes chansons gagnent partout",
+            "Aucune chanson ne se détache nulle part",
+            "Tout le monde choisit la moins écoutée"
+          ],
+          "hint": "Une petite avance attire du monde, qui augmente l'avance.",
+          "explanation": "L'étude date de 2006, avec plus de 14 000 personnes. Les premières écoutes, un peu au hasard, attirent les suivantes."
+        },
+        {
+          "type": "classic",
+          "question": "On répartit des inconnus en deux groupes, sur un prétexte ridicule. À qui donnent-ils le plus de points ?",
+          "answer": "À leur propre groupe",
+          "wrong": [
+            "À l'autre groupe, par politesse",
+            "Aux deux, à égalité",
+            "Aux plus sympathiques"
+          ],
+          "hint": "Le prétexte : préférer un tableau de Klee, ou un tableau de Kandinsky.",
+          "explanation": "Henri Tajfel l'a montré vers 1970. Il suffit d'un « nous » pour préférer « nous ». C'est le favoritisme de groupe."
+        },
+        {
+          "type": "classic",
+          "question": "« Chez nous, chacun est différent. Eux, ils sont tous pareils. » Pourquoi croit-on ça ?",
+          "answer": "On connaît mieux les gens de son groupe",
+          "wrong": [
+            "Notre groupe est vraiment plus varié",
+            "Les autres font exprès de se ressembler",
+            "Les autres le disent eux-mêmes"
+          ],
+          "hint": "De loin, on voit une étiquette. De près, des personnes.",
+          "explanation": "C'est l'illusion d'homogénéité de l'autre groupe. Moins on rencontre de gens, plus on les met dans le même sac."
+        },
+        {
+          "type": "classic",
+          "question": "Une équipe très soudée prend une décision absurde, et personne ne proteste. Comment Irving Janis appelle-t-il ça ?",
+          "answer": "La pensée de groupe",
+          "wrong": [
+            "La sagesse des foules",
+            "L'intelligence collective",
+            "La preuve par l'absurde"
+          ],
+          "hint": "Chacun avait un doute, et chacun l'a gardé pour lui.",
+          "explanation": "En 1972, il a étudié le fiasco de la baie des Cochons, à Cuba. Des conseillers du président Kennedy avaient des doutes, et se sont tus."
+        },
+        {
+          "type": "classic",
+          "question": "« Des questions ? » Silence. Chacun se croit seul à n'avoir rien compris. Quel conte raconte ce piège ?",
+          "answer": "Les Habits neufs de l'empereur",
+          "wrong": [
+            "Le Petit Poucet",
+            "La Belle au bois dormant",
+            "Le Petit Chaperon rouge"
+          ],
+          "hint": "Andersen. Un enfant finit par dire tout haut ce que chacun voit.",
+          "explanation": "Chacun se tait, en croyant que les autres pensent autrement. On appelle ça l'ignorance pluraliste."
+        },
+        {
+          "type": "classic",
+          "question": "Des gens déjà du même avis discutent une heure entre eux. Comment en ressortent-ils, le plus souvent ?",
+          "answer": "Plus extrêmes qu'avant",
+          "wrong": [
+            "Plus modérés qu'avant",
+            "Exactement comme avant",
+            "Du camp opposé"
+          ],
+          "hint": "Chacun apporte une bûche au même feu.",
+          "explanation": "C'est la polarisation de groupe. En France, Serge Moscovici et Marisa Zavalloni l'ont montrée en 1969, avec des lycéens."
+        }
+      ]
+    },
+    {
+      "name": "Biais · Se surestimer",
+      "description": "93 % des conducteurs au-dessus de la moitié des autres, et un voleur au jus de citron.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "On demande à des étudiants américains s'ils conduisent mieux que la moitié des autres. Combien disent oui ?",
+          "answer": "93 %",
+          "wrong": [
+            "50 %",
+            "33 %",
+            "71 %"
+          ],
+          "hint": "Ils ne peuvent pas tous avoir raison.",
+          "explanation": "Étude de 1981. C'est l'effet « mieux que la moyenne ». Les Suédois étaient plus modestes : 69 %."
+        },
+        {
+          "type": "classic",
+          "question": "Que montre l'étude de Dunning et Kruger, en 1999 ?",
+          "answer": "Les moins bons sont ceux qui se surestiment le plus",
+          "wrong": [
+            "Les moins bons se croient meilleurs que les experts",
+            "Les experts se trompent plus que les débutants",
+            "Les gens sûrs d'eux ont toujours tort"
+          ],
+          "hint": "Pour voir ses fautes de grammaire, il faut connaître la grammaire.",
+          "explanation": "Le quart le plus faible faisait mieux que 12 % des gens, et croyait faire mieux que 62 %."
+        },
+        {
+          "type": "classic",
+          "question": "Une courbe célèbre montre un « mont de la Stupidité », puis une « vallée de l'Humilité ». D'où vient-elle ?",
+          "answer": "D'Internet : elle n'est pas dans l'étude",
+          "wrong": [
+            "De l'étude de Dunning et Kruger, en 1999",
+            "Du grand livre de Daniel Kahneman",
+            "D'une enquête menée sur dix mille élèves"
+          ],
+          "hint": "Cherche les nombres sur ses axes. Bon courage.",
+          "explanation": "Dans l'étude, la confiance monte doucement avec le niveau. Il n'y a ni pic, ni vallée."
+        },
+        {
+          "type": "classic",
+          "question": "« Je sais comment marche une fermeture éclair. » Explique-le en détail. Que se passe-t-il ?",
+          "answer": "On découvre qu'on le savait bien moins qu'on ne croyait",
+          "wrong": [
+            "On découvre qu'on en savait bien plus que prévu",
+            "On explique sans aucune peine, car c'est un objet simple",
+            "On se souvient du jour où on l'a appris à l'école"
+          ],
+          "hint": "Ça marche aussi avec une chasse d'eau, ou une serrure.",
+          "explanation": "C'est l'illusion de profondeur d'explication, décrite en 2002. On confond « je m'en sers » et « je comprends »."
+        },
+        {
+          "type": "classic",
+          "question": "Bonne note : « j'ai bien travaillé ». Mauvaise note : « le sujet était injuste ». Quel est ce biais ?",
+          "answer": "Le biais d'autocomplaisance",
+          "wrong": [
+            "Le biais du survivant",
+            "Le biais rétrospectif",
+            "Le biais d'ancrage"
+          ],
+          "hint": "Les lauriers pour moi, les tomates pour les autres.",
+          "explanation": "On garde le mérite des succès, et on donne les échecs au hasard, au prof ou à la météo."
+        },
+        {
+          "type": "classic",
+          "question": "Quand des gens se disent sûrs à 100 %, que voit-on si l'on vérifie ?",
+          "answer": "Ils se trompent quand même assez souvent",
+          "wrong": [
+            "Ils ont presque toujours raison",
+            "Ils se trompent à peine une fois sur mille",
+            "Ils ont toujours tort"
+          ],
+          "hint": "La certitude est une sensation, comme la faim.",
+          "explanation": "Dans des études des années 1970, les réponses « sûres à 100 % » étaient fausses au moins une fois sur cinq. C'est la surconfiance."
+        },
+        {
+          "type": "classic",
+          "question": "On décrit des biais à des gens. Que disent-ils ensuite d'eux-mêmes ?",
+          "answer": "Qu'ils en ont moins que les autres",
+          "wrong": [
+            "Qu'ils en ont autant que les autres",
+            "Qu'ils en ont plus que les autres",
+            "Qu'ils n'en avaient aucun avant de lire"
+          ],
+          "hint": "En lisant ces fiches, tu as peut-être pensé à quelqu'un. Était-ce toi ?",
+          "explanation": "C'est la tache aveugle des biais, décrite par Emily Pronin en 2002. Être intelligent n'en protège pas."
+        },
+        {
+          "type": "classic",
+          "question": "Une élève brillante pense : « j'ai eu de la chance, on va découvrir que je suis nulle ». De quoi s'agit-il ?",
+          "answer": "Du syndrome de l'imposteur",
+          "wrong": [
+            "Du biais d'optimisme",
+            "De l'effet de halo",
+            "De l'effet Ikea"
+          ],
+          "hint": "Beaucoup de gens compétents croient être là par erreur.",
+          "explanation": "Pauline Clance et Suzanne Imes l'ont décrit en 1978, chez des femmes très diplômées. Depuis, on l'a trouvé un peu partout."
+        },
+        {
+          "type": "classic",
+          "question": "Un chimiste, deux fois prix Nobel, recommandait d'énormes doses de vitamine C. Que montre son histoire ?",
+          "answer": "Être brillant quelque part ne protège pas ailleurs",
+          "wrong": [
+            "Un prix Nobel a raison dans tous les domaines",
+            "La vitamine C guérit presque toutes les maladies",
+            "Les chimistes ne savent rien du corps humain"
+          ],
+          "hint": "Il s'appelait Linus Pauling.",
+          "explanation": "Il pensait qu'elle protégeait du rhume et soignait le cancer. Les grandes études ne l'ont pas confirmé."
+        },
+        {
+          "type": "classic",
+          "question": "Relire trois fois sa leçon donne l'impression de la savoir. Pourquoi est-ce trompeur ?",
+          "answer": "On reconnaît le texte, sans savoir le redire",
+          "wrong": [
+            "La troisième lecture efface les deux autres",
+            "On ne retient que les titres et les images",
+            "Les yeux se fatiguent après deux lectures"
+          ],
+          "hint": "Reconnaître un visage n'est pas retrouver un nom.",
+          "explanation": "C'est l'illusion de savoir. Se tester marche mieux que relire, même si c'est moins agréable."
+        }
+      ]
+    },
+    {
+      "name": "Biais · Se croire au centre",
+      "description": "Le t-shirt que personne n'a vu, et la chanson que personne n'a reconnue.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "On fait entrer quelqu'un avec un t-shirt ridicule. Il pense que la moitié de la salle l'a remarqué. Et en vrai ?",
+          "answer": "Environ une personne sur quatre",
+          "wrong": [
+            "Absolument tout le monde",
+            "Environ trois personnes sur quatre",
+            "Exactement la moitié"
+          ],
+          "hint": "Chacun était occupé à se demander si on le regardait.",
+          "explanation": "C'est l'effet projecteur, étudié par Thomas Gilovich en 2000. Le t-shirt portait la tête d'un chanteur passé de mode."
+        },
+        {
+          "type": "classic",
+          "question": "Tu as le trac pendant un exposé, et tu crois que tout le monde le voit. Que disent les études ?",
+          "answer": "Ça se voit bien moins que tu ne crois",
+          "wrong": [
+            "Ça se voit bien plus que tu ne crois",
+            "Ça se voit exactement autant",
+            "Ça ne se voit que du premier rang"
+          ],
+          "hint": "Ton cœur cogne. Tu l'entends. La salle, non.",
+          "explanation": "C'est l'illusion de transparence. On croit que nos émotions se lisent sur notre visage, alors qu'elles restent surtout à l'intérieur."
+        },
+        {
+          "type": "classic",
+          "question": "Tu tapotes « Joyeux anniversaire » sur la table. Tu penses que l'autre trouvera une fois sur deux. Et en vrai ?",
+          "answer": "Environ une fois sur quarante",
+          "wrong": [
+            "Environ trois fois sur quatre",
+            "Environ une fois sur deux",
+            "Environ une fois sur cinq"
+          ],
+          "hint": "Tu entends la musique dans ta tête. L'autre n'entend que des coups.",
+          "explanation": "Étude d'Elizabeth Newton, en 1990 : 3 chansons trouvées sur 120, alors qu'on en prévoyait la moitié."
+        },
+        {
+          "type": "classic",
+          "question": "Te promènerais-tu avec une pancarte ridicule ? Certains disent oui, d'autres non. Que pensent-ils des autres gens ?",
+          "answer": "Chacun croit que la majorité ferait comme lui",
+          "wrong": [
+            "Chacun croit être le seul à faire ce choix",
+            "Tous croient que la majorité refuserait",
+            "Tous croient que la majorité accepterait"
+          ],
+          "hint": "« Mais enfin, tout le monde ferait pareil ! »",
+          "explanation": "C'est l'effet de faux consensus, décrit en 1977 par Lee Ross. On prend ses propres choix pour la norme."
+        },
+        {
+          "type": "classic",
+          "question": "On demande à chaque membre d'un couple quelle part des corvées il fait. Que donne l'addition des deux ?",
+          "answer": "Plus de 100 %",
+          "wrong": [
+            "Exactement 100 %",
+            "Environ 50 %",
+            "Moins de 80 %"
+          ],
+          "hint": "Personne ne ment, et pourtant le compte n'est pas bon.",
+          "explanation": "Étude de 1979. Chacun a vu tout ce qu'il a fait, et une partie seulement de ce que l'autre a fait."
+        },
+        {
+          "type": "classic",
+          "question": "Tu écris un message ironique. Tu penses que l'ironie sera comprise presque huit fois sur dix. Et en vrai ?",
+          "answer": "Un peu plus d'une fois sur deux",
+          "wrong": [
+            "Environ neuf fois sur dix",
+            "Environ sept fois sur dix",
+            "Presque jamais, hélas pour toi"
+          ],
+          "hint": "À peine mieux qu'à pile ou face.",
+          "explanation": "Étude de 2005 sur des courriels : 78 % prévus, 56 % obtenus."
+        },
+        {
+          "type": "classic",
+          "question": "« Plus lent que moi au volant : un idiot. Plus rapide que moi : un fou. » Qu'illustre cette vieille blague ?",
+          "answer": "Chacun se prend pour la mesure de tout",
+          "wrong": [
+            "Les conducteurs lents sont dangereux",
+            "La bonne vitesse est toujours la moyenne",
+            "On conduit mieux quand on est en colère"
+          ],
+          "hint": "L'humoriste George Carlin l'a rendue célèbre.",
+          "explanation": "C'est le réalisme naïf : je vois les choses comme elles sont. Donc, si tu vois autrement, c'est que tu te trompes."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi offre-t-on si souvent ce qu'on aimerait recevoir ?",
+          "answer": "On prête ses propres goûts aux autres",
+          "wrong": [
+            "Ça coûte moins cher que de demander",
+            "Les gens ont presque tous les mêmes goûts",
+            "Les cadeaux utiles sont mal vus"
+          ],
+          "hint": "Une boule de bowling, par exemple, avec ton prénom gravé dessus.",
+          "explanation": "On part de soi pour imaginer l'autre, puis on corrige. Mais pas assez : c'est un ancrage, avec soi-même à la place du nombre."
+        },
+        {
+          "type": "classic",
+          "question": "Léa range son chocolat dans le tiroir et sort. Son frère le met au frigo. Où Léa va-t-elle le chercher en revenant ?",
+          "answer": "Dans le tiroir",
+          "wrong": [
+            "Au frigo",
+            "Dans la poche de son frère",
+            "Au magasin"
+          ],
+          "hint": "Léa n'a rien vu.",
+          "explanation": "Facile ? Pas à trois ans : beaucoup d'enfants répondent « au frigo ». Ils savent où il est, et croient que Léa le sait aussi."
+        },
+        {
+          "type": "classic",
+          "question": "Sur les réseaux, pourquoi la vie des autres paraît-elle plus réussie que la tienne ?",
+          "answer": "Tu compares toute ta journée à leurs meilleurs moments",
+          "wrong": [
+            "Les gens malheureux n'ont pas de téléphone",
+            "Les réseaux suppriment toutes les mauvaises nouvelles",
+            "Les photos prises le soir sont plus gaies"
+          ],
+          "hint": "Personne ne publie sa vaisselle.",
+          "explanation": "Tu vois un tri, et tu le prends pour un échantillon. La plage est publiée, la pluie et la dispute ne le sont pas."
+        }
+      ]
+    },
+    {
+      "name": "Biais · Les écrans et les infos",
+      "description": "Pourquoi le faux court plus vite, et comment le rattraper.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "On entend plusieurs fois la même affirmation fausse. Que se passe-t-il ?",
+          "answer": "Elle paraît de plus en plus vraie",
+          "wrong": [
+            "Elle paraît de plus en plus fausse",
+            "On finit toujours par repérer l'erreur",
+            "On l'oublie de plus en plus vite"
+          ],
+          "hint": "Quelque chose de connu a l'air de quelque chose de vrai.",
+          "explanation": "C'est l'effet de vérité illusoire, observé dès 1977. Ce qu'on a déjà entendu passe facilement, et on prend ça pour un signe de vérité."
+        },
+        {
+          "type": "classic",
+          "question": "Sur Twitter, qu'est-ce qui circulait le plus vite, selon une grande étude de 2018 ?",
+          "answer": "Les fausses nouvelles",
+          "wrong": [
+            "Les vraies nouvelles",
+            "Les deux, à égalité",
+            "Les corrections des journalistes"
+          ],
+          "hint": "Le faux a le droit d'être aussi surprenant qu'il veut.",
+          "explanation": "Sur 126 000 histoires étudiées, les fausses atteignaient 1 500 personnes environ six fois plus vite que les vraies."
+        },
+        {
+          "type": "classic",
+          "question": "Un site a testé 105 000 versions de ses titres. Quel effet avait, en moyenne, un mot négatif en plus ?",
+          "answer": "Un peu plus de clics",
+          "wrong": [
+            "Un peu moins de clics",
+            "Aucun effet",
+            "Dix fois plus de clics"
+          ],
+          "hint": "« Drame », « pire », « jamais » : compte-les sur une page d'accueil.",
+          "explanation": "Étude de 2023 : environ 2 % de clics en plus par mot négatif. Les mots positifs, eux, en faisaient perdre."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi les messages en colère circulent-ils si bien ?",
+          "answer": "L'indignation donne envie de partager",
+          "wrong": [
+            "Ils sont plus souvent vrais que les autres",
+            "Ils sont mieux écrits que les autres",
+            "Ils sont interdits, donc plus intéressants"
+          ],
+          "hint": "Le pouce bouge avant la tête.",
+          "explanation": "Une étude de 2017 l'a mesuré sur des messages politiques : chaque mot de morale et d'émotion ajoutait environ 20 % de partages."
+        },
+        {
+          "type": "classic",
+          "question": "Vivons-nous tous enfermés dans une « bulle de filtres » sur Internet ?",
+          "answer": "Moins qu'on ne le dit, et nos choix y sont pour beaucoup",
+          "wrong": [
+            "Oui, et personne n'y croise jamais un avis opposé",
+            "Oui, et l'algorithme en est l'unique responsable",
+            "Non, les sites montrent la même chose à tout le monde"
+          ],
+          "hint": "L'algorithme propose. Et qui clique ?",
+          "explanation": "Eli Pariser a lancé l'idée en 2011. Depuis, des études montrent que l'on croise des avis variés, mais que l'on clique surtout sur ceux qui plaisent."
+        },
+        {
+          "type": "classic",
+          "question": "Comment les vérificateurs professionnels jugent-ils un site inconnu ?",
+          "answer": "Ils vont voir ailleurs ce qu'on en dit",
+          "wrong": [
+            "Ils lisent en entier sa page « À propos »",
+            "Ils regardent si la mise en page est bien soignée",
+            "Ils vérifient que l'adresse finit par .org"
+          ],
+          "hint": "Ils ouvrent des onglets.",
+          "explanation": "C'est la lecture latérale. À Stanford, des chercheurs ont vu des vérificateurs faire mieux, et plus vite, que des historiens et des étudiants."
+        },
+        {
+          "type": "classic",
+          "question": "Une photo accompagne une affirmation, sans rien prouver du tout. Quel effet a-t-elle ?",
+          "answer": "L'affirmation paraît un peu plus vraie",
+          "wrong": [
+            "L'affirmation paraît un peu plus fausse",
+            "L'affirmation n'est plus lue par personne",
+            "Aucun, puisque la photo ne prouve rien"
+          ],
+          "hint": "Une image aide à imaginer.",
+          "explanation": "Étude de 2012. « La noix de macadamia est de la même famille que la pêche » : avec une photo de noix, on y croit davantage."
+        },
+        {
+          "type": "classic",
+          "question": "Des images truquées par IA circulent partout. Quel effet secondaire profite aux menteurs ?",
+          "answer": "Ils peuvent nier une vraie vidéo",
+          "wrong": [
+            "Ils n'ont plus besoin de mentir",
+            "Ils sont filmés bien plus rarement",
+            "Ils sont crus dès la première image"
+          ],
+          "hint": "Quand tout peut être faux, on peut tout nier.",
+          "explanation": "On l'appelle le « dividende du menteur ». Le doute profite à qui a quelque chose à cacher."
+        },
+        {
+          "type": "classic",
+          "question": "Le GPS dit de continuer tout droit, dans un lac. Certains continuent. Quel biais est-ce ?",
+          "answer": "Le biais d'automatisation",
+          "wrong": [
+            "Le biais de négativité",
+            "Le biais du survivant",
+            "Le biais rétrospectif"
+          ],
+          "hint": "La machine a l'air si sûre d'elle.",
+          "explanation": "On fait trop confiance à la machine, même contre ses propres yeux. C'est arrivé plusieurs fois, pour de vrai."
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi une IA peut-elle, elle aussi, avoir des biais ?",
+          "answer": "Elle apprend sur ce que les humains ont produit",
+          "wrong": [
+            "Elle a des émotions, qu'elle essaie de cacher",
+            "Elle tire toutes ses réponses à pile ou face",
+            "Elle a été fabriquée trop récemment pour être juste"
+          ],
+          "hint": "Elle est notre élève.",
+          "explanation": "En 2018, des logiciels qui devinaient le genre d'une personne sur photo se trompaient bien plus sur les femmes à la peau foncée."
+        }
+      ]
+    },
+    {
+      "name": "Biais · Les études à relire",
+      "description": "Des expériences racontées partout, et bien moins solides qu'on ne croit.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "En 2015, des chercheurs ont refait 100 études de psychologie. Combien ont redonné un résultat net ?",
+          "answer": "Un peu plus d'un tiers",
+          "wrong": [
+            "Presque toutes",
+            "Environ trois sur quatre",
+            "Aucune"
+          ],
+          "hint": "On parle de la « crise de la réplication ».",
+          "explanation": "Dans les articles d'origine, 97 % avaient un résultat net. La seconde fois, 36 %."
+        },
+        {
+          "type": "classic",
+          "question": "La « prison de Stanford » devait montrer qu'un rôle suffit à rendre cruel. Que révèlent les archives ?",
+          "answer": "Les gardiens avaient reçu des consignes",
+          "wrong": [
+            "La prison n'a jamais existé",
+            "Les prisonniers étaient de vrais détenus",
+            "Les gardiens ont tous refusé de jouer"
+          ],
+          "hint": "Un chercheur français a tout relu. Son livre s'appelle Histoire d'un mensonge.",
+          "explanation": "Thibault Le Texier a fouillé les archives de cette expérience de 1971. On avait soufflé aux gardiens comment se conduire."
+        },
+        {
+          "type": "classic",
+          "question": "Un enfant qui sait attendre pour avoir deux guimauves réussira-t-il mieux plus tard ?",
+          "answer": "Un peu, mais sa famille compte bien davantage",
+          "wrong": [
+            "Oui, la patience décide de toute la vie",
+            "Non, c'est exactement l'inverse qui a été prouvé",
+            "Oui, à condition d'aimer les guimauves"
+          ],
+          "hint": "Le célèbre test du marshmallow, refait avec beaucoup plus d'enfants.",
+          "explanation": "En 2018, sur plus de 900 enfants, le lien était deux fois plus faible. Il disparaissait presque en tenant compte du milieu familial."
+        },
+        {
+          "type": "classic",
+          "question": "« La volonté s'use comme une batterie. » Que s'est-il passé quand 23 laboratoires ont vérifié ?",
+          "answer": "Ils n'ont presque rien trouvé",
+          "wrong": [
+            "Ils ont trouvé un effet énorme",
+            "Ils ont trouvé l'effet inverse",
+            "Ils ont abandonné, par manque de volonté"
+          ],
+          "hint": "Plus de 2 000 personnes ont participé.",
+          "explanation": "En 2016, l'effet mesuré était proche de zéro. Des centaines d'articles s'appuyaient pourtant sur cette idée."
+        },
+        {
+          "type": "classic",
+          "question": "Lire des mots liés à la vieillesse ferait marcher plus lentement. Qu'est-il arrivé à cette étude de 1996 ?",
+          "answer": "Refaite à Bruxelles, elle n'a pas marché",
+          "wrong": [
+            "Elle a été confirmée dans le monde entier",
+            "Elle a servi à entraîner des sportifs",
+            "Elle avait été inventée par un journal"
+          ],
+          "hint": "Qui tenait le chronomètre ?",
+          "explanation": "En 2012, avec une mesure automatique, l'effet a disparu. Il revenait quand l'expérimentateur, chronomètre en main, s'y attendait."
+        },
+        {
+          "type": "classic",
+          "question": "« En 1964, à New York, 38 témoins regardent un meurtre sans rien faire. » Que sait-on aujourd'hui ?",
+          "answer": "Le récit du journal était très exagéré",
+          "wrong": [
+            "Les 38 témoins étaient des complices",
+            "Il y avait deux fois plus de témoins",
+            "Le meurtre n'a jamais eu lieu"
+          ],
+          "hint": "La victime s'appelait Kitty Genovese.",
+          "explanation": "Peu de gens ont vu ou compris la scène. Au moins une personne a appelé, et une voisine est restée près d'elle."
+        },
+        {
+          "type": "classic",
+          "question": "« Les juges sont plus sévères juste avant la pause déjeuner. » Pourquoi se méfier de cette étude ?",
+          "answer": "L'ordre des dossiers n'était pas tiré au sort",
+          "wrong": [
+            "Elle ne portait que sur un seul juge",
+            "Les juges avaient mangé en cachette",
+            "Les juges connaissaient le résultat attendu"
+          ],
+          "hint": "Et si les dossiers les plus faibles passaient à la fin ?",
+          "explanation": "Les prisonniers sans avocat passaient souvent en fin de séance, et étaient moins souvent libérés. La faim n'y est peut-être pour rien."
+        },
+        {
+          "type": "classic",
+          "question": "Des chercheurs ont mis un saumon mort dans un scanner cérébral. Pourquoi son cerveau a-t-il semblé réagir ?",
+          "answer": "Avec assez de mesures, le hasard finit par s'allumer",
+          "wrong": [
+            "Le saumon n'était pas tout à fait mort",
+            "Le scanner avait réchauffé le poisson",
+            "Un poisson garde ses émotions pendant quelques heures"
+          ],
+          "hint": "On lui montrait des photos d'humains, et on lui demandait leurs émotions.",
+          "explanation": "Sans correction des calculs, quelques points s'allumaient par hasard. L'étude a reçu un prix Ig Nobel, en 2012."
+        },
+        {
+          "type": "classic",
+          "question": "« Les gens pensent que… » Qui sont ces gens, dans la plupart des études de psychologie ?",
+          "answer": "Des étudiants de pays riches",
+          "wrong": [
+            "Un échantillon de toute l'humanité",
+            "Des personnes âgées",
+            "Des volontaires de tous les pays"
+          ],
+          "hint": "En anglais, leurs initiales donnent « WEIRD », qui veut dire « bizarre ».",
+          "explanation": "Occidentaux, instruits, de pays industrialisés, riches et démocratiques : Joseph Henrich et ses collègues ont lancé l'alerte en 2010."
+        },
+        {
+          "type": "classic",
+          "question": "Selon un livre de 1956, une secte croyait encore plus fort après une prophétie ratée. Qu'en dit une enquête de 2025 ?",
+          "answer": "Les archives racontent plutôt l'inverse",
+          "wrong": [
+            "La secte n'avait rien prédit du tout",
+            "Le livre était un roman, annoncé comme tel",
+            "La prophétie s'était en fait réalisée"
+          ],
+          "hint": "Une soucoupe volante devait venir chercher les fidèles.",
+          "explanation": "Selon cette enquête, les fidèles se sont plutôt éloignés. Et les chercheurs infiltrés auraient eux-mêmes encouragé le groupe."
+        },
+        {
+          "type": "classic",
+          "question": "Vingt équipes testent une idée fausse. Une seule trouve un effet, et elle seule est publiée. Que croit le lecteur ?",
+          "answer": "Que l'idée est prouvée",
+          "wrong": [
+            "Que l'idée est fausse",
+            "Que dix-neuf équipes ont échoué",
+            "Qu'il faut lire les vingt études"
+          ],
+          "hint": "Dix-neuf résultats dorment dans un tiroir.",
+          "explanation": "C'est le biais de publication, ou effet tiroir. Les résultats décevants ne sortent presque jamais."
+        }
+      ]
+    },
+    {
+      "name": "Biais · La boîte à outils",
+      "description": "On ne change pas sa tête. On change sa façon de décider.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Avant un projet, on imagine qu'il a échoué, et on cherche pourquoi. Comment s'appelle cette méthode ?",
+          "answer": "Le pré-mortem",
+          "wrong": [
+            "Le contre-la-montre",
+            "Le brouillon blanc",
+            "Le rétroviseur"
+          ],
+          "hint": "C'est l'inverse d'une autopsie : on la fait avant.",
+          "explanation": "Le psychologue Gary Klein l'a proposée. Imaginer l'échec comme déjà arrivé permet à chacun de dire ses doutes."
+        },
+        {
+          "type": "classic",
+          "question": "Quel conseil réduit vraiment plusieurs biais, d'après les études ?",
+          "answer": "Chercher pourquoi on pourrait avoir tort",
+          "wrong": [
+            "Se répéter souvent qu'il faut être objectif",
+            "Se concentrer bien plus fort",
+            "Se fier à sa toute première idée"
+          ],
+          "hint": "« Et si c'était l'inverse ? »",
+          "explanation": "En 1984, des chercheurs ont comparé. Demander d'être objectif ne changeait presque rien. Demander d'envisager l'inverse marchait mieux."
+        },
+        {
+          "type": "classic",
+          "question": "Combien de temps va te prendre ton exposé ? Quelle est la meilleure façon de le prévoir ?",
+          "answer": "Regarder combien de temps ont pris les précédents",
+          "wrong": [
+            "Imaginer chaque étape, une par une",
+            "Demander à la personne la plus optimiste",
+            "Garder la première durée qui vient à l'esprit"
+          ],
+          "hint": "Ton passé est un meilleur témoin que ton imagination.",
+          "explanation": "C'est la vue extérieure : au lieu de te raconter ton projet, regarde ce qui arrive aux projets du même genre."
+        },
+        {
+          "type": "classic",
+          "question": "Que font les pilotes avant chaque décollage, même après vingt ans de métier ?",
+          "answer": "Ils suivent une liste de vérification",
+          "wrong": [
+            "Ils se fient à leur longue expérience",
+            "Ils tirent au sort ce qu'ils vont vérifier",
+            "Ils ne vérifient que les pièces neuves"
+          ],
+          "hint": "Une liste ne se fatigue pas, et ne se vante pas.",
+          "explanation": "La liste rattrape les oublis que tout le monde fait, surtout les jours où l'on se croit au-dessus. Les chirurgiens ont repris l'idée."
+        },
+        {
+          "type": "classic",
+          "question": "Vers 1904, à Berlin, le cheval Hans semblait savoir compter. Que faisait-il vraiment ?",
+          "answer": "Il lisait les gestes involontaires des gens",
+          "wrong": [
+            "Il avait appris les réponses par cœur",
+            "Son maître lui soufflait en secret",
+            "Il comptait vraiment, mais pas plus loin que dix"
+          ],
+          "hint": "Quand personne ne connaissait la réponse, il ne la connaissait pas non plus.",
+          "explanation": "Il tapait du sabot, et s'arrêtait quand la personne en face se détendait, sans le savoir. C'est Oskar Pfungst qui l'a découvert."
+        },
+        {
+          "type": "classic",
+          "question": "Dans un essai « en double aveugle », qui ignore à qui l'on donne le vrai médicament ?",
+          "answer": "Les malades et les soignants",
+          "wrong": [
+            "Les malades seulement",
+            "Les soignants seulement",
+            "Les journalistes et le public"
+          ],
+          "hint": "Double, comme deux bandeaux.",
+          "explanation": "Si l'un des deux savait, son espoir pourrait pousser le résultat. On ne demande à personne d'être objectif : on s'arrange pour que ce soit inutile."
+        },
+        {
+          "type": "classic",
+          "question": "Comment savoir si tu as tendance à te surestimer ?",
+          "answer": "Écrire tes prévisions, puis compter",
+          "wrong": [
+            "Te rappeler tes dernières réussites",
+            "Demander à tes amis si tu as l'air modeste",
+            "Attendre de te sentir vraiment sûr de toi"
+          ],
+          "hint": "Le stylo a meilleure mémoire que toi.",
+          "explanation": "Si tu as raison sept fois sur dix quand tu dis « 70 % », tu es bien réglé. On appelle ça la calibration."
+        },
+        {
+          "type": "classic",
+          "question": "Au concours d'un orchestre, pourquoi fait-on souvent jouer les musiciens derrière un rideau ?",
+          "answer": "Pour juger le son, et pas la personne",
+          "wrong": [
+            "Pour calmer le trac des candidats",
+            "Pour améliorer l'acoustique de la salle",
+            "Pour cacher les petites fausses notes"
+          ],
+          "hint": "On ne peut pas être influencé par ce qu'on ne sait pas.",
+          "explanation": "Le rideau enlève l'information qui biaise, au lieu de demander au jury de l'oublier."
+        },
+        {
+          "type": "classic",
+          "question": "Un ami croit une chose fausse. Qu'est-ce qui a le plus de chances de l'aider ?",
+          "answer": "Lui demander comment il le sait, et écouter",
+          "wrong": [
+            "Lui donner le nom exact de son biais",
+            "Lui envoyer douze articles d'un coup",
+            "Le taquiner gentiment devant les autres"
+          ],
+          "hint": "Une question ouvre une porte. Une attaque la ferme.",
+          "explanation": "Une question laisse l'autre chercher lui-même. Une attaque l'oblige à défendre sa place, et plus seulement son idée."
+        },
+        {
+          "type": "classic",
+          "question": "Faut-il se méfier de son intuition tout le temps ?",
+          "answer": "Non : elle est fiable là où l'on s'est beaucoup exercé",
+          "wrong": [
+            "Oui : elle se trompe presque toujours",
+            "Non : elle est toujours plus fiable que la raison",
+            "Oui : sauf chez les personnes très âgées"
+          ],
+          "hint": "Une joueuse d'échecs voit le bon coup avant de savoir l'expliquer.",
+          "explanation": "Il faut de l'entraînement, et savoir vite si l'on s'est trompé. Un pompier a les deux. Quelqu'un qui prédit la Bourse, non."
+        },
+        {
+          "type": "classic",
+          "question": "« Le premier principe est de ne pas se tromper soi-même, et on est la personne la plus facile à tromper. » Qui l'a dit ?",
+          "answer": "Le physicien Richard Feynman",
+          "wrong": [
+            "Le détective Sherlock Holmes",
+            "L'empereur Marc Aurèle",
+            "Le magicien Houdini"
+          ],
+          "hint": "Un prix Nobel qui jouait du bongo.",
+          "explanation": "Il l'a dit en 1974, devant des étudiants qui recevaient leur diplôme. Toute la méthode scientifique tient dans cette phrase."
+        }
+      ]
+    }
+  ]
+}
