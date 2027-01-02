@@ -26,6 +26,9 @@
   var decks = readJson(STORAGE_KEY);
   var progress = null; // série, jokers, parcours (chargé plus bas)
   var session = null; // session d'étude ou d'énigmes en cours
+  var viewArgs = []; // ce qu'elle montre : de quoi l'afficher à nouveau (voir enter)
+  var trail = [];    // écrans traversés depuis l'accueil (voir track)
+  var moving = false; // l'historique du navigateur est en train de rejoindre le chemin
   var view = "today"; // vue affichée, pour savoir quoi rafraîchir ("home" = la liste des paquets)
   var examples = null; // manifeste des paquets d'exemple, chargé en arrière-plan
 
@@ -128,12 +131,18 @@
     return deck.cards.filter(function (c) { return c.type === type; });
   }
 
+  // Une vue où l'on peut revenir : son nom, puis de quoi l'afficher à nouveau.
+  function enter(name) {
+    view = name;
+    viewArgs = [].slice.call(arguments, 1);
+  }
+
   function toast(msg) {
     var t = document.createElement("div");
     t.className = "toast";
     t.textContent = msg;
     document.body.appendChild(t);
-    setTimeout(function () { t.remove(); }, 2600);
+    setTimeout(function () { t.remove(); }, Math.max(2600, msg.length * 60));
   }
 
   function plural(n, word) {
@@ -498,7 +507,7 @@
   function sourcesHtml() {
     return '<section class="card"><h2>D\'où viennent les fiches ?</h2>' +
       '<p>Les parcours, les fiches et les explications fournis avec QuizTiti sont en grande partie écrits avec une IA. Il peut y rester des erreurs. Si ton cours ou ton prof dit autre chose, fais-leur confiance.</p>' +
-      '<p class="hint">Tu as trouvé une erreur ? Tu peux corriger la fiche sur cet appareil : onglet « Paquets », ouvre le paquet, puis touche le crayon.</p></section>';
+      '<p class="hint">Tu as trouvé une erreur ? Tu peux corriger la fiche sur cet appareil : onglet « Fiches », ouvre le paquet, puis touche le crayon.</p></section>';
   }
 
   // Pour une IA ou un parcours réservé aux adultes.
@@ -665,9 +674,9 @@
 
   function renderHome() {
     session = null;
-    view = "home";
+    enter("home");
     var html = '<div class="row spread">' +
-      '<div><h1>Mes paquets</h1><p class="subtitle">Crée des fiches, révise-les, résous des énigmes.</p></div>' +
+      '<div><h1>Mes fiches</h1><p class="subtitle">Elles sont rangées par paquets. Ouvre un paquet pour réviser ou jouer.</p></div>' +
       '<div class="row">' +
       '<button class="btn primary" onclick="App.newDeck()">+ Nouveau paquet</button>' +
       '<button class="btn" onclick="App.showJoin()">🎮 Rejoindre un Kahoot</button>' +
@@ -706,8 +715,7 @@
           (isLeitner(d)
             ? (due > 0
                 ? '<span class="badge due">' + due + ' à réviser</span>'
-                : (nClassic && (d.cards.some(isSeen) || !inPath(d)) ? '<span class="badge ok">à jour ✓</span>' : '')) +
-              '<span class="badge leitner">Leitner</span>'
+                : (nClassic && (d.cards.some(isSeen) || !inPath(d)) ? '<span class="badge ok">à jour ✓</span>' : ''))
             : '') +
           '</div></div>';
       });
@@ -715,7 +723,7 @@
     }
 
     if (examples && examples.length) {
-      html += '<h2 style="margin-top:40px">📚 Paquets d&#39;exemple</h2>' +
+      html += '<h2 style="margin-top:40px">📚 Paquets fournis</h2>' +
         '<p class="subtitle">Touche un paquet pour l\'ajouter aux tiens, puis modifie-le comme tu veux.</p>' +
         '<div class="deck-grid">';
       examples.forEach(function (ex, i) {
@@ -761,7 +769,7 @@
       '<option value="none"' + (mode === "none" ? " selected" : "") + '>Révision libre (pas d\'espacement)</option>' +
       '<option value="leitner"' + (mode === "leitner" ? " selected" : "") + '>Révision espacée — méthode de Leitner</option>' +
       '</select>' +
-      '<p class="hint">En mode Leitner, une fiche réussie réapparaît de plus en plus tard (1, 2, 4, 8 puis 16 jours) ; une fiche ratée revient dès le lendemain. L\'onglet « Paquets » indique alors les fiches « à réviser ».</p>' +
+      '<p class="hint">En mode Leitner, une fiche réussie réapparaît de plus en plus tard (1, 2, 4, 8 puis 16 jours) ; une fiche ratée revient dès le lendemain. L\'onglet « Fiches » indique alors les fiches « à réviser ».</p>' +
       '<div class="row mt">' +
       '<button class="btn primary" onclick="App.saveDeck(' + (deck ? "'" + deck.id + "'" : "null") + ')">💾 Enregistrer</button>' +
       '<button class="btn ghost" onclick="' + (deck ? "App.openDeck('" + deck.id + "')" : "App.openDecks()") + '">Annuler</button>' +
@@ -814,7 +822,7 @@
     var deck = findDeck(deckId);
     if (!deck) { renderHome(); return; }
     session = null;
-    view = "deck";
+    enter("deck", deckId);
 
     var classics = cardsOfType(deck, "classic");
     var riddles = cardsOfType(deck, "riddle");
@@ -822,35 +830,29 @@
     var leitner = isLeitner(deck);
     var due = leitner ? dueCards(deck).length : 0;
 
+    // Ouvert depuis un chapitre du parcours : le bouton du haut y ramène.
+    var fromAt = trail.filter(function (p) { return p.key === "chapter"; }).map(function (p) { return p.args; })[0];
+    var from = fromAt && findSubject(fromAt[0]);
     var html =
-      '<button class="btn ghost small" onclick="App.openDecks()">← Mes paquets</button>' +
-      '<div class="row spread mt">' +
-      '<div><h1>' + esc(deck.name) + '</h1>' +
-      (deck.description ? '<p class="subtitle">' + escFr(deck.description) + '</p>' : '') + '</div>' +
-      '<div class="row">' +
-      '<button class="btn small" onclick="App.editDeck(\'' + deck.id + '\')">✏️ Modifier</button>' +
-      '<button class="btn small" onclick="App.exportDeck(\'' + deck.id + '\')">📤 Exporter</button>' +
-      '<button class="btn small danger" onclick="App.deleteDeck(\'' + deck.id + '\')">🗑️ Supprimer</button>' +
-      '</div></div>';
+      (from ? '<button class="btn ghost small" onclick="App.back()">← ' + esc(from.chapters[fromAt[1]].name) + '</button>'
+        : '<button class="btn ghost small" onclick="App.openDecks()">← Mes fiches</button>') +
+      '<h1 class="mt">' + esc(deck.name) + '</h1>' +
+      (deck.description ? '<p class="subtitle">' + escFr(deck.description) + '</p>' : '');
 
-    // Boutons de révision, adaptés au mode du paquet.
-    html += '<div class="row mt">';
-    if (leitner) {
-      html += '<button class="btn primary" onclick="App.startStudy(\'' + deck.id + '\')"' + (due ? "" : " disabled") + '>🎓 Réviser (' + due + ' due' + (due > 1 ? "s" : "") + ')</button>';
-      if (classics.length) {
-        html += '<button class="btn" onclick="App.studyAhead(\'' + deck.id + '\')">⏩ Réviser en avance</button>';
-      }
-    } else {
-      html += '<button class="btn primary" onclick="App.startStudy(\'' + deck.id + '\')"' + (classics.length ? "" : " disabled") + '>🎓 Réviser (' + classics.length + ')</button>';
-    }
+    // Réviser ou jouer : seulement ce qui marche avec les fiches du paquet, le plus utile en premier.
     var nQuiz = quizCards(deck).length;
     var nKahoot = Math.min(kahootCards(deck).length, KAHOOT_MAX);
-    html += '<button class="btn" onclick="App.startQuiz(\'' + deck.id + '\')"' + (nQuiz ? "" : " disabled") + '>🎯 Quiz (' + nQuiz + ')</button>' +
-      '<button class="btn' + (classics.length ? '' : ' primary') + '" onclick="App.startRiddles(\'' + deck.id + '\')"' + (riddles.length ? "" : " disabled") + '>🕵️ Énigmes (' + riddles.length + ')</button>' +
-      '<button class="btn" onclick="App.startKahoot(\'' + deck.id + '\')"' + (nKahoot ? "" : ' disabled title="Il faut au moins deux fiches"') + '>🎮 Kahoot (' + nKahoot + ')</button>' +
-      '<button class="btn" onclick="App.hostKahoot(\'' + deck.id + '\')"' + (nKahoot ? "" : " disabled") + '>👥 Kahoot à plusieurs</button>' +
-      '<button class="btn" onclick="App.newCard(\'' + deck.id + '\')">+ Ajouter une fiche</button>' +
-      '</div>';
+    var plays = [];
+    if (leitner && due) plays.push(["startStudy", "🎓 Réviser (" + due + ")"]);
+    if (leitner && classics.length > due) plays.push(["studyAhead", due ? "⏩ Tout réviser (" + classics.length + ")" : "⏩ Réviser en avance (" + classics.length + ")"]);
+    if (!leitner && classics.length) plays.push(["startStudy", "🎓 Réviser (" + classics.length + ")"]);
+    if (nQuiz) plays.push(["startQuiz", "🎯 Quiz (" + nQuiz + ")"]);
+    if (riddles.length) plays.push(["startRiddles", "🕵️ Énigmes (" + riddles.length + ")"]);
+    if (nKahoot) plays.push(["startKahoot", "🎮 Kahoot en solo"], ["hostKahoot", "👥 Kahoot à plusieurs"]);
+    if (plays.length) html += '<div class="row mt">' + plays.map(function (play, i) {
+      return '<button class="btn' + (i ? '' : ' primary') + '" onclick="App.' + play[0] + '(\'' + deck.id + '\')">' + play[1] + '</button>';
+    }).join("") + '</div>';
+    if (classics.length && !nQuiz) html += '<p class="hint">Pour débloquer le quiz, ajoute des mauvaises réponses à tes fiches.</p>';
 
     // Récapitulatif Leitner : répartition des fiches dans les boîtes.
     if (leitner && classics.length) {
@@ -867,6 +869,12 @@
       }
       html += '</div><p class="hint">Boîte 1 = à revoir souvent · Boîte 5 = bien mémorisée (revue tous les 16 jours).</p></div>';
     }
+
+    html += '<div class="row spread deck-tools"><h2>Le contenu du paquet</h2><div class="row">' +
+      '<button class="btn' + (deck.cards.length ? ' small' : ' primary') + '" onclick="App.newCard(\'' + deck.id + '\')">+ Ajouter une fiche</button>' +
+      '<button class="btn small" onclick="App.editDeck(\'' + deck.id + '\')">✏️ Modifier le paquet</button>' +
+      (deck.cards.length ? '<button class="btn small" onclick="App.exportDeck(\'' + deck.id + '\')">📤 Exporter</button>' : '') +
+      '<button class="btn small danger" onclick="App.deleteDeck(\'' + deck.id + '\')">🗑️ Supprimer le paquet</button></div></div>';
 
     if (!deck.cards.length) {
       html += '<div class="empty"><div class="big">📝</div><p>Ce paquet est vide. Ajoute ta première fiche !</p></div>';
@@ -1106,7 +1114,7 @@
 
     var html =
       '<div class="card" style="text-align:center">' +
-      '<h1>' + emoji + ' Session terminée !</h1>' +
+      '<h1>' + emoji + ' Révision terminée !</h1>' +
       '<div class="score-big">' + s.known.length + ' / ' + total + '</div>' +
       '<p class="subtitle">' + pct + ' % de bonnes réponses</p>';
 
@@ -1125,7 +1133,7 @@
       (s.unknown.length
         ? '<button class="btn primary" onclick="App.retryUnknown()">🔁 Revoir les ' + s.unknown.length + ' ratée' + (s.unknown.length > 1 ? "s" : "") + '</button>'
         : '') +
-      '<button class="btn" onclick="App.restartStudy()">🔀 Révision libre</button>' +
+      '<button class="btn" onclick="App.restartStudy()">🔀 Refaire tout le paquet</button>' +
       '<button class="btn ghost" onclick="App.openDeck(\'' + deck.id + '\')">Retour au paquet</button>' +
       '</div></div>';
 
@@ -1579,7 +1587,7 @@
   }
 
   function clearKahootHash() {
-    if (/^#kahoot/.test(location.hash)) history.replaceState(null, "", location.href.split("#")[0]);
+    if (/^#kahoot/.test(location.hash)) history.replaceState(history.state, "", location.href.split("#")[0]);
   }
 
   function multiMessage(title, text, buttons) {
@@ -1599,7 +1607,7 @@
     var deckId = m && m.deckId;
     closeMulti();
     clearKahootHash();
-    if (deckId) renderDeck(deckId); else renderToday();
+    if (deckId) renderDeck(deckId); else goBack();
   }
 
   /* ----- Côté hôte ----- */
@@ -1866,7 +1874,7 @@
     closeMulti();
     var m = multi = { role: "guest", code: code, name: name, live: false };
     // Garde le code dans l'adresse : recharger la page permet de revenir.
-    history.replaceState(null, "", location.href.split("#")[0] + "#kahoot=" + code);
+    history.replaceState(history.state, "", location.href.split("#")[0] + "#kahoot=" + code);
     multiMessage("🎮 Kahoot à plusieurs", "Connexion à la partie " + code + "…");
     var fail = function (text) { if (multi === m) renderJoin(code, text); };
     loadPeerJs(function (ok) {
@@ -2004,7 +2012,7 @@
     if (host) {
       html += '<div class="card mt" style="text-align:center"><p class="counter">Code de la partie</p>' +
         '<div class="multi-code">' + m.code + '</div>' +
-        '<p class="hint">Sur les autres appareils : ouvre QuizTiti, « Rejoindre un Kahoot » dans l\'onglet « Paquets », puis tape ce code. Ou envoie le lien.</p>' +
+        '<p class="hint">Sur les autres appareils : ouvre QuizTiti, « Rejoindre un Kahoot » dans l\'onglet « Fiches », puis tape ce code. Ou envoie le lien.</p>' +
         '<div class="study-actions"><button class="btn" onclick="App.shareKahoot()">🔗 Partager le lien</button></div></div>' +
         '<div class="card mt"><label for="host-name">Ton pseudo</label>' +
         '<div class="guess-row"><input type="text" id="host-name" maxlength="20" autocomplete="off" value="' + esc(plays ? v.me : typed ? typed.value : savedPseudo()) + '"' + (plays ? " disabled" : "") + '>' +
@@ -2917,20 +2925,24 @@
     var path = pathById(id);
     if (!path) return;
     installDecks(chaptersOf(path)).then(function () {
-      if (followPath(id)) toast(path.name + " ajouté. Change de parcours avec les onglets du haut.");
+      if (followPath(id)) toast("Parcours ajouté : " + path.name + ". Passe de l'un à l'autre en haut de l'écran.");
     }).catch(function () {
       toast("Impossible de charger le parcours. Vérifie ta connexion.");
     });
   }
 
-  // Dans « Moi » : commence ou arrête un parcours. Arrêter ne touche ni aux paquets ni à la tournée.
+  // Commence, reprend ou arrête un parcours. Arrêter ne touche ni aux paquets ni à la tournée.
   function togglePath(id) {
     var y = window.scrollY;
-    if (progress.paths.indexOf(id) === -1) { renderThemes(id); return; }
+    if (progress.paths.indexOf(id) === -1) {
+      // Repris : il garde son thème. Un parcours réservé aux adultes redemande toujours l'âge.
+      if (progress.themes[id] && !pathById(id).adult && pathWork(id).any) joinPath(id); else renderThemes(id);
+      return;
+    }
     progress.paths = progress.paths.filter(function (p) { return p !== id; });
     if (progress.path === id) progress.path = progress.paths[0] || "";
     saveProgress();
-    renderMe();
+    renderPaths();
     window.scrollTo(0, y);
   }
 
@@ -3043,14 +3055,15 @@
   // Où en est la tournée, sur l'accueil.
   function tourHtml() {
     if (currentPath().ordered) return stageHtml();
-    var left = stepsLeft(), done = tour().done;
+    var left = stepsLeft(), done = tour().done, lit = progress.days[todayStr()] === "done"; // journée validée : tout est ouvert
     var steps = currentPath().subjects.map(function (s) { return s.id; }).concat(MIX)
       .filter(function (id) { return left.indexOf(id) !== -1 || done.indexOf(id) !== -1; });
     return '<section class="card"><div class="row spread"><h2>Ta tournée</h2>' + bananasHtml() + '</div><ul class="tour">' +
       steps.map(function (id) {
         var ok = left.indexOf(id) === -1;
-        return '<li' + (ok ? ' class="done"' : '') + '>' + (ok ? '<span aria-hidden="true">✓</span> ' : '') + esc(stepName(id)) + (ok ? '<span class="sr-only"> : fait</span>' : '') + '</li>';
-      }).join("") + '</ul><p class="hint">Chaque matière passe une fois, dans l\'ordre que tu veux. À la fin, une banane pour Titi. ' +
+        return '<li><button' + (ok ? ' class="done"' + (lit ? '' : ' disabled') : '') + ' onclick="App.' + (id === MIX ? "startStep" : "openChoice") + '(\'' + id + '\')">' +
+          (ok ? '<span aria-hidden="true">✓</span> ' : '') + esc(stepName(id)) + (ok ? '<span class="sr-only"> : fait</span>' : '') + '</button></li>';
+      }).join("") + '</ul><p class="hint">Touche une matière pour commencer. Chacune passe une fois, dans l\'ordre que tu veux. À la fin, une banane pour Titi. ' +
       'Seules ces séances et les épreuves comptent pour ' + currentTheme().words.today + ' ; le reste, c\'est du bonus.</p></section>';
   }
 
@@ -3062,10 +3075,10 @@
   function stageHtml() {
     var subjects = currentPath().subjects, at = currentStage(), subject = at ? at.subject : subjects[subjects.length - 1], todo = pendingMission();
     return letterCardHtml() + '<section class="card"><div class="row spread"><h2>' + (subjects.length > 1 ? "Étape " + (subjects.indexOf(subject) + 1) + " sur " + subjects.length + (subject.label === "" ? "" : " : " + esc(subject.name)) : esc(subject.name)) + '</h2>' + bananasHtml() + '</div><ul class="tour">' +
-      subject.chapters.map(function (c) {
-        var ok = isDiscovered(c);
-        return '<li' + (ok ? ' class="done"' : isLocked(c) ? ' class="later"' : '') + '>' + (ok ? '<span aria-hidden="true">✓</span> ' : '') + esc(c.name) +
-          '<span class="sr-only"> : ' + (ok ? "découvert" : isLocked(c) ? "à venir" : "en cours") + '</span></li>';
+      subject.chapters.map(function (c, i) {
+        var ok = isDiscovered(c), later = !ok && isLocked(c);
+        return '<li><button' + (ok ? ' class="done"' : later ? ' class="later" disabled' : '') + ' onclick="App.openChapter(\'' + subject.id + '\',' + i + ')">' + (ok ? '<span aria-hidden="true">✓</span> ' : '') + esc(c.name) +
+          '<span class="sr-only"> : ' + (ok ? "découvert" : later ? "à venir" : "en cours") + '</span></button></li>';
       }).join("") + '</ul><p class="hint">Les chapitres s\'ouvrent un par un : chacun prépare le suivant. ' + (subject.mission ? "À la fin de l\'étape, une mission à faire en vrai." : "") + '</p></section>' +
       (todo ? '<section class="card milestone"><div><h2>Mission : ' + esc(todo.mission.name) + '</h2><p>' + esc(todo.name) + ", c'est découvert. " + (todo.mission.parent ? "À faire avec un parent" : "À faire en vrai") + ", " + esc(todo.mission.time) + '.</p></div>' +
         '<button class="btn primary" onclick="App.openMission(\'' + todo.id + '\')">Voir la mission</button></section>' : '');
@@ -3104,19 +3117,28 @@
       drawTalker(talk.who, talk.mood) + '</div></div>';
   }
 
+  // Le grand bouton du jour : l'image du thème, puis ce qui se passe vraiment.
+  function actHtml() {
+    return cap(currentTheme().words.act) + '<small>Dix questions' + (currentPath() && !currentPath().ordered ? ", sur la matière de ton choix" : "") + '</small>';
+  }
+
+  function explainJokers() {
+    toast("Un joker sauve ta série quand tu rates un jour. Tu en gagnes un tous les 7 jours d'affilée, et tu peux en garder " + MAX_FREEZES + ".");
+  }
+
   function renderToday() {
     session = null;
     useFreezes();
     if (progress.path === undefined) { renderWelcome(); return; }
     loadDetails();
     loadFixes();
-    view = "today";
+    enter("today");
     var path = currentPath(), today = todayStr(), done = !!progress.days[today], n = streak(), aside = path && !lights(), words = currentTheme().words;
     var names = ["D", "L", "M", "M", "J", "V", "S"];
 
     var html = pathTabsHtml() + '<section class="hero">' + sceneHtml(mascotToday()) + '<div class="hero-main">' +
       '<div class="row spread"><h1>' + (n ? n > 1 ? n + " jours d'affilée" : "1 jour, c'est parti" : words.start) + '</h1>' +
-      '<span class="freezes">' + (progress.freezes ? plural(progress.freezes, "joker") + " en poche" : "Plus de joker") + '</span></div>' +
+      '<button class="freezes" onclick="App.explainJokers()">' + (progress.freezes ? plural(progress.freezes, "joker") + " en poche" : "Plus de joker") + '</button></div>' +
       '<div class="week">';
     for (var i = -6; i <= 0; i++) {
       var d = addDays(today, i), state = progress.days[d];
@@ -3128,9 +3150,9 @@
       ? '<button class="big-btn" onclick="App.openChoice()">Dix questions : ' + esc(path.name) + '</button>' +
         (done ? '' : '<p class="lamp-note">' + waitingLine() + '</p>')
       : done
-      ? '<button class="big-btn soft" onclick="App.startDaily(5)">Encore cinq, pour la route</button>' +
+      ? '<button class="big-btn soft" onclick="App.startDaily(5)">Encore cinq questions</button>' +
         (path ? '<button class="link-btn" onclick="App.openChoice()">Choisir un chapitre</button>' : '')
-      : '<button class="big-btn" onclick="App.' + (path ? "openChoice" : "startDaily") + '()">' + cap(words.act) + '</button>') +
+      : '<button class="big-btn" onclick="App.' + (path ? "openChoice" : "startDaily") + '()">' + actHtml() + '</button>') +
       '</div></section>';
 
     html += installHtml();
@@ -3151,10 +3173,10 @@
         html += '<div class="subject-line"><span>' + esc(s.name) + '</span>' + masteryBar(st) +
           '<span class="counter">' + st.known + " sur " + st.total + '</span></div>';
       });
-      html += '<p class="hint">Une fiche est sue quand tu l\'as réussie deux fois, à quelques jours d\'écart. En clair : les fiches commencées.</p></section>';
+      html += '<p class="hint">Une fiche est sue quand tu l\'as réussie deux fois, à quelques jours d\'écart. La partie pâle de la barre montre les fiches commencées.</p></section>';
     } else {
       html += '<section class="card"><h2>Tes paquets</h2><p>La séance du jour pioche dans tous tes paquets de fiches.</p>' +
-        '<div class="row mt"><button class="btn" onclick="App.openDecks()">Voir les paquets</button>' +
+        '<div class="row mt"><button class="btn" onclick="App.openDecks()">Voir mes fiches</button>' +
         '<button class="btn" onclick="App.choosePath()">Choisir un parcours</button></div></section>';
     }
     appEl.innerHTML = html;
@@ -3187,7 +3209,7 @@
     var path = currentPath();
     if (!path) { renderToday(); return; }
     session = null;
-    view = "choice";
+    enter("choice", openId, test);
     if (path.ordered) { renderStages(openId); return; }
     var left = stepsLeft(), lit = progress.days[todayStr()] === "done", free = lit || test, flag = test ? ",true" : "";
 
@@ -3265,13 +3287,14 @@
 
   function renderWelcome() {
     session = null;
-    view = "welcome";
+    enter("welcome");
     // Avant tout sur iPhone : l'appli installée ne partage pas sa progression avec Safari.
     var html = installHtml() + '<section class="hero tall">' +
       sceneHtml({ who: "titi", mood: "proud", text: "Salut ! Moi, c'est Titi. Dis-moi où tu vas, je connais le chemin." }) +
       '<div class="hero-main"><h1>Choisis ton parcours</h1><div class="path-list">';
     html += pathChoicesHtml(pathIds());
-    html += '</div><p class="lamp-note">Commence par un seul. Tu pourras en ajouter d\'autres ensuite.</p><button class="link-btn" onclick="App.editPath()">Créer mon propre parcours</button><button class="link-btn" onclick="App.leavePath()">Sans parcours, juste mes paquets</button></div></section>';
+    html += '</div><p class="lamp-note">Commence par un seul. Tu pourras en ajouter d\'autres ensuite.</p><button class="link-btn" onclick="App.editPath()">Créer mon propre parcours</button><button class="link-btn" onclick="App.leavePath()">Sans parcours, juste mes fiches</button>' +
+      (progress.path !== undefined ? '<button class="link-btn" onclick="App.openPaths()">Gérer mes parcours</button>' : '') + '</div></section>';
     appEl.innerHTML = html;
     window.scrollTo(0, 0);
   }
@@ -3286,11 +3309,11 @@
   // Un parcours de plus, à côté de ceux qu'on suit déjà.
   function renderAddPath() {
     session = null;
-    view = "add-path";
+    enter("add-path");
     appEl.innerHTML = '<section class="hero tall">' + sceneHtml({ who: "titi", mood: "proud", text: "Encore un parcours ? J'adore. Je garde les autres au chaud." }) +
       '<div class="hero-main"><h1>Ajouter un parcours</h1><p>Il s\'ajoute à ' + progress.paths.map(function (id) { return esc(pathById(id).name); }).join(" et ") +
       '. Rien ne s\'arrête et rien ne s\'efface.</p><div class="path-list">' + pathChoicesHtml(otherPaths()) +
-      '<button class="path-choice" onclick="App.editPath()"><strong>Créer un parcours</strong><span>Avec les paquets que tu veux, dans l\'ordre que tu veux.</span></button></div><button class="link-btn" onclick="App.goHome()">Annuler</button></div></section>';
+      '<button class="path-choice" onclick="App.editPath()"><strong>Créer un parcours</strong><span>Avec les paquets que tu veux, dans l\'ordre que tu veux.</span></button></div><button class="link-btn" onclick="App.back()">Annuler</button></div></section>';
     window.scrollTo(0, 0);
   }
 
@@ -3302,7 +3325,7 @@
     var path = pathById(id), followed = progress.paths.indexOf(id) !== -1, current = themeId(id);
     if (!path || (path.adult && !followed && !confirmAdult(path.name))) return;
     session = null;
-    view = "themes";
+    enter("themes", id, back);
     var html = '<section class="street"><h1>' + (back === "path" ? "Changer de thème" : "Choisis ton thème") + '</h1><p>' + esc(path.name) +
       ' : ' + (back === "path" ? "tes progrès ne bougent pas, seuls les dessins et les mots changent." : "comment veux-tu voir tes progrès ? Tu pourras changer quand tu veux.") + '</p><div class="themes">';
     Object.keys(window.THEMES).forEach(function (t) {
@@ -3311,7 +3334,7 @@
         '<span class="theme-steps">' + theme.day("lit") + [0, 1, 2, 3, 4].map(theme.chapter).join("") + '</span>' +
         '<strong>' + esc(theme.name) + '</strong><span>' + esc(theme.summary) + '</span>' + (on ? '<span class="theme-on">✓ Ton thème actuel</span>' : '') + '</button>';
     });
-    appEl.innerHTML = html + '</div><button class="link-btn" onclick="App.' + (back === "path" ? "openPath" : "goHome") + '()">' + (back !== "path" && followed ? "Plus tard" : "Annuler") + '</button></section>';
+    appEl.innerHTML = html + '</div><button class="link-btn" onclick="App.' + (back !== "path" && followed ? 'goHome()">Plus tard' : 'back()">Annuler') + '</button></section>';
     window.scrollTo(0, 0);
   }
 
@@ -3470,7 +3493,7 @@
     var label = item.retry ? "On la retente" : (item.aside ? "Révision éclair : " : "") + (at ? at.subject.name + ", " + at.chapter.name : deck.name);
 
     var html = '<div class="session"><div class="session-top">' +
-      '<button class="close-btn" aria-label="Quitter la séance" onclick="App.goHome()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5L19 19M19 5L5 19"/></svg></button>' +
+      '<button class="close-btn" aria-label="Quitter la séance" onclick="App.back()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5L19 19M19 5L5 19"/></svg></button>' +
       '<div class="session-bar"><i style="width:' + ((s.index + (answered ? 1 : 0)) / s.items.length * 100) + '%"></i></div>' +
       '<span class="counter">' + (s.index + 1) + " sur " + s.items.length + '</span></div>' +
       '<p class="session-label">' + esc(label) + '</p><h1 class="session-question">' + escFr(card.question) + '</h1>';
@@ -3585,9 +3608,9 @@
           return '<button class="btn" onclick="App.enableReminders(' + h + ')">À ' + h + ' h</button>';
         }).join("") + '</div></div>'
         : '') +
-      (lit ? '<button class="big-btn" onclick="App.goHome()">File, à demain</button>' +
-        '<button class="link-btn" onclick="App.startDaily(5)">Encore cinq, pour la route</button>' + otherPathsHtml()
-        : '<button class="big-btn" onclick="App.lightUp()">' + cap(words.act) + '</button>' +
+      (lit ? '<button class="big-btn" onclick="App.goHome()">Fini pour aujourd\'hui</button>' +
+        '<button class="link-btn" onclick="App.startDaily(5)">Encore cinq questions</button>' + otherPathsHtml()
+        : '<button class="big-btn" onclick="App.lightUp()">' + actHtml() + '</button>' +
         '<button class="link-btn" onclick="App.goHome()">Plus tard</button>') + '</div></section>';
     window.scrollTo(0, 0);
   }
@@ -3656,13 +3679,13 @@
     session = null;
     var path = currentPath();
     if (!path) { renderWelcome(); return; }
-    view = "path";
+    enter("path");
     pathSubject = subjectId || pathSubject;
     var stage = path.ordered && currentStage();
     var subject = findSubject(pathSubject) || (stage ? stage.subject : path.subjects[0]);
 
     var html = pathTabsHtml() + '<section class="street"><h1>' + esc(pathTitle(path)) + '</h1>' +
-      '<p>' + (path.ordered ? "Les chapitres s\'ouvrent dans l\'ordre. " : "") + esc(currentTheme().words.rule) + '</p><button class="link-btn" onclick="App.openThemes(\'' + progress.path + '\',\'path\')">Changer de thème</button>';
+      '<p>' + (path.ordered ? "Les chapitres s\'ouvrent dans l\'ordre. " : "") + esc(currentTheme().words.rule) + '</p><div class="street-links"><button class="link-btn" onclick="App.openThemes(\'' + progress.path + '\',\'path\')">Changer de thème</button><button class="link-btn" onclick="App.openPaths()">Gérer mes parcours</button></div>';
     if (path.subjects.length > 1) html += '<div class="subject-tabs">' + path.subjects.map(function (s) {
       return '<button aria-pressed="' + (s === subject) + '" onclick="App.openPath(\'' + s.id + '\')">' + esc(path.ordered ? stageTitle(path, s) : s.name) + '</button>';
     }).join("") + '</div>';
@@ -3705,7 +3728,7 @@
     var path = currentPath(), l = path && letters().filter(function (l) { return l.n === n; })[0];
     if (!l) { renderPath(); return; }
     session = null;
-    view = "letter";
+    enter("letter", n);
     if (!l.read) {
       progress.letters[letterKey(l.id)] = todayStr();
       saveProgress();
@@ -3735,7 +3758,7 @@
     var path = currentPath(), subject = findSubject(subjectId), m = subject && subject.mission;
     if (!m) { renderPath(); return; }
     session = null;
-    view = "mission";
+    enter("mission", subjectId);
     var date = progress.missions[missionKey(subject)];
     appEl.innerHTML = '<button class="btn ghost small" onclick="App.openPath(\'' + subject.id + '\')">← ' + esc(pathTitle(path)) + '</button>' +
       '<section class="card mission mt"><p class="session-label">Mission de l\'étape ' + (path.subjects.indexOf(subject) + 1) + " : " + esc(subject.name) + '</p><h1>' + esc(m.name) + '</h1>' +
@@ -3746,7 +3769,7 @@
       }).join("") + '</ol>' +
       '<details class="more"><summary>' + (m.parent ? "Pour le parent" : esc(path.tips || "Voir les réponses")) + '</summary><div class="more-body"><ul>' + (m.parent || m.notes).map(function (t) { return '<li>' + escFr(t) + '</li>'; }).join("") + '</ul></div></details>' +
       '<div class="row mt">' + (date ? '<strong>Mission réussie le ' + dayMonth(date) + '.</strong>'
-        : '<button class="big-btn blue" onclick="App.finishMission(\'' + subject.id + '\')">Mission réussie</button>') + '</div></section>';
+        : '<button class="big-btn blue" onclick="App.finishMission(\'' + subject.id + '\')">J\'ai réussi la mission</button>') + '</div></section>';
     window.scrollTo(0, 0);
   }
 
@@ -3780,7 +3803,7 @@
     var deck = chapterDeck(chapter);
     if (!deck) { joinPath(progress.path); return; } // paquet supprimé : on le remet
     session = null;
-    view = "chapter";
+    enter("chapter", subjectId, index);
     var st = deckStats([deck]), skipped = isPaused(chapter), at = "'" + subjectId + "'," + index;
     var bonus = progress.days[todayStr()] !== "done" && (!lights() || stepKind(subjectId, chapter) === "bonus");
     appEl.innerHTML = '<button class="btn ghost small" onclick="App.openPath(\'' + subjectId + '\')">← ' + esc(pathTitle(path)) + '</button>' +
@@ -3789,10 +3812,10 @@
       '<div class="row mt"><button class="big-btn blue" onclick="App.startStep(' + at + ')">Dix questions sur ce chapitre</button></div>' +
       (bonus ? '<p class="hint">En bonus : cette séance ne comptera pas pour ' + currentTheme().words.today + ', car ' +
         (!lights() ? (currentTheme().words.feminine ? "elle" : "il") + " attend " + esc(lightingNames()) : path.ordered ? "ce chapitre est déjà découvert" : skipped ? "le chapitre est en pause" : tour().done.indexOf(subjectId) !== -1 ? "cette matière est déjà faite dans ta tournée" : "ce chapitre est déjà parcouru") + '.</p>' : '') +
-      '<div class="row mt"><button class="btn" onclick="App.openDeck(\'' + deck.id + '\')">Voir les fiches et les autres jeux</button>' + (path.ordered ? '</div>' :
-      '<button class="btn" onclick="App.toggleChapter(' + at + ')">' + (skipped ? "Je l'ai vu en classe, on y va" : "Pas encore vu en classe") + '</button></div>' +
+      '<div class="row mt"><button class="btn" onclick="App.openDeck(\'' + deck.id + '\')">Voir les fiches et jouer</button>' + (path.ordered ? '</div>' :
+      '<button class="btn" onclick="App.toggleChapter(' + at + ')">' + (skipped ? "Reprendre ce chapitre" : "Mettre en pause") + '</button></div>' +
       '<p class="hint">' + (skipped ? "En pause jusqu'au " + dayMonth(progress.skipped[chapter.deck].until) + " : il ne sort ni dans les séances ni dans les épreuves."
-        : "Une pause dure trois semaines. Ensuite, Titi demande si tu l'as vu en classe.") + '</p>') + '</section>';
+        : "Pas encore vu en classe ? Mets-le en pause : il ne sort plus pendant trois semaines, puis Titi te demande si tu l'as vu.") + '</p>') + '</section>';
     window.scrollTo(0, 0);
   }
 
@@ -3841,7 +3864,7 @@
     var path = currentPath(), subject = findSubject(subjectId);
     if (!subject) { renderPath(); return; }
     session = null;
-    view = "exam-intro";
+    enter("exam-intro", subjectId);
     var n = pickExam(subject).length;
     appEl.innerHTML = '<button class="btn ghost small" onclick="App.openPath(\'' + subject.id + '\')">← ' + esc(pathTitle(path)) + '</button>' +
       '<section class="card exam-intro mt">' + drawTalker("chouquette", "happy") + '<div><p class="session-label">' + esc(path.exam.name) + '</p><h1>' + esc(subject.name) + '</h1>' +
@@ -3892,7 +3915,7 @@
     var s = session, end = s.index >= s.cards.length;
     var blank = s.picks.filter(function (p) { return p === null; }).length;
     var html = '<div class="session"><div class="session-top">' +
-      '<button class="close-btn" aria-label="Quitter l\'épreuve" onclick="App.goHome()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5L19 19M19 5L5 19"/></svg></button>' +
+      '<button class="close-btn" aria-label="Quitter l\'épreuve" onclick="App.back()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5L19 19M19 5L5 19"/></svg></button>' +
       '<div class="session-bar"><i style="width:' + (s.index / s.cards.length * 100) + '%"></i></div>' +
       '<span class="exam-time" id="exam-time">' + examTime() + '</span></div>';
     if (end) {
@@ -4132,8 +4155,8 @@
   function renderPathForm(focus) {
     var y = view === "path-form" ? window.scrollY : 0, stages = draft.subjects, many = stages.length > 1;
     session = null;
-    view = "path-form";
-    var html = '<button class="btn ghost small" onclick="App.openMe()">← Moi</button><h1 class="mt">' + (draft.id ? "Modifier le parcours" : "Créer un parcours") + '</h1>' +
+    enter("path-form");
+    var html = '<button class="btn ghost small" onclick="App.back()">← Retour</button><h1 class="mt">' + (draft.id ? "Modifier le parcours" : "Créer un parcours") + '</h1>' +
       '<p class="subtitle">Range des paquets dans l\'ordre où il faut les apprendre : ils s\'ouvriront un par un.</p>' +
       '<section class="card"><label for="path-name">Nom du parcours</label><input type="text" id="path-name" maxlength="' + PATH_NAME_MAX + '" autocomplete="off" placeholder="Ex. : Les planètes" value="' + esc(draft.name) + '" oninput="App.namePath(this.value)"></section>';
     stages.forEach(function (s, si) {
@@ -4150,7 +4173,7 @@
     });
     html += '<button class="btn" onclick="App.addStage()">+ Ajouter une étape</button>' +
       '<p class="hint">Une étape finie ouvre un défi noté, si au moins ' + EXAM_MIN + ' de ses fiches ont des mauvaises réponses. Les paquets du parcours passent en révision espacée.</p>' +
-      '<div class="row mt"><button class="btn primary" onclick="App.savePath()">Enregistrer le parcours</button><button class="btn ghost" onclick="App.openMe()">Annuler</button></div>' +
+      '<div class="row mt"><button class="btn primary" onclick="App.savePath()">Enregistrer le parcours</button><button class="btn ghost" onclick="App.back()">Annuler</button></div>' +
       (draft.id ? '<p class="hint"><button class="text-btn" onclick="App.deletePath(\'' + draft.id + '\')">Supprimer ce parcours</button></p>' : '');
     appEl.innerHTML = html;
     window.scrollTo(0, y);
@@ -4187,7 +4210,7 @@
     var html = '<button class="btn ghost small" onclick="App.backToPath()">← ' + (draft.id ? "Modifier le parcours" : "Créer un parcours") + '</button>' +
       '<h1 class="mt">Ajouter des paquets' + (draft.subjects.length > 1 ? " à l'étape " + (draft.at + 1) : "") + '</h1><section class="card"><h2>Mes paquets</h2>' +
       (mine.length ? mine.map(function (d) { var c = chapterFor(d); return pickRow(c, chapterNote(c), "toggleDeck('" + d.id + "')"); }).join("")
-        : '<p>Aucun paquet de fiches pour l\'instant. Crée-en un dans « Paquets », ou prends un paquet fourni.</p>') +
+        : '<p>Aucun paquet de fiches pour l\'instant. Crée-en un dans « Fiches », ou prends un paquet fourni.</p>') +
       (mine.length < decks.length ? '<p class="hint">Les paquets d\'énigmes n\'y sont pas : une séance ne pose que des questions.</p>' : '') + '</section>';
     // Un fichier d'énigmes n'a pas sa place ici.
     var files = (examples || []).map(function (ex, i) { return { ex: ex, i: i }; }).filter(function (f) { return !/énigme/.test(f.ex.badge); });
@@ -4240,7 +4263,7 @@
       draft = null;
       if (!d.id) { followPath(id); renderThemes(id); toast("Parcours créé : " + path.name + "."); return; }
       saveProgress();
-      renderMe();
+      renderPaths();
       toast("Parcours enregistré.");
     }).catch(function () {
       d.saving = false;
@@ -4249,11 +4272,11 @@
   }
 
   function deletePath(id) {
-    if (!confirm("Supprimer le parcours « " + progress.custom[id].name + " » ?\n\nSes paquets et tes progrès restent dans « Paquets ».")) return;
+    if (!confirm("Supprimer le parcours « " + progress.custom[id].name + " » ?\n\nSes paquets et tes progrès restent dans « Fiches ».")) return;
     draft = null;
     dropPath(id);
     saveProgress();
-    renderMe();
+    renderPaths();
     toast("Parcours supprimé.");
   }
 
@@ -4272,7 +4295,7 @@
       list.push(copy);
     });
     downloadJson("quiztiti-parcours-" + slugify(path.name) + ".json", { format: PATH_FORMAT, version: EXPORT_VERSION, id: id, name: path.name, subjects: path.subjects, decks: list });
-    toast("Fichier enregistré. Ouvre-le dans « Moi » sur l'autre appareil.");
+    toast("Fichier enregistré. Sur l'autre appareil : onglet « Parcours », puis « Gérer mes parcours ».");
   }
 
   function receivePath(data) {
@@ -4297,7 +4320,37 @@
     }).catch(function () { toast("Impossible de charger un paquet fourni. Vérifie ta connexion."); });
   }
 
-  /* ---------------- Vue : moi (chapeaux, profils, sauvegarde) ---------------- */
+  /* ---------------- Vue : gérer ses parcours ---------------- */
+
+  function renderPaths() {
+    session = null;
+    enter("paths");
+    var path = currentPath();
+    var html = '<button class="btn ghost small" onclick="App.openPath()">← ' + (path ? esc(pathTitle(path)) : "Choisir un parcours") + '</button>' +
+      '<h1 class="mt">Mes parcours</h1><p class="subtitle">Tu peux en suivre plusieurs à la fois.</p>';
+    var line = function (id) {
+      var path = pathById(id), on = progress.paths.indexOf(id) !== -1, name = esc(path.name), work = pathWork(id), act = on ? "Arrêter" : work.any ? "Reprendre" : "Ajouter";
+      var link = function (label, call, cls) {
+        return '<button class="text-btn' + (cls || "") + '" aria-label="' + label + " : " + name + '" onclick="App.' + call + '(\'' + id + '\')">' + label + '</button>';
+      };
+      var links = (path.custom ? link("Modifier", "editPath", " calm") + link("Envoyer", "sendPath", " calm") : "") + (work.any ? link("Effacer les progrès", "erasePath") : "");
+      return '<div class="path-line"><span><strong>' + name + '</strong> ' +
+        (work.cards.length ? plural(work.cards.length, "fiche") + (work.cards.length > 1 ? " commencées" : " commencée") : "Pas encore commencé") + (links ? '<span class="path-links">' + links + '</span>' : '') + '</span>' +
+        '<button class="btn" aria-label="' + act + " " + name + '" onclick="App.togglePath(\'' + id + '\')">' + act + '</button></div>';
+    };
+    // Ni suivis ni commencés : ils sont dans « Ajouter un parcours ».
+    var stopped = otherPaths().filter(function (id) { return pathById(id).custom || pathWork(id).any; });
+    if (progress.paths.length) html += '<section class="card"><h2>Ceux que tu suis</h2>' + progress.paths.map(line).join("") +
+      '<p class="hint">Arrêter un parcours n\'efface rien : tu pourras le reprendre où tu en étais. Quand tu suis un parcours scolaire (6e, 5e, 4e ou brevet), c\'est lui qui valide ta journée.</p></section>';
+    if (stopped.length) html += '<section class="card"><h2>Ceux que tu as arrêtés</h2>' + stopped.map(line).join("") + '</section>';
+    html += '<section class="card"><h2>En ajouter un</h2><div class="row mt">' +
+      '<button class="btn primary" onclick="App.' + (progress.paths.length ? "addPath" : "openPath") + '()">+ Ajouter un parcours</button>' +
+      '<button class="btn" onclick="App.editPath()">Créer un parcours</button><button class="btn" onclick="App.askImport()">Ouvrir un parcours reçu</button></div></section>';
+    appEl.innerHTML = html;
+    window.scrollTo(0, 0);
+  }
+
+  /* ---------------- Vue : profil (chapeaux, joueurs, réglages, sauvegarde) ---------------- */
 
   function profileName(p) {
     return p.name || "Joueur 1";
@@ -4305,27 +4358,14 @@
 
   function renderMe() {
     session = null;
-    view = "me";
+    enter("me");
     var me = profiles.filter(function (p) { return p.id === activeProfile; })[0];
-    var html = '<h1>' + esc(profileName(me)) + '</h1>' +
-      '<p class="subtitle">Record : ' + plural(progress.best, "jour") + " d'affilée. " + (progress.bananas ? "Bananes gagnées : " + progress.bananas + ". " : "") + "Parcours : " +
+    var html = '<h1>' + (me.name ? "Profil de " + esc(me.name) : "Ton profil") + '</h1>' +
+      '<p class="subtitle">' + (progress.best ? "Record : " + plural(progress.best, "jour") + " d'affilée. " : "") + (progress.bananas ? "Bananes gagnées : " + progress.bananas + ". " : "") + "Parcours : " +
       (progress.paths.map(function (id) { return esc(pathById(id).name); }).join(", ") || "aucun") + '.</p>' +
-      '<section class="card"><h2>Les chapeaux de Titi</h2>' + hatsHtml(0) + '</section>' +
-      '<section class="card"><h2>Mes parcours</h2><p>Tu peux en suivre plusieurs à la fois.</p>';
-    pathIds().forEach(function (id) {
-      var path = pathById(id), on = progress.paths.indexOf(id) !== -1, name = esc(path.name), work = pathWork(id);
-      var link = function (label, call, cls) {
-        return '<button class="text-btn' + (cls || "") + '" aria-label="' + label + " : " + name + '" onclick="App.' + call + '(\'' + id + '\')">' + label + '</button>';
-      };
-      var links = (path.custom ? link("Modifier", "editPath", " calm") + link("Envoyer", "sendPath", " calm") : "") + (work.any ? link("Effacer les progrès", "erasePath") : "");
-      html += '<div class="path-line"><span><strong>' + name + '</strong> ' + (on ? "Suivi" : work.any ? "Pas suivi" : "Pas encore suivi") +
-        (work.cards.length ? ", " + plural(work.cards.length, "fiche") + " en route" : "") + (links ? '<span class="path-links">' + links + '</span>' : '') + '</span>' +
-        '<button class="btn' + (on ? "" : " primary") + '" aria-label="' + (on ? "Arrêter " : "Ajouter ") + name + '" onclick="App.togglePath(\'' + id + '\')">' + (on ? "Arrêter" : "Ajouter") + '</button></div>';
-    });
-    html += '<div class="row mt"><button class="btn primary" onclick="App.editPath()">Créer un parcours</button><button class="btn" onclick="App.askImport()">Ouvrir un parcours reçu</button></div>';
-    html += '<p class="hint">Quand tu suis un parcours scolaire (6e, 5e, 4e ou brevet), c\'est lui qui valide ta journée. Arrêter un parcours n\'efface rien : tu pourras le reprendre où tu en étais.</p></section>' +
+      '<section class="card"><h2>Les chapeaux de Titi</h2><p>Chaque chapeau se gagne avec des jours d\'affilée. Touche celui que Titi doit porter.</p>' + hatsHtml(0) + '</section>' +
       '<section class="card"><h2>Qui joue sur cet appareil ?</h2><div class="row">';
-    profiles.forEach(function (p) {
+    if (profiles.length > 1) profiles.forEach(function (p) {
       html += '<button class="btn' + (p === me ? " primary" : "") + '" onclick="App.switchProfile(\'' + p.id + '\')">' + esc(profileName(p)) + '</button>';
     });
     html += '</div><label for="my-name">Mon prénom ou mon surnom</label><div class="guess-row"><input type="text" id="my-name" maxlength="20" autocomplete="off" value="' + esc(me.name) + '"><button class="btn" onclick="App.renameProfile()">Enregistrer</button></div>' +
@@ -4409,7 +4449,7 @@
     delete progress.tours[id];
     save();
     saveProgress();
-    renderMe();
+    renderPaths();
     window.scrollTo(0, y);
     toast("Progrès effacés : " + name + " repart de zéro.");
   }
@@ -4484,12 +4524,15 @@
   // Onglet allumé pour chaque vue ; une vue absente est une partie en cours (plein écran sur mobile).
   var TAB_OF = {
     today: "today", welcome: "today", themes: "path", "add-path": "path", choice: "today", path: "path", chapter: "path", mission: "path", letter: "path", "exam-intro": "path", "exam-end": "path",
-    "path-form": "me", "path-pick": "me",
+    paths: "path", "path-form": "path", "path-pick": "path",
     home: "decks", deck: "decks", "deck-form": "decks", "card-form": "decks", me: "me"
   };
 
   function updateNav() {
+    track();
     var tab = TAB_OF[view];
+    // Les fiches d'un chapitre : on est toujours dans le parcours.
+    if (tab === "decks" && trail.some(function (p) { return p.key === "chapter"; })) tab = "path";
     // Le choix du parcours : à la première visite c'est l'accueil, ensuite c'est l'onglet « Parcours ».
     if (view === "welcome" && progress.path !== undefined) tab = "path";
     document.body.classList.toggle("playing", !tab);
@@ -4501,6 +4544,90 @@
     chip.textContent = m ? milestoneText(m) : "";
   }
   new MutationObserver(updateNav).observe(appEl, { childList: true });
+
+  /* Le chemin suivi dans l'appli, pour que le bouton Retour du téléphone ou du navigateur revienne
+     à l'écran d'avant au lieu de tout fermer. Il part toujours de l'accueil : un onglet le reprend
+     au début, un écran déjà traversé le raccourcit. L'historique du navigateur a une entrée par
+     étape ({ n }), tenue à jour après chaque affichage (track, appelée par updateNav). */
+  var PLACES = {
+    today: renderToday, welcome: renderWelcome, choice: renderChoice, themes: renderThemes, "add-path": renderAddPath,
+    path: renderPath, paths: renderPaths, chapter: renderChapter, letter: renderLetter, mission: renderMission, "exam-intro": renderExamIntro,
+    "path-form": renderPathForm, home: renderHome, deck: renderDeck, me: renderMe
+  };
+  // Une partie (toutes les autres vues) ou un formulaire : on n'y revient pas, l'écran suivant le remplace.
+  var PASSING = { play: 1, join: 1, "deck-form": 1, "card-form": 1, "path-form": 1, "path-pick": 1 };
+  var base = 0;       // numéro de l'entrée de l'historique où commence le chemin
+  var backTo = null;  // hauteur de page à retrouver après un retour
+  var tabTapped = false;
+
+  function place() {
+    var render = PLACES[view], args = render && view !== "path-form" ? viewArgs : [];
+    return { key: render || PASSING[view] ? view : "play", args: args, y: 0, render: function () { (render || renderToday).apply(null, args); } };
+  }
+
+  function track() {
+    if (moving) return;
+    var here = place(), last = trail.length - 1, at = -1, next, y = backTo;
+    trail.forEach(function (p, i) { if (p.key === here.key) at = i; });
+    if (here.key === "today" || (here.key === "welcome" && progress.path === undefined)) next = [here];
+    else if (/^(path|home|me|welcome)$/.test(here.key)) next = [{ key: "today", args: [], y: 0, render: renderToday }, here];
+    else if (at !== -1) next = trail.slice(0, at).concat(here);
+    else next = (last >= 0 && PASSING[trail[last].key] && here.key !== "path-pick" ? trail.slice(0, last) : trail).concat(here);
+    if (at !== -1 && at < last && here.key !== "today" && !tabTapped) y = trail[at].y;
+    var step = next.length - trail.length;
+    if (last < 0) {
+      base = (history.state && history.state.n) || 0;
+      history.replaceState({ n: base }, "");
+    } else if (step > 0) history.pushState({ n: base + next.length - 1 }, "");
+    trail = next;
+    if (last >= 0 && step < 0) travel(step);
+    backTo = null;
+    tabTapped = false;
+    if (y !== null) window.scrollTo(0, y);
+  }
+
+  // Aligne l'historique sur le chemin. C'est différé : « moving » jusqu'à l'arrivée.
+  function travel(step) {
+    moving = true;
+    clearTimeout(travel.timer);
+    travel.timer = setTimeout(arrived, 1000);
+    history.go(step);
+  }
+
+  function arrived() {
+    clearTimeout(travel.timer);
+    moving = false;
+    track();
+  }
+
+  // Les boutons « Annuler », « ✕ » et « ← Retour » de l'appli.
+  function goBack() {
+    (trail.length > 1 ? trail[trail.length - 2].render : renderToday)();
+  }
+
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  document.addEventListener("click", function (e) {
+    if (trail.length) trail[trail.length - 1].y = window.scrollY;
+    tabTapped = !!e.target.closest(".topbar");
+  }, true);
+
+  window.addEventListener("popstate", function (e) {
+    var n = e.state && e.state.n, last = trail.length - 1, left = false;
+    if (typeof n !== "number") { // un lien #kahoot ouvert dans l'appli : une entrée de plus
+      base++;
+      history.replaceState({ n: base + last }, "");
+      return;
+    }
+    if (moving) { arrived(); return; }
+    if (n < base) base = n; // page rechargée en chemin : on repart de l'accueil
+    var i = n - base, to = trail[i];
+    if (i >= last) { if (i > last) travel(last - i); return; } // « Suivant » : rien à rejouer
+    if (to.key === "path-form" && draft) { left = true; to.render(); }
+    else goTo(function () { left = true; to.render(); });
+    if (!left) { travel(last - i); return; } // il préfère finir sa partie
+    trail.length = i + 1;
+    backTo = to.key === "today" ? null : to.y;
+  });
 
   // Change d'onglet, après confirmation si on abandonne une partie à plusieurs ou une épreuve.
   function goTo(render) {
@@ -4537,6 +4664,16 @@
     openDecks: function () { goTo(renderHome); },
     openPath: function (subjectId) { goTo(function () { renderPath(subjectId); }); },
     openMe: function () { goTo(renderMe); },
+    openPaths: function () { goTo(renderPaths); },
+    openMilestone: function () {
+      goTo(function () {
+        var m = nextMilestone();
+        if (m) { progress.path = m.path; saveProgress(); }
+        renderPath();
+      });
+    },
+    back: function () { goTo(goBack); },
+    explainJokers: explainJokers,
     choosePath: renderWelcome,
     openThemes: function (id, back) { goTo(function () { renderThemes(id, back); }); },
     setTheme: setTheme,
@@ -4646,7 +4783,7 @@
   startOnLightingPath();
   if (hashCode()) renderJoin(hashCode()); else renderToday();
   window.addEventListener("hashchange", function () {
-    if (hashCode() && !multi) renderJoin(hashCode());
+    if (hashCode() && !multi && !moving) renderJoin(hashCode());
   });
   document.addEventListener("visibilitychange", multiKeepAwake);
   // Prévient les autres appareils quand la page se ferme ou se recharge.

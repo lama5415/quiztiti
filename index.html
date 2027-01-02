@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>QuizTiti — Apprendre avec des fiches et des énigmes</title>
-  <link rel="stylesheet" href="css/style.css?v=21">
+  <link rel="stylesheet" href="css/style.css?v=22">
   <link rel="icon" type="image/svg+xml" href="img/icon.svg">
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#1b1650">
@@ -21,10 +21,10 @@
     <nav class="tabs" aria-label="Navigation">
       <button data-tab="today" onclick="App.goHome()">Aujourd'hui</button>
       <button data-tab="path" onclick="App.openPath()">Parcours</button>
-      <button data-tab="decks" onclick="App.openDecks()">Paquets</button>
-      <button data-tab="me" onclick="App.openMe()">Moi</button>
+      <button data-tab="decks" onclick="App.openDecks()">Fiches</button>
+      <button data-tab="me" onclick="App.openMe()">Profil</button>
     </nav>
-    <span class="countdown" id="countdown" hidden></span>
+    <button class="countdown" id="countdown" onclick="App.openMilestone()" hidden></button>
   </header>
 
   <main id="app"></main>
@@ -36,10 +36,10 @@
 
   <input type="file" id="import-file" accept=".json,application/json" hidden>
 
-  <script src="js/mascottes.js?v=21"></script>
-  <script src="js/parcours.js?v=21"></script>
-  <script src="js/lettres.js?v=21"></script>
-  <script src="js/themes.js?v=21"></script>
-  <script src="js/app.js?v=21"></script>
+  <script src="js/mascottes.js?v=22"></script>
+  <script src="js/parcours.js?v=22"></script>
+  <script src="js/lettres.js?v=22"></script>
+  <script src="js/themes.js?v=22"></script>
+  <script src="js/app.js?v=22"></script>
 </body>
 </html>
