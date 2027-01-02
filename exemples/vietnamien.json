@@ -1,0 +1,3948 @@
+{
+  "format": "quiztiti-deck",
+  "version": 1,
+  "decks": [
+    {
+      "name": "Vietnamien · Premier contact",
+      "description": "Un alphabet familier, des verbes qui ne changent jamais, et tes trois premiers mots.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Avec quoi écrit-on le vietnamien aujourd'hui ?",
+          "answer": "L'alphabet latin, avec des accents en plus",
+          "wrong": [
+            "Des caractères chinois, en version simplifiée",
+            "Un alphabet tout rond, comme en thaï",
+            "L'alphabet cyrillique, comme en russe"
+          ],
+          "hint": "Bonne nouvelle : tu sais déjà presque lire.",
+          "explanation": "Cette écriture s'appelle le quốc ngữ, « la langue du pays ». Avant elle, on écrivait avec des caractères venus de Chine."
+        },
+        {
+          "type": "classic",
+          "question": "Quel jésuite a fait imprimer à Rome, en 1651, un dictionnaire de vietnamien ?",
+          "answer": "Alexandre de Rhodes",
+          "wrong": [
+            "Matteo Ricci",
+            "François Xavier",
+            "Ignace de Loyola"
+          ],
+          "hint": "Il est né à Avignon, et son nom fait penser à une île grecque.",
+          "explanation": "Son dictionnaire est en trois langues : vietnamien, portugais et latin. Il a fixé par écrit l'alphabet qu'on utilise encore."
+        },
+        {
+          "type": "classic",
+          "question": "En vietnamien, comment un verbe change-t-il avec « je », « tu » ou « nous » ?",
+          "answer": "Il ne change jamais",
+          "wrong": [
+            "Il change de dernière lettre",
+            "Il change de ton",
+            "Il prend un petit mot à la fin"
+          ],
+          "hint": "C'est le rêve de tous ceux qui ont récité « que nous fussions ».",
+          "explanation": "Pas de conjugaison du tout. « Ăn » veut dire manger, mange, mangeons, a mangé : c'est le reste de la phrase qui précise.",
+          "say": {
+            "lang": "vi",
+            "text": "ăn"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Les noms vietnamiens ont-ils un masculin et un féminin ?",
+          "answer": "Non, et ils ne changent pas non plus au pluriel",
+          "wrong": [
+            "Oui, et il existe même un neutre, comme en allemand",
+            "Oui, mais seulement pour les animaux et les métiers",
+            "Non, mais ils prennent un s quand ils sont plusieurs"
+          ],
+          "hint": "Pense à ce qui arrive aux verbes.",
+          "explanation": "« Mèo », c'est un chat, une chatte, des chats. On ajoute un mot si la précision compte.",
+          "say": {
+            "lang": "vi",
+            "text": "mèo"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Ma », « má », « mạ » : qu'est-ce qui change le sens de cette syllabe ?",
+          "answer": "La mélodie de la voix, qu'on appelle le ton",
+          "wrong": [
+            "La force avec laquelle on la prononce",
+            "La place qu'elle occupe dans la phrase",
+            "Le geste de la main qui l'accompagne"
+          ],
+          "hint": "Regarde ce qui est écrit au-dessus et au-dessous du a.",
+          "explanation": "Le vietnamien est une langue à tons. Changer de mélodie, c'est changer de mot, pas d'humeur.",
+          "say": {
+            "lang": "vi",
+            "text": "ma, má, mạ"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Combien de tons compte le vietnamien de Hanoï ?",
+          "answer": "Six",
+          "accept": [
+            "6",
+            "six tons"
+          ],
+          "wrong": [
+            "Deux",
+            "Quatre",
+            "Neuf"
+          ],
+          "hint": "Deux de plus que le chinois mandarin.",
+          "explanation": "Dans le Sud, deux de ces tons se confondent : on n'en entend que cinq.",
+          "say": {
+            "lang": "vi",
+            "text": "ma, mà, má, mả, mã, mạ"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « bonjour » en vietnamien ?",
+          "answer": "Xin chào",
+          "accept": [
+            "chào",
+            "chào bạn"
+          ],
+          "wrong": [
+            "Cảm ơn",
+            "Tạm biệt",
+            "Xin lỗi"
+          ],
+          "hint": "La fin ressemble, par pur hasard, au « ciao » italien.",
+          "explanation": "Ça se dit à peu près « sin tchao », et ça marche à toute heure : pas besoin de changer le soir.",
+          "say": {
+            "lang": "vi",
+            "text": "xin chào"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « cảm ơn » ?",
+          "answer": "Merci",
+          "accept": [
+            "je te remercie",
+            "merci beaucoup"
+          ],
+          "wrong": [
+            "Bonjour",
+            "Pardon",
+            "Au revoir"
+          ],
+          "hint": "C'est le mot qui te servira le plus souvent.",
+          "explanation": "On l'entend partout. Ça se dit à peu près « cam eune », et la voix fait un creux sur le premier mot.",
+          "say": {
+            "lang": "vi",
+            "text": "cảm ơn"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Tiếng » veut dire langue. Comment dit-on « la langue vietnamienne » ?",
+          "answer": "Tiếng Việt",
+          "accept": [
+            "tiếng Việt Nam"
+          ],
+          "wrong": [
+            "Người Việt",
+            "Tiếng Pháp",
+            "Nước Việt"
+          ],
+          "hint": "Assemble les deux briques, la plus générale d'abord.",
+          "explanation": "Sur le même modèle, tiếng Pháp est le français, et tiếng Anh, l'anglais.",
+          "say": {
+            "lang": "vi",
+            "text": "tiếng Việt"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Búp bê » vient d'un mot français. Lequel ?",
+          "answer": "Poupée",
+          "accept": [],
+          "wrong": [
+            "Bébé",
+            "Bouche",
+            "Barbe"
+          ],
+          "hint": "Dis-le à voix haute, sans t'occuper de l'orthographe. On joue avec.",
+          "explanation": "Le vietnamien a gardé des dizaines de mots de l'époque coloniale française : tu en connais déjà sans le savoir.",
+          "say": {
+            "lang": "vi",
+            "text": "búp bê"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Vietnamien · Les six tons",
+      "description": "Une syllabe, six mélodies, six mots : le cœur du vietnamien.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "« Ma », sans aucun signe : comment le dit-on ?",
+          "answer": "D'une voix égale, un peu haute",
+          "wrong": [
+            "D'une voix grave, qui descend",
+            "D'une voix qui monte d'un coup",
+            "D'une voix courte, coupée net"
+          ],
+          "hint": "Pas de signe, pas de mouvement.",
+          "explanation": "C'est le ton plat, « ngang ». Tiens la note, comme chez le médecin qui te demande de dire « aaa ».",
+          "say": {
+            "lang": "vi",
+            "text": "ma"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Quel signe fait descendre la voix doucement ?",
+          "answer": "L'accent grave, comme dans « mà »",
+          "wrong": [
+            "L'accent aigu, comme dans « má »",
+            "Le tilde, comme dans « mã »",
+            "Le crochet, comme dans « mả »"
+          ],
+          "hint": "Le signe lui-même descend, de gauche à droite.",
+          "explanation": "C'est le ton « huyền ». La voix part assez bas et glisse vers le bas, comme un soupir.",
+          "say": {
+            "lang": "vi",
+            "text": "mà"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que fait la voix sur « má », avec un accent aigu ?",
+          "answer": "Elle monte",
+          "wrong": [
+            "Elle descend",
+            "Elle se casse",
+            "Elle reste plate"
+          ],
+          "hint": "Suis le trait avec le doigt, de gauche à droite.",
+          "explanation": "C'est le ton « sắc », qui veut dire aiguisé. La voix grimpe, comme quand tu t'étonnes : « Quoi ? »",
+          "say": {
+            "lang": "vi",
+            "text": "má"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que fait la voix sur « mả », avec un petit crochet ?",
+          "answer": "Elle descend, puis remonte",
+          "wrong": [
+            "Elle monte, puis retombe",
+            "Elle monte très haut, d'un coup",
+            "Elle reste plate, et s'allonge"
+          ],
+          "hint": "Le crochet ressemble à un point d'interrogation sans son point.",
+          "explanation": "C'est le ton « hỏi », qui veut justement dire demander. La voix creuse une petite vallée.",
+          "say": {
+            "lang": "vi",
+            "text": "mả"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que se passe-t-il au milieu de « mã », avec un tilde ?",
+          "answer": "La voix se casse, puis repart plus haut",
+          "wrong": [
+            "La voix passe par le nez, comme dans « main »",
+            "La voix descend, et s'éteint doucement",
+            "La voix reste plate, mais tremble un peu"
+          ],
+          "hint": "La vague du signe est coupée en deux par un petit hoquet.",
+          "explanation": "C'est le ton « ngã », qui veut dire tomber. La gorge se ferme un instant, comme entre les deux parties de « oh-oh ».",
+          "say": {
+            "lang": "vi",
+            "text": "mã"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « mạ », avec un point sous le a ?",
+          "answer": "D'une voix basse, courte, coupée net",
+          "wrong": [
+            "D'une voix haute, longue et plate",
+            "D'une voix qui monte en chantant",
+            "D'une voix chuchotée, sans vibrer"
+          ],
+          "hint": "Le point pend sous la lettre comme un poids.",
+          "explanation": "C'est le ton « nặng », qui veut dire lourd. La voix tombe, et s'arrête aussitôt.",
+          "say": {
+            "lang": "vi",
+            "text": "mạ"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « ma », sans aucun signe ?",
+          "answer": "Fantôme",
+          "accept": [
+            "un fantôme",
+            "revenant",
+            "un revenant",
+            "esprit"
+          ],
+          "wrong": [
+            "Maman",
+            "Cheval",
+            "Jeune plant de riz"
+          ],
+          "hint": "On n'aime pas le croiser la nuit dans un couloir.",
+          "explanation": "Et « má », avec l'accent aigu, veut dire maman dans le Sud. Un accent sépare ta mère d'un fantôme.",
+          "say": {
+            "lang": "vi",
+            "text": "ma"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Mạ », avec un point dessous, pousse dans l'eau. Qu'est-ce que c'est ?",
+          "answer": "Un jeune plant de riz",
+          "accept": [
+            "plant de riz",
+            "du riz",
+            "riz",
+            "jeune riz",
+            "pousse de riz"
+          ],
+          "wrong": [
+            "Une fleur de lotus",
+            "Une algue verte",
+            "Un bambou"
+          ],
+          "hint": "On en mange le grain, quelques mois plus tard.",
+          "explanation": "On le fait pousser serré, puis on le repique à la main dans la rizière.",
+          "say": {
+            "lang": "vi",
+            "text": "mạ"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Bạn » veut dire ami. Que veut dire « bàn », avec un accent grave ?",
+          "answer": "Table",
+          "accept": [
+            "une table"
+          ],
+          "wrong": [
+            "Vendre",
+            "Banane",
+            "Copain"
+          ],
+          "hint": "Elle a quatre pieds, et ne répond pas quand on l'appelle.",
+          "explanation": "Et « bán », quand la voix monte, veut dire vendre. Un ami, une table, une vente : trois tons.",
+          "say": {
+            "lang": "vi",
+            "text": "bạn, bàn, bán"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Quel mot veut dire « vendre » ?",
+          "answer": "Bán",
+          "wrong": [
+            "Bàn",
+            "Bạn",
+            "Ban"
+          ],
+          "hint": "La voix monte, comme les prix.",
+          "explanation": "« Bàn » est une table, et « bạn », un ami.",
+          "say": {
+            "lang": "vi",
+            "text": "bán"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Pourquoi le vietnamien n'a-t-il que cinq signes pour six tons ?",
+          "answer": "Parce que le ton plat s'écrit sans signe",
+          "wrong": [
+            "Parce que deux tons partagent le même signe",
+            "Parce que le sixième ton n'est plus utilisé",
+            "Parce que le sixième s'écrit en majuscules"
+          ],
+          "hint": "Compte les signes dans : ma, mà, má, mả, mã, mạ.",
+          "explanation": "Grave, aigu, crochet, tilde, point : cinq signes. Et rien du tout pour le ton plat.",
+          "say": {
+            "lang": "vi",
+            "text": "Việt Nam"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Un ami vietnamien t'écrit « cam on » par texto. Que te dit-il ?",
+          "answer": "Merci",
+          "accept": [],
+          "wrong": [
+            "J'arrive",
+            "Bonjour",
+            "On se voit au camion"
+          ],
+          "hint": "Il était pressé : il a oublié les accents.",
+          "explanation": "C'est « cảm ơn » sans ses signes. Entre amis, on écrit souvent ainsi, et le sens se devine.",
+          "say": {
+            "lang": "vi",
+            "text": "cảm ơn"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Vietnamien · Les voyelles",
+      "description": "Douze lettres, des chapeaux, une petite barbe, et le secret de la prononciation de « phở ».",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Comment se prononce le « u » vietnamien ?",
+          "answer": "Comme « ou » dans « loup »",
+          "wrong": [
+            "Comme « u » dans « lune »",
+            "Comme « eu » dans « feu »",
+            "Comme « o » dans « pot »"
+          ],
+          "hint": "Pense à l'espagnol ou à l'italien.",
+          "explanation": "Le son « u » de « lune » est une spécialité française. Ici, u se dit « ou ».",
+          "say": {
+            "lang": "vi",
+            "text": "thu"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment se prononce « ê », avec son chapeau ?",
+          "answer": "Comme « é » dans « blé »",
+          "wrong": [
+            "Comme « ê » dans « fête »",
+            "Comme « e » dans « cheval »",
+            "Comme « in » dans « pin »"
+          ],
+          "hint": "Ce chapeau est un piège tendu aux Français.",
+          "explanation": "En français, le chapeau ouvre la voyelle. En vietnamien, il la ferme : ê se dit « é ».",
+          "say": {
+            "lang": "vi",
+            "text": "cà phê"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment se prononce « e », sans chapeau, comme dans « xe » (véhicule) ?",
+          "answer": "Comme « è » dans « mère »",
+          "wrong": [
+            "Comme « e » dans « cheval »",
+            "Comme « é » dans « blé »",
+            "Il ne se prononce pas"
+          ],
+          "hint": "Un e vietnamien n'est jamais muet.",
+          "explanation": "« Xe » se dit « sè ». Et « em » (petit frère, petite sœur) se dit « èm ».",
+          "say": {
+            "lang": "vi",
+            "text": "xe"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment se prononce « ơ », le o qui porte une petite barbe ?",
+          "answer": "Comme « eu » dans « peur »",
+          "wrong": [
+            "Comme « o » dans « moto »",
+            "Comme « ou » dans « loup »",
+            "Comme « on » dans « pont »"
+          ],
+          "hint": "C'est la voyelle de la soupe la plus célèbre du pays.",
+          "explanation": "Les lèvres restent détendues, sans s'arrondir. C'est un des sons les plus fréquents.",
+          "say": {
+            "lang": "vi",
+            "text": "bơ"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment prononce-t-on à peu près « phở » ?",
+          "answer": "« Feu », la voix qui plonge puis remonte",
+          "wrong": [
+            "« Fo », comme au début de « photo »",
+            "« Po », la voix plate jusqu'au bout",
+            "« Fou », la voix qui monte d'un coup"
+          ],
+          "hint": "Assemble ph, ơ et le petit crochet.",
+          "explanation": "Ph se dit « f », ơ se dit « eu », et le crochet fait une vallée. Commande un « fo » à Hanoï, et on te regardera bizarrement.",
+          "say": {
+            "lang": "vi",
+            "text": "phở"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment faire le son « ư », le u à petite barbe ?",
+          "answer": "Dire « ou » en étirant les lèvres, comme pour sourire",
+          "wrong": [
+            "Dire « u » en avançant les lèvres, comme pour siffler",
+            "Dire « i » en se pinçant le nez, comme un canard",
+            "Dire « o » en ouvrant la bouche, comme pour bâiller"
+          ],
+          "hint": "Pose ta langue pour un son, et ta bouche pour un autre.",
+          "explanation": "La langue fait « ou », les lèvres font « i ». Le résultat n'existe pas en français, et c'est normal qu'il soit étrange.",
+          "say": {
+            "lang": "vi",
+            "text": "thư"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la différence entre « o » et « ô » ?",
+          "answer": "« o » est celui de « porte », « ô » celui de « vélo »",
+          "wrong": [
+            "« o » est bref, « ô » dure deux fois plus longtemps",
+            "« o » se dit à plat, « ô » en montant la voix",
+            "« o » est du Nord, « ô » est du Sud"
+          ],
+          "hint": "Encore une histoire de bouche plus ou moins ouverte.",
+          "explanation": "Le chapeau ferme la bouche, comme pour ê. Il ne change ni la durée ni le ton.",
+          "say": {
+            "lang": "vi",
+            "text": "có, cô"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que fait le petit bol posé sur « ă » ?",
+          "answer": "Il rend le a très court",
+          "wrong": [
+            "Il rend le a très long",
+            "Il fait monter la voix",
+            "Il fait passer le a par le nez"
+          ],
+          "hint": "« Ăn », manger, se dit vite, comme si on avait faim.",
+          "explanation": "Le a sans signe se prend son temps. Ă est bref et sec. C'est une différence de durée, pas de mélodie.",
+          "say": {
+            "lang": "vi",
+            "text": "ăn, an"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Dans « ế », il y a un chapeau et un accent. Pourquoi deux signes ?",
+          "answer": "L'un choisit la voyelle, l'autre le ton",
+          "wrong": [
+            "L'un est pour le Nord, l'autre pour le Sud",
+            "Deux accents font monter la voix deux fois",
+            "L'un est obligatoire, l'autre est décoratif"
+          ],
+          "hint": "Ils ne font pas le même métier.",
+          "explanation": "Le chapeau dit « é » et pas « è ». L'accent aigu dit « monte ». C'est pour ça que le vietnamien a l'air si décoré.",
+          "say": {
+            "lang": "vi",
+            "text": "tiếng"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Dans cette liste, quel signe n'indique PAS un ton ?",
+          "answer": "Le chapeau de « â »",
+          "wrong": [
+            "Le point de « ạ »",
+            "Le tilde de « ã »",
+            "Le crochet de « ả »"
+          ],
+          "hint": "Il fabrique une nouvelle voyelle.",
+          "explanation": "Â est un son très bref, entre « a » et « eu ». Il peut ensuite recevoir un ton, comme dans « cấm » (interdit).",
+          "say": {
+            "lang": "vi",
+            "text": "cấm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Vietnamien · Les consonnes",
+      "description": "Un d qui fait z, un x qui fait s, et comment prononcer Nguyễn sans se blesser.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Comment se prononce « đ », le d barré ?",
+          "answer": "Comme un d",
+          "wrong": [
+            "Comme un z",
+            "Comme un t",
+            "Comme un g"
+          ],
+          "hint": "La barre ne supprime rien, au contraire.",
+          "explanation": "« Đi » (aller) se dit « di ». C'est le d sans barre qui réserve une surprise.",
+          "say": {
+            "lang": "vi",
+            "text": "đi"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "À Hanoï, comment se prononce « d », sans barre ?",
+          "answer": "Comme un z",
+          "wrong": [
+            "Comme un d",
+            "Comme un t",
+            "Comme un b"
+          ],
+          "hint": "L'« áo dài », la longue tunique, s'y prononce « ao zaï ».",
+          "explanation": "Dans le Sud, c'est un y : « ao yaï ». Dans les deux cas, jamais un d.",
+          "say": {
+            "lang": "vi",
+            "text": "áo dài"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Quelles lettres de notre alphabet manquent au vietnamien ?",
+          "answer": "f, j, w et z",
+          "wrong": [
+            "b, h, l et m",
+            "k, q, x et y",
+            "c, g, r et s"
+          ],
+          "hint": "Pour le premier son, on écrit « ph ».",
+          "explanation": "On les croise seulement dans des mots étrangers. Le son z existe bien, mais il s'écrit d, gi ou r."
+        },
+        {
+          "type": "classic",
+          "question": "Comment se prononce « x », comme dans « xin chào » ?",
+          "answer": "Comme un s",
+          "wrong": [
+            "Comme ks",
+            "Comme un z",
+            "Comme « ch » dans « chat »"
+          ],
+          "hint": "Oublie le taxi et le saxophone.",
+          "explanation": "« Xin » se dit « sin ». À Hanoï, le « s » et le « x » se prononcent de la même façon.",
+          "say": {
+            "lang": "vi",
+            "text": "xe, xem, xà phòng"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment se prononce « nh », comme dans « nhà » (maison) ?",
+          "answer": "Comme « gn » dans « montagne »",
+          "wrong": [
+            "Comme un n, car le h est muet",
+            "Comme un n suivi d'un souffle",
+            "Comme « ng » dans « parking »"
+          ],
+          "hint": "Les Portugais écrivent ainsi leur vin : « vinho ».",
+          "explanation": "« Nhà » se dit « gna », d'une voix qui descend. C'est un son que tu sais déjà faire.",
+          "say": {
+            "lang": "vi",
+            "text": "nhà"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Nguyễn » commence par « ng ». Où trouve-t-on ce son en français ?",
+          "answer": "À la fin de « parking »",
+          "wrong": [
+            "Au début de « nuage »",
+            "Au début de « gant »",
+            "Au milieu de « montagne »"
+          ],
+          "hint": "C'est un seul son, fait au fond de la bouche.",
+          "explanation": "Nguyễn est le nom de famille le plus porté : entre trois et quatre Vietnamiens sur dix.",
+          "say": {
+            "lang": "vi",
+            "text": "Nguyễn"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment se prononce « th », comme dans « thích » (aimer) ?",
+          "answer": "Comme un t suivi d'un petit souffle",
+          "wrong": [
+            "Comme le « th » anglais de « think »",
+            "Comme un f, les dents sur la lèvre",
+            "Comme un s, la langue entre les dents"
+          ],
+          "hint": "Mets ta main devant ta bouche : elle doit sentir de l'air.",
+          "explanation": "Le « t » tout seul est sec, sans souffle, comme en français. « Th » souffle.",
+          "say": {
+            "lang": "vi",
+            "text": "thích"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment se prononce « kh », comme dans « không » (non) ?",
+          "answer": "Un frottement au fond de la gorge",
+          "wrong": [
+            "Un k tout simple, comme dans « kilo »",
+            "Un « ch » doux, comme dans « chat »",
+            "Un g dur, comme dans « gomme »"
+          ],
+          "hint": "La « jota » espagnole de « Juan » est une cousine.",
+          "explanation": "« Không » se dit à peu près « khôm », lèvres fermées à la fin, même si l'on écrit ng.",
+          "say": {
+            "lang": "vi",
+            "text": "không"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "À Hanoï, trois écritures donnent le même son « z ». Lesquelles ?",
+          "answer": "d, gi et r",
+          "wrong": [
+            "đ, t et th",
+            "s, x et ch",
+            "v, b et ph"
+          ],
+          "hint": "« Dài » en contient une, « gì » (quoi) une autre.",
+          "explanation": "« Gì » se dit « zi » et « ra » (sortir) se dit « za ». Dans le Sud, d et gi font « y », et le r est un vrai r.",
+          "say": {
+            "lang": "vi",
+            "text": "dạ, gia đình, rẻ"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment se prononce « ch », comme dans « chào » ?",
+          "answer": "Presque comme « tch » dans « tchin »",
+          "wrong": [
+            "Tout à fait comme « ch » dans « chat »",
+            "Comme le « ch » dur de « chorale »",
+            "Comme le « j » de « jeu »"
+          ],
+          "hint": "Souviens-toi du mot italien qui lui ressemble.",
+          "explanation": "À Hanoï, « tr » se prononce de la même façon : « trà » (thé) se dit « tcha ».",
+          "say": {
+            "lang": "vi",
+            "text": "chào, trà"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "À la fin d'un mot, comme dans « một » ou « đẹp », comment dit-on la consonne ?",
+          "answer": "On la bloque, sans relâcher l'air",
+          "wrong": [
+            "On la souffle fort, comme en anglais",
+            "On ajoute un petit « e » derrière",
+            "On ne la prononce pas du tout"
+          ],
+          "hint": "Prépare-toi à dire la lettre, et arrête-toi là.",
+          "explanation": "Pour « đẹp » (beau), les lèvres se ferment sur le p, et ne se rouvrent pas.",
+          "say": {
+            "lang": "vi",
+            "text": "một, học, đẹp"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Vietnamien · Bonjour, merci, pardon",
+      "description": "Les petits mots qui ouvrent toutes les portes.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Comment dit-on « au revoir » ?",
+          "answer": "Tạm biệt",
+          "accept": [
+            "chào"
+          ],
+          "wrong": [
+            "Xin lỗi",
+            "Cảm ơn",
+            "Không sao"
+          ],
+          "hint": "Deux mots, et tous les deux portent un poids.",
+          "explanation": "Entre amis, un simple « chào » suffit aussi pour partir, et les jeunes disent souvent « bye bye ».",
+          "say": {
+            "lang": "vi",
+            "text": "tạm biệt"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « xin lỗi » ?",
+          "answer": "Pardon",
+          "accept": [
+            "excusez-moi",
+            "excuse-moi",
+            "désolé",
+            "désolée",
+            "je suis désolé",
+            "je suis désolée",
+            "je m'excuse"
+          ],
+          "wrong": [
+            "Merci",
+            "Bienvenue",
+            "De rien"
+          ],
+          "hint": "Utile après avoir marché sur un pied, ou avant de poser une question.",
+          "explanation": "Il sert à s'excuser, et aussi à aborder quelqu'un dans la rue, comme « excusez-moi ».",
+          "say": {
+            "lang": "vi",
+            "text": "xin lỗi"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "On te dit « cảm ơn ». Que réponds-tu ?",
+          "answer": "Không có gì",
+          "accept": [
+            "không có gì đâu",
+            "không có chi"
+          ],
+          "wrong": [
+            "Xin chào",
+            "Xin lỗi",
+            "Tạm biệt"
+          ],
+          "hint": "Mot à mot : « il n'y a rien ».",
+          "explanation": "C'est exactement l'idée de notre « de rien ».",
+          "say": {
+            "lang": "vi",
+            "text": "không có gì"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Quelqu'un te bouscule et s'excuse : « Xin lỗi ! » Que réponds-tu ?",
+          "answer": "Không sao",
+          "accept": [
+            "không sao đâu"
+          ],
+          "wrong": [
+            "Cảm ơn",
+            "Tạm biệt",
+            "Xin chào"
+          ],
+          "hint": "Tu veux dire : « Ce n'est pas grave. »",
+          "explanation": "On l'utilise pour rassurer : ce n'est rien, tout va bien.",
+          "say": {
+            "lang": "vi",
+            "text": "không sao"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment demande-t-on « Tu vas bien ? » à un ami ?",
+          "answer": "Bạn khỏe không?",
+          "accept": [
+            "bạn có khỏe không"
+          ],
+          "wrong": [
+            "Bạn đi đâu?",
+            "Bạn tên là gì?",
+            "Bạn ở đâu?"
+          ],
+          "hint": "« Khỏe » veut dire en bonne santé.",
+          "explanation": "Mot à mot : « toi, en forme, non ? » Le « không » placé à la fin pose la question.",
+          "say": {
+            "lang": "vi",
+            "text": "bạn khỏe không?"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "À midi, une voisine te lance : « Ăn cơm chưa? » Que te demande-t-elle ?",
+          "answer": "Si tu as déjà mangé",
+          "wrong": [
+            "Si tu veux du riz",
+            "Si tu sais cuisiner",
+            "Si tu vas au marché"
+          ],
+          "hint": "« Ăn cơm », c'est manger du riz, donc prendre un repas.",
+          "explanation": "C'est une façon de prendre de tes nouvelles. Elle ne t'invite pas forcément à table.",
+          "say": {
+            "lang": "vi",
+            "text": "ăn cơm chưa?"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "À quoi sert le petit « ạ », à la fin d'une phrase ?",
+          "answer": "À montrer du respect",
+          "wrong": [
+            "À poser une question",
+            "À marquer le passé",
+            "À montrer sa colère"
+          ],
+          "hint": "On l'emploie surtout avec les personnes plus âgées.",
+          "explanation": "« Cảm ơn ạ », « Chào cô ạ » : le ạ adoucit la phrase et la rend polie.",
+          "say": {
+            "lang": "vi",
+            "text": "cảm ơn ạ"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Entre eux, les Vietnamiens disent rarement « xin chào ». Que disent-ils plutôt ?",
+          "answer": "« Chào » et le mot qui désigne la personne",
+          "wrong": [
+            "« Chào » et le jour de la semaine",
+            "« Cảm ơn », même sans raison",
+            "Rien du tout : ils font un signe"
+          ],
+          "hint": "Un peu comme « salut, grand frère ».",
+          "explanation": "« Chào anh », « chào chị », « chào cô » : on salue quelqu'un, pas le vide.",
+          "say": {
+            "lang": "vi",
+            "text": "chào anh, chào chị, chào cô"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « hẹn gặp lại » ?",
+          "answer": "À la prochaine",
+          "accept": [
+            "à bientôt",
+            "au revoir",
+            "à plus tard",
+            "à plus",
+            "on se revoit bientôt",
+            "à la prochaine fois"
+          ],
+          "wrong": [
+            "Bonne nuit",
+            "Bienvenue",
+            "Bon voyage"
+          ],
+          "hint": "« Gặp » veut dire rencontrer, et « lại », à nouveau.",
+          "explanation": "On le dit en partant, quand on compte bien se revoir.",
+          "say": {
+            "lang": "vi",
+            "text": "hẹn gặp lại"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment souhaite-t-on une bonne nuit ?",
+          "answer": "Chúc ngủ ngon",
+          "accept": [
+            "ngủ ngon",
+            "ngủ ngon nhé"
+          ],
+          "wrong": [
+            "Chúc mừng",
+            "Chúc may mắn",
+            "Chúc ngon miệng"
+          ],
+          "hint": "« Ngủ » veut dire dormir.",
+          "explanation": "« Ngon » veut dire délicieux. En vietnamien, on souhaite un sommeil délicieux.",
+          "say": {
+            "lang": "vi",
+            "text": "chúc ngủ ngon"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Vietnamien · Je, tu : une affaire de famille",
+      "description": "Grand frère, tante, grand-père : en vietnamien, on choisit son « tu ».",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Comment choisit-on le mot qui veut dire « tu » ?",
+          "answer": "Selon l'âge et le lien avec la personne",
+          "wrong": [
+            "Selon le verbe qui vient après",
+            "Selon l'heure de la journée",
+            "Il n'y en a qu'un, comme « you »"
+          ],
+          "hint": "On traite tout le monde comme un membre de la famille.",
+          "explanation": "On dit « grand frère », « tante » ou « petite sœur », même à des inconnus."
+        },
+        {
+          "type": "classic",
+          "question": "Comment t'adresses-tu à un homme un peu plus âgé que toi ?",
+          "answer": "Anh",
+          "accept": [],
+          "wrong": [
+            "Em",
+            "Chị",
+            "Bà"
+          ],
+          "hint": "Le sens premier est « grand frère ».",
+          "explanation": "Ça marche avec un grand frère, un collègue, un serveur, un chauffeur de taxi.",
+          "say": {
+            "lang": "vi",
+            "text": "anh"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment t'adresses-tu à une femme un peu plus âgée que toi ?",
+          "answer": "Chị",
+          "accept": [],
+          "wrong": [
+            "Anh",
+            "Em",
+            "Ông"
+          ],
+          "hint": "C'est la « grande sœur ».",
+          "explanation": "Ça se dit à peu près « tchi », d'une voix courte et basse.",
+          "say": {
+            "lang": "vi",
+            "text": "chị"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment t'adresses-tu à quelqu'un de plus jeune que toi ?",
+          "answer": "Em",
+          "accept": [],
+          "wrong": [
+            "Anh",
+            "Chị",
+            "Ông"
+          ],
+          "hint": "Le même mot sert pour une fille et pour un garçon.",
+          "explanation": "« Em » veut dire petit frère ou petite sœur. Ça se dit « èm ».",
+          "say": {
+            "lang": "vi",
+            "text": "em"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Tu parles à une femme un peu plus jeune que ta mère. Comment l'appelles-tu ?",
+          "answer": "Cô",
+          "accept": [],
+          "wrong": [
+            "Em",
+            "Anh",
+            "Ông"
+          ],
+          "hint": "Une tante, et aussi une maîtresse d'école.",
+          "explanation": "Et pour un homme de cet âge, c'est « chú », l'oncle. Plus âgés que tes parents, tous deux deviennent « bác ».",
+          "say": {
+            "lang": "vi",
+            "text": "cô"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "À qui dit-on « ông » ?",
+          "answer": "À un homme de l'âge de ton grand-père",
+          "wrong": [
+            "À un garçon plus jeune que toi",
+            "À une femme de l'âge de ta mère",
+            "À un camarade de ta classe"
+          ],
+          "hint": "Sa femme, on l'appelle « bà ».",
+          "explanation": "Ông et bà sont le grand-père et la grand-mère. Ils servent aussi de « monsieur » et « madame » très polis.",
+          "say": {
+            "lang": "vi",
+            "text": "ông, bà"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Quel mot neutre veut dire « je » avec un inconnu ?",
+          "answer": "Tôi",
+          "accept": [],
+          "wrong": [
+            "Bạn",
+            "Em",
+            "Họ"
+          ],
+          "hint": "C'est celui des manuels, et de toutes tes premières phrases.",
+          "explanation": "Il convient pour se présenter ou parler en public. En famille, on ne l'emploie presque pas : il est trop froid.",
+          "say": {
+            "lang": "vi",
+            "text": "tôi"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Minh a cinq ans de plus que toi. Tu l'appelles « anh ». Comment dis-tu « je » ?",
+          "answer": "Em",
+          "accept": [],
+          "wrong": [
+            "Anh",
+            "Chị",
+            "Ông"
+          ],
+          "hint": "S'il est le grand frère, qui es-tu ?",
+          "explanation": "Les mots vont par deux : face à un anh, on est em. Et lui dira « anh » pour dire « je ».",
+          "say": {
+            "lang": "vi",
+            "text": "em chào anh"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Un garçon dit à son amoureuse : « Anh yêu em. » Que veut-il dire ?",
+          "answer": "« Je t'aime »",
+          "accept": [
+            "je t'aime"
+          ],
+          "wrong": [
+            "« Tu m'aimes ? »",
+            "« Mon frère t'aime »",
+            "« J'aime ma sœur »"
+          ],
+          "hint": "C'est lui qui parle : il est « anh ».",
+          "explanation": "« Yêu » veut dire aimer d'amour. Elle répond : « Em yêu anh. »",
+          "say": {
+            "lang": "vi",
+            "text": "anh yêu em"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Quel mot dis-tu pour « tu » à un camarade de ton âge ?",
+          "answer": "Bạn",
+          "accept": [],
+          "wrong": [
+            "Ông",
+            "Bà",
+            "Cô"
+          ],
+          "hint": "Tu le connais déjà : il veut dire ami.",
+          "explanation": "C'est le « tu » de la publicité, des manuels et des premières rencontres entre jeunes.",
+          "say": {
+            "lang": "vi",
+            "text": "bạn"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Un Vietnamien que tu viens de rencontrer te demande ton âge. Pourquoi ?",
+          "answer": "Pour savoir comment t'appeler",
+          "wrong": [
+            "Pour savoir si tu travailles",
+            "Pour te souhaiter ton anniversaire",
+            "Pour te vendre quelque chose"
+          ],
+          "hint": "Sans cette réponse, il ne peut pas choisir son « tu ».",
+          "explanation": "C'est une question polie et pratique, pas une indiscrétion.",
+          "say": {
+            "lang": "vi",
+            "text": "bạn bao nhiêu tuổi?"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Anh » veut dire « toi, grand frère ». Comment dit-on « il », en parlant de lui ?",
+          "answer": "Anh ấy",
+          "accept": [],
+          "wrong": [
+            "Anh không",
+            "Anh ơi",
+            "Anh ạ"
+          ],
+          "hint": "On ajoute un petit mot qui veut dire « celui-là ».",
+          "explanation": "« Anh ấy », c'est « ce grand frère-là » : il. « Chị ấy » ou « cô ấy », c'est elle.",
+          "say": {
+            "lang": "vi",
+            "text": "anh ấy"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Vietnamien · Se présenter",
+      "description": "Ton nom, ton pays, ce que tu fais : ta première vraie conversation.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Que te demande-t-on avec « Bạn tên là gì? » ?",
+          "answer": "Ton nom",
+          "accept": [
+            "comment je m'appelle",
+            "mon nom",
+            "mon prénom",
+            "ton prénom",
+            "le nom",
+            "le prénom"
+          ],
+          "wrong": [
+            "Ton âge",
+            "Ton pays",
+            "Ton métier"
+          ],
+          "hint": "« Tên » est le mot important.",
+          "explanation": "Mot à mot : « toi, nom, être, quoi ? » On répond : « Tôi tên là… »",
+          "say": {
+            "lang": "vi",
+            "text": "bạn tên là gì?"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « Je m'appelle Léa » ?",
+          "answer": "Tôi tên là Léa",
+          "accept": [
+            "tên tôi là Léa",
+            "tôi là Léa",
+            "em tên là Léa",
+            "mình tên là Léa"
+          ],
+          "wrong": [
+            "Tôi là tên Léa",
+            "Léa là tôi tên",
+            "Tên Léa tôi là"
+          ],
+          "hint": "Dans l'ordre : je, nom, être, Léa.",
+          "explanation": "On entend aussi « Tên tôi là Léa », mon nom est Léa. Les deux sont corrects.",
+          "say": {
+            "lang": "vi",
+            "text": "tôi tên là Léa"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « là » dans « Tôi là người Pháp » ?",
+          "answer": "Être",
+          "accept": [
+            "suis",
+            "je suis",
+            "est"
+          ],
+          "wrong": [
+            "Avoir",
+            "Là-bas",
+            "Venir"
+          ],
+          "hint": "C'est le signe égal de la phrase.",
+          "explanation": "« Tôi là người Pháp » : je suis français. « Là » relie deux noms.",
+          "say": {
+            "lang": "vi",
+            "text": "là"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « Je suis français » ?",
+          "answer": "Tôi là người Pháp",
+          "accept": [
+            "em là người Pháp",
+            "mình là người Pháp"
+          ],
+          "wrong": [
+            "Tôi là nước Pháp",
+            "Tôi là tiếng Pháp",
+            "Tôi người là Pháp"
+          ],
+          "hint": "Il te faut le mot qui désigne une personne.",
+          "explanation": "« Người Pháp », une personne de France : la phrase est la même pour « je suis française ».",
+          "say": {
+            "lang": "vi",
+            "text": "tôi là người Pháp"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Nước » veut dire pays. Quel est son autre sens, très courant ?",
+          "answer": "Eau",
+          "accept": [
+            "l'eau"
+          ],
+          "wrong": [
+            "Feu",
+            "Terre",
+            "Riz"
+          ],
+          "hint": "On en boit, et on y plante le riz.",
+          "explanation": "« Nước Pháp », la France. « Nước cam », le jus d'orange. La phrase fait la différence.",
+          "say": {
+            "lang": "vi",
+            "text": "nước"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Bạn là người nước nào? » Que veut savoir la personne ?",
+          "answer": "De quel pays tu viens",
+          "accept": [
+            "mon pays",
+            "ton pays",
+            "de quel pays je viens",
+            "d'où je viens",
+            "d'où tu viens"
+          ],
+          "wrong": [
+            "Si tu veux un verre d'eau",
+            "Dans quelle ville tu habites",
+            "Quelle langue tu parles"
+          ],
+          "hint": "« Nào » veut dire quel.",
+          "explanation": "« Nước nào », quel pays. Tu peux répondre : « Tôi là người Pháp. »",
+          "say": {
+            "lang": "vi",
+            "text": "bạn là người nước nào?"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « Tôi nói được một chút tiếng Việt » ?",
+          "answer": "Je parle un peu vietnamien",
+          "accept": [
+            "je sais parler un peu vietnamien",
+            "je parle un petit peu vietnamien",
+            "je parle un peu le vietnamien"
+          ],
+          "wrong": [
+            "Je parle très bien vietnamien",
+            "Je ne parle pas vietnamien",
+            "Je veux apprendre le vietnamien"
+          ],
+          "hint": "« Một chút » veut dire un petit peu.",
+          "explanation": "« Nói » veut dire parler, et « được », ici, être capable de.",
+          "say": {
+            "lang": "vi",
+            "text": "tôi nói được một chút tiếng Việt"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Bạn bao nhiêu tuổi? » Que te demande-t-on ?",
+          "answer": "Ton âge",
+          "accept": [
+            "mon âge",
+            "quel âge j'ai",
+            "quel âge tu as"
+          ],
+          "wrong": [
+            "Ton adresse",
+            "Ta taille",
+            "Ton numéro"
+          ],
+          "hint": "« Bao nhiêu » veut dire combien.",
+          "explanation": "« Tuổi » compte les années de quelqu'un. À un petit, on demande plutôt « mấy tuổi? »",
+          "say": {
+            "lang": "vi",
+            "text": "bạn bao nhiêu tuổi?"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment dis-tu que tu es élève ?",
+          "answer": "Tôi là học sinh",
+          "accept": [
+            "em là học sinh",
+            "học sinh",
+            "mình là học sinh"
+          ],
+          "wrong": [
+            "Tôi là giáo viên",
+            "Tôi là bác sĩ",
+            "Tôi là đầu bếp"
+          ],
+          "hint": "On y trouve le verbe « học », étudier.",
+          "explanation": "« Học sinh » est l'élève, jusqu'au lycée. À l'université, on dit « sinh viên ».",
+          "say": {
+            "lang": "vi",
+            "text": "tôi là học sinh"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « Rất vui được gặp bạn » ?",
+          "answer": "Enchanté de te rencontrer",
+          "accept": [
+            "enchanté",
+            "enchantée",
+            "ravi de te rencontrer",
+            "très content de te rencontrer",
+            "heureux de te rencontrer"
+          ],
+          "wrong": [
+            "Je suis pressé, à demain",
+            "Merci de ton invitation",
+            "Bonne chance pour la suite"
+          ],
+          "hint": "« Vui » veut dire joyeux, content.",
+          "explanation": "« Rất » veut dire très, et « gặp », rencontrer : très content de te rencontrer.",
+          "say": {
+            "lang": "vi",
+            "text": "rất vui được gặp bạn"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Nguyễn Văn Minh se présente. Quel est son prénom ?",
+          "answer": "Minh",
+          "wrong": [
+            "Nguyễn",
+            "Văn",
+            "Văn Nguyễn"
+          ],
+          "hint": "L'ordre est l'inverse du nôtre.",
+          "explanation": "Le nom de famille vient en premier, le prénom en dernier. Văn est un nom du milieu.",
+          "say": {
+            "lang": "vi",
+            "text": "Nguyễn Văn Minh"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Vietnamien · La famille",
+      "description": "Papa, maman, et tout l'arbre : ces mots servent aussi à dire « tu ».",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Comment dit-on « papa », à Hanoï ?",
+          "answer": "Bố",
+          "accept": [
+            "ba",
+            "cha",
+            "bố ơi"
+          ],
+          "wrong": [
+            "Mẹ",
+            "Chú",
+            "Con"
+          ],
+          "hint": "La voix monte, et le o est celui de « vélo ».",
+          "explanation": "Dans le Sud, on dit « ba ». Dans les deux cas, ça commence par un b.",
+          "say": {
+            "lang": "vi",
+            "text": "bố"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « mẹ » ?",
+          "answer": "Maman",
+          "accept": [
+            "mère",
+            "ma mère",
+            "la mère",
+            "la maman"
+          ],
+          "wrong": [
+            "Papa",
+            "Grand-mère",
+            "Tante"
+          ],
+          "hint": "Comme dans beaucoup de langues, ça commence par un m.",
+          "explanation": "Ça se dit « mè », d'une voix courte et basse. Dans le Sud, c'est « má ».",
+          "say": {
+            "lang": "vi",
+            "text": "mẹ"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « bố mẹ », les deux mots ensemble ?",
+          "answer": "Les parents",
+          "accept": [
+            "papa et maman",
+            "mes parents",
+            "père et mère"
+          ],
+          "wrong": [
+            "Les grands-parents",
+            "Les enfants",
+            "Les cousins"
+          ],
+          "hint": "Papa + maman = ?",
+          "explanation": "Le vietnamien colle deux mots pour en faire un troisième. Ông bà, de la même façon, ce sont les grands-parents.",
+          "say": {
+            "lang": "vi",
+            "text": "bố mẹ"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « grand-mère » ?",
+          "answer": "Bà",
+          "accept": [
+            "bà nội",
+            "bà ngoại"
+          ],
+          "wrong": [
+            "Cô",
+            "Mẹ",
+            "Chị"
+          ],
+          "hint": "La voix descend doucement.",
+          "explanation": "Le grand-père, c'est « ông ». Ces deux mots servent aussi de « madame » et « monsieur ».",
+          "say": {
+            "lang": "vi",
+            "text": "bà"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Anh trai » veut dire grand frère. Que veut dire « chị gái » ?",
+          "answer": "Grande sœur",
+          "accept": [
+            "une grande sœur",
+            "ma grande sœur",
+            "sœur aînée"
+          ],
+          "wrong": [
+            "Petite sœur",
+            "Grand-mère",
+            "Cousine"
+          ],
+          "hint": "« Trai » veut dire garçon. Devine « gái ».",
+          "explanation": "« Gái » veut dire fille. On l'ajoute pour parler de ses vrais frères et sœurs.",
+          "say": {
+            "lang": "vi",
+            "text": "chị gái"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « petite sœur » ?",
+          "answer": "Em gái",
+          "accept": [],
+          "wrong": [
+            "Em trai",
+            "Chị gái",
+            "Con gái"
+          ],
+          "hint": "Prends le mot du petit dernier, et ajoute « fille ».",
+          "explanation": "Et « em trai », c'est le petit frère.",
+          "say": {
+            "lang": "vi",
+            "text": "em gái"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Un père te présente son « con trai ». Qui est-ce ?",
+          "answer": "Son fils",
+          "accept": [
+            "fils",
+            "un fils",
+            "mon fils",
+            "le fils",
+            "garçon"
+          ],
+          "wrong": [
+            "Son petit frère",
+            "Son neveu",
+            "Son père"
+          ],
+          "hint": "« Con » veut dire enfant, pour ses parents.",
+          "explanation": "« Con trai » est le fils, et « con gái », la fille.",
+          "say": {
+            "lang": "vi",
+            "text": "con trai"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « gia đình » ?",
+          "answer": "Famille",
+          "accept": [
+            "la famille",
+            "une famille"
+          ],
+          "wrong": [
+            "Maison",
+            "Village",
+            "Mariage"
+          ],
+          "hint": "Ton « gia đình » tient autour d'une table, ou pas.",
+          "explanation": "À Hanoï, ça se dit « za dinh ». On parle aussi de sa famille en disant « nhà tôi », ma maison.",
+          "say": {
+            "lang": "vi",
+            "text": "gia đình"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « mon père » ?",
+          "answer": "Bố tôi",
+          "accept": [
+            "bố của tôi",
+            "ba tôi",
+            "ba của tôi",
+            "cha tôi"
+          ],
+          "wrong": [
+            "Tôi bố",
+            "Của bố",
+            "Tôi là bố"
+          ],
+          "hint": "Ce qui précise vient toujours après.",
+          "explanation": "« Père, moi » : le possesseur suit. On peut ajouter « của » (de) : « bố của tôi ».",
+          "say": {
+            "lang": "vi",
+            "text": "bố tôi"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment présentes-tu ta mère à un ami ?",
+          "answer": "Đây là mẹ tôi",
+          "accept": [
+            "đây là má tôi",
+            "đây là mẹ của tôi",
+            "đây là mẹ em",
+            "đây là mẹ mình"
+          ],
+          "wrong": [
+            "Đây là bố tôi",
+            "Mẹ là tôi đây",
+            "Mẹ tôi ở đâu"
+          ],
+          "hint": "« Đây » veut dire ici, ou ceci.",
+          "explanation": "Mot à mot : « ceci est mère moi ». Ça marche pour présenter n'importe qui.",
+          "say": {
+            "lang": "vi",
+            "text": "đây là mẹ tôi"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Bạn có anh chị em không? » Que te demande-t-on ?",
+          "answer": "Si tu as des frères et sœurs",
+          "accept": [
+            "si j'ai des frères et sœurs",
+            "as-tu des frères et sœurs",
+            "tu as des frères et sœurs"
+          ],
+          "wrong": [
+            "Si tu as des enfants",
+            "Si tu vis chez tes parents",
+            "Si tu as un petit ami"
+          ],
+          "hint": "Additionne les trois mots du milieu.",
+          "explanation": "Anh + chị + em : toute la fratrie en trois mots. « Có… không? » pose la question.",
+          "say": {
+            "lang": "vi",
+            "text": "bạn có anh chị em không?"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Bà ngoại » est une grand-mère. Laquelle ?",
+          "answer": "La mère de ta mère",
+          "accept": [
+            "la grand-mère maternelle",
+            "grand-mère maternelle",
+            "maternelle",
+            "la mère de ma mère"
+          ],
+          "wrong": [
+            "La mère de ton père",
+            "Celle qui vit à l'étranger",
+            "L'aînée des deux"
+          ],
+          "hint": "« Ngoại » veut dire extérieur. Et autrefois, l'épouse venait d'une autre famille.",
+          "explanation": "Du côté du père, on dit « nội », intérieur : « bà nội ».",
+          "say": {
+            "lang": "vi",
+            "text": "bà ngoại, bà nội"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Vietnamien · Des verbes qui ne bougent pas",
+      "description": "Manger, boire, aller : dix verbes, trois petits mots pour le temps, et des phrases entières.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Que veut dire « đi » ?",
+          "answer": "Aller",
+          "accept": [
+            "marcher",
+            "partir",
+            "aller à"
+          ],
+          "wrong": [
+            "Venir",
+            "Dormir",
+            "Manger"
+          ],
+          "hint": "Le d est barré : prononce un vrai d.",
+          "explanation": "« Đi Hà Nội », aller à Hanoï. Pas besoin de « à » : la destination suit le verbe.",
+          "say": {
+            "lang": "vi",
+            "text": "đi"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « manger » ?",
+          "answer": "Ăn",
+          "accept": [
+            "ăn cơm"
+          ],
+          "wrong": [
+            "Uống",
+            "Ngủ",
+            "Nói"
+          ],
+          "hint": "Le a porte un petit bol, et se dit très court.",
+          "explanation": "Boire, c'est « uống ». Les deux ensemble, « ăn uống », désignent la nourriture en général.",
+          "say": {
+            "lang": "vi",
+            "text": "ăn"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Uống » veut dire boire. Que veut dire « Tôi uống trà » ?",
+          "answer": "Je bois du thé",
+          "accept": [
+            "je bois un thé",
+            "je bois le thé",
+            "je prends un thé"
+          ],
+          "wrong": [
+            "Je fais du thé",
+            "Je veux du lait",
+            "Je vends du thé"
+          ],
+          "hint": "« Trà » se dit « tcha ».",
+          "explanation": "Il n'y a pas de « du » en vietnamien : on boit « thé », tout simplement.",
+          "say": {
+            "lang": "vi",
+            "text": "tôi uống trà"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « Tôi học tiếng Việt » ?",
+          "answer": "J'apprends le vietnamien",
+          "accept": [
+            "j'étudie le vietnamien",
+            "j'apprends vietnamien"
+          ],
+          "wrong": [
+            "Je parle vietnamien",
+            "J'aime le vietnamien",
+            "Je suis vietnamien"
+          ],
+          "hint": "C'est ce que tu fais en ce moment.",
+          "explanation": "« Học », c'est apprendre ou étudier. On le retrouve dans « học sinh », élève.",
+          "say": {
+            "lang": "vi",
+            "text": "tôi học tiếng Việt"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « J'aime le café » ?",
+          "answer": "Tôi thích cà phê",
+          "accept": [
+            "em thích cà phê",
+            "mình thích cà phê"
+          ],
+          "wrong": [
+            "Tôi muốn cà phê",
+            "Tôi uống cà phê",
+            "Tôi biết cà phê"
+          ],
+          "hint": "Le verbe commence par un t soufflé.",
+          "explanation": "« Thích », aimer bien. « Muốn », vouloir. « Biết », savoir.",
+          "say": {
+            "lang": "vi",
+            "text": "tôi thích cà phê"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Quel petit mot, devant le verbe, le met au passé ?",
+          "answer": "Đã",
+          "wrong": [
+            "Sẽ",
+            "Đang",
+            "Muốn"
+          ],
+          "hint": "Il porte un tilde : la voix s'y casse.",
+          "explanation": "« Tôi đã ăn » : j'ai mangé. Le verbe, lui, n'a pas bougé.",
+          "say": {
+            "lang": "vi",
+            "text": "tôi đã ăn"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Tôi đang ăn. » Peux-tu me déranger ?",
+          "answer": "Non, je suis en train de manger",
+          "wrong": [
+            "Oui, j'ai fini de manger",
+            "Oui, je mangerai plus tard",
+            "Non, je n'ai jamais le temps"
+          ],
+          "hint": "« Đang », c'est l'action en cours.",
+          "explanation": "« Đang » correspond à « être en train de ».",
+          "say": {
+            "lang": "vi",
+            "text": "tôi đang ăn"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « Tôi sẽ đi Hà Nội » ?",
+          "answer": "J'irai à Hanoï",
+          "accept": [
+            "je vais aller à Hanoï",
+            "j'irai à Hà Nội",
+            "je vais aller à Hà Nội"
+          ],
+          "wrong": [
+            "Je suis allé à Hanoï",
+            "Je reviens de Hanoï",
+            "J'habite à Hanoï"
+          ],
+          "hint": "« Sẽ » regarde devant.",
+          "explanation": "« Sẽ » annonce le futur. « Đi » reste « đi ».",
+          "say": {
+            "lang": "vi",
+            "text": "tôi sẽ đi Hà Nội"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Hôm qua tôi ăn phở. » Hôm qua veut dire hier. Où est la marque du passé ?",
+          "answer": "Nulle part : « hier » suffit",
+          "wrong": [
+            "Dans le ton du verbe « ăn »",
+            "Dans le petit mot « tôi »",
+            "Elle manque : il y a une faute"
+          ],
+          "hint": "Le vietnamien n'aime pas dire deux fois la même chose.",
+          "explanation": "« Hier je mange phở » : c'est correct, et très courant. « Đã » n'est utile que si rien d'autre ne situe l'action.",
+          "say": {
+            "lang": "vi",
+            "text": "hôm qua tôi ăn phở"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « Tôi muốn uống nước » ?",
+          "answer": "Je veux boire de l'eau",
+          "accept": [
+            "je voudrais boire de l'eau",
+            "je veux de l'eau",
+            "j'ai envie de boire de l'eau"
+          ],
+          "wrong": [
+            "J'ai bu de l'eau",
+            "Je sais nager",
+            "Je n'aime pas l'eau"
+          ],
+          "hint": "Deux verbes à la suite, puis ce que l'on boit.",
+          "explanation": "« Muốn » veut dire vouloir. Le verbe suivant arrive directement, comme en français.",
+          "say": {
+            "lang": "vi",
+            "text": "tôi muốn uống nước"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « Tôi ăn rồi » ?",
+          "answer": "J'ai déjà mangé",
+          "accept": [
+            "j'ai mangé",
+            "je mange déjà"
+          ],
+          "wrong": [
+            "Je vais manger",
+            "J'ai encore faim",
+            "Je mange beaucoup"
+          ],
+          "hint": "« Rồi » se pose à la fin, quand c'est fait.",
+          "explanation": "C'est la réponse parfaite à « Ăn cơm chưa? »",
+          "say": {
+            "lang": "vi",
+            "text": "tôi ăn rồi"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Dans quel ordre range-t-on une phrase vietnamienne simple ?",
+          "answer": "Sujet, verbe, complément",
+          "wrong": [
+            "Verbe, sujet, complément",
+            "Sujet, complément, verbe",
+            "Complément, verbe, sujet"
+          ],
+          "hint": "Regarde « Tôi ăn phở ».",
+          "explanation": "C'est l'ordre du français. Et comme les mots ne changent pas, on ne peut pas les déplacer.",
+          "say": {
+            "lang": "vi",
+            "text": "mèo ăn cá"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Vietnamien · Oui, non, et les questions",
+      "description": "Un seul mot pour dire non, mille façons de dire oui.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Comment dit-on « non » ?",
+          "answer": "Không",
+          "accept": [
+            "dạ không",
+            "không ạ"
+          ],
+          "wrong": [
+            "Có",
+            "Rồi",
+            "Vâng"
+          ],
+          "hint": "C'est le petit mot qui termine « Tu vas bien ? »",
+          "explanation": "Il veut dire non, et sert aussi pour « ne… pas ». C'est encore le chiffre zéro.",
+          "say": {
+            "lang": "vi",
+            "text": "không"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Trà », c'est le thé. Comment dit-on « Je n'aime pas le thé » ?",
+          "answer": "Tôi không thích trà",
+          "accept": [
+            "em không thích trà",
+            "mình không thích trà"
+          ],
+          "wrong": [
+            "Tôi thích không trà",
+            "Không tôi thích trà",
+            "Tôi thích trà không"
+          ],
+          "hint": "La négation se place juste devant le verbe.",
+          "explanation": "« Không » + verbe : c'est tout. Pas de « ne… pas » en deux morceaux.",
+          "say": {
+            "lang": "vi",
+            "text": "tôi không thích trà"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment transformer « Bạn thích phở » en question ?",
+          "answer": "Bạn có thích phở không?",
+          "accept": [
+            "bạn thích phở không",
+            "bạn có thích ăn phở không"
+          ],
+          "wrong": [
+            "Có bạn thích phở?",
+            "Bạn không thích phở?",
+            "Thích bạn phở có?"
+          ],
+          "hint": "On place le verbe entre deux petits mots.",
+          "explanation": "« Có… không? » entoure le verbe, comme deux parenthèses : « oui… ou non ? »",
+          "say": {
+            "lang": "vi",
+            "text": "bạn có thích phở không?"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Bạn có thích phở không? » Tu adores. Que réponds-tu ?",
+          "answer": "Có",
+          "accept": [
+            "thích",
+            "có, tôi thích",
+            "có, tôi thích phở",
+            "dạ có",
+            "có ạ",
+            "rất thích",
+            "tôi thích"
+          ],
+          "wrong": [
+            "Không",
+            "Chưa",
+            "Gì"
+          ],
+          "hint": "Un des deux mots de la question.",
+          "explanation": "On peut aussi reprendre le verbe : « Thích! » C'est même plus naturel.",
+          "say": {
+            "lang": "vi",
+            "text": "có"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « oui » poliment, dans le Nord ?",
+          "answer": "Vâng",
+          "accept": [
+            "vâng ạ",
+            "dạ",
+            "dạ vâng"
+          ],
+          "wrong": [
+            "Không",
+            "Chưa",
+            "Ừ"
+          ],
+          "hint": "Le mot commence par un v, et finit comme « parking ».",
+          "explanation": "Dans le Sud, on dit « dạ ». Les deux s'emploient avec quelqu'un de plus âgé.",
+          "say": {
+            "lang": "vi",
+            "text": "vâng, dạ"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « gì », dans « Bạn ăn gì? » ?",
+          "answer": "Quoi",
+          "accept": [
+            "que",
+            "quel",
+            "qu'est-ce que",
+            "quelle chose"
+          ],
+          "wrong": [
+            "Qui",
+            "Quand",
+            "Pourquoi"
+          ],
+          "hint": "Tu l'as vu dans « Bạn tên là gì? »",
+          "explanation": "À Hanoï, ça se dit « zi ». « Bạn ăn gì? » : tu manges quoi ?",
+          "say": {
+            "lang": "vi",
+            "text": "bạn ăn gì?"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment demande-t-on « où » ?",
+          "answer": "Đâu",
+          "accept": [
+            "ở đâu"
+          ],
+          "wrong": [
+            "Ai",
+            "Gì",
+            "Mấy"
+          ],
+          "hint": "« Bạn ở … ? » : où es-tu, ou où habites-tu ?",
+          "explanation": "On le trouve à la fin : « Bạn đi đâu? » (où vas-tu ?), « Bạn ở đâu? » (où habites-tu ?).",
+          "say": {
+            "lang": "vi",
+            "text": "bạn ở đâu?"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « ai », qui se prononce « aï » ?",
+          "answer": "Qui",
+          "accept": [
+            "qui est-ce"
+          ],
+          "wrong": [
+            "Aïe",
+            "Où",
+            "Quoi"
+          ],
+          "hint": "On le crie quand on frappe à la porte : « … đó? »",
+          "explanation": "« Ai đó? » : qui est là ? « Ai ăn phở? » : qui mange du phở ?",
+          "say": {
+            "lang": "vi",
+            "text": "ai"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "En vietnamien, où place-t-on « quoi » et « où » dans une question ?",
+          "answer": "À la place de la réponse attendue",
+          "wrong": [
+            "Toujours au début de la phrase",
+            "Toujours juste après le sujet",
+            "Toujours avant le verbe"
+          ],
+          "hint": "Compare « Bạn ăn gì? » et « Tôi ăn phở ».",
+          "explanation": "C'est comme à l'oral en français : « Tu manges quoi ? », « Tu vas où ? »",
+          "say": {
+            "lang": "vi",
+            "text": "bạn ăn gì? Tôi ăn phở."
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Bạn ăn chưa? » Tu n'as pas encore mangé. Que réponds-tu ?",
+          "answer": "Chưa",
+          "accept": [
+            "chưa ăn",
+            "tôi chưa ăn",
+            "dạ chưa",
+            "chưa ạ"
+          ],
+          "wrong": [
+            "Không",
+            "Rồi",
+            "Có"
+          ],
+          "hint": "Le mot est déjà dans la question.",
+          "explanation": "« Chưa » veut dire « pas encore ». Si c'est fait, on répond « Rồi ».",
+          "say": {
+            "lang": "vi",
+            "text": "bạn ăn chưa? Chưa."
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « tại sao » ?",
+          "answer": "Pourquoi",
+          "accept": [
+            "pour quelle raison"
+          ],
+          "wrong": [
+            "Comment",
+            "Combien",
+            "Quand"
+          ],
+          "hint": "C'est la question préférée des enfants de quatre ans.",
+          "explanation": "On dit aussi « sao » ou « vì sao ». La réponse commence par « vì », parce que.",
+          "say": {
+            "lang": "vi",
+            "text": "tại sao"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Vietnamien · Un chat, deux livres, trois bananes",
+      "description": "Les petits mots qui se glissent entre le nombre et la chose.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "« Hai con mèo » : deux chats. À quoi sert « con », au milieu ?",
+          "answer": "À dire qu'on parle d'un animal",
+          "wrong": [
+            "À dire qu'il y en a plusieurs",
+            "À dire que le chat est petit",
+            "À relier deux phrases entre elles"
+          ],
+          "hint": "Pour un livre, on mettrait un autre mot.",
+          "explanation": "Entre un nombre et un nom, on glisse un « classificateur » : il annonce de quelle sorte de chose il s'agit.",
+          "say": {
+            "lang": "vi",
+            "text": "hai con mèo"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Một » veut dire un, et « chó », chien. Comment dit-on « un chien » ?",
+          "answer": "Một con chó",
+          "accept": [
+            "con chó"
+          ],
+          "wrong": [
+            "Một cái chó",
+            "Một quả chó",
+            "Con một chó"
+          ],
+          "hint": "Un chien est un animal, pas un objet ni un fruit.",
+          "explanation": "Nombre, classificateur, nom : toujours dans cet ordre.",
+          "say": {
+            "lang": "vi",
+            "text": "một con chó"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Quel classificateur sert pour la plupart des objets ?",
+          "answer": "Cái",
+          "accept": [
+            "chiếc"
+          ],
+          "wrong": [
+            "Con",
+            "Quả",
+            "Người"
+          ],
+          "hint": "Un passe-partout, qui veut presque dire « chose ».",
+          "explanation": "Một cái bàn : une table. Hai cái ghế : deux chaises. En cas de doute sur un objet, essaie cái.",
+          "say": {
+            "lang": "vi",
+            "text": "cái, một cái bàn"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Sách » veut dire livre. Que veut dire « hai quyển sách » ?",
+          "answer": "Deux livres",
+          "accept": [
+            "2 livres"
+          ],
+          "wrong": [
+            "Deux pages",
+            "Le deuxième livre",
+            "Douze livres"
+          ],
+          "hint": "« Quyển » compte les livres et les cahiers.",
+          "explanation": "On dit aussi « cuốn », surtout dans le Sud : hai cuốn sách.",
+          "say": {
+            "lang": "vi",
+            "text": "hai quyển sách"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Chuối » veut dire banane. Comment Titi en commande-t-il une ?",
+          "answer": "Một quả chuối",
+          "accept": [
+            "một trái chuối",
+            "cho tôi một quả chuối"
+          ],
+          "wrong": [
+            "Một con chuối",
+            "Một quyển chuối",
+            "Một chuối quả"
+          ],
+          "hint": "Un fruit, c'est rond. Enfin, presque toujours.",
+          "explanation": "« Quả » compte les fruits, et d'autres choses rondes. Dans le Sud, on dit « trái ».",
+          "say": {
+            "lang": "vi",
+            "text": "một quả chuối"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Nhà » veut dire maison et « to », grand. Comment dit-on « une grande maison » ?",
+          "answer": "Nhà to",
+          "accept": [
+            "ngôi nhà to",
+            "nhà lớn",
+            "một ngôi nhà to"
+          ],
+          "wrong": [
+            "To nhà",
+            "Nhà của to",
+            "To là nhà"
+          ],
+          "hint": "Ce qui précise vient après.",
+          "explanation": "Le nom d'abord, l'adjectif ensuite, toujours : nhà to, nhà nhỏ (petite maison), nhà mới (maison neuve).",
+          "say": {
+            "lang": "vi",
+            "text": "nhà to"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Pour dire « La maison est grande », faut-il ajouter « là » (être) ?",
+          "answer": "Non, l'adjectif suffit",
+          "wrong": [
+            "Oui, entre les deux",
+            "Oui, à la fin",
+            "Oui, au début"
+          ],
+          "hint": "« Là » relie deux noms. Ici, il n'y en a qu'un.",
+          "explanation": "« Nhà to » peut donc vouloir dire « grande maison » ou « la maison est grande ».",
+          "say": {
+            "lang": "vi",
+            "text": "nhà to"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Sách của tôi », c'est mon livre. Que veut dire « của » ?",
+          "answer": "De, à (pour dire à qui c'est)",
+          "wrong": [
+            "Et, avec (pour réunir)",
+            "Sans (pour enlever)",
+            "Sur (pour situer)"
+          ],
+          "hint": "Mot à mot : « livre … moi ».",
+          "explanation": "« Của » relie la chose et son propriétaire. Souvent, on s'en passe : « mẹ tôi », ma mère.",
+          "say": {
+            "lang": "vi",
+            "text": "sách của tôi"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Này » veut dire « ce… ci ». Comment dit-on « ce chat » ?",
+          "answer": "Con mèo này",
+          "accept": [
+            "mèo này"
+          ],
+          "wrong": [
+            "Này con mèo",
+            "Con này mèo",
+            "Mèo này con"
+          ],
+          "hint": "Tu connais la règle : ce qui précise se place…",
+          "explanation": "Pour montrer quelque chose de plus loin, on remplace này par « kia » ou « đó ».",
+          "say": {
+            "lang": "vi",
+            "text": "con mèo này"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « các bạn », quand on parle à un groupe ?",
+          "answer": "Vous tous, les amis",
+          "accept": [
+            "vous",
+            "vous tous",
+            "les amis",
+            "vous les amis",
+            "les copains",
+            "mes amis"
+          ],
+          "wrong": [
+            "Mon meilleur ami",
+            "Quel ami ?",
+            "Un seul ami"
+          ],
+          "hint": "« Các » se place devant un nom pour dire qu'il y en a plusieurs.",
+          "explanation": "Un professeur ou un youtubeur commence souvent par « Chào các bạn! », salut à tous.",
+          "say": {
+            "lang": "vi",
+            "text": "chào các bạn"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Vietnamien · Compter jusqu'à dix",
+      "description": "Một, hai, ba… et pourquoi une mangue peut être « neuf ».",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "« Một, hai, ba! » Que compte le photographe ?",
+          "answer": "Un, deux, trois",
+          "accept": [
+            "1, 2, 3",
+            "1 2 3",
+            "un deux trois",
+            "de un à trois",
+            "jusqu'à trois"
+          ],
+          "wrong": [
+            "Trois, deux, un",
+            "Deux, trois, quatre",
+            "Zéro, un, deux"
+          ],
+          "hint": "On sourit à la fin.",
+          "explanation": "Một tombe d'un coup, les deux autres se disent à plat : une petite marche, puis le plat.",
+          "say": {
+            "lang": "vi",
+            "text": "một, hai, ba"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « bốn » ?",
+          "answer": "Quatre",
+          "accept": [
+            "4"
+          ],
+          "wrong": [
+            "Cinq",
+            "Huit",
+            "Bon"
+          ],
+          "hint": "Juste après « ba ».",
+          "explanation": "Le ô est celui de « vélo », et la voix monte.",
+          "say": {
+            "lang": "vi",
+            "text": "bốn"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « cinq » ?",
+          "answer": "Năm",
+          "accept": [
+            "5"
+          ],
+          "wrong": [
+            "Tám",
+            "Sáu",
+            "Bảy"
+          ],
+          "hint": "Une main vietnamienne a « … » doigts.",
+          "explanation": "Il veut aussi dire année. « Năm năm » : cinq ans.",
+          "say": {
+            "lang": "vi",
+            "text": "năm"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « sáu » ?",
+          "answer": "Six",
+          "accept": [
+            "6"
+          ],
+          "wrong": [
+            "Sept",
+            "Cinq",
+            "Seize"
+          ],
+          "hint": "Il commence par la même lettre en français.",
+          "explanation": "À peu près « saou », la voix qui monte.",
+          "say": {
+            "lang": "vi",
+            "text": "sáu"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « sept » ?",
+          "answer": "Bảy",
+          "accept": [
+            "7",
+            "bẩy"
+          ],
+          "wrong": [
+            "Bà",
+            "Ba",
+            "Bốn"
+          ],
+          "hint": "Il commence comme « trois », mais la voix fait un creux.",
+          "explanation": "Trois nombres commencent par b : ba (trois), bốn (quatre), bảy (sept).",
+          "say": {
+            "lang": "vi",
+            "text": "bảy"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « tám » ?",
+          "answer": "Huit",
+          "accept": [
+            "8"
+          ],
+          "wrong": [
+            "Cinq",
+            "Neuf",
+            "Dix"
+          ],
+          "hint": "Il rime presque avec « năm », cinq.",
+          "explanation": "Le a est long, et la voix monte.",
+          "say": {
+            "lang": "vi",
+            "text": "tám"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Une mangue « chín » est mûre. Quel nombre se dit aussi « chín » ?",
+          "answer": "Neuf",
+          "accept": [
+            "9",
+            "le neuf"
+          ],
+          "wrong": [
+            "Deux",
+            "Six",
+            "Dix"
+          ],
+          "hint": "C'est le dernier nombre à un seul chiffre.",
+          "explanation": "« Chín » veut dire neuf, mûr, et aussi cuit, pour un plat. C'est la phrase qui décide.",
+          "say": {
+            "lang": "vi",
+            "text": "chín"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « dix » ?",
+          "answer": "Mười",
+          "accept": [
+            "10"
+          ],
+          "wrong": [
+            "Một",
+            "Mấy",
+            "Muối"
+          ],
+          "hint": "On y trouve deux petites barbes côte à côte.",
+          "explanation": "La voix descend doucement. C'est le nombre de questions de ta séance.",
+          "say": {
+            "lang": "vi",
+            "text": "mười"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Dans un numéro de téléphone, que veut dire « không » ?",
+          "answer": "Zéro",
+          "accept": [
+            "0"
+          ],
+          "wrong": [
+            "Non",
+            "Neuf",
+            "Un"
+          ],
+          "hint": "Le rien des réponses est aussi le rien des nombres.",
+          "explanation": "Les numéros vietnamiens commencent par zéro, comme les nôtres : « không, chín… »",
+          "say": {
+            "lang": "vi",
+            "text": "không"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Combien font « hai + ba » ?",
+          "answer": "Năm",
+          "accept": [
+            "5"
+          ],
+          "wrong": [
+            "Sáu",
+            "Bốn",
+            "Bảy"
+          ],
+          "hint": "Deux et trois. Réponds en vietnamien.",
+          "explanation": "Hai cộng ba bằng năm : deux plus trois égalent cinq.",
+          "say": {
+            "lang": "vi",
+            "text": "hai cộng ba bằng năm"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Mấy » et « bao nhiêu » veulent dire combien. Quand dit-on « mấy » ?",
+          "answer": "Quand on attend un petit nombre",
+          "wrong": [
+            "Quand on demande un prix",
+            "Quand on parle à un adulte",
+            "Quand on est dans le Sud"
+          ],
+          "hint": "On demande « mấy tuổi? » à un enfant de quatre ans.",
+          "explanation": "En gros, jusqu'à dix, on dit mấy. Au-delà, ou pour un prix, bao nhiêu.",
+          "say": {
+            "lang": "vi",
+            "text": "mấy, bao nhiêu"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Vietnamien · Les grands nombres et les prix",
+      "description": "Vingt, cent, un million : au Viêt Nam, tout le monde est millionnaire.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Comment dit-on « onze » ?",
+          "answer": "Mười một",
+          "accept": [
+            "11"
+          ],
+          "wrong": [
+            "Một mười",
+            "Hai mươi",
+            "Một một"
+          ],
+          "hint": "Dix, puis un.",
+          "explanation": "De 11 à 19, c'est mười suivi du chiffre : mười hai (12), mười ba (13), mười bốn (14).",
+          "say": {
+            "lang": "vi",
+            "text": "mười một"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Mười » veut dire dix. Comment dit-on « vingt » ?",
+          "answer": "Hai mươi",
+          "accept": [
+            "20"
+          ],
+          "wrong": [
+            "Mười hai",
+            "Hai trăm",
+            "Mười mươi"
+          ],
+          "hint": "Deux fois dix : le deux vient en premier.",
+          "explanation": "Hai mươi, 20. Ba mươi, 30. Bốn mươi, 40. Et ça continue, sans « soixante-dix » ni « quatre-vingts ».",
+          "say": {
+            "lang": "vi",
+            "text": "hai mươi"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « mười lăm » ?",
+          "answer": "Quinze",
+          "accept": [
+            "15"
+          ],
+          "wrong": [
+            "Cinquante",
+            "Quatorze",
+            "Onze"
+          ],
+          "hint": "« Lăm » est un déguisement de « năm ».",
+          "explanation": "Après une dizaine, năm (cinq) devient lăm. Ça évite de le confondre avec năm, année.",
+          "say": {
+            "lang": "vi",
+            "text": "mười lăm"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on 21 ?",
+          "answer": "Hai mươi mốt",
+          "accept": [
+            "21"
+          ],
+          "wrong": [
+            "Mười hai một",
+            "Hai mốt mươi",
+            "Hai một mươi"
+          ],
+          "hint": "Le « un » final change de ton : il monte.",
+          "explanation": "À partir de 21, « một » devient « mốt » : ba mươi mốt (31), bốn mươi mốt (41).",
+          "say": {
+            "lang": "vi",
+            "text": "hai mươi mốt"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on 35 ?",
+          "answer": "Ba mươi lăm",
+          "accept": [
+            "35"
+          ],
+          "wrong": [
+            "Ba mươi năm",
+            "Năm mươi ba",
+            "Mười ba lăm"
+          ],
+          "hint": "Cinq porte son déguisement.",
+          "explanation": "« Ba mươi năm » veut dire trente ans, et « năm mươi ba », 53.",
+          "say": {
+            "lang": "vi",
+            "text": "ba mươi lăm"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Tôi mười ba tuổi. » Quel âge a cette personne ?",
+          "answer": "Treize ans",
+          "accept": [
+            "13 ans",
+            "13"
+          ],
+          "wrong": [
+            "Trente ans",
+            "Trois ans",
+            "Vingt-trois ans"
+          ],
+          "hint": "Dix, puis trois.",
+          "explanation": "« Trente ans » se dirait « ba mươi tuổi ».",
+          "say": {
+            "lang": "vi",
+            "text": "tôi mười ba tuổi"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « một trăm » ?",
+          "answer": "Cent",
+          "accept": [
+            "100",
+            "une centaine"
+          ],
+          "wrong": [
+            "Mille",
+            "Dix",
+            "Un million"
+          ],
+          "hint": "Deux zéros.",
+          "explanation": "Hai trăm, 200. Năm trăm, 500. Le mot ne change jamais.",
+          "say": {
+            "lang": "vi",
+            "text": "một trăm"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « mille », à Hanoï ?",
+          "answer": "Một nghìn",
+          "accept": [
+            "nghìn",
+            "một ngàn",
+            "ngàn",
+            "1000",
+            "1 000"
+          ],
+          "wrong": [
+            "Một trăm",
+            "Một triệu",
+            "Một chục"
+          ],
+          "hint": "Le mot commence par le son de la fin de « parking ».",
+          "explanation": "Dans le Sud, on dit « một ngàn ». C'est le nombre le plus utile pour payer.",
+          "say": {
+            "lang": "vi",
+            "text": "một nghìn"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Một triệu đồng. » Combien est-ce ?",
+          "answer": "Un million de dongs",
+          "accept": [
+            "1 000 000 dongs",
+            "un million",
+            "1 million",
+            "1 million de dongs",
+            "1 000 000"
+          ],
+          "wrong": [
+            "Mille dongs",
+            "Cent mille dongs",
+            "Un milliard de dongs"
+          ],
+          "hint": "Six zéros. Tu es riche, enfin presque.",
+          "explanation": "Le dong est la monnaie du Viêt Nam. Un million de dongs vaut environ 35 euros, fin 2026.",
+          "say": {
+            "lang": "vi",
+            "text": "một triệu đồng"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Un menu affiche « Phở bò 50k ». Combien coûte le bol ?",
+          "answer": "50 000 dongs",
+          "accept": [
+            "50 000",
+            "cinquante mille dongs",
+            "cinquante mille",
+            "năm mươi nghìn"
+          ],
+          "wrong": [
+            "50 dongs",
+            "5 000 dongs",
+            "50 euros"
+          ],
+          "hint": "« k », comme dans kilo.",
+          "explanation": "On lit « năm mươi nghìn ». C'est un peu moins de 2 euros.",
+          "say": {
+            "lang": "vi",
+            "text": "năm mươi nghìn"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Vietnamien · L'heure et les jours",
+      "description": "Lundi est le deuxième jour, et les mois ont des numéros.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Que demande-t-on avec « Mấy giờ rồi? » ?",
+          "answer": "L'heure",
+          "accept": [
+            "quelle heure il est",
+            "quelle heure est-il",
+            "il est quelle heure"
+          ],
+          "wrong": [
+            "La date",
+            "Le prix",
+            "L'adresse"
+          ],
+          "hint": "« Giờ » se dit à peu près « zeu ».",
+          "explanation": "Mot à mot : « combien d'heures, déjà ? »",
+          "say": {
+            "lang": "vi",
+            "text": "mấy giờ rồi?"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Giờ » veut dire heure. Comment dit-on « trois heures » ?",
+          "answer": "Ba giờ",
+          "accept": [
+            "3 giờ",
+            "ba giờ chiều",
+            "ba giờ sáng"
+          ],
+          "wrong": [
+            "Giờ ba",
+            "Ba mươi",
+            "Thứ ba"
+          ],
+          "hint": "Le nombre d'abord, comme en français.",
+          "explanation": "Ajoute « sáng » pour le matin, « chiều » pour l'après-midi et « tối » pour le soir.",
+          "say": {
+            "lang": "vi",
+            "text": "ba giờ"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Hai giờ rưỡi. » Quelle heure est-il ?",
+          "answer": "Deux heures et demie",
+          "accept": [
+            "2 h 30",
+            "14 h 30",
+            "deux heures trente",
+            "2 heures et demie"
+          ],
+          "wrong": [
+            "Deux heures et quart",
+            "Une heure et demie",
+            "Deux heures pile"
+          ],
+          "hint": "« Rưỡi » ajoute une moitié.",
+          "explanation": "On peut aussi dire « hai giờ ba mươi », deux heures trente.",
+          "say": {
+            "lang": "vi",
+            "text": "hai giờ rưỡi"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « aujourd'hui » ?",
+          "answer": "Hôm nay",
+          "accept": [
+            "ngày hôm nay"
+          ],
+          "wrong": [
+            "Hôm qua",
+            "Ngày mai",
+            "Bây giờ"
+          ],
+          "hint": "« Nay » indique ce qui est présent.",
+          "explanation": "« Hôm qua » est hier, et « ngày mai », demain.",
+          "say": {
+            "lang": "vi",
+            "text": "hôm nay"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « ngày mai » ?",
+          "answer": "Demain",
+          "accept": [
+            "le lendemain"
+          ],
+          "wrong": [
+            "Hier",
+            "Ce soir",
+            "Dimanche"
+          ],
+          "hint": "Le jour où l'on fera tout ce qu'on n'a pas fait.",
+          "explanation": "« Ngày » veut dire jour. À l'oral, on raccourcit souvent en « mai ».",
+          "say": {
+            "lang": "vi",
+            "text": "ngày mai"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Hôm qua tôi học. » Quand as-tu étudié ?",
+          "answer": "Hier",
+          "accept": [],
+          "wrong": [
+            "Aujourd'hui",
+            "Demain",
+            "Le matin"
+          ],
+          "hint": "« Qua » veut dire passé.",
+          "explanation": "Avant-hier se dit « hôm kia ».",
+          "say": {
+            "lang": "vi",
+            "text": "hôm qua"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Thứ hai » veut dire « le deuxième ». Quel jour est-ce ?",
+          "answer": "Lundi",
+          "accept": [],
+          "wrong": [
+            "Mardi",
+            "Mercredi",
+            "Jeudi"
+          ],
+          "hint": "Le premier jour de la semaine est le dimanche.",
+          "explanation": "Puis thứ ba est mardi, thứ tư mercredi, et ainsi de suite jusqu'à thứ bảy, samedi.",
+          "say": {
+            "lang": "vi",
+            "text": "thứ hai"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Quel jour est « thứ bảy » ?",
+          "answer": "Samedi",
+          "accept": [],
+          "wrong": [
+            "Dimanche",
+            "Vendredi",
+            "Jeudi"
+          ],
+          "hint": "Le septième, si l'on commence par dimanche.",
+          "explanation": "C'est le dernier jour qui porte un numéro.",
+          "say": {
+            "lang": "vi",
+            "text": "thứ bảy"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « dimanche » ?",
+          "answer": "Chủ nhật",
+          "accept": [
+            "chúa nhật"
+          ],
+          "wrong": [
+            "Thứ bảy",
+            "Thứ hai",
+            "Thứ tư"
+          ],
+          "hint": "C'est le seul jour qui n'a pas de numéro.",
+          "explanation": "Mot à mot, c'est « le jour du Seigneur », un nom apporté par les chrétiens.",
+          "say": {
+            "lang": "vi",
+            "text": "chủ nhật"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Tháng » veut dire mois. Comment nomme-t-on les mois ?",
+          "answer": "Avec leur numéro",
+          "wrong": [
+            "Avec douze animaux",
+            "Avec les saisons",
+            "Avec des noms de fleurs"
+          ],
+          "hint": "« Tháng năm » est le mois de mai.",
+          "explanation": "Tháng một, janvier. Tháng mười hai, décembre. Douze noms de moins à apprendre.",
+          "say": {
+            "lang": "vi",
+            "text": "tháng một, tháng hai, tháng ba"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Tết » est la plus grande fête de l'année. Que fête-t-on ?",
+          "answer": "Le Nouvel An lunaire",
+          "accept": [
+            "le nouvel an",
+            "nouvel an",
+            "la nouvelle année",
+            "nouvel an vietnamien",
+            "le nouvel an vietnamien"
+          ],
+          "wrong": [
+            "La fin des moissons",
+            "La pleine lune d'automne",
+            "L'indépendance du pays"
+          ],
+          "hint": "Elle tombe fin janvier ou en février.",
+          "explanation": "On rentre dans sa famille, on nettoie la maison, et les enfants reçoivent des enveloppes rouges avec un peu d'argent.",
+          "say": {
+            "lang": "vi",
+            "text": "Tết, chúc mừng năm mới"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Vietnamien · Boire et manger",
+      "description": "Riz, phở, poisson : lire un menu sans images.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Que veut dire « cơm » ?",
+          "answer": "Riz cuit",
+          "accept": [
+            "riz",
+            "du riz",
+            "du riz cuit",
+            "le riz",
+            "repas",
+            "un repas"
+          ],
+          "wrong": [
+            "Pain",
+            "Soupe",
+            "Nouilles"
+          ],
+          "hint": "Il est dans « Ăn cơm chưa? »",
+          "explanation": "« Ăn cơm », manger du riz, veut dire tout simplement prendre un repas.",
+          "say": {
+            "lang": "vi",
+            "text": "cơm"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Phở bò » et « phở gà » : que veut dire « bò » ?",
+          "answer": "Bœuf",
+          "accept": [
+            "du bœuf",
+            "au bœuf",
+            "vache"
+          ],
+          "wrong": [
+            "Poulet",
+            "Porc",
+            "Crevette"
+          ],
+          "hint": "Les deux mots commencent par la même lettre.",
+          "explanation": "« Bò » est la vache, et le bœuf dans l'assiette. Le phở au bœuf est le plus célèbre.",
+          "say": {
+            "lang": "vi",
+            "text": "phở bò"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Et « gà », dans « phở gà » ou « cơm gà » ?",
+          "answer": "Poulet",
+          "accept": [
+            "du poulet",
+            "au poulet",
+            "poule",
+            "coq"
+          ],
+          "wrong": [
+            "Bœuf",
+            "Canard",
+            "Poisson"
+          ],
+          "hint": "« Con gà » fait cocorico, ou plutôt « ò ó o ».",
+          "explanation": "La voix descend doucement : gà. Sans accent, « ga » est la gare.",
+          "say": {
+            "lang": "vi",
+            "text": "gà"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « poisson » ?",
+          "answer": "Cá",
+          "accept": [
+            "con cá"
+          ],
+          "wrong": [
+            "Cua",
+            "Cà",
+            "Bò"
+          ],
+          "hint": "La voix monte, comme un poisson vers la surface.",
+          "explanation": "Avec l'accent grave, « cà » est un légume : « cà chua », la tomate, ou « cà tím », l'aubergine.",
+          "say": {
+            "lang": "vi",
+            "text": "cá"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce que le « nước mắm » ?",
+          "answer": "Une sauce de poisson fermenté",
+          "accept": [
+            "sauce de poisson",
+            "une sauce de poisson",
+            "sauce au poisson",
+            "de la sauce de poisson"
+          ],
+          "wrong": [
+            "Une eau gazeuse au citron",
+            "Une soupe de nouilles",
+            "Une sauce de soja sucrée"
+          ],
+          "hint": "« Nước » veut dire eau, ou liquide. « Mắm » sent très fort.",
+          "explanation": "Du poisson, du sel et beaucoup de mois dans une cuve. C'est le sel de la cuisine vietnamienne.",
+          "say": {
+            "lang": "vi",
+            "text": "nước mắm"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que commande-t-on avec « một cà phê sữa đá » ?",
+          "answer": "Un café au lait glacé",
+          "accept": [
+            "un café glacé au lait",
+            "café glacé au lait",
+            "café au lait glacé",
+            "un café glacé"
+          ],
+          "wrong": [
+            "Un café noir brûlant",
+            "Un thé au lait chaud",
+            "Un yaourt au café"
+          ],
+          "hint": "« Sữa » est le lait, et « đá », la glace.",
+          "explanation": "On le fait avec du lait concentré sucré, et un filtre qui goutte lentement sur le verre.",
+          "say": {
+            "lang": "vi",
+            "text": "một cà phê sữa đá"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « ngon » ?",
+          "answer": "Délicieux",
+          "accept": [
+            "bon",
+            "c'est bon",
+            "c'est délicieux",
+            "très bon"
+          ],
+          "wrong": [
+            "Chaud",
+            "Salé",
+            "Amer"
+          ],
+          "hint": "Tu l'as vu dans « chúc ngủ ngon ».",
+          "explanation": "« Ngon quá! » : que c'est bon ! À dire la bouche vide, de préférence.",
+          "say": {
+            "lang": "vi",
+            "text": "ngon quá!"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Thịt » veut dire viande. Comment dit-on « Je ne mange pas de viande » ?",
+          "answer": "Tôi không ăn thịt",
+          "accept": [
+            "em không ăn thịt",
+            "tôi ăn chay",
+            "mình không ăn thịt"
+          ],
+          "wrong": [
+            "Tôi ăn không thịt",
+            "Tôi không thịt ăn",
+            "Không tôi ăn thịt"
+          ],
+          "hint": "La négation se colle devant le verbe.",
+          "explanation": "Pour dire que tu es végétarien : « Tôi ăn chay. »",
+          "say": {
+            "lang": "vi",
+            "text": "tôi không ăn thịt"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Le cuisinier te prévient : « Cay lắm! » Comment est le plat ?",
+          "answer": "Très épicé",
+          "accept": [
+            "épicé",
+            "très piquant",
+            "piquant",
+            "pimenté",
+            "très pimenté"
+          ],
+          "wrong": [
+            "Très sucré",
+            "Trop cuit",
+            "Tout froid"
+          ],
+          "hint": "Il te montre les petits piments rouges.",
+          "explanation": "« Cay » veut dire piquant, et « lắm », très.",
+          "say": {
+            "lang": "vi",
+            "text": "cay lắm!"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Trà đá » est offert dans beaucoup de petits restaurants. Qu'est-ce que c'est ?",
+          "answer": "Du thé glacé",
+          "accept": [
+            "thé glacé",
+            "un thé glacé",
+            "du thé avec des glaçons",
+            "thé avec de la glace"
+          ],
+          "wrong": [
+            "Du lait chaud",
+            "Du jus de mangue",
+            "De la soupe froide"
+          ],
+          "hint": "« Đá » est le même mot que dans le café glacé.",
+          "explanation": "C'est un thé très léger, servi dans un verre plein de glaçons.",
+          "say": {
+            "lang": "vi",
+            "text": "trà đá"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Tu demandes « đũa ». Que t'apporte-t-on ?",
+          "answer": "Des baguettes",
+          "accept": [
+            "baguettes",
+            "les baguettes"
+          ],
+          "wrong": [
+            "Une cuillère",
+            "Une fourchette",
+            "Un bol"
+          ],
+          "hint": "Il en faut deux.",
+          "explanation": "La cuillère est « thìa » (ou « muỗng » dans le Sud), et le bol « bát » (ou « chén »).",
+          "say": {
+            "lang": "vi",
+            "text": "đũa"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Vietnamien · Commander et payer",
+      "description": "Appeler, choisir, trouver ça trop cher, et payer avec le sourire.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Tu veux appeler un serveur un peu plus âgé que toi. Que dis-tu ?",
+          "answer": "Anh ơi!",
+          "accept": [],
+          "wrong": [
+            "Anh ấy!",
+            "Xin lỗi anh ấy!",
+            "Tạm biệt anh!"
+          ],
+          "hint": "Un petit mot avec un ơ sert à appeler.",
+          "explanation": "« Ơi » veut dire « hé, toi ! », mais poliment. On le met après le « tu » qui convient.",
+          "say": {
+            "lang": "vi",
+            "text": "anh ơi!"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Bát » veut dire bol. Comment commande-t-on un bol de phở ?",
+          "answer": "Cho tôi một bát phở",
+          "accept": [
+            "cho tôi một tô phở",
+            "cho em một bát phở",
+            "cho tôi một phở",
+            "cho em một bát phở ạ"
+          ],
+          "wrong": [
+            "Tôi cho một bát phở",
+            "Tôi là một bát phở",
+            "Một phở cho bát tôi"
+          ],
+          "hint": "« Cho » veut dire donner. Il se met au début.",
+          "explanation": "« Cho tôi… » est la formule pour tout demander : « donnez-moi… ». Dans le Sud, bol se dit « tô ».",
+          "say": {
+            "lang": "vi",
+            "text": "cho tôi một bát phở"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que demandes-tu avec « Cái này bao nhiêu tiền? » ?",
+          "answer": "Combien ça coûte",
+          "accept": [
+            "combien ça coûte",
+            "combien coûte ceci",
+            "le prix",
+            "combien c'est",
+            "combien coûte cette chose"
+          ],
+          "wrong": [
+            "Ce que c'est",
+            "Où ça s'achète",
+            "Combien il en reste"
+          ],
+          "hint": "« Tiền » veut dire argent.",
+          "explanation": "Mot à mot : « cette chose, combien d'argent ? » Montre du doigt, et la question est complète.",
+          "say": {
+            "lang": "vi",
+            "text": "cái này bao nhiêu tiền?"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « Đắt quá! » ?",
+          "answer": "Trop cher !",
+          "accept": [
+            "c'est trop cher",
+            "trop cher",
+            "très cher",
+            "c'est cher",
+            "que c'est cher"
+          ],
+          "wrong": [
+            "Très bon !",
+            "Trop épicé !",
+            "Très joli !"
+          ],
+          "hint": "À dire en ouvrant de grands yeux.",
+          "explanation": "« Đắt » veut dire cher. Dans le Sud, on dit « mắc quá! »",
+          "say": {
+            "lang": "vi",
+            "text": "đắt quá!"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Quel est le contraire de « đắt » (cher) ?",
+          "answer": "Rẻ",
+          "accept": [
+            "không đắt"
+          ],
+          "wrong": [
+            "To",
+            "Cay",
+            "Ngon"
+          ],
+          "hint": "Le r se dit z à Hanoï.",
+          "explanation": "« Rẻ quá! » : que c'est bon marché ! À éviter avant d'avoir payé.",
+          "say": {
+            "lang": "vi",
+            "text": "rẻ"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Au marché, tu demandes « Bớt được không? » Que veux-tu ?",
+          "answer": "Une réduction",
+          "accept": [
+            "baisser le prix",
+            "un rabais",
+            "un prix plus bas",
+            "que le prix baisse",
+            "une remise",
+            "payer moins cher"
+          ],
+          "wrong": [
+            "Un sac",
+            "La monnaie",
+            "Un reçu"
+          ],
+          "hint": "« Bớt » veut dire diminuer, et « được không », est-ce possible.",
+          "explanation": "On marchande au marché et chez les vendeurs de rue, pas au supermarché.",
+          "say": {
+            "lang": "vi",
+            "text": "bớt được không?"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Tu as fini ton repas. Comment demandes-tu l'addition ?",
+          "answer": "Tính tiền!",
+          "accept": [
+            "thanh toán",
+            "cho tôi tính tiền",
+            "anh ơi tính tiền",
+            "em ơi tính tiền",
+            "tính tiền ạ"
+          ],
+          "wrong": [
+            "Ngon quá!",
+            "Mang về!",
+            "Ăn nữa!"
+          ],
+          "hint": "« Tính » veut dire calculer.",
+          "explanation": "« Calculer argent ». Plus poli : « Em ơi, cho anh tính tiền ! », en adaptant les « je » et « tu ».",
+          "say": {
+            "lang": "vi",
+            "text": "tính tiền"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Sur la vitrine d'un café, tu lis « mang về ». Que proposent-ils ?",
+          "answer": "De la vente à emporter",
+          "accept": [
+            "à emporter",
+            "emporter",
+            "vente à emporter",
+            "à emporter à la maison"
+          ],
+          "wrong": [
+            "Une boisson gratuite",
+            "Un menu pour enfants",
+            "Une place en terrasse"
+          ],
+          "hint": "« Mang » veut dire porter, et « về », rentrer.",
+          "explanation": "Le vendeur te demandera peut-être : « Uống ở đây hay mang về? », boire ici ou emporter ?",
+          "say": {
+            "lang": "vi",
+            "text": "mang về"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Ba mươi nghìn », annonce la vendeuse. Tu donnes un billet de 50 000. Combien te rend-elle ?",
+          "answer": "20 000 dongs",
+          "accept": [
+            "20 000",
+            "vingt mille",
+            "vingt mille dongs",
+            "hai mươi nghìn",
+            "20k"
+          ],
+          "wrong": [
+            "30 000 dongs",
+            "10 000 dongs",
+            "40 000 dongs"
+          ],
+          "hint": "Cinq dizaines moins trois dizaines.",
+          "explanation": "Et elle dira : « Hai mươi nghìn », ou simplement « hai mươi ».",
+          "say": {
+            "lang": "vi",
+            "text": "hai mươi nghìn"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Avant le repas, chacun dit « mời… ăn cơm ». À quoi ça sert ?",
+          "answer": "À inviter les autres à manger",
+          "wrong": [
+            "À remercier le cuisinier",
+            "À demander du riz",
+            "À annoncer le dessert"
+          ],
+          "hint": "« Mời » veut dire inviter.",
+          "explanation": "Les plus jeunes commencent, et s'adressent aux plus âgés : « Con mời bố mẹ ăn cơm ạ. »",
+          "say": {
+            "lang": "vi",
+            "text": "mời cả nhà ăn cơm!"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Tu précises « không đường » pour ton jus de fruits. Que demandes-tu ?",
+          "answer": "Pas de sucre",
+          "accept": [
+            "sans sucre",
+            "pas de sucre",
+            "sans sucre ajouté"
+          ],
+          "wrong": [
+            "Pas de glaçons",
+            "Pas de paille",
+            "Pas de lait"
+          ],
+          "hint": "« Đường » est blanc, ou roux, et se vend en poudre.",
+          "explanation": "« Không đá », pas de glace. « Không cay », pas de piment. Le même « không » marche pour tout.",
+          "say": {
+            "lang": "vi",
+            "text": "không đường"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Vietnamien · Demander son chemin",
+      "description": "Tourner, aller tout droit, et traverser la rue sans trembler.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "« Nhà vệ sinh » : les toilettes. Comment demande-t-on où elles sont ?",
+          "answer": "Nhà vệ sinh ở đâu?",
+          "accept": [
+            "toilet ở đâu",
+            "nhà vệ sinh ở đâu ạ",
+            "WC ở đâu"
+          ],
+          "wrong": [
+            "Nhà vệ sinh là gì?",
+            "Nhà vệ sinh mấy giờ?",
+            "Nhà vệ sinh bao nhiêu?"
+          ],
+          "hint": "« Se trouver où ? »",
+          "explanation": "« … ở đâu? » marche pour tout : change le premier mot, et garde la fin.",
+          "say": {
+            "lang": "vi",
+            "text": "nhà vệ sinh ở đâu?"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « rẽ phải » ?",
+          "answer": "Tourner à droite",
+          "accept": [
+            "tourne à droite",
+            "tournez à droite",
+            "à droite",
+            "tourner à droite"
+          ],
+          "wrong": [
+            "Tourner à gauche",
+            "Aller tout droit",
+            "Faire demi-tour"
+          ],
+          "hint": "« Phải » veut aussi dire juste, correct.",
+          "explanation": "« Rẽ » veut dire tourner. Dans le Sud, on dit « quẹo phải ».",
+          "say": {
+            "lang": "vi",
+            "text": "rẽ phải"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « à gauche » ?",
+          "answer": "Bên trái",
+          "accept": [
+            "trái",
+            "ở bên trái",
+            "rẽ trái"
+          ],
+          "wrong": [
+            "Bên phải",
+            "Bên cạnh",
+            "Bên trong"
+          ],
+          "hint": "« Bên » veut dire côté.",
+          "explanation": "« Bên cạnh » est « à côté », et « bên trong », « à l'intérieur ».",
+          "say": {
+            "lang": "vi",
+            "text": "bên trái"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « đi thẳng » ?",
+          "answer": "Aller tout droit",
+          "accept": [
+            "tout droit",
+            "va tout droit",
+            "allez tout droit"
+          ],
+          "wrong": [
+            "Aller vite",
+            "Aller à pied",
+            "Revenir"
+          ],
+          "hint": "Une ligne sans virage.",
+          "explanation": "« Thẳng » veut dire droit, sans courbe. Le ton plonge un peu, mais pas toi.",
+          "say": {
+            "lang": "vi",
+            "text": "đi thẳng"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « gần » ?",
+          "answer": "Près",
+          "accept": [
+            "proche",
+            "près de",
+            "c'est près",
+            "presque"
+          ],
+          "wrong": [
+            "Loin",
+            "Grand",
+            "Tard"
+          ],
+          "hint": "Bonne nouvelle pour tes pieds.",
+          "explanation": "Le contraire est « xa », loin. « Gần đây » : près d'ici.",
+          "say": {
+            "lang": "vi",
+            "text": "gần"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Xa » veut dire loin. Comment demande-t-on « C'est loin ? » ?",
+          "answer": "Có xa không?",
+          "accept": [
+            "xa không",
+            "có xa không ạ",
+            "xa không ạ"
+          ],
+          "wrong": [
+            "Có gần không?",
+            "Không xa!",
+            "Xa là gì?"
+          ],
+          "hint": "Mets l'adjectif entre les deux mots de la question.",
+          "explanation": "Réponse de rêve : « Không xa! », ce n'est pas loin.",
+          "say": {
+            "lang": "vi",
+            "text": "có xa không?"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Xe » est un véhicule, et « máy », une machine. Qu'est-ce qu'un « xe máy » ?",
+          "answer": "Une moto",
+          "accept": [
+            "moto",
+            "un scooter",
+            "scooter",
+            "une mobylette",
+            "un deux-roues"
+          ],
+          "wrong": [
+            "Un vélo",
+            "Un train",
+            "Un camion"
+          ],
+          "hint": "Il y en a des millions au Viêt Nam.",
+          "explanation": "Le mot couvre aussi les scooters. Le vélo est « xe đạp », véhicule à pédales.",
+          "say": {
+            "lang": "vi",
+            "text": "xe máy"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Ôm » veut dire serrer dans ses bras. Qu'est-ce qu'un « xe ôm » ?",
+          "answer": "Une moto-taxi",
+          "accept": [
+            "moto-taxi",
+            "moto taxi",
+            "taxi-moto",
+            "un taxi moto",
+            "une moto taxi",
+            "un mototaxi",
+            "une mototaxi"
+          ],
+          "wrong": [
+            "Un tandem",
+            "Une ambulance",
+            "Un bus de nuit"
+          ],
+          "hint": "Le passager s'accroche au conducteur.",
+          "explanation": "C'est le « véhicule câlin ». Aujourd'hui, on en commande surtout avec une application.",
+          "say": {
+            "lang": "vi",
+            "text": "xe ôm"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Ga » vient du français. Où arrives-tu si on te conduit à « ga Hà Nội » ?",
+          "answer": "À la gare",
+          "accept": [
+            "gare",
+            "la gare",
+            "gare de hanoï",
+            "à la gare de Hanoï"
+          ],
+          "wrong": [
+            "Au garage",
+            "À la garderie",
+            "À la galerie"
+          ],
+          "hint": "On y prend « tàu hỏa ».",
+          "explanation": "« Tàu hỏa », c'est le train. Le mot est arrivé avec les rails, à l'époque coloniale.",
+          "say": {
+            "lang": "vi",
+            "text": "ga Hà Nội"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Bay » veut dire voler, et « sân », une cour. Qu'est-ce que « sân bay » ?",
+          "answer": "Un aéroport",
+          "accept": [
+            "aéroport",
+            "l'aéroport"
+          ],
+          "wrong": [
+            "Une volière",
+            "Un toit-terrasse",
+            "Un jardin public"
+          ],
+          "hint": "La cour où l'on vole.",
+          "explanation": "« Máy bay », la machine qui vole, est l'avion.",
+          "say": {
+            "lang": "vi",
+            "text": "sân bay"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on au chauffeur « Arrêtez-vous ici » ?",
+          "answer": "Dừng ở đây",
+          "accept": [
+            "dừng lại ở đây",
+            "dừng ở đây ạ",
+            "dừng lại đây",
+            "dừng lại"
+          ],
+          "wrong": [
+            "Đi thẳng",
+            "Rẽ ở đây",
+            "Ở đâu đây"
+          ],
+          "hint": "« Ở đây » veut dire ici.",
+          "explanation": "« Dừng » se dit « zeung » à Hanoï. Ajoute « ạ », ou « anh », pour être poli.",
+          "say": {
+            "lang": "vi",
+            "text": "dừng ở đây"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "À Hanoï, tu cherches une rue, et on t'envoie manger une soupe. Qu'as-tu dit ?",
+          "answer": "« phở » au lieu de « phố »",
+          "wrong": [
+            "« bàn » au lieu de « bạn »",
+            "« gà » au lieu de « ga »",
+            "« ma » au lieu de « má »"
+          ],
+          "hint": "« Phố » veut dire rue.",
+          "explanation": "Phố : un ô fermé, et la voix monte. Phở : un ơ, et la voix fait un creux.",
+          "say": {
+            "lang": "vi",
+            "text": "phố, phở"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Vietnamien · Se débrouiller",
+      "description": "Je ne comprends pas, plus lentement, au secours : la trousse de secours du débutant.",
+      "srsMode": "leitner",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "« Hiểu » veut dire comprendre. Comment dit-on « Je ne comprends pas » ?",
+          "answer": "Tôi không hiểu",
+          "accept": [
+            "em không hiểu",
+            "tôi không hiểu ạ",
+            "mình không hiểu",
+            "không hiểu"
+          ],
+          "wrong": [
+            "Tôi không biết",
+            "Tôi hiểu không",
+            "Không tôi hiểu"
+          ],
+          "hint": "Je + ne pas + comprendre.",
+          "explanation": "« Tôi không biết » veut dire « je ne sais pas ». Les deux te serviront.",
+          "say": {
+            "lang": "vi",
+            "text": "tôi không hiểu"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Bạn nói chậm lại được không? » Que demandes-tu ?",
+          "answer": "De parler plus lentement",
+          "accept": [
+            "parler plus lentement",
+            "parler moins vite",
+            "de parler moins vite",
+            "de ralentir",
+            "parle plus lentement"
+          ],
+          "wrong": [
+            "De parler plus fort",
+            "De parler français",
+            "De se taire un peu"
+          ],
+          "hint": "« Chậm » est le contraire de rapide.",
+          "explanation": "« Nói » est parler, « chậm lại », ralentir, et « được không? » demande si c'est possible.",
+          "say": {
+            "lang": "vi",
+            "text": "bạn nói chậm lại được không?"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Une phrase se termine par « được không? » Que demande-t-on ?",
+          "answer": "Si c'est possible",
+          "accept": [
+            "si c'est possible",
+            "si on peut",
+            "est-ce possible",
+            "est-ce que c'est possible"
+          ],
+          "wrong": [
+            "Si c'est cher",
+            "Si c'est loin",
+            "Si c'est fini"
+          ],
+          "hint": "On répond « được » ou « không được ».",
+          "explanation": "« Được » est un mot magique : d'accord, c'est possible, ça marche.",
+          "say": {
+            "lang": "vi",
+            "text": "được không?"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Nói lại » : que te demande ton professeur ?",
+          "answer": "De répéter",
+          "accept": [
+            "répéter",
+            "redire",
+            "de redire",
+            "répète",
+            "répétez",
+            "de recommencer"
+          ],
+          "wrong": [
+            "De te taire",
+            "De parler plus bas",
+            "De traduire"
+          ],
+          "hint": "« Lại », tu l'as vu dans « hẹn gặp lại ».",
+          "explanation": "« Lại » après un verbe veut dire à nouveau : parler à nouveau, donc répéter.",
+          "say": {
+            "lang": "vi",
+            "text": "nói lại"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Quelqu'un crie « Cứu tôi với! » Que se passe-t-il ?",
+          "answer": "Il appelle au secours",
+          "accept": [
+            "au secours",
+            "il appelle à l'aide",
+            "à l'aide",
+            "il demande de l'aide",
+            "quelqu'un appelle au secours"
+          ],
+          "wrong": [
+            "Il fête une victoire",
+            "Il commande à manger",
+            "Il cherche son chien"
+          ],
+          "hint": "« Cứu » veut dire sauver.",
+          "explanation": "Au Viêt Nam, on appelle le 113 pour la police, le 114 pour les pompiers et le 115 pour l'ambulance.",
+          "say": {
+            "lang": "vi",
+            "text": "cứu tôi với!"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Đầu » veut dire tête, et « đau », avoir mal. Que dit « Tôi đau đầu » ?",
+          "answer": "J'ai mal à la tête",
+          "accept": [
+            "j'ai mal de tête",
+            "j'ai mal au crâne",
+            "mal à la tête"
+          ],
+          "wrong": [
+            "J'ai la tête ailleurs",
+            "J'ai une bonne idée",
+            "J'ai mal au pied"
+          ],
+          "hint": "Attention : đau et đầu se ressemblent beaucoup.",
+          "explanation": "On change la fin : đau bụng (mal au ventre), đau răng (mal aux dents), đau chân (mal au pied).",
+          "say": {
+            "lang": "vi",
+            "text": "tôi đau đầu"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Ốm » veut dire malade. Pourquoi dit-on « Tôi bị ốm », avec « bị » ?",
+          "answer": "« Bị » annonce une chose désagréable",
+          "wrong": [
+            "« Bị » met la phrase au passé",
+            "« Bị » rend la phrase plus polie",
+            "« Bị » veut dire beaucoup"
+          ],
+          "hint": "On dit « bị ướt » (mouillé), « bị lạc » (perdu), « bị phạt » (puni).",
+          "explanation": "« Bị » montre que l'on subit. Pour une bonne chose, on emploie « được » : « được khen », être félicité.",
+          "say": {
+            "lang": "vi",
+            "text": "tôi bị ốm"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Que veut dire « Tôi đói » ?",
+          "answer": "J'ai faim",
+          "accept": [
+            "je suis affamé",
+            "j'ai très faim",
+            "j'ai la dalle"
+          ],
+          "wrong": [
+            "J'ai soif",
+            "J'ai froid",
+            "J'ai peur"
+          ],
+          "hint": "Ton ventre le dit aussi, sans accent.",
+          "explanation": "La soif est « khát » : « Tôi khát nước », j'ai soif.",
+          "say": {
+            "lang": "vi",
+            "text": "tôi đói"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Comment dit-on « médecin » ?",
+          "answer": "Bác sĩ",
+          "accept": [
+            "docteur"
+          ],
+          "wrong": [
+            "Học sinh",
+            "Giáo viên",
+            "Công an"
+          ],
+          "hint": "Le premier mot est aussi le « tu » d'un oncle plus âgé que tes parents.",
+          "explanation": "« Công an » est la police, et « giáo viên », le professeur.",
+          "say": {
+            "lang": "vi",
+            "text": "bác sĩ"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "Un passant te dit : « Bạn nói tiếng Việt giỏi quá! » Que vient-il de dire ?",
+          "answer": "Que tu parles très bien",
+          "accept": [
+            "que je parle bien vietnamien",
+            "que je parle très bien",
+            "que je parle très bien vietnamien",
+            "que tu parles bien vietnamien",
+            "tu parles très bien vietnamien",
+            "que tu parles très bien vietnamien"
+          ],
+          "wrong": [
+            "Que tu parles trop vite",
+            "Que tu parles trop fort",
+            "Que tu parles trop peu"
+          ],
+          "hint": "« Giỏi » veut dire doué.",
+          "explanation": "Réponse modeste et parfaite : « Dạ, một chút thôi ạ », juste un peu.",
+          "say": {
+            "lang": "vi",
+            "text": "bạn nói tiếng Việt giỏi quá!"
+          }
+        },
+        {
+          "type": "classic",
+          "question": "« Cố lên! » te lance un ami avant ton défi. Que te dit-il ?",
+          "answer": "Courage, accroche-toi !",
+          "accept": [
+            "courage",
+            "allez",
+            "accroche-toi",
+            "vas-y",
+            "bon courage",
+            "allez courage"
+          ],
+          "wrong": [
+            "Arrête, c'est fini !",
+            "Attention, tu te trompes !",
+            "Silence, ça commence !"
+          ],
+          "hint": "On le crie aussi dans les stades.",
+          "explanation": "« Cố » veut dire faire un effort, et « lên », monter : pousse vers le haut !",
+          "say": {
+            "lang": "vi",
+            "text": "cố lên!"
+          }
+        }
+      ]
+    }
+  ]
+}
