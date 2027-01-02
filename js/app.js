@@ -666,6 +666,7 @@
     };
     if (typeof raw.ref === "string") deck.ref = raw.ref; // chapitre de parcours
     if (typeof raw.key === "string") deck.key = raw.key;
+    if (raw.since > 0) deck.since = Math.round(raw.since); // voir applyFixes
     if (raw.grown > 0) deck.grown = Math.min(Math.round(raw.grown) || 0, MAX_GROWTH);
     return deck;
   }
@@ -2878,7 +2879,7 @@
             var card = sanitizeDeck({ name: raw.name, cards: [c] }).cards[0];
             if (!card || card.type !== "classic") return [];
             card.sig = cardSig(card);
-            return [{ card: card, was: [].concat(c.was || []) }];
+            return [{ card: card, was: [].concat(c.was || []), since: c.since || 0 }];
           }));
         });
         // Pas pendant une séance : la fiche affichée changerait sous les yeux du joueur.
@@ -2889,15 +2890,23 @@
     });
   }
 
+  // since : la version du site où une fiche a été ajoutée à un paquet existant. Le paquet du joueur
+  // retient la dernière reçue : une fiche qu'il supprime ensuite ne revient pas.
   function applyFixes() {
     var changed = false;
     bundledDecks().forEach(function (b) {
+      var had = b.deck.since || 0;
       ((bundled[b.file] || {})[b.name] || []).forEach(function (source) {
         var find = function (questions) {
           return b.deck.cards.filter(function (c) { return c.type === "classic" && questions.indexOf(c.question) !== -1; })[0];
         };
         // was : l'ancienne question, quand c'est elle qu'on a corrigée.
         var card = source.card, old = find([card.question]) || find(source.was);
+        if (source.since > had) {
+          b.deck.since = Math.max(b.deck.since || 0, source.since);
+          changed = true;
+          if (!old) b.deck.cards.push(Object.assign({}, card, { id: uid() }));
+        }
         if (!old || old.sig === card.sig) return;
         var sig = cardSig(old);
         // Sans empreinte, on ne sait pas qui a changé la fiche : on n'y touche que si elle est identique.
@@ -2928,6 +2937,15 @@
       if (followPath(id)) toast("Parcours ajouté : " + path.name + ". Passe de l'un à l'autre en haut de l'écran.");
     }).catch(function () {
       toast("Impossible de charger le parcours. Vérifie ta connexion.");
+    });
+  }
+
+  // Un chapitre sans paquet : nouveau dans le parcours, ou supprimé par le joueur. On le prend, puis on continue.
+  function fetchChapter(chapter, then) {
+    installDecks([chapter]).then(function () {
+      if (chapterDeck(chapter)) then(); else renderToday();
+    }).catch(function () {
+      toast("Impossible de charger le chapitre. Vérifie ta connexion.");
     });
   }
 
@@ -3434,7 +3452,7 @@
       return;
     }
     var subject = findSubject(id), chapter = subject.chapters[index], deck = chapterDeck(chapter);
-    if (!deck) { joinPath(progress.path); return; } // paquet supprimé : on le remet
+    if (!deck) { fetchChapter(chapter, function () { startStep(id, index, test); }); return; }
     if (test) delete progress.skipped[chapter.deck]; // contrôle prévu : il a été vu en classe
     // La lettre d'abord : son bouton ramène ici.
     var mail = letters().filter(function (l) { return l.chapter === chapter && !l.read; })[0];
@@ -3801,7 +3819,7 @@
     var chapter = subject && subject.chapters[index];
     if (!chapter) { renderPath(); return; }
     var deck = chapterDeck(chapter);
-    if (!deck) { joinPath(progress.path); return; } // paquet supprimé : on le remet
+    if (!deck) { fetchChapter(chapter, function () { renderChapter(subjectId, index); }); return; }
     session = null;
     enter("chapter", subjectId, index);
     var st = deckStats([deck]), skipped = isPaused(chapter), at = "'" + subjectId + "'," + index;

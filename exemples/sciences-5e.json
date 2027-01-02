@@ -91,7 +91,7 @@
           "wrong": [
             "Le dioxygène",
             "Le dioxyde de carbone",
-            "L'hydrogène"
+            "Le dihydrogène"
           ],
           "explanation": "Environ 78 % de diazote et 21 % de dioxygène, celui dont nous avons besoin pour respirer."
         },
@@ -159,7 +159,8 @@
         },
         {
           "type": "classic",
-          "question": "Quel gaz rejetons-nous davantage en expirant ?",
+          "question": "Quel gaz est plus abondant dans l'air expiré que dans l'air inspiré ?",
+          "was": "Quel gaz rejetons-nous davantage en expirant ?",
           "answer": "Le dioxyde de carbone",
           "wrong": [
             "Le dioxygène",

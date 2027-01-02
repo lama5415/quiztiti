@@ -108,7 +108,7 @@
             "On ajoute en général -ment au pluriel",
             "On ajoute en général -ment à l'infinitif"
           ],
-          "explanation": "Lente → lentement. Pour les adjectifs en -ent et -ant : -emment et -amment (prudemment, brillamment)."
+          "explanation": "Douce → doucement. Les adjectifs en -ent et -ant donnent -emment et -amment : prudemment, brillamment. « Lentement » fait exception."
         },
         {
           "type": "classic",
@@ -184,9 +184,9 @@
         {
           "type": "classic",
           "question": "Dans un récit au passé, quand emploie-t-on l'imparfait et quand le passé simple ?",
-          "answer": "Imparfait : décor et habitudes ; passé simple : actions soudaines",
+          "answer": "Imparfait : décor et habitudes ; passé simple : actions de premier plan",
           "wrong": [
-            "Imparfait : actions soudaines ; passé simple : décor et habitudes",
+            "Imparfait : actions de premier plan ; passé simple : décor et habitudes",
             "Imparfait : dialogues ; passé simple : pensées des personnages",
             "Imparfait : début du récit ; passé simple : fin du récit"
           ],
@@ -245,7 +245,7 @@
             "Le présent sert aux temps composés, le passé suit « en »",
             "Les deux s'accordent toujours avec le sujet"
           ],
-          "explanation": "Participe présent : « en chantant ». Participe passé : il sert aux temps composés (« chanté, chantée »)."
+          "explanation": "Participe présent : « une fille chantant sous la pluie ». Participe passé : il sert aux temps composés (« chanté, chantée »)."
         },
         {
           "type": "classic",
@@ -388,7 +388,7 @@
             "Oui, si le sujet est féminin",
             "Oui, si le sujet est placé après le verbe"
           ],
-          "explanation": "« Elles ont mangé. » Il ne s'accorde qu'avec un COD placé avant le verbe : on approfondit en 4e."
+          "explanation": "« Elles ont mangé. » Il s'accorde seulement avec un COD placé avant le verbe : « les pommes qu'elles ont mangées »."
         },
         {
           "type": "classic",
@@ -425,7 +425,8 @@
         },
         {
           "type": "classic",
-          "question": "Écrit-on « la dictée » ou « la dicté » ? Et « l'amitié » ?",
+          "question": "Écrit-on « la dictée » ou « la dicté » ? « L'amitié » ou « l'amitiée » ?",
+          "was": "Écrit-on « la dictée » ou « la dicté » ? Et « l'amitié » ?",
           "answer": "La dictée, l'amitié",
           "wrong": [
             "La dictée, l'amitiée",
@@ -475,7 +476,8 @@
         },
         {
           "type": "classic",
-          "question": "Qu'est-ce qu'un mot polysémique ? Donne un exemple.",
+          "question": "Qu'est-ce qu'un mot polysémique ?",
+          "was": "Qu'est-ce qu'un mot polysémique ? Donne un exemple.",
           "answer": "Un mot qui a plusieurs sens",
           "wrong": [
             "Un mot qui a plusieurs syllabes",
@@ -517,8 +519,9 @@
         },
         {
           "type": "classic",
-          "question": "Qu'est-ce qu'une personnification ? Invente un exemple.",
-          "answer": "Prêter un comportement humain à une chose",
+          "question": "Qu'est-ce qu'une personnification ?",
+          "was": "Qu'est-ce qu'une personnification ? Invente un exemple.",
+          "answer": "Prêter un comportement humain à une chose ou à un animal",
           "wrong": [
             "Prêter un comportement animal à une personne",
             "Comparer deux personnes avec « comme »",
@@ -550,14 +553,15 @@
         },
         {
           "type": "classic",
-          "question": "Donne les trois niveaux de langue du verbe « travailler », du plus familier au plus soutenu.",
+          "question": "Dis « travailler » dans les trois registres de langue, du plus familier au plus soutenu.",
+          "was": "Donne les trois niveaux de langue du verbe « travailler », du plus familier au plus soutenu.",
           "answer": "Bosser, travailler, œuvrer",
           "wrong": [
             "Œuvrer, travailler, bosser",
             "Travailler, bosser, œuvrer",
             "Bosser, œuvrer, travailler"
           ],
-          "explanation": "Familier : bosser. Courant : travailler. Soutenu : œuvrer, besogner."
+          "explanation": "Familier : bosser. Courant : travailler. Soutenu : œuvrer."
         },
         {
           "type": "classic",
@@ -567,13 +571,13 @@
         {
           "type": "classic",
           "question": "Dans un article de dictionnaire, où trouve-t-on souvent l'étymologie ?",
-          "answer": "Entre crochets ou en fin d'article",
+          "answer": "Au début ou à la fin de l'article",
           "wrong": [
             "Dans la préface du dictionnaire",
             "À la place de la définition",
             "Dans les exemples d'emploi"
           ],
-          "explanation": "Elle indique la langue et le mot d'origine. Selon le dictionnaire, elle peut aussi être placée au début de l'article."
+          "explanation": "Elle indique la langue et le mot d'origine. Sa place change selon le dictionnaire : juste après le mot, ou après les définitions."
         }
       ]
     }

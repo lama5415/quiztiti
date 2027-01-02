@@ -112,7 +112,7 @@
           "question": "Que se passe-t-il en 1054 entre les chrétiens ?",
           "answer": "Ils se séparent en catholiques et orthodoxes",
           "wrong": [
-            "Ils partent ensemble délivrer Jérusalem",
+            "Ils partent ensemble conquérir Jérusalem",
             "Ils élisent un seul pape pour toujours",
             "Ils se séparent en catholiques et protestants"
           ],
@@ -127,7 +127,7 @@
             "Conquérir l'Angleterre",
             "Détruire Rome"
           ],
-          "explanation": "Le pape Urbain II lance l'appel. Les croisés prennent la ville en 1099."
+          "explanation": "Le pape Urbain II lance l'appel. Les croisés prennent la ville en 1099 et massacrent une grande partie de ses habitants, musulmans et juifs."
         },
         {
           "type": "classic",
@@ -317,7 +317,7 @@
             "De traduire les livres automatiquement",
             "De conserver les livres sous l'eau"
           ],
-          "explanation": "Vers 1450. Auparavant, les moines copiaient les livres à la main."
+          "explanation": "Vers 1450. Auparavant, des copistes, souvent des moines, recopiaient les livres à la main."
         },
         {
           "type": "classic",
@@ -434,7 +434,7 @@
             "Les États-Unis",
             "Le Brésil"
           ],
-          "explanation": "Elle vient de dépasser la Chine. Chacun des deux compte plus de 1,4 milliard d'habitants."
+          "explanation": "Elle a dépassé la Chine, qui compte environ 1,4 milliard d'habitants et en perd chaque année."
         },
         {
           "type": "classic",

@@ -8,7 +8,8 @@
       "cards": [
         {
           "type": "classic",
-          "question": "Qu'est-ce qu'un nombre relatif ? Donne deux exemples de la vie courante.",
+          "question": "Qu'est-ce qu'un nombre relatif ?",
+          "was": "Qu'est-ce qu'un nombre relatif ? Donne deux exemples de la vie courante.",
           "answer": "Un nombre avec un signe + ou −",
           "wrong": [
             "Un nombre avec une virgule",
@@ -70,6 +71,18 @@
             "7 et 5,4"
           ],
           "explanation": "Un nombre et son opposé ont une somme égale à zéro."
+        },
+        {
+          "type": "classic",
+          "question": "Quelle est la valeur absolue de −7 ?",
+          "since": 25,
+          "answer": "7",
+          "wrong": [
+            "−7",
+            "0",
+            "1/7"
+          ],
+          "explanation": "C'est la distance entre le nombre et zéro. Celle de 7 vaut 7 aussi : deux nombres opposés ont la même valeur absolue."
         },
         {
           "type": "classic",
@@ -139,6 +152,18 @@
         },
         {
           "type": "classic",
+          "question": "Calcule : 3/8 + 1/6",
+          "since": 25,
+          "answer": "13/24",
+          "wrong": [
+            "4/14",
+            "4/24",
+            "3/48"
+          ],
+          "explanation": "3/8 = 9/24 et 1/6 = 4/24, donc 9/24 + 4/24 = 13/24. Ici, 24 est à la fois un multiple de 8 et de 6."
+        },
+        {
+          "type": "classic",
           "question": "Comment savoir si une fraction est plus grande ou plus petite que 1 ?",
           "answer": "On compare le numérateur et le dénominateur",
           "wrong": [
@@ -158,6 +183,144 @@
             "1,33, car 3/4 = 4 ÷ 3"
           ],
           "explanation": "Une fraction est un quotient : le numérateur divisé par le dénominateur."
+        }
+      ]
+    },
+    {
+      "name": "Maths 5e · Calcul littéral et équations",
+      "description": "Carrés et cubes, expressions avec des lettres, développer, factoriser et premières équations.",
+      "cards": [
+        {
+          "type": "classic",
+          "question": "Que signifient 5² et 2³ ?",
+          "answer": "5 × 5 et 2 × 2 × 2",
+          "wrong": [
+            "5 × 2 et 2 × 3",
+            "5 + 5 et 2 + 2 + 2",
+            "2 × 2 × 2 × 2 × 2 et 3 × 3"
+          ],
+          "explanation": "On lit « 5 au carré », qui vaut 25, et « 2 au cube », qui vaut 8."
+        },
+        {
+          "type": "classic",
+          "question": "Quel nombre positif a pour carré 144 ?",
+          "answer": "12",
+          "wrong": [
+            "72",
+            "13",
+            "14"
+          ],
+          "explanation": "12 × 12 = 144. Les carrés des nombres de 0 à 12 sont à connaître par cœur."
+        },
+        {
+          "type": "classic",
+          "question": "Calcule : 3 × 5² − 7",
+          "answer": "68",
+          "wrong": [
+            "218",
+            "23",
+            "54"
+          ],
+          "explanation": "Le carré d'abord : 3 × 25 − 7 = 75 − 7 = 68."
+        },
+        {
+          "type": "classic",
+          "question": "Comment écrit-on le double, le triple et le carré d'un nombre n ?",
+          "answer": "2n ; 3n ; n²",
+          "wrong": [
+            "n² ; n³ ; 2n",
+            "n + 2 ; n + 3 ; n²",
+            "2n ; 3n ; 4n"
+          ],
+          "explanation": "2n veut dire 2 × n : entre un nombre et une lettre, on n'écrit pas le signe ×."
+        },
+        {
+          "type": "classic",
+          "question": "Calcule 4x + 3 pour x = 5.",
+          "answer": "23",
+          "wrong": [
+            "48",
+            "32",
+            "12"
+          ],
+          "explanation": "4 × 5 + 3 = 20 + 3 = 23."
+        },
+        {
+          "type": "classic",
+          "question": "Développe : 5(x + 4)",
+          "answer": "5x + 20",
+          "wrong": [
+            "5x + 4",
+            "x + 20",
+            "5x + 9"
+          ],
+          "explanation": "On multiplie chaque terme de la parenthèse : 5 × x et 5 × 4."
+        },
+        {
+          "type": "classic",
+          "question": "Factorise : 7x + 21",
+          "answer": "7(x + 3)",
+          "wrong": [
+            "7(x + 21)",
+            "28x",
+            "7(x + 14)"
+          ],
+          "explanation": "21 = 7 × 3, donc 7x + 21, c'est 7 × x + 7 × 3. On met le 7 devant."
+        },
+        {
+          "type": "classic",
+          "question": "Réduis : 7x + x",
+          "answer": "8x",
+          "wrong": [
+            "7x²",
+            "8x²",
+            "14x"
+          ],
+          "explanation": "x tout seul, c'est 1x : 7x + 1x = 8x."
+        },
+        {
+          "type": "classic",
+          "question": "Résous : x + 8 = 15",
+          "answer": "x = 7",
+          "wrong": [
+            "x = 23",
+            "x = 120",
+            "x = 8"
+          ],
+          "explanation": "On cherche le nombre qui, plus 8, donne 15. On fait l'opération inverse : 15 − 8 = 7."
+        },
+        {
+          "type": "classic",
+          "question": "Résous : 6x = 30",
+          "answer": "x = 5",
+          "wrong": [
+            "x = 24",
+            "x = 36",
+            "x = 180"
+          ],
+          "explanation": "On cherche le nombre qui, multiplié par 6, donne 30 : c'est 30 ÷ 6 = 5."
+        },
+        {
+          "type": "classic",
+          "question": "Trois cahiers identiques coûtent 12 € en tout. Quelle équation permet de trouver le prix x d'un cahier ?",
+          "answer": "3x = 12",
+          "wrong": [
+            "x + 3 = 12",
+            "x = 3 × 12",
+            "12x = 3"
+          ],
+          "explanation": "Trois cahiers à x € chacun coûtent 3 × x. Donc 3x = 12, et x = 4 : un cahier coûte 4 €."
+        },
+        {
+          "type": "classic",
+          "question": "Comment prouver qu'une affirmation de maths est fausse ?",
+          "answer": "En trouvant un seul contre-exemple",
+          "wrong": [
+            "En trouvant plusieurs exemples qui marchent",
+            "En essayant tous les nombres un par un",
+            "En demandant l'avis de la majorité"
+          ],
+          "explanation": "Un contre-exemple est un cas où l'affirmation ne marche pas. Un seul suffit."
         }
       ]
     },
@@ -405,17 +568,18 @@
         {
           "type": "classic",
           "question": "Quelle propriété des diagonales est vraie pour tous les parallélogrammes ?",
-          "answer": "Ses diagonales se coupent en leur milieu",
+          "answer": "Elles se coupent en leur milieu",
           "wrong": [
-            "Ses diagonales ont la même longueur",
-            "Ses diagonales sont perpendiculaires",
-            "Ses diagonales sont parallèles"
+            "Elles ont la même longueur",
+            "Elles sont perpendiculaires",
+            "Elles sont parallèles"
           ],
-          "explanation": "Ses côtés opposés sont aussi égaux et parallèles, ses angles opposés sont égaux, et le point de rencontre des diagonales est son centre de symétrie."
+          "explanation": "Les côtés opposés sont aussi égaux et parallèles, les angles opposés sont égaux, et le point de rencontre des diagonales est le centre de symétrie."
         },
         {
           "type": "classic",
-          "question": "Quels parallélogrammes particuliers connais-tu, et qu'ont-ils en plus ?",
+          "question": "Quels sont les trois parallélogrammes particuliers ?",
+          "was": "Quels parallélogrammes particuliers connais-tu, et qu'ont-ils en plus ?",
           "answer": "Le rectangle, le losange et le carré",
           "wrong": [
             "Le rectangle, le trapèze et le carré",
@@ -456,6 +620,66 @@
             "La perpendiculaire à un côté passant par le sommet opposé ; il y en a une"
           ],
           "explanation": "Il y a une hauteur par sommet. La perpendiculaire passant par le milieu d'un côté est une médiatrice."
+        },
+        {
+          "type": "classic",
+          "question": "Où se coupent les trois hauteurs d'un triangle ?",
+          "since": 25,
+          "answer": "En un même point, l'orthocentre",
+          "wrong": [
+            "En un même point, le centre de gravité",
+            "Au milieu du plus grand côté",
+            "Nulle part, elles sont parallèles"
+          ],
+          "explanation": "On dit qu'elles sont concourantes : elles passent toutes les trois par le même point."
+        },
+        {
+          "type": "classic",
+          "question": "Qu'est-ce qu'une médiane dans un triangle ?",
+          "since": 25,
+          "answer": "La droite qui relie un sommet au milieu du côté opposé",
+          "wrong": [
+            "La perpendiculaire à un côté passant par son milieu",
+            "La perpendiculaire à un côté passant par le sommet opposé",
+            "La droite qui coupe un angle en deux angles égaux"
+          ],
+          "explanation": "Un triangle a trois médianes. Elles se coupent en un même point, le centre de gravité."
+        },
+        {
+          "type": "classic",
+          "question": "Une médiane coupe un triangle en deux morceaux. Que dire de leurs aires ?",
+          "since": 25,
+          "answer": "Elles sont égales",
+          "wrong": [
+            "L'une est le double de l'autre",
+            "Elles sont égales seulement si le triangle est isocèle",
+            "Cela dépend de la médiane choisie"
+          ],
+          "explanation": "Les deux morceaux ont une base de même longueur et la même hauteur, donc la même aire."
+        },
+        {
+          "type": "classic",
+          "question": "Où est le centre du cercle qui passe par les trois sommets d'un triangle ?",
+          "since": 25,
+          "answer": "Au point où se coupent les médiatrices",
+          "wrong": [
+            "Au point où se coupent les médianes",
+            "Au point où se coupent les hauteurs",
+            "Toujours au milieu du plus long côté"
+          ],
+          "explanation": "Ce cercle s'appelle le cercle circonscrit au triangle."
+        },
+        {
+          "type": "classic",
+          "question": "Où est le centre du cercle circonscrit à un triangle rectangle ?",
+          "since": 25,
+          "answer": "Au milieu de l'hypoténuse",
+          "wrong": [
+            "Au sommet de l'angle droit",
+            "En dehors du triangle",
+            "Au milieu du plus petit côté"
+          ],
+          "explanation": "L'hypoténuse est le plus long côté, en face de l'angle droit. C'est un diamètre du cercle."
         },
         {
           "type": "classic",

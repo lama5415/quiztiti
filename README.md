@@ -76,7 +76,8 @@ Corrigez la fiche dans [`exemples/`](exemples/) et publiez : pas besoin de chang
 
 - **Pour corriger la question elle-même**, gardez l'ancienne dans `was` : `"question": "Nouvelle question ?", "was": "Ancienne question ?"` (ou une liste, s'il y en a eu plusieurs). Sans elle, l'appli ne reconnaît pas la fiche. Changez aussi la question dans [`explications/`](explications/), et cette fois le numéro de version.
 - **Une fiche modifiée par le joueur n'est jamais remplacée.** Pour le savoir, l'appli garde sur chaque fiche l'empreinte (`sig`) du contenu fourni par le site, et la compare au contenu actuel.
-- Une fiche ajoutée ou retirée dans un paquet existant ne change rien chez ceux qui l'ont déjà. Les paquets d'exemple hors parcours ne sont pas mis à jour non plus.
+- **Pour ajouter une fiche à un paquet existant**, donnez-lui le numéro de la version qui la publie : `"since": 25`. Ceux qui ont déjà le parcours la reçoivent une seule fois, à la fin du paquet : s'ils la suppriment, elle ne revient pas. Sans `since`, elle n'arrive que chez les nouveaux. Un nouveau chapitre s'ajoute dans [`js/parcours.js`](js/parcours.js) ; son paquet se télécharge quand on l'ouvre.
+- Une fiche retirée d'un paquet reste chez ceux qui l'ont déjà. Les paquets d'exemple hors parcours ne sont pas mis à jour non plus.
 
 ## Ajouter un thème
 

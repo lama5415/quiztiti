@@ -86,6 +86,7 @@ window.PATHS = {
         id: "maths", name: "Maths", examNote: "Sans calculatrice, avec un brouillon.",
         chapters: [
           { file: "maths-5e.json", deck: "Maths 5e · Nombres relatifs et calculs", name: "Nombres relatifs et calculs" },
+          { file: "maths-5e.json", deck: "Maths 5e · Calcul littéral et équations", name: "Calcul littéral et équations" },
           { file: "maths-5e.json", deck: "Maths 5e · Proportionnalité et pourcentages", name: "Proportionnalité" },
           { file: "maths-5e.json", deck: "Maths 5e · Géométrie", name: "Géométrie" },
           { file: "maths-5e.json", deck: "Maths 5e · Aires, volumes, stats et probas", name: "Aires, volumes, probas" }
