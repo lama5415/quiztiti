@@ -146,7 +146,7 @@
   }
 
   function plural(n, word) {
-    return n + " " + word + (n > 1 ? "s" : "");
+    return n.toLocaleString("fr-FR") + " " + word + (n > 1 ? "s" : ""); // 13 490 points
   }
 
   /* ---------------- Révision espacée (Leitner) ---------------- */
@@ -1368,11 +1368,38 @@
   function startTitiTac(deckId) {
     var deck = findDeck(deckId);
     if (!deck) return;
-    var pool = shuffle(titiTacCards(deck)).slice(0, TITITAC_MAX);
-    if (!pool.length) return;
+    beginTitiTac(shuffle(titiTacCards(deck)).slice(0, TITITAC_MAX).map(function (c) { return { card: c, deckId: deckId }; }), deckId);
+  }
+
+  /* Le Titi-tac du jour : dix questions au plus, tirées des fiches vues en séance aujourd'hui.
+     Le nombre de questions ne grandit pas avec le travail fait, sinon les records ne se
+     compareraient pas. */
+  var TODAY_TAC_MIN = 4, TODAY_TAC_MAX = 10;
+
+  function todayCards() {
+    var ids = progress.seen.date === todayStr() ? progress.seen.cards : [];
+    return flatten(decks.map(function (d) {
+      return d.cards.filter(function (c) { return ids.indexOf(c.id) !== -1 && titiTacWrong(d, c).length; })
+        .map(function (c) { return { card: c, deckId: d.id }; });
+    }));
+  }
+
+  function startTodayTac() {
+    beginTitiTac(shuffle(todayCards()).slice(0, TODAY_TAC_MAX), null);
+  }
+
+  function todayTacHtml() {
+    return todayCards().length < TODAY_TAC_MIN ? '' : '<button class="big-btn soft" onclick="App.startTodayTac()">Titi-tac du jour<small>' +
+      (progress.tacBest ? "Ton record : " + plural(progress.tacBest, "point") : "Contre la montre, sur tes fiches du jour") + '</small></button>';
+  }
+
+  // deckId : le paquet où revenir, ou null pour le Titi-tac du jour.
+  function beginTitiTac(items, deckId) {
+    if (!items.length) return;
     // Pur entraînement, comme le quiz : les boîtes Leitner ne bougent pas.
     session = {
-      mode: "titi-tac", deckId: deckId, cards: pool, index: 0,
+      mode: "titi-tac", deckId: deckId, index: 0,
+      cards: items.map(function (it) { return it.card; }), from: items.map(function (it) { return it.deckId; }),
       points: 0, streak: 0, bestStreak: 0, score: 0, missed: []
     };
     openTitiTacQuestion();
@@ -1382,7 +1409,7 @@
     var s = session;
     if (s.index >= s.cards.length) { renderTitiTacSummary(); return; }
     var card = s.cards[s.index];
-    var round = titiTacRound(findDeck(s.deckId), card);
+    var round = titiTacRound(findDeck(s.from[s.index]), card);
     s.choices = round.choices;
     s.limit = round.limit;
     s.answered = false;
@@ -1475,7 +1502,7 @@
 
     var html =
       '<div class="row spread">' +
-      '<button class="btn ghost small" onclick="App.openDeck(\'' + s.deckId + '\')">✕ Quitter</button>' +
+      '<button class="btn ghost small" onclick="App.' + (s.deckId ? "openDeck(\'" + s.deckId + "\')" : "goHome()") + '">✕ Quitter</button>' +
       '<span class="counter">Question ' + (s.index + 1) + ' / ' + s.cards.length + ' — ' + plural(s.points, "point") + '</span></div>';
     if (!s.answered) html += titiTacClockHtml();
     html += '<div class="card mt"><div class="quiz-question">' + escFr(titiTacQuestion(card)) + '</div></div>';
@@ -1502,14 +1529,20 @@
     var s = session;
     var total = s.cards.length;
     var pct = Math.round((s.score / total) * 100);
+    var today = !s.deckId, old = progress.tacBest, record = today && s.points > old;
+    if (record) { progress.tacBest = s.points; saveProgress(); }
     var html =
       '<div class="card" style="text-align:center">' +
-      '<h1>' + (pct === 100 ? "🏆" : pct >= 60 ? "👏" : "💪") + ' Partie terminée !</h1>' +
+      '<h1>' + (pct === 100 || record && old ? "🏆" : pct >= 60 ? "👏" : "💪") + (record && old ? " Nouveau record !" : " Partie terminée !") + '</h1>' +
       '<div class="score-big">' + plural(s.points, "point") + '</div>' +
       '<p class="subtitle">' + s.score + ' / ' + total + ' bonnes réponses — 🔥 meilleure série : ' + s.bestStreak + '</p>' +
+      (today ? '<p>' + (record ? old ? "L'ancien était à " + plural(old, "point") + ". Titi vérifie le chrono, il n'y croit pas."
+        : "C'est ton premier record. À toi de le battre." : s.points && s.points === old ? "Pile ton record. Titi demande à voir la vidéo."
+        : old ? "Ton record tient toujours : " + plural(old, "point") + "." : "Pas encore de record. Mais maintenant, tu connais les réponses.") + '</p>' : '') +
       '<div class="study-actions">' +
-      '<button class="btn primary" onclick="App.startTitiTac(\'' + s.deckId + '\')">🔁 Rejouer</button>' +
-      '<button class="btn ghost" onclick="App.openDeck(\'' + s.deckId + '\')">Retour au paquet</button>' +
+      '<button class="btn primary" onclick="App.' + (today ? "startTodayTac()" : "startTitiTac(\'" + s.deckId + "\')") + '">🔁 Rejouer</button>' +
+      (today ? '<button class="btn ghost" onclick="App.goHome()">Retour à l\'accueil</button>'
+        : '<button class="btn ghost" onclick="App.openDeck(\'' + s.deckId + '\')">Retour au paquet</button>') +
       '</div></div>';
     if (s.missed.length) {
       html += '<div class="card mt"><h2>À retravailler</h2>';
@@ -2300,6 +2333,8 @@
       letters: {}, // lettres ouvertes, par "parcours:paquet" : la date (voir lettres.js)
       custom: {}, // parcours créés dans l'appli, par identifiant (voir buildPath)
       bananas: 0, // tournées finies et missions réussies
+      seen: { date: "", cards: [] }, // fiches vues en séance ce jour-là, pour le Titi-tac du jour
+      tacBest: 0, // record du Titi-tac du jour, en points
       ais: [] // IA allumées pour ce profil (voir AIS)
     };
   }
@@ -2346,6 +2381,8 @@
       Object.keys(raw[map] || {}).forEach(function (k) { if (isDay(raw[map][k])) p[map][k] = raw[map][k]; });
     });
     p.bananas = Math.max(Math.round(Number(raw.bananas)) || 0, 0);
+    if (raw.seen && isDay(raw.seen.date) && Array.isArray(raw.seen.cards)) p.seen = { date: raw.seen.date, cards: raw.seen.cards.map(String) };
+    p.tacBest = Math.max(Math.round(Number(raw.tacBest)) || 0, 0);
     // La première version ne gardait qu'une IA, dans « ai ».
     var ais = Array.isArray(raw.ais) ? raw.ais : [raw.ai];
     p.ais = Object.keys(AIS).filter(function (id) { return ais.indexOf(id) !== -1; });
@@ -2741,7 +2778,72 @@
     return list.reduce(function (best, x) { return score(x) < score(best) ? x : best; });
   }
 
+  // Une fiche jamais vue, ou arrivée à sa date : y répondre compte pour la suite.
+  function isOpenCard(card) {
+    return !isSeen(card) || card.srs.due <= todayStr();
+  }
+
+  function hasWork(items) {
+    return items.some(function (it) { return isOpenCard(it.card); });
+  }
+
+  // Combien de fiches utiles aujourd'hui. Un chapitre dont le paquet n'est pas encore là
+  // est tout entier à découvrir.
+  function chapterWork(chapter) {
+    var deck = chapterDeck(chapter);
+    return deck ? deckItems(deck).filter(function (it) { return isOpenCard(it.card); }).length : DAILY_GOAL;
+  }
+
+  function subjectWork(subject) {
+    return Math.max.apply(null, [0].concat(activeChapters(subject).map(chapterWork)));
+  }
+
+  // D'abord ce qui peut nourrir une séance, puis ce qui a encore un peu à donner, sinon tout.
+  function usefulFirst(list, work) {
+    var rich = list.filter(function (x) { return work(x) >= THEME_NEW; });
+    var some = rich.length ? rich : list.filter(work);
+    return some.length ? some : list;
+  }
+
+  // Pour qui veut continuer une fois la journée validée : { label, note, call }, ou null
+  // s'il n'y a plus rien à découvrir ni à revoir aujourd'hui.
+  function moreToDo() {
+    var path = currentPath(), five = { label: "Encore cinq questions", call: "startDaily(5)" };
+    if (!path) return hasWork(flatten(dailySubjects())) ? five : null;
+    // La lettre d'abord : tant qu'elle est fermée, son chapitre ne donne aucune fiche.
+    var mail = unreadLetter();
+    if (mail) return { label: "Ouvrir la lettre", note: mail.letter.envelope, call: "openLetter(" + mail.n + ")" };
+    if (!path.subjects.some(subjectWork)) return null;
+    var step = advisedStep(), chapter = step.chapter;
+    if (path.ordered && !chapter) return five; // tout est découvert : il reste des révisions
+    if (chapter && !subjectWork(findSubject(step.id))) {
+      if (stepsLeft().indexOf(MIX) === -1) return five;
+      step = { id: MIX };
+      chapter = null;
+    }
+    var n = path.ordered ? 0 : stepsLeft().length;
+    return {
+      label: "Continuer : " + (path.ordered ? chapter.name : chapter ? stepName(step.id) : "en vrac"),
+      note: path.ordered ? "Dix questions" : n > 1 ? "Encore " + n + " étapes avant la banane" : "Dernière étape avant la banane",
+      call: "startStep('" + step.id + "'" + (chapter ? "," + findSubject(step.id).chapters.indexOf(chapter) : "") + ")"
+    };
+  }
+
+  // Plus rien d'utile aujourd'hui : on le dit, au lieu de faire tourner les mêmes fiches.
+  function restLine() {
+    var next = flatten(dailySubjects()).map(function (it) { return it.card.srs.due; }).sort()[0];
+    return "Plus rien de neuf pour aujourd'hui." + (next ? " Les prochaines fiches reviennent " + humanDelay(todayStr(), next) + "." : "");
+  }
+
+  // Les boutons de la suite, à la fin d'une séance et sur l'accueil.
+  function moreHtml() {
+    var more = moreToDo();
+    return (more ? '<button class="big-btn soft" onclick="App.' + more.call + '">' + escFr(more.label) + (more.note ? '<small>' + escFr(more.note) + '</small>' : '') + '</button>'
+      : '<p class="lamp-note">' + escFr(restLine()) + '</p>') + todayTacHtml();
+  }
+
   // Ce que la mascotte conseille : la matière la moins vue, puis le chapitre entamé le moins su.
+  // Ce qui n'a plus rien d'utile aujourd'hui passe après le reste.
   function advisedStep() {
     if (currentPath().ordered) {
       var at = currentStage();
@@ -2750,8 +2852,9 @@
     var left = stepsLeft();
     var subjects = currentPath().subjects.filter(function (s) { return left.indexOf(s.id) !== -1; });
     if (!subjects.length) return { id: MIX };
+    subjects = usefulFirst(subjects, subjectWork);
     var subject = lowest(subjects, function (s) { var st = subjectStats(s); return st.total ? seenCount(st) / st.total : 0; });
-    var open = openChapters(subject);
+    var open = usefulFirst(openChapters(subject), chapterWork);
     var begun = open.filter(function (c) { return seenCount(deckStats([chapterDeck(c)])) > 0; });
     var chapter = lowest(begun.length ? begun : open, function (c) { var st = deckStats([chapterDeck(c)]); return st.total ? st.known / st.total : 0; });
     return { id: subject.id, chapter: chapter };
@@ -3185,9 +3288,9 @@
     }
     html += '</div>' + (aside
       ? '<button class="big-btn" onclick="App.openChoice()">Dix questions : ' + esc(path.name) + '</button>' +
-        (done ? '' : '<p class="lamp-note">' + waitingLine() + '</p>')
+        (done ? todayTacHtml() : '<p class="lamp-note">' + waitingLine() + '</p>')
       : done
-      ? '<button class="big-btn soft" onclick="App.startDaily(5)">Encore cinq questions</button>' +
+      ? moreHtml() +
         (path ? '<button class="link-btn" onclick="App.openChoice()">Choisir un chapitre</button>' : '')
       : '<button class="big-btn" onclick="App.' + (path ? "openChoice" : "startDaily") + '()">' + actHtml() + '</button>') +
       '</div></section>';
@@ -3480,9 +3583,8 @@
   }
 
   function beginSession(items, step) {
-    var today = todayStr();
     if (!items.length) { toast("Aucune fiche à réviser. Ajoute un paquet ou un chapitre."); return; }
-    items.forEach(function (it) { it.counts = !isSeen(it.card) || it.card.srs.due <= today; });
+    items.forEach(function (it) { it.counts = isOpenCard(it.card); });
     var at = currentPath() && currentPath().ordered ? currentStage() : null;
     session = {
       mode: "daily", step: step, stage: at, items: items, index: 0, planned: items.length,
@@ -3654,6 +3756,8 @@
       if (good) s.score++;
       else { s.missed++; s.items.push({ card: card, deckId: item.deckId, retry: true, typed: s.typed }); }
       save();
+      if (progress.seen.date !== todayStr()) progress.seen = { date: todayStr(), cards: [] };
+      if (progress.seen.cards.indexOf(card.id) === -1) progress.seen.cards.push(card.id);
       s.won = countAnswer() || s.won;
       // Validée dès la dernière question prévue, avant les fiches à retenter.
       if (s.step && s.index === s.planned - 1) finishStep(s.step);
@@ -3675,9 +3779,11 @@
     var n = streak(), won = s.won, lit = progress.days[todayStr()] === "done", words = currentTheme().words;
     var aside = path && !lights();
     var left = path && !path.ordered && s.step && s.step.kind !== "bonus" ? stepsLeft() : [];
+    var hasCounted = s.items.some(function (it) { return it.counts; });
     var say = s.score + (s.score > 1 ? " bonnes réponses" : " bonne réponse") + " sur " + s.planned + "." +
       (s.learned ? " " + plural(s.learned, "fiche") + " de plus que tu sais vraiment." : "") +
-      (s.missed ? (s.missed > 1 ? " Les ratées reviennent demain." : " La ratée revient demain.") : "");
+      (s.missed ? (s.missed > 1 ? " Les ratées reviennent demain." : " La ratée revient demain.") : "") +
+      (hasCounted ? "" : " C'était de l'entraînement : ces fiches étaient déjà à jour, elles avanceront quand elles reviendront.");
     var tourLine = s.tourDone ? "Tournée finie : une banane pour Titi !"
       : left.length ? stepName(s.step.id) + ", c'est fait. Il reste : " + left.map(stepName).join(", ") + "."
       : s.stage ? stageLine(s.stage)
@@ -3696,7 +3802,7 @@
       growthHtml() +
       (tourLine ? '<p class="tour-line">' + (s.tourDone ? bananaSvg() : "") + '<span>' + esc(tourLine) + '</span></p>' : '') +
       (lampLine ? '<p>' + lampLine + '</p>' : '') +
-      (mail ? '<div class="hats-panel"><strong>Une lettre est arrivée</strong><p>' + escFr(mail.letter.envelope) + '</p><div class="row"><button class="btn" onclick="App.openLetter(' + mail.n + ')">Ouvrir</button></div></div>' : '') +
+      (mail && !lit ? '<div class="hats-panel"><strong>Une lettre est arrivée</strong><p>' + escFr(mail.letter.envelope) + '</p><div class="row"><button class="btn" onclick="App.openLetter(' + mail.n + ')">Ouvrir</button></div></div>' : '') +
       (mission ? '<div class="hats-panel"><strong>Mission : ' + esc(mission.mission.name) + '</strong><div class="row"><button class="btn" onclick="App.openMission(\'' + mission.id + '\')">Voir la mission</button></div></div>' : '') +
       '<div class="hats-panel"><strong>' + esc(hatLine) + '</strong>' + hatsHtml(3) + '</div>' +
       (remindersSupported() && !remindersOn() && Notification.permission !== "denied"
@@ -3705,7 +3811,7 @@
         }).join("") + '</div></div>'
         : '') +
       (lit ? '<button class="big-btn" onclick="App.goHome()">Fini pour aujourd\'hui</button>' +
-        '<button class="link-btn" onclick="App.startDaily(5)">Encore cinq questions</button>' + otherPathsHtml()
+        moreHtml() + otherPathsHtml()
         : '<button class="big-btn" onclick="App.lightUp()">' + actHtml() + '</button>' +
         '<button class="link-btn" onclick="App.goHome()">Plus tard</button>') + '</div></section>';
     window.scrollTo(0, 0);
@@ -4811,6 +4917,7 @@
     showDailyHint: showDailyHint,
     showDailyChoices: showDailyChoices,
     submitDaily: submitDaily,
+    startTodayTac: startTodayTac,
     nextDaily: nextDaily,
     openExam: renderExamIntro,
     startExam: startExam,
