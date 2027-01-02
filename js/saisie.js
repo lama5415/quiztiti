@@ -15,11 +15,11 @@
 
   // Ce qui peut manquer au début sans rien changer : « Le Nil », « En Afrique », « Environ 3 % ».
   var OPENING = /^(?:(?:le|la|les|un|une|des|du|de la|au|aux|à|en|dans|par|avec|entre|environ) |(?:l|d|de l) ?['’] ?)(?=.)/;
-  var SIGNS = { "²": "2", "³": "3", "₂": "2", "₃": "3", "₄": "4", "⁺": "+", "−": "-", "–": "-", "×": "x", "*": "x", "÷": "/", "œ": "oe", "æ": "ae" };
+  var SIGNS = { "²": "2", "³": "3", "₂": "2", "₃": "3", "₄": "4", "⁺": "+", "−": "-", "–": "-", "×": "x", "*": "x", "÷": "/", "œ": "oe", "æ": "ae", "đ": "d" };
 
   // Deux réponses qui veulent dire la même chose donnent le même texte.
   function simplify(text) {
-    var s = String(text || "").toLowerCase().replace(/[²³₂₃₄⁺−–×*÷œæ]/g, function (c) { return SIGNS[c]; })
+    var s = String(text || "").toLowerCase().replace(/[²³₂₃₄⁺−–×*÷œæđ]/g, function (c) { return SIGNS[c]; })
       .replace(/[\u00a0\u202f]/g, " ").replace(/[«»"“”!?…]/g, " ").replace(/\s+/g, " ").trim();
     for (var before = ""; before !== s;) { before = s; s = s.replace(OPENING, "").trim(); }
     s = s.normalize("NFD").replace(/[\u0300-\u036f]/g, "");

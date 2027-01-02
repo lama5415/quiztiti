@@ -1,5 +1,5 @@
 /* QuizTiti — fiches question/réponse, quiz (QCM) et énigmes à indices progressifs,
-   avec une séance du jour, une série à ne pas casser et des parcours (6e, 5e, 4e, brevet, informatique, philosophie, biais cognitifs, tennis, foot, vin).
+   avec une séance du jour, une série à ne pas casser et des parcours (6e, 5e, 4e, brevet, informatique, philosophie, biais cognitifs, vietnamien, tennis, foot, vin).
    Application 100 % statique : les données vivent dans le localStorage. */
 
 (function () {
@@ -439,14 +439,39 @@
     });
   }
 
+  /* Écouter une réponse : say, sur une fiche, dit quoi lire et dans quelle langue. C'est la voix de
+     l'appareil qui parle ; s'il n'en a pas pour cette langue, le bouton n'apparaît pas. */
+  function voiceFor(lang) {
+    return (window.speechSynthesis ? speechSynthesis.getVoices() : []).filter(function (v) {
+      return v.lang.toLowerCase().split(/[-_]/)[0] === lang;
+    })[0];
+  }
+  voiceFor(""); // la liste des voix se charge en arrière-plan, à la première demande
+
+  function listenHtml(card) {
+    if (!card.say || !voiceFor(card.say.lang)) return "";
+    return '<button class="btn small listen" data-lang="' + esc(card.say.lang) + '" data-text="' + esc(card.say.text) + '" onclick="App.listen(this)">🔊 Écouter<span class="sr-only"> la prononciation</span></button>';
+  }
+
+  function listen(button) {
+    var voice = voiceFor(button.getAttribute("data-lang"));
+    if (!voice) return;
+    var speech = new SpeechSynthesisUtterance(button.getAttribute("data-text"));
+    speech.voice = voice;
+    speech.lang = voice.lang;
+    speech.rate = 0.8; // un peu lent : on apprend
+    speechSynthesis.cancel();
+    speechSynthesis.speak(speech);
+  }
+
   // Sous une correction. picked : la réponse choisie, ou null si l'élève ne savait pas.
   function helpHtml(card, picked) {
     var d = details.hasOwnProperty(card.question) ? details[card.question] : null;
-    if (!d) return aiHtml(card, picked);
+    if (!d) return listenHtml(card) + aiHtml(card, picked);
     var part = function (title, text) {
       return text ? '<h3>' + title + '</h3><p>' + escFr(text) + '</p>' : "";
     };
-    return '<details class="more"><summary>Explique-moi mieux</summary><div class="more-body">' +
+    return listenHtml(card) + '<details class="more"><summary>Explique-moi mieux</summary><div class="more-body">' +
       part("Comprendre", d.comprendre) + part("Par exemple", d.exemple) + part("Pour retenir", d.retenir) + part("Le piège", d.piege) +
       '<small class="ai-note">Écrit avec une IA : une erreur est possible. Un doute ? Vérifie.</small>' +
       aiHtml(card, picked) + '</div></details>';
@@ -649,6 +674,7 @@
           if (typeof c.explanation === "string" && c.explanation.trim()) card.explanation = c.explanation.trim();
           // Autres façons d'écrire la réponse : la fiche peut se taper (voir saisie.js).
           if (Array.isArray(c.accept)) card.accept = c.accept.map(function (a) { return String(a).trim(); }).filter(Boolean);
+          if (c.say && typeof c.say.lang === "string" && typeof c.say.text === "string") card.say = { lang: c.say.lang, text: c.say.text }; // voir listenHtml
           if (typeof c.sig === "string") card.sig = c.sig; // voir cardSig
           // Conserve la progression Leitner si le fichier importé en contient.
           if (c.srs && typeof c.srs === "object" &&
@@ -1001,6 +1027,7 @@
     if (cardId) {
       var card = findCard(deck, cardId);
       if (card.accept && card.answer !== data.answer) delete card.accept; // ces variantes étaient celles de l'ancienne réponse
+      if (card.say && (card.answer !== data.answer || card.question !== data.question)) delete card.say; // la voix lirait l'ancien texte
       Object.assign(card, data);
       toast("Fiche modifiée.");
     } else {
@@ -2845,7 +2872,7 @@
 
   // Remplace le contenu d'une fiche sans toucher à sa progression.
   function copyCard(old, card) {
-    ["question", "answer", "accept", "wrong", "hint", "explanation", "sig"].forEach(function (k) {
+    ["question", "answer", "accept", "wrong", "hint", "explanation", "say", "sig"].forEach(function (k) {
       if (card[k] === undefined) delete old[k]; else old[k] = card[k];
     });
   }
@@ -2861,6 +2888,7 @@
   function cardSig(card) {
     var parts = [card.question, card.answer, card.wrong || [], card.hint || "", card.explanation || ""];
     if (card.accept) parts.push(card.accept); // seulement s'il y en a : les empreintes d'avant restent valables
+    if (card.say) parts.push(card.say);
     var text = JSON.stringify(parts), h = 5381;
     for (var i = 0; i < text.length; i++) h = (h * 33 ^ text.charCodeAt(i)) >>> 0;
     return h.toString(36);
@@ -3063,6 +3091,9 @@
     }
     if (progress.path === "biais") {
       lines.push(who === "titi" ? "Moi, des biais ? Aucun. J'ai vérifié tout seul, et je suis d'accord avec moi." : "Titi n'a aucun biais. Il a vérifié tout seul, et il est d'accord avec lui.", "Tu penses en avoir pour deux minutes. C'est l'erreur de planification. Compte-en cinq.");
+    }
+    if (progress.path === "vietnamien") {
+      lines.push(who === "titi" ? "J'ai voulu commander un phở. J'ai raté le ton : on m'a indiqué une rue." : "Titi a voulu commander un phở. Il a raté le ton : on lui a indiqué une rue.", "« Mười câu hỏi » : dix questions. Tu vois, ça commence à se lire tout seul.");
     }
     if (progress.path === "tennis") {
       lines.push(who === "titi" ? "Mon revers est à deux mains et une queue." : "Titi s'entraîne à l'amortie. Avec une banane, ça s'entend.", "Dix questions, premier service. Tu as droit à deux balles.");
@@ -4872,6 +4903,7 @@
     testReminder: testReminder,
     disableReminders: disableReminders,
     copyPrompt: copyPrompt,
+    listen: listen,
     toggleAi: toggleAi
   };
 
