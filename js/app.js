@@ -667,10 +667,10 @@
     session = null;
     view = "home";
     var html = '<div class="row spread">' +
-      '<div><h1>Mes paquets</h1><p class="subtitle">Créez des fiches, révisez-les, résolvez des énigmes.</p></div>' +
+      '<div><h1>Mes paquets</h1><p class="subtitle">Crée des fiches, révise-les, résous des énigmes.</p></div>' +
       '<div class="row">' +
-      '<button class="btn primary" onclick="App.newDeck()">➕ Nouveau paquet</button>' +
-      '<button class="btn kahoot-btn" onclick="App.showJoin()">🎮 Rejoindre un Kahoot</button>' +
+      '<button class="btn primary" onclick="App.newDeck()">+ Nouveau paquet</button>' +
+      '<button class="btn" onclick="App.showJoin()">🎮 Rejoindre un Kahoot</button>' +
       '<button class="btn" onclick="App.askImport()">📥 Importer</button>' +
       '<button class="btn" onclick="App.exportAll()">📤 Tout exporter</button>' +
       '</div></div>';
@@ -689,16 +689,16 @@
 
     if (!decks.length) {
       html += '<div class="empty"><div class="empty-mascot">' + window.drawMascot("titi", "sulky", progress.hat) + '</div>' +
-        '<p>Aucun paquet pour le moment.<br>Créez-en un ou importez un fichier JSON.</p></div>';
+        '<p>Aucun paquet pour le moment.<br>Crée-en un ou importe un fichier JSON.</p></div>';
     } else {
       html += '<div class="deck-grid">';
       decks.forEach(function (d) {
         var nClassic = cardsOfType(d, "classic").length;
         var nRiddle = cardsOfType(d, "riddle").length;
         var due = isLeitner(d) ? dueCount(d) : 0;
-        html += '<div class="deck-card" onclick="App.openDeck(\'' + d.id + '\')">' +
-          '<h3>' + esc(d.name) + '</h3>' +
-          '<p class="desc">' + esc(d.description) + '</p>' +
+        html += '<div class="deck-card">' +
+          '<h3><button onclick="App.openDeck(\'' + d.id + '\')">' + escFr(d.name) + '</button></h3>' +
+          '<p class="desc">' + escFr(d.description) + '</p>' +
           '<div class="row">' +
           (nClassic ? '<span class="badge classic">' + plural(nClassic, "fiche") + '</span>' : '') +
           (nRiddle ? '<span class="badge riddle">' + plural(nRiddle, "énigme") + '</span>' : '') +
@@ -716,15 +716,15 @@
 
     if (examples && examples.length) {
       html += '<h2 style="margin-top:40px">📚 Paquets d&#39;exemple</h2>' +
-        '<p class="subtitle">Cliquez pour les ajouter à votre collection, puis modifiez-les à votre guise.</p>' +
+        '<p class="subtitle">Touche un paquet pour l\'ajouter aux tiens, puis modifie-le comme tu veux.</p>' +
         '<div class="deck-grid">';
       examples.forEach(function (ex, i) {
-        html += '<div class="deck-card" onclick="App.importExample(' + i + ')">' +
-          '<h3>' + esc(ex.name) + '</h3>' +
-          '<p class="desc">' + esc(ex.description || "") + '</p>' +
+        html += '<div class="deck-card">' +
+          '<h3><button onclick="App.importExample(' + i + ')">' + escFr(ex.name) + '</button></h3>' +
+          '<p class="desc">' + escFr(ex.description || "") + '</p>' +
           '<div class="row">' +
           '<span class="badge riddle">' + esc(ex.badge || "exemple") + '</span>' +
-          '<span class="badge classic">➕ Ajouter</span>' +
+          '<span class="badge classic">+ Ajouter</span>' +
           '</div></div>';
       });
       html += '</div>';
@@ -761,7 +761,7 @@
       '<option value="none"' + (mode === "none" ? " selected" : "") + '>Révision libre (pas d\'espacement)</option>' +
       '<option value="leitner"' + (mode === "leitner" ? " selected" : "") + '>Révision espacée — méthode de Leitner</option>' +
       '</select>' +
-      '<p class="hint">En mode Leitner, une fiche réussie réapparaît de plus en plus tard (1, 2, 4, 8 puis 16 jours) ; une fiche ratée revient dès le lendemain. L\'accueil indique alors les fiches « à réviser ».</p>' +
+      '<p class="hint">En mode Leitner, une fiche réussie réapparaît de plus en plus tard (1, 2, 4, 8 puis 16 jours) ; une fiche ratée revient dès le lendemain. L\'onglet « Paquets » indique alors les fiches « à réviser ».</p>' +
       '<div class="row mt">' +
       '<button class="btn primary" onclick="App.saveDeck(' + (deck ? "'" + deck.id + "'" : "null") + ')">💾 Enregistrer</button>' +
       '<button class="btn ghost" onclick="' + (deck ? "App.openDeck('" + deck.id + "')" : "App.openDecks()") + '">Annuler</button>' +
@@ -773,7 +773,7 @@
     var name = document.getElementById("deck-name").value.trim();
     var desc = document.getElementById("deck-desc").value.trim();
     var mode = document.getElementById("deck-srs").value === "leitner" ? "leitner" : "none";
-    if (!name) { toast("Donnez un nom au paquet."); return; }
+    if (!name) { toast("Donne un nom au paquet."); return; }
     if (deckId) {
       var deck = findDeck(deckId);
       deck.name = name;
@@ -826,7 +826,7 @@
       '<button class="btn ghost small" onclick="App.openDecks()">← Mes paquets</button>' +
       '<div class="row spread mt">' +
       '<div><h1>' + esc(deck.name) + '</h1>' +
-      (deck.description ? '<p class="subtitle">' + esc(deck.description) + '</p>' : '') + '</div>' +
+      (deck.description ? '<p class="subtitle">' + escFr(deck.description) + '</p>' : '') + '</div>' +
       '<div class="row">' +
       '<button class="btn small" onclick="App.editDeck(\'' + deck.id + '\')">✏️ Modifier</button>' +
       '<button class="btn small" onclick="App.exportDeck(\'' + deck.id + '\')">📤 Exporter</button>' +
@@ -845,11 +845,11 @@
     }
     var nQuiz = quizCards(deck).length;
     var nKahoot = Math.min(kahootCards(deck).length, KAHOOT_MAX);
-    html += '<button class="btn primary" onclick="App.startQuiz(\'' + deck.id + '\')"' + (nQuiz ? "" : " disabled") + '>✅ Quiz (' + nQuiz + ')</button>' +
-      '<button class="btn primary" onclick="App.startRiddles(\'' + deck.id + '\')"' + (riddles.length ? "" : " disabled") + '>🕵️ Énigmes (' + riddles.length + ')</button>' +
-      '<button class="btn kahoot-btn" onclick="App.startKahoot(\'' + deck.id + '\')"' + (nKahoot ? "" : ' disabled title="Il faut au moins deux fiches"') + '>🎮 Kahoot (' + nKahoot + ')</button>' +
-      '<button class="btn kahoot-btn" onclick="App.hostKahoot(\'' + deck.id + '\')"' + (nKahoot ? "" : " disabled") + '>👥 Kahoot à plusieurs</button>' +
-      '<button class="btn success" onclick="App.newCard(\'' + deck.id + '\')">➕ Ajouter une fiche</button>' +
+    html += '<button class="btn" onclick="App.startQuiz(\'' + deck.id + '\')"' + (nQuiz ? "" : " disabled") + '>🎯 Quiz (' + nQuiz + ')</button>' +
+      '<button class="btn' + (classics.length ? '' : ' primary') + '" onclick="App.startRiddles(\'' + deck.id + '\')"' + (riddles.length ? "" : " disabled") + '>🕵️ Énigmes (' + riddles.length + ')</button>' +
+      '<button class="btn" onclick="App.startKahoot(\'' + deck.id + '\')"' + (nKahoot ? "" : ' disabled title="Il faut au moins deux fiches"') + '>🎮 Kahoot (' + nKahoot + ')</button>' +
+      '<button class="btn" onclick="App.hostKahoot(\'' + deck.id + '\')"' + (nKahoot ? "" : " disabled") + '>👥 Kahoot à plusieurs</button>' +
+      '<button class="btn" onclick="App.newCard(\'' + deck.id + '\')">+ Ajouter une fiche</button>' +
       '</div>';
 
     // Récapitulatif Leitner : répartition des fiches dans les boîtes.
@@ -869,7 +869,7 @@
     }
 
     if (!deck.cards.length) {
-      html += '<div class="empty"><div class="big">📝</div><p>Ce paquet est vide. Ajoutez votre première fiche !</p></div>';
+      html += '<div class="empty"><div class="big">📝</div><p>Ce paquet est vide. Ajoute ta première fiche !</p></div>';
     } else {
       html += '<div class="card-list">';
       deck.cards.forEach(function (c) {
@@ -883,10 +883,10 @@
         }
         html += '<div class="card-item">' +
           '<span class="badge ' + (c.type === "riddle" ? 'riddle">énigme' : 'classic">fiche') + '</span>' +
-          '<div class="content"><div class="q">' + esc(front) + '</div><div class="a">' + esc(back) + '</div></div>' +
+          '<div class="content"><div class="q">' + escFr(front) + '</div><div class="a">' + escFr(back) + '</div></div>' +
           '<div class="actions">' +
-          '<button class="btn small" onclick="App.editCard(\'' + deck.id + '\',\'' + c.id + '\')">✏️</button>' +
-          '<button class="btn small danger" onclick="App.deleteCard(\'' + deck.id + '\',\'' + c.id + '\')">🗑️</button>' +
+          '<button class="btn small" aria-label="Modifier la fiche" onclick="App.editCard(\'' + deck.id + '\',\'' + c.id + '\')">✏️</button>' +
+          '<button class="btn small danger" aria-label="Supprimer la fiche" onclick="App.deleteCard(\'' + deck.id + '\',\'' + c.id + '\')">🗑️</button>' +
           '</div></div>';
       });
       html += '</div>';
@@ -932,7 +932,7 @@
         '<label for="card-clues">Indices (un par ligne, du plus vague au plus évident)</label>' +
         '<textarea id="card-clues" rows="6" placeholder="Indice 1&#10;Indice 2&#10;Indice 3&#10;Indice 4&#10;Indice 5">' +
         esc(card && card.clues ? card.clues.join("\n") : "") + '</textarea>' +
-        '<p class="hint">Les indices seront révélés un par un. Cinq indices est un bon format, mais vous pouvez en mettre plus ou moins.</p>';
+        '<p class="hint">Les indices seront révélés un par un. Cinq indices est un bon format, mais tu peux en mettre plus ou moins.</p>';
     } else {
       el.innerHTML =
         '<label for="card-question">Question (recto)</label>' +
@@ -968,13 +968,13 @@
     if (type === "riddle") {
       var clues = document.getElementById("card-clues").value
         .split("\n").map(function (s) { return s.trim(); }).filter(Boolean);
-      if (!answer) { toast("Indiquez le mot à trouver."); return; }
-      if (!clues.length) { toast("Ajoutez au moins un indice."); return; }
+      if (!answer) { toast("Indique le mot à trouver."); return; }
+      if (!clues.length) { toast("Ajoute au moins un indice."); return; }
       data = { type: "riddle", answer: answer, clues: clues };
     } else {
       var question = document.getElementById("card-question").value.trim();
-      if (!question) { toast("Écrivez la question."); return; }
-      if (!answer) { toast("Écrivez la réponse."); return; }
+      if (!question) { toast("Écris la question."); return; }
+      if (!answer) { toast("Écris la réponse."); return; }
       // undefined = champ vide : il écrase l'ancienne valeur et disparaît à l'enregistrement.
       var wrong = cleanWrong(document.getElementById("card-wrong").value.split("\n"), answer);
       data = {
@@ -1065,9 +1065,9 @@
       '<span class="counter">Fiche ' + (s.index + 1) + ' / ' + s.cards.length + boxTag + '</span></div>' +
       '<div class="progress-track"><div class="progress-fill" style="width:' + pct + '%"></div></div>' +
       '<div class="study-card">' +
-      '<div class="question">' + esc(card.question) + '</div>' +
-      (s.revealed ? '<div class="answer">' + esc(card.answer) + '</div>' +
-        (card.explanation ? '<p class="explanation">' + esc(card.explanation) + '</p>' : '') + helpHtml(card, card.answer) : '') +
+      '<div class="question">' + escFr(card.question) + '</div>' +
+      (s.revealed ? '<div class="answer">' + escFr(card.answer) + '</div>' +
+        (card.explanation ? '<p class="explanation">' + escFr(card.explanation) + '</p>' : '') + helpHtml(card, card.answer) : '') +
       '</div>' +
       '<div class="study-actions">' +
       (s.revealed
@@ -1132,7 +1132,7 @@
     if (s.unknown.length) {
       html += '<div class="card mt"><h2>À retravailler</h2>';
       s.unknown.forEach(function (c) {
-        html += '<div class="summary-line"><span>' + esc(c.question) + '</span><strong>' + esc(c.answer) + '</strong></div>';
+        html += '<div class="summary-line"><span>' + escFr(c.question) + '</span><strong>' + escFr(c.answer) + '</strong></div>';
       });
       html += '</div>';
     }
@@ -1209,23 +1209,13 @@
       '<span class="counter">Question ' + (s.index + 1) + ' / ' + s.cards.length + '</span></div>' +
       '<div class="progress-track"><div class="progress-fill" style="width:' + pct + '%"></div></div>' +
       '<div class="card">' +
-      '<div class="quiz-question">' + esc(card.question) + '</div>' +
-      '<div class="quiz-choices">';
-
-    s.choices.forEach(function (choice, i) {
-      var cls = "", mark = "";
-      if (answered && choice === card.answer) { cls = " good"; mark = "✅ "; }
-      else if (answered && i === s.picked) { cls = " bad"; mark = "❌ "; }
-      html += '<button class="quiz-choice' + cls + '" onclick="App.answerQuiz(' + i + ')"' +
-        (answered ? " disabled" : "") + '>' + mark + esc(choice) + '</button>';
-    });
-    html += '</div>';
+      '<div class="quiz-question">' + escFr(card.question) + '</div>' + answersHtml(s.choices, s.picked, answered ? card.answer : null, "answerQuiz");
 
     if (answered) {
       html += '<div class="feedback ' + (good ? 'good">Bonne réponse !' : 'bad">Ce n\'est pas ça.') + '</div>' +
-        (card.explanation ? '<p class="explanation">' + esc(card.explanation) + '</p>' : '') + helpHtml(card, s.choices[s.picked]);
+        (card.explanation ? '<p class="explanation">' + escFr(card.explanation) + '</p>' : '') + helpHtml(card, s.choices[s.picked]);
     } else if (s.hintShown) {
-      html += '<p class="quiz-hint">💡 ' + esc(card.hint) + '</p>';
+      html += '<p class="quiz-hint">' + escFr(card.hint) + '</p>';
     }
     html += '</div><div class="study-actions">';
     if (answered) {
@@ -1290,7 +1280,7 @@
     if (n) {
       html += '<div class="card mt"><h2>À retravailler</h2>';
       s.missed.forEach(function (c) {
-        html += '<div class="summary-line quiz-line"><span>' + esc(c.question) + '</span><strong>' + esc(c.answer) + '</strong></div>';
+        html += '<div class="summary-line"><span>' + escFr(c.question) + '</span><strong>' + escFr(c.answer) + '</strong></div>';
       });
       html += '</div>';
     }
@@ -1441,15 +1431,16 @@
   function kahootGridHtml(choices, o) {
     var html = '<div class="kahoot-grid">';
     choices.slice(0, 4).forEach(function (choice, i) {
-      var cls = "", mark = '<span aria-hidden="true">' + KAHOOT_SHAPES[i] + '</span>';
+      var cls = "", tag = "";
       if (o.correct !== undefined) {
-        if (i === o.correct) mark = "✅";
-        else { cls = " dim"; if (i === o.picked) mark = "❌"; }
+        if (i === o.correct) tag = "Bonne réponse";
+        else if (i === o.picked) tag = "Ta réponse";
+        if (i !== o.correct) cls = i === o.picked ? " dim mine" : " dim";
       } else if (o.waiting && i !== o.picked) {
         cls = " dim";
       }
       html += '<button class="kahoot-choice k' + i + cls + '" onclick="App.' + o.handler + '(' + i + ')"' +
-        (o.disabled ? " disabled" : "") + '>' + mark + '<span>' + esc(choice) + '</span></button>';
+        (o.disabled ? " disabled" : "") + '><span aria-hidden="true">' + KAHOOT_SHAPES[i] + '</span><span>' + escFr(choice) + '</span>' + (tag ? '<small>' + tag + '</small>' : '') + '</button>';
     });
     return html + '</div>';
   }
@@ -1464,7 +1455,7 @@
       '<button class="btn ghost small" onclick="App.openDeck(\'' + s.deckId + '\')">✕ Quitter</button>' +
       '<span class="counter">Question ' + (s.index + 1) + ' / ' + s.cards.length + ' — ' + plural(s.points, "point") + '</span></div>';
     if (!s.answered) html += kahootClockHtml();
-    html += '<div class="card mt"><div class="quiz-question">' + esc(kahootQuestion(card)) + '</div></div>';
+    html += '<div class="card mt"><div class="quiz-question">' + escFr(kahootQuestion(card)) + '</div></div>';
 
     if (s.answered) html += kahootFeedbackHtml(s.gain, s.streak, s.picked);
     html += kahootGridHtml(s.choices, {
@@ -1473,7 +1464,7 @@
     });
 
     if (s.answered) {
-      if (card.explanation) html += '<div class="card mt"><p class="explanation">' + esc(card.explanation) + '</p></div>';
+      if (card.explanation) html += '<div class="card mt"><p class="explanation">' + escFr(card.explanation) + '</p></div>';
       html += '<div class="study-actions"><button class="btn primary" id="kahoot-next" onclick="App.nextKahoot()">' +
         (s.index + 1 < s.cards.length ? "Question suivante →" : "Voir le résultat") + '</button></div>';
     }
@@ -1500,7 +1491,7 @@
     if (s.missed.length) {
       html += '<div class="card mt"><h2>À retravailler</h2>';
       s.missed.forEach(function (c) {
-        html += '<div class="summary-line quiz-line"><span>' + esc(c.type === "riddle" ? c.clues[0] : c.question) + '</span><strong>' + esc(c.answer) + '</strong></div>';
+        html += '<div class="summary-line"><span>' + escFr(c.type === "riddle" ? c.clues[0] : c.question) + '</span><strong>' + escFr(c.answer) + '</strong></div>';
       });
       html += '</div>';
     }
@@ -1622,7 +1613,7 @@
     multiMessage("🎮 Kahoot à plusieurs", "Ouverture de la partie…");
     loadPeerJs(function (ok) {
       if (multi !== m) return;
-      if (!ok) { hostFailed("Impossible de charger le module multijoueur. Vérifiez votre connexion."); return; }
+      if (!ok) { hostFailed("Impossible de charger le module multijoueur. Vérifie ta connexion."); return; }
       openHostPeer(m, 3);
     });
   }
@@ -1667,7 +1658,7 @@
       if (err.type === "unavailable-id" && tries > 1) { openHostPeer(m, tries - 1); return; }
       hostFailed(err.type === "browser-incompatible"
         ? "Ce navigateur ne permet pas de jouer à plusieurs."
-        : "Le service de mise en relation est injoignable. Vérifiez votre connexion.");
+        : "Le service de mise en relation est injoignable. Vérifie ta connexion.");
     });
   }
 
@@ -1852,7 +1843,7 @@
       (error ? '<div class="feedback bad">' + esc(error) + '</div>' : '') +
       '<label for="join-code">Code de la partie</label>' +
       '<input type="text" id="join-code" maxlength="5" autocomplete="off" autocapitalize="characters" value="' + esc(code || "") + '" placeholder="Ex. : K7RMX">' +
-      '<label for="join-name">Votre pseudo</label>' +
+      '<label for="join-name">Ton pseudo</label>' +
       '<input type="text" id="join-name" maxlength="20" autocomplete="off" value="' + esc(savedPseudo()) + '" onkeydown="if(event.key===\'Enter\')App.joinKahoot()">' +
       '<p class="hint">Les autres joueurs voient ce pseudo : un surnom suffit. La mise en relation passe par le service public PeerJS, puis les appareils communiquent entre eux.</p>' +
       '<div class="row mt"><button class="btn primary" onclick="App.joinKahoot()">🚀 Rejoindre</button>' +
@@ -1864,7 +1855,7 @@
     var code = document.getElementById("join-code").value.trim().toUpperCase();
     var name = document.getElementById("join-name").value.trim();
     if (!/^[A-Z0-9]{5}$/.test(code)) { toast("Le code compte 5 caractères."); return; }
-    if (!name) { toast("Choisissez un pseudo."); return; }
+    if (!name) { toast("Choisis un pseudo."); return; }
     savePseudo(name);
     connectGuest(code, name);
   }
@@ -1880,11 +1871,11 @@
     var fail = function (text) { if (multi === m) renderJoin(code, text); };
     loadPeerJs(function (ok) {
       if (multi !== m) return;
-      if (!ok) { fail("Impossible de charger le module multijoueur. Vérifiez votre connexion."); return; }
+      if (!ok) { fail("Impossible de charger le module multijoueur. Vérifie ta connexion."); return; }
       var joined = false;
       var peer = m.peer = new window.Peer();
       m.timeout = setTimeout(function () {
-        if (!joined) fail("Connexion impossible. Ce réseau bloque peut-être les parties à plusieurs : essayez un autre Wi-Fi ou la 4G.");
+        if (!joined) fail("Connexion impossible. Ce réseau bloque peut-être les parties à plusieurs : essaie un autre Wi-Fi ou la 4G.");
       }, 20000);
       peer.on("open", function () {
         if (multi !== m || m.conn) return;
@@ -1912,7 +1903,7 @@
         if (joined) return; // une partie en cours ne dépend plus du service
         fail(err.type === "peer-unavailable" ? "Aucune partie ouverte avec ce code."
           : err.type === "browser-incompatible" ? "Ce navigateur ne permet pas de jouer à plusieurs."
-          : "Le service de mise en relation est injoignable. Vérifiez votre connexion.");
+          : "Le service de mise en relation est injoignable. Vérifie ta connexion.");
       });
     });
   }
@@ -2008,22 +1999,21 @@
     var m = multi, v = m.last, host = m.role === "host";
     var typed = document.getElementById("host-name"); // garde la saisie en cours
     var plays = host && v.me !== null;
-    var html = '<div class="row spread"><h1>🎮 Kahoot à plusieurs</h1>' +
-      '<button class="btn ghost small" onclick="App.leaveMulti()">✕ Quitter</button></div>' +
+    var html = '<button class="btn ghost small" onclick="App.leaveMulti()">✕ Quitter</button><h1 class="mt">🎮 Kahoot à plusieurs</h1>' +
       '<p class="subtitle">' + esc(v.deck) + '</p>';
     if (host) {
       html += '<div class="card mt" style="text-align:center"><p class="counter">Code de la partie</p>' +
         '<div class="multi-code">' + m.code + '</div>' +
-        '<p class="hint">Sur les autres appareils : ouvrez QuizTiti, « Rejoindre un Kahoot », puis tapez ce code. Ou envoyez le lien.</p>' +
+        '<p class="hint">Sur les autres appareils : ouvre QuizTiti, « Rejoindre un Kahoot » dans l\'onglet « Paquets », puis tape ce code. Ou envoie le lien.</p>' +
         '<div class="study-actions"><button class="btn" onclick="App.shareKahoot()">🔗 Partager le lien</button></div></div>' +
-        '<div class="card mt"><label for="host-name">Votre pseudo</label>' +
+        '<div class="card mt"><label for="host-name">Ton pseudo</label>' +
         '<div class="guess-row"><input type="text" id="host-name" maxlength="20" autocomplete="off" value="' + esc(plays ? v.me : typed ? typed.value : savedPseudo()) + '"' + (plays ? " disabled" : "") + '>' +
         '<button class="btn" onclick="App.hostPlays(' + !plays + ')">' + (plays ? "Ne pas jouer" : "🙋 Je joue aussi") + '</button></div>' +
-        '<p class="hint">Sans jouer, cet écran affiche les questions pour tout le monde. Gardez cette page ouverte : la partie s\'arrête si elle se ferme.</p></div>';
+        '<p class="hint">Sans jouer, cet écran affiche les questions pour tout le monde. Garde cette page ouverte : la partie s\'arrête si elle se ferme.</p></div>';
     }
     html += '<div class="card mt"><h2>Joueurs (' + v.players.length + ')</h2>' +
       (v.players.length
-        ? '<div class="row">' + v.players.map(function (n) { return '<span class="badge classic player">' + esc(n) + (n === v.me ? " (vous)" : "") + '</span>'; }).join("") + '</div>'
+        ? '<div class="row">' + v.players.map(function (n) { return '<span class="badge classic player">' + esc(n) + (n === v.me ? " (toi)" : "") + '</span>'; }).join("") + '</div>'
         : '<p class="counter">En attente des joueurs…</p>') + '</div>' +
       '<div class="study-actions">' + (host
         ? '<button class="btn primary" onclick="App.hostStart()"' + (v.players.length ? "" : " disabled") + '>🚀 Lancer la partie</button>'
@@ -2049,7 +2039,7 @@
     var v = multi.last;
     var locked = !v.playing || v.picked !== null;
     appEl.innerHTML = multiHeader(v) + kahootClockHtml() +
-      '<div class="card mt"><div class="quiz-question">' + esc(v.text) + '</div></div>' +
+      '<div class="card mt"><div class="quiz-question">' + escFr(v.text) + '</div></div>' +
       kahootGridHtml(v.choices, { handler: "answerMulti", disabled: locked, picked: v.picked, waiting: v.playing && locked }) +
       '<p class="counter multi-status">' + (v.playing && locked ? "Réponse envoyée — " : "") + '<span id="multi-count">' + multiCountText() + '</span></p>';
     multiTick();
@@ -2058,10 +2048,10 @@
   function renderMultiResult() {
     view = "multi";
     var m = multi, v = m.last;
-    var html = multiHeader(v) + '<div class="card mt"><div class="quiz-question">' + esc(v.text) + '</div></div>';
+    var html = multiHeader(v) + '<div class="card mt"><div class="quiz-question">' + escFr(v.text) + '</div></div>';
     if (v.playing) html += kahootFeedbackHtml(Number(v.gain), Number(v.streak), v.picked);
     html += kahootGridHtml(v.choices, { handler: "answerMulti", disabled: true, picked: v.picked, correct: v.correct });
-    if (v.explanation) html += '<div class="card mt"><p class="explanation">' + esc(v.explanation) + '</p></div>';
+    if (v.explanation) html += '<div class="card mt"><p class="explanation">' + escFr(v.explanation) + '</p></div>';
     html += '<div class="card mt"><h2>Classement</h2>' + multiBoard(v.board, v.me, 5) + '</div><div class="study-actions">';
     if (m.role === "host") {
       var last = v.q + 1 >= v.total;
@@ -2088,11 +2078,11 @@
       (v.board[0] ? '<div class="score-big">' + esc(v.board[0].name) + '</div><p class="subtitle">' + plural(Number(v.board[0].points), "point") + '</p>' : '') +
       '</div><div class="card mt"><h2>Classement final</h2>' + multiBoard(v.board, v.me, MULTI_MAX_PLAYERS);
     var mine = v.board.filter(function (r) { return r.name === v.me; })[0];
-    if (mine) html += '<p class="counter">Vos bonnes réponses : ' + Number(mine.score) + ' / ' + Number(v.total) + '</p>';
+    if (mine) html += '<p class="counter">Tes bonnes réponses : ' + Number(mine.score) + ' / ' + Number(v.total) + '</p>';
     html += '</div><div class="study-actions">' +
       (m.role === "host"
         ? '<button class="btn primary" onclick="App.hostStart()">🔁 Rejouer avec les mêmes joueurs</button>'
-        : '<p class="counter">Restez ici si l\'hôte relance une partie.</p>') +
+        : '<p class="counter">Reste ici si l\'hôte relance une partie.</p>') +
       '<button class="btn ghost" onclick="App.leaveMulti()">Quitter</button></div>';
     appEl.innerHTML = html;
     window.scrollTo(0, 0);
@@ -2137,7 +2127,7 @@
 
     var cluesHtml = "";
     for (var i = 0; i < s.cluesShown && i < card.clues.length; i++) {
-      cluesHtml += "<li><strong>Indice " + (i + 1) + " :</strong> " + esc(card.clues[i]) + "</li>";
+      cluesHtml += "<li><strong>Indice " + (i + 1) + "\u00a0:</strong> " + escFr(card.clues[i]) + "</li>";
     }
 
     var body;
@@ -2145,7 +2135,7 @@
       var remaining = card.clues.length - s.cluesShown;
       body =
         '<div class="guess-row">' +
-        '<input type="text" id="guess" placeholder="Votre réponse…" autocomplete="off" ' +
+        '<input type="text" id="guess" placeholder="Ta réponse…" autocomplete="off" ' +
         'onkeydown="if(event.key===\'Enter\')App.submitGuess()">' +
         '<button class="btn primary" onclick="App.submitGuess()">Valider</button>' +
         '</div>' +
@@ -3277,7 +3267,7 @@
     session = null;
     view = "welcome";
     // Avant tout sur iPhone : l'appli installée ne partage pas sa progression avec Safari.
-    var html = installHtml() + '<section class="hero">' +
+    var html = installHtml() + '<section class="hero tall">' +
       sceneHtml({ who: "titi", mood: "proud", text: "Salut ! Moi, c'est Titi. Dis-moi où tu vas, je connais le chemin." }) +
       '<div class="hero-main"><h1>Choisis ton parcours</h1><div class="path-list">';
     html += pathChoicesHtml(pathIds());
@@ -3289,7 +3279,7 @@
   function pathChoicesHtml(ids) {
     return ids.map(function (id) {
       var p = pathById(id);
-      return '<button class="path-choice" onclick="App.openThemes(\'' + id + '\')"><strong>' + esc(p.name) + '</strong><span>' + esc(p.summary) + '</span></button>';
+      return '<button class="path-choice" onclick="App.openThemes(\'' + id + '\')"><strong>' + esc(p.name) + '</strong><span>' + escFr(p.summary) + '</span></button>';
     }).join("");
   }
 
@@ -3297,7 +3287,7 @@
   function renderAddPath() {
     session = null;
     view = "add-path";
-    appEl.innerHTML = '<section class="hero">' + sceneHtml({ who: "titi", mood: "proud", text: "Encore un parcours ? J'adore. Je garde les autres au chaud." }) +
+    appEl.innerHTML = '<section class="hero tall">' + sceneHtml({ who: "titi", mood: "proud", text: "Encore un parcours ? J'adore. Je garde les autres au chaud." }) +
       '<div class="hero-main"><h1>Ajouter un parcours</h1><p>Il s\'ajoute à ' + progress.paths.map(function (id) { return esc(pathById(id).name); }).join(" et ") +
       '. Rien ne s\'arrête et rien ne s\'efface.</p><div class="path-list">' + pathChoicesHtml(otherPaths()) +
       '<button class="path-choice" onclick="App.editPath()"><strong>Créer un parcours</strong><span>Avec les paquets que tu veux, dans l\'ordre que tu veux.</span></button></div><button class="link-btn" onclick="App.goHome()">Annuler</button></div></section>';
@@ -4493,13 +4483,15 @@
 
   // Onglet allumé pour chaque vue ; une vue absente est une partie en cours (plein écran sur mobile).
   var TAB_OF = {
-    today: "today", welcome: "today", themes: "path", "add-path": "today", choice: "today", path: "path", chapter: "path", mission: "path", letter: "path", "exam-intro": "path", "exam-end": "path",
+    today: "today", welcome: "today", themes: "path", "add-path": "path", choice: "today", path: "path", chapter: "path", mission: "path", letter: "path", "exam-intro": "path", "exam-end": "path",
     "path-form": "me", "path-pick": "me",
     home: "decks", deck: "decks", "deck-form": "decks", "card-form": "decks", me: "me"
   };
 
   function updateNav() {
     var tab = TAB_OF[view];
+    // Le choix du parcours : à la première visite c'est l'accueil, ensuite c'est l'onglet « Parcours ».
+    if (view === "welcome" && progress.path !== undefined) tab = "path";
     document.body.classList.toggle("playing", !tab);
     document.querySelectorAll(".tabs button").forEach(function (b) {
       if (b.getAttribute("data-tab") === tab) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current");

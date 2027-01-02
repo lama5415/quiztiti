@@ -4,7 +4,7 @@
   "decks": [
     {
       "name": "Vi / Vim — Cheatsheet complète",
-      "description": "58 fiches : modes, déplacements, édition, recherche, fenêtres, macros… La question décrit l'action, à vous de retrouver la commande.",
+      "description": "58 fiches : modes, déplacements, édition, recherche, fenêtres, macros… La question décrit l'action, à toi de retrouver la commande.",
       "cards": [
         { "type": "classic", "question": "[Modes] Passer en mode insertion avant le curseur", "answer": "i" },
         { "type": "classic", "question": "[Modes] Passer en mode insertion après le curseur", "answer": "a" },
