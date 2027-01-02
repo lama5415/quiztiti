@@ -23,9 +23,9 @@
           "question": "Combien d'Africains la traite atlantique a-t-elle déportés vers l'Amérique ?",
           "answer": "Plus de 12 millions",
           "wrong": [
-            "Environ 12 000",
-            "Environ 200 000",
-            "Environ 1 million"
+            "Environ 1 million",
+            "Environ 4 millions",
+            "Environ 50 millions"
           ],
           "explanation": "Du XVIe au XIXe siècle. Le XVIIIe siècle est le pire. Près de deux millions meurent pendant la traversée."
         },
@@ -137,7 +137,7 @@
             "Le Mexique",
             "L'Australie"
           ],
-          "explanation": "Treize colonies se séparent du Royaume-Uni. La France les aide, avec La Fayette."
+          "explanation": "Treize colonies se séparent de la Grande-Bretagne. La France les aide, avec La Fayette."
         }
       ]
     },
@@ -226,7 +226,7 @@
         {
           "type": "classic",
           "question": "Qu'est-ce que la Terreur ?",
-          "answer": "Un gouvernement qui élimine ses adversaires",
+          "answer": "Une période où le pouvoir élimine ses adversaires",
           "wrong": [
             "Une épidémie qui frappe Paris",
             "Une révolte de paysans contre les seigneurs",
@@ -248,13 +248,13 @@
         {
           "type": "classic",
           "question": "Que se passe-t-il le 2 décembre 1804 ?",
-          "answer": "Napoléon devient empereur",
+          "answer": "Napoléon est sacré empereur",
           "wrong": [
             "Napoléon gagne à Austerlitz",
             "Napoléon part pour Sainte-Hélène",
             "Napoléon envahit la Russie"
           ],
-          "explanation": "Il est sacré à Notre-Dame de Paris, devant le pape, et pose lui-même la couronne sur sa tête."
+          "explanation": "À Notre-Dame de Paris, devant le pape, il pose lui-même la couronne sur sa tête. Il porte le titre d'empereur depuis le 18 mai 1804."
         },
         {
           "type": "classic",
@@ -400,7 +400,7 @@
           "question": "Que font les Européens à la conférence de Berlin, en 1884 et 1885 ?",
           "answer": "Ils fixent des règles pour se partager l'Afrique",
           "wrong": [
-            "Ils décident d'abolir la traite des esclaves",
+            "Ils créent une armée commune pour l'Europe",
             "Ils signent la paix après une guerre mondiale",
             "Ils accordent l'indépendance à leurs colonies"
           ],
@@ -411,7 +411,7 @@
           "question": "Comment les Européens justifient-ils la colonisation ?",
           "answer": "Ils prétendent apporter la civilisation",
           "wrong": [
-            "Ils répondent à une invitation des peuples",
+            "Ils cherchent un climat plus doux",
             "Ils appliquent une loi de l'ONU",
             "Ils remboursent une dette ancienne"
           ],
@@ -426,7 +426,7 @@
             "Un dictionnaire des langues d'Afrique",
             "Un accord entre deux pays indépendants"
           ],
-          "explanation": "Il permet de punir sans procès et d'imposer des taxes et du travail forcé. Il est aboli après 1945."
+          "explanation": "Il permet de punir sans procès et d'imposer des taxes et du travail forcé. Il est aboli en 1946."
         }
       ]
     },
@@ -576,7 +576,7 @@
             "Les midinettes",
             "Les tricoteuses"
           ],
-          "explanation": "Du mot suffrage, qui veut dire vote. En France, Hubertine Auclert mène ce combat."
+          "explanation": "Du mot suffrage, qui veut dire vote. En France, on dit plutôt suffragistes : Hubertine Auclert mène ce combat."
         }
       ]
     },
@@ -671,7 +671,7 @@
             "Une personne envoyée à l'étranger par son entreprise",
             "Une personne qui habite loin de son travail"
           ],
-          "explanation": "Guerre, persécution : la convention de Genève de 1951 fixe ce droit."
+          "explanation": "La convention de Genève de 1951 protège ceux qui sont persécutés dans leur pays."
         },
         {
           "type": "classic",
@@ -865,7 +865,7 @@
             "Nairobi",
             "Accra"
           ],
-          "explanation": "Une mégapole de plus de 15 millions d'habitants : un port, des banques, et Nollywood, son cinéma."
+          "explanation": "Une mégapole de plus de 12 millions d'habitants : un port, des banques, et Nollywood, son cinéma."
         }
       ]
     }

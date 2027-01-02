@@ -476,7 +476,8 @@
         },
         {
           "type": "classic",
-          "question": "Qu'est-ce que la hauteur d'un triangle ?",
+          "question": "Qu'est-ce qu'une hauteur dans un triangle ?",
+          "was": "Qu'est-ce que la hauteur d'un triangle ?",
           "answer": "La perpendiculaire à un côté passant par le sommet opposé",
           "wrong": [
             "La perpendiculaire à un côté passant par son milieu",

@@ -68,7 +68,8 @@
         },
         {
           "type": "classic",
-          "question": "À quoi sert une subordonnée circonstancielle ? Donne un exemple.",
+          "question": "À quoi sert une subordonnée circonstancielle ?",
+          "was": "À quoi sert une subordonnée circonstancielle ? Donne un exemple.",
           "answer": "À préciser les circonstances de l'action",
           "wrong": [
             "À compléter un nom, son antécédent",
@@ -178,7 +179,8 @@
         },
         {
           "type": "classic",
-          "question": "Comment forme-t-on le plus-que-parfait ? Donne un exemple.",
+          "question": "Comment forme-t-on le plus-que-parfait ?",
+          "was": "Comment forme-t-on le plus-que-parfait ? Donne un exemple.",
           "answer": "Auxiliaire à l'imparfait + participe passé",
           "wrong": [
             "Auxiliaire au présent + participe passé",
@@ -189,7 +191,8 @@
         },
         {
           "type": "classic",
-          "question": "Comment forme-t-on le futur antérieur ? Donne un exemple.",
+          "question": "Comment forme-t-on le futur antérieur ?",
+          "was": "Comment forme-t-on le futur antérieur ? Donne un exemple.",
           "answer": "Auxiliaire au futur + participe passé",
           "wrong": [
             "Auxiliaire au conditionnel + participe passé",
@@ -223,7 +226,7 @@
             "Après « parce que », « puisque », « pendant que »",
             "Après « si », « quand », « lorsque »"
           ],
-          "explanation": "Le subjonctif suit les verbes de volonté, de doute ou de sentiment + que : « Il faut que tu viennes. »"
+          "explanation": "Le subjonctif suit les verbes d'obligation, de volonté, de doute ou de sentiment + que : « Il faut que tu viennes. »"
         },
         {
           "type": "classic",
@@ -276,14 +279,15 @@
         },
         {
           "type": "classic",
-          "question": "Quels sont les temps composés de l'indicatif et leur auxiliaire ?",
+          "question": "Cite quatre temps composés de l'indicatif.",
+          "was": "Quels sont les temps composés de l'indicatif et leur auxiliaire ?",
           "answer": "Passé composé, plus-que-parfait, passé antérieur, futur antérieur",
           "wrong": [
             "Passé composé, imparfait, passé simple, futur simple",
             "Passé simple, plus-que-parfait, passé antérieur, futur simple",
             "Passé composé, conditionnel, subjonctif, futur antérieur"
           ],
-          "explanation": "L'auxiliaire est au présent (passé composé), à l'imparfait (plus-que-parfait), au passé simple (passé antérieur) ou au futur (futur antérieur), suivi du participe passé."
+          "explanation": "L'auxiliaire est au présent (passé composé), à l'imparfait (plus-que-parfait), au passé simple (passé antérieur) ou au futur (futur antérieur), suivi du participe passé. Le conditionnel passé (il aurait lu) se forme de la même façon."
         }
       ]
     },
@@ -393,9 +397,9 @@
         {
           "type": "classic",
           "question": "« plus tôt » ou « plutôt » : quelle est la différence ?",
-          "answer": "Plus tôt ≠ plus tard ; plutôt = de préférence",
+          "answer": "Plus tôt : contraire de plus tard ; plutôt : de préférence",
           "wrong": [
-            "Plutôt ≠ plus tard ; plus tôt = de préférence",
+            "Plutôt : contraire de plus tard ; plus tôt : de préférence",
             "Plus tôt s'emploie à l'écrit ; plutôt, à l'oral",
             "Aucune différence, ce sont deux orthographes"
           ],
@@ -531,13 +535,13 @@
         {
           "type": "classic",
           "question": "Quelle différence entre une énumération et une gradation ?",
-          "answer": "La gradation suit une intensité croissante, pas l'énumération",
+          "answer": "La gradation suit un ordre d'intensité, pas l'énumération",
           "wrong": [
-            "L'énumération suit une intensité croissante, pas la gradation",
+            "L'énumération suit un ordre d'intensité, pas la gradation",
             "La gradation répète un mot, l'énumération oppose deux idées",
             "L'énumération a deux termes, la gradation en a toujours trois"
           ],
-          "explanation": "L'énumération liste simplement des éléments. Gradation : « Va, cours, vole et nous venge ! » L'intensité peut aussi être décroissante."
+          "explanation": "L'énumération liste simplement des éléments. Gradation : « Va, cours, vole et nous venge ! » L'intensité augmente le plus souvent, mais elle peut aussi diminuer."
         },
         {
           "type": "classic",
@@ -575,7 +579,7 @@
         {
           "type": "classic",
           "question": "Cite quatre registres littéraires avec leur effet.",
-          "answer": "Comique (faire rire), tragique (destin inéluctable), lyrique (exprimer les sentiments), fantastique (hésitation entre réel et surnaturel)."
+          "answer": "Comique (faire rire), tragique (pitié et crainte devant un destin inévitable), lyrique (partager des sentiments), fantastique (hésitation entre réel et surnaturel)."
         },
         {
           "type": "classic",
