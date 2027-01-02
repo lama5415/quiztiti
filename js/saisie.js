@@ -30,6 +30,11 @@
       .replace(/ (?:et|puis) /g, " ; ").replace(/['’.\s]+/g, "");
   }
 
+  // Le même texte, accents compris : seules les majuscules, les espaces et la ponctuation sont ignorées.
+  function exact(text) {
+    return String(text || "").normalize("NFC").toLowerCase().replace(/[\s.,!?…]+/g, " ").trim();
+  }
+
   // Un nombre, avec ou sans unité : « 2300w », « x=7 », « 3/4 ». Sinon, null.
   function measure(s) {
     var m = /^(?:[a-z]+(?:\([^)]*\))?=)?(-?\d+(?:,\d+)?)(?:\/(\d+))?([^\d]*)$/.exec(s);
@@ -63,7 +68,13 @@
   };
 
   window.checkTyped = function (card, guess) {
-    var typed = simplify(guess), right = [card.answer].concat(card.accept || []).map(simplify);
+    var answers = [card.answer].concat(card.accept || []);
+    // Les accents ne comptent pas, sauf s'ils donnent mot pour mot une mauvaise réponse : en
+    // vietnamien, « cà » n'est pas « cá ».
+    if ((card.wrong || []).map(exact).indexOf(exact(guess)) !== -1 && answers.map(exact).indexOf(exact(guess)) === -1) return "bad";
+    // « a droite » pour « À droite » : sans son accent, ce « a » reste un « à ».
+    if (answers.some(function (a) { return /^à /i.test(a); })) guess = guess.replace(/^\s*a /i, "à ");
+    var typed = simplify(guess), right = answers.map(simplify);
     if (right.indexOf(typed) !== -1) return "good";
     if ((card.wrong || []).map(simplify).indexOf(typed) !== -1) return "bad";
 
